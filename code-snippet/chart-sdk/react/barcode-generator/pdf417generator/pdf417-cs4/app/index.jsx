@@ -1,4 +1,8 @@
-import * as React from "react";
-import * as ReactDOM from "react-dom";
+import * as React from 'react';
+import * as ReactDOM from 'react-dom';
 import { PDF417GeneratorComponent } from '@syncfusion/ej2-react-barcode-generator';
-ReactDOM.render(<PDF417GeneratorComponent id="barcode" width={"300px"} height={"200px"} type='Pdf417' value='SYNCFUSION'></PDF417GeneratorComponent>, document.getElementById("barcode"));
+
+ReactDOM.render(
+    <PDF417GeneratorComponent id="barcode" width="300px" height="120px" value="Syncfusion" rowHeightRatio={5} />,
+    document.getElementById("barcode")
+);
