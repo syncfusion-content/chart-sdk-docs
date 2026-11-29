@@ -1,4 +1,3 @@
----
 layout: post
 title: Getting Started with Blazor 3D Circular Chart in Web App | Syncfusion®
 description: Learn how to get started with Syncfusion Blazor 3D Circular Chart in a Blazor Web App. Explore setup, configuration, and first 3D Circular Chart example.
@@ -179,7 +178,7 @@ Include the required [script references](https://blazor.syncfusion.com/documenta
 {% tabs %}
 {% highlight razor tabtitle="App.razor" %}
 
-<script src="_content/Syncfusion.Blazor.Chart3D/scripts/sf-circular-chart-3d.js" type="text/javascript"></script>
+<script src="_content/Syncfusion.Blazor.Core/scripts/syncfusion-blazor.min.js" type="text/javascript"></script>
 
 {% endhighlight %}
 {% endtabs %}
