@@ -11,7 +11,7 @@ appliesto: UI Component Suite, Chart SDK
 
 # Blazor Sunburst Chart Accessibility
 
-The `Blazor Sunburst Chart` component follows the accessibility guidelines and standards, including [ADA](https://www.ada.gov/), [Section 508](https://www.section508.gov/), [WCAG 2.2](https://www.w3.org/TR/WCAG22/) standards, and [WCAG roles](https://www.w3.org/TR/wai-aria/#roles) that are commonly used to evaluate accessibility.
+The Blazor Sunburst Chart component follows the accessibility guidelines and standards, including [ADA](https://www.ada.gov/), [Section 508](https://www.section508.gov/), [WCAG 2.2](https://www.w3.org/TR/WCAG22/) standards, and [WCAG roles](https://www.w3.org/TR/wai-aria/#roles) that are commonly used to evaluate accessibility.
 
 The accessibility compliance for the Blazor Sunburst Chart component is outlined below.
 
@@ -66,18 +66,18 @@ The Blazor Sunburst Chart component follows the [WAI-ARIA tree view pattern](htt
 
 In addition to the standard ARIA attributes, the Blazor Sunburst Chart component also exposes the following accessibility-aware properties, which let you customize how the chart is announced by assistive technologies:
 
-* [`AccessibilityDescription`]() - Provides a text description for the Sunburst Chart root element, enhancing screen reader support.
-* [`AccessibilityRole`]() - Specifies the role of the Sunburst Chart, helping assistive technologies to identify the element appropriately.
-* [`Focusable`]() - Allows the Sunburst Chart to receive focus so it can participate in keyboard navigation.
-* [`FocusBorderColor`]() - Defines the color of the focus indicator that surrounds the focused segment.
-* [`FocusBorderMargin`]() - Defines the margin between the focused segment and its focus indicator.
-* [`FocusBorderWidth`]() - Defines the width of the focus indicator that surrounds the focused segment.
+* [AccessibilityDescription]() - Provides a text description for the Sunburst Chart root element, enhancing screen reader support.
+* [AccessibilityRole]() - Specifies the role of the Sunburst Chart, helping assistive technologies to identify the element appropriately.
+* [Focusable]() - Allows the Sunburst Chart to receive focus so it can participate in keyboard navigation.
+* [FocusBorderColor]() - Defines the color of the focus indicator that surrounds the focused segment.
+* [FocusBorderMargin]() - Defines the margin between the focused segment and its focus indicator.
+* [FocusBorderWidth]() - Defines the width of the focus indicator that surrounds the focused segment.
 
 ## Keyboard navigation
 
 The Blazor Sunburst Chart component follows the [tree view keyboard interaction](https://www.w3.org/WAI/ARIA/apg/patterns/treeview/) guideline, making it easy for people who use assistive technologies (AT) and those who completely rely on keyboard navigation.
 
-The component uses a single roving `tabindex` on the chart root, so only one segment is reachable through `Tab` at a time. Once focus is inside the Sunburst Chart, the following keyboard shortcuts let users explore the hierarchy, drill into a branch, return to the parent, and operate the legend without using a pointer.
+The component uses a single roving tabindex on the chart root, so only one segment is reachable through Tab at a time. Once focus is inside the Sunburst Chart, the following keyboard shortcuts let users explore the hierarchy, drill into a branch, return to the parent, and operate the legend without using a pointer.
 
 | Windows | Mac | Description |
 |-----|-----|-----|
@@ -97,19 +97,19 @@ The component uses a single roving `tabindex` on the chart root, so only one seg
 Beyond ARIA attributes and keyboard navigation, the Blazor Sunburst Chart component provides the following accessibility-aware behaviors so the visualization is usable in real-world scenarios:
 
 * **WCAG 2.2 AA target** - The component targets the WCAG 2.2 AA criteria used to evaluate charts, including color contrast, non-color state indicators, and focus visibility.
-* **Roving tab stop** - The chart exposes a single tab stop for the segment collection; arrow keys move focus between segments, and `Tab` leaves the chart to the next control.
+* **Roving tab stop** - The chart exposes a single tab stop for the segment collection; arrow keys move focus between segments, and Tab leaves the chart to the next control.
 * **Focus restoration** - After a drill-down, drill-up, or data refresh, focus is restored to the equivalent logical segment so keyboard users do not lose their place in the hierarchy.
 * **Accessible segment names** - Every segment exposes a meaningful accessible name that combines its hierarchy path and value, so screen readers can announce what the focused wedge represents.
 * **Keyboard-accessible tooltip** - The tooltip information for the focused or hovered segment is also announced to assistive technologies, so users who cannot rely on pointer hover still see hierarchy path and value.
-* **Drill activation** - The drill-down and drill-up operations are triggered by a double-click on a Sunburst segment, by a double-tap (two taps within 400 ms) on a touchscreen, by a click on a breadcrumb in the breadcrumb bar, and by <kbd>Enter</kbd> on a keyboard-focused segment. <kbd>Space</kbd> and <kbd>Escape</kbd> are not bound to drill navigation. When the chart routes `Enter` to drill, it still fires the standard drill events and [`PointClick`]() is not raised for the activation.
-* **Reduced motion support** - Animations honor the user's `prefers-reduced-motion` setting, so users sensitive to motion are not exposed to non-essential transitions.
+* **Drill activation** - The drill-down and drill-up operations are triggered by a double-click on a Sunburst segment, by a double-tap (two taps within 400 ms) on a touchscreen, by a click on a breadcrumb in the breadcrumb bar, and by <kbd>Enter</kbd> on a keyboard-focused segment. <kbd>Space</kbd> and <kbd>Escape</kbd> are not bound to drill navigation. When the chart routes Enter to drill, it still fires the standard drill events and [PointClick]() is not raised for the activation.
+* **Reduced motion support** - Animations honor the user's prefers-reduced-motion setting, so users sensitive to motion are not exposed to non-essential transitions.
 * **Non-color state indicators** - Selection, highlight, and focus are indicated by more than color alone (for example, opacity, border, or ring emphasis) so the chart remains usable for users with color-vision deficiencies.
 * **Forced-colors support** - Focus indicators, selection, and segment borders remain visible when the operating system is in a high-contrast or forced-colors mode.
 * **Responsive accessibility** - At narrow widths, when inner labels are suppressed to save space, every visible segment still remains reachable through tooltip, legend, keyboard navigation, and the accessible summary, so the chart never becomes operable-only-by-pointer.
 
 ## Ensuring accessibility
 
-The Blazor Sunburst Chart component's accessibility levels are ensured through automated [axe-core](https://www.nuget.org/packages/Deque.AxeCore.Playwright) checks combined with manual keyboard and screen reader testing. The acceptance set verifies WCAG 2.2 AA target behavior, the roving segment tab stop, deterministic arrow, `Home`, `End`, `Enter`, `Space`, and `Escape` keys, focus restoration after drill-down or data updates, accessible path and value names, keyboard-accessible tooltip information, reduced motion, non-color state indicators, and forced-colors support.
+The Blazor Sunburst Chart component's accessibility levels are ensured through automated [axe-core](https://www.nuget.org/packages/Deque.AxeCore.Playwright) checks combined with manual keyboard and screen reader testing. The acceptance set verifies WCAG 2.2 AA target behavior, the roving segment tab stop, deterministic arrow, Home, End, Enter, Space, and Escape keys, focus restoration after drill-down or data updates, accessible path and value names, keyboard-accessible tooltip information, reduced motion, non-color state indicators, and forced-colors support.
 
 
 ## See also
