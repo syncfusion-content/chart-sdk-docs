@@ -10,7 +10,7 @@ domainurl: https://help.syncfusion.com/chart-sdk
 
 <!-- markdownlint-disable MD036 -->
 
-# Getting Started
+# Getting Started with React Barcode component
 
 This section explains you the steps required to create a simple barcode and demonstrate the basic usage of the barcode control.
 
