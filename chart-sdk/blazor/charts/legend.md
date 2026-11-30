@@ -776,12 +776,13 @@ To use, add a `LegendItemTemplate` inside any [ChartSeries](https://help.syncfus
 
 ## Linked series legend
 
-You can group multiple related series under a single shared legend item by assigning the same non-empty string to the `LegendGroup` property on each participating [ChartSeries](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartSeries.html). This lets users toggle, select, or highlight related series together as one logical item without merging series data or changing how individual series render.
+Assign the same non-empty string to the `LegendGroup` property of each related [ChartSeries](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartSeries.html) to combine them into one legend item. Users can then toggle, select, or highlight the related series together. The series data and the way each series renders do not change.
 
-* **Grouping and label**: Series with matching, trimmed, ordinal case-sensitive `LegendGroup` values collapse into one legend row labeled with the `LegendGroup` value. Series with an empty, null, or whitespace `LegendGroup` retain independent per-series legend behavior using their [Name](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartSeries.html#Syncfusion_Blazor_Charts_ChartSeries_Name).
-* **Visibility toggle**: When [ToggleVisibility](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartLegendSettings.html#Syncfusion_Blazor_Charts_ChartLegendSettings_ToggleVisibility) is **true**, clicking the shared legend item toggles all member series atomically. If any member series is visible, clicking hides all members; if all members are hidden, clicking shows all members.
-* **Selection and highlight**: In [SelectionMode](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfChart.html#Syncfusion_Blazor_Charts_SfChart_SelectionMode) `Series` or [HighlightMode](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfChart.html#Syncfusion_Blazor_Charts_SfChart_HighlightMode), interacting with the shared legend item or any member series selects or highlights every series in the group and fades unrelated series and legend rows.
-* **Styling and events**: The first eligible series in declaration order supplies the default legend shape and styling, and [OnLegendClick](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartEvents.html#Syncfusion_Blazor_Charts_ChartEvents_OnLegendClick) is raised once for that representative series. If one or more members define a `LegendItemTemplate`, the first templated member in declaration order supplies the shared legend UI.
+* **Grouping and label**: Series with the same `LegendGroup` value share one legend item labeled with that value. Leading and trailing spaces are ignored, and the comparison is case-sensitive, so `EV` and `ev` are different groups. Series with an empty, null, or whitespace `LegendGroup` keep their own legend item, labeled with the series [Name](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartSeries.html#Syncfusion_Blazor_Charts_ChartSeries_Name).
+* **Visibility toggle**: When [ToggleVisibility](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartLegendSettings.html#Syncfusion_Blazor_Charts_ChartLegendSettings_ToggleVisibility) is **true**, clicking the shared legend item shows or hides all series in the group together. If any series in the group is visible, the click hides all of them. If all are hidden, the click shows all of them.
+* **Selection and highlight**: In [SelectionMode](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfChart.html#Syncfusion_Blazor_Charts_SfChart_SelectionMode) `Series` or [HighlightMode](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfChart.html#Syncfusion_Blazor_Charts_SfChart_HighlightMode), interacting with the shared legend item or with any series in the group selects or highlights every series in the group. Unrelated series and legend items fade.
+* **Legend appearance**: The first series of the group, in declaration order, supplies the legend shape and style. If any series in the group defines a `LegendItemTemplate`, the first series with a template supplies the legend item.
+* **Legend click event**: The [OnLegendClick](./events#onlegendclick) event is raised once per legend item, for the first series of the group. Use the `IsLegendGrouped`, `LegendGroup`, and `LegendSeriesIndexes` properties of the event arguments to identify the group.
 
 N> Trendline and technical indicator series are excluded from `LegendGroup` grouping and retain their independent legend behavior.
 
@@ -825,7 +826,7 @@ N> Trendline and technical indicator series are excluded from `LegendGroup` grou
         public double HevH2 { get; set; }
     }
 
-    public List<RegionalSales> VehicleSales = new()
+    public List<RegionalSales> VehicleSales { get; set; } = new()
     {
         new() { Region = "North America", BevH1 = 42, PhevH1 = 18, HevH1 = 35, BevH2 = 54, PhevH2 = 22, HevH2 = 41 },
         new() { Region = "Europe",        BevH1 = 58, PhevH1 = 29, HevH1 = 31, BevH2 = 67, PhevH2 = 34, HevH2 = 36 },

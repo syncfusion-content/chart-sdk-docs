@@ -197,7 +197,10 @@ The template context is of type [AccumulationChartDataPointInfo](https://help.sy
     <AccumulationChartCenterLabel>
         <Template>
             @{
-                var total = StatisticsDetails.Sum(item => item.Users);
+                var pointInfo = context as AccumulationChartDataPointInfo;
+                var total = pointInfo?.Y is null
+                    ? 0
+                    : Convert.ToDouble(pointInfo.Y);
             }
 
             <div style="display:flex;
@@ -221,11 +224,11 @@ The template context is of type [AccumulationChartDataPointInfo](https://help.sy
 
         <HoverTemplate>
             @{
-                var pointInfo = context as AccumulationChartDataPointInfo;
-                var browser = pointInfo?.X?.ToString() ?? string.Empty;
-                var users = pointInfo?.Y is null
+                var hoverInfo = context as AccumulationChartDataPointInfo;
+                var browser = hoverInfo?.X?.ToString() ?? string.Empty;
+                var users = hoverInfo?.Y is null
                     ? 0
-                    : Convert.ToDouble(pointInfo.Y);
+                    : Convert.ToDouble(hoverInfo.Y);
             }
 
             <div style="display:flex;
