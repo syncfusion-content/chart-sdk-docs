@@ -13,13 +13,13 @@ appliesto: UI Component Suite, Chart SDK
 
 Highlighting on the `Blazor Sunburst Chart` visually emphasizes the segment under the pointer so that users can immediately tell which part of the hierarchy they are inspecting. It is most useful when the chart contains many small segments or several nested levels, where the active segment can otherwise blend into its siblings and ancestors.
 
-Highlighting is driven by the `SunburstHighlightSettings` child component.
+Highlighting is driven by the [`SunburstHighlightSettings`]() child component.
 
-N> **Default behavior:** `Enable` is `false`, so highlighting is disabled until it is explicitly turned on. When `Enable` is `true`, other segments are dimmed while the active segment stays full-color, so users can clearly see which segment is focused.
+N> **Default behavior:** [`Enable`]() is `false`, so highlighting is disabled until it is explicitly turned on. When `Enable` is `true`, other segments are dimmed while the active segment stays full-color, so users can clearly see which segment is focused.
 
 ## Enable highlighting
 
-Set `Enable` of `SunburstHighlightSettings` to `true` to highlight the segment under the pointer. While highlighting is active, the non-highlighted segments are dimmed so the active one stands out.
+Set [`Enable`]() of [`SunburstHighlightSettings`]() to `true` to highlight the segment under the pointer. While highlighting is active, the non-highlighted segments are dimmed so the active one stands out.
 
 ```cshtml
 
@@ -87,7 +87,7 @@ Set `Enable` of `SunburstHighlightSettings` to `true` to highlight the segment u
 
 ## Supported highlight modes
 
-Use `Mode` to decide which related segments are highlighted together with the segment under the pointer. The mode is a `SunburstHighlightMode` enum value.
+Use [`Mode`]() to decide which related segments are highlighted together with the segment under the pointer. The mode is a [`SunburstHighlightMode`]() enum value.
 
 * `Single` – Highlights only the segment under the pointer. Use this when you want a strict one-segment focus.
 * `Parent` – Highlights the segment under the pointer and its parent segments. Use this when you want the segment's hierarchy path to remain visible.
@@ -168,11 +168,11 @@ You can customize the appearance of the highlight using the following properties
 
 Configure the main highlight appearance:
 
-In the `SunburstHighlightSettings`:
-* `Enable`: Enables or disables highlighting on pointer hover. The default value is `false`.
-* `Mode`: Specifies which segments are highlighted together with the segment under the pointer. Use the `SunburstHighlightMode` enum (`Single`, `Parent`, `Child`, or `All`). The default value is `All`.
-* `Color`: Sets the color applied to highlighted segments. Any valid CSS color value (named, hex, RGB, or RGBA) is accepted. The default value is empty; when empty, the highlighted segment uses its parent segment color (or its own color for the root segment).
-* `Opacity`: Sets the transparency of highlighted segments, from `0` (fully transparent) to `1` (fully opaque). The default value is `1`.
+In the [`SunburstHighlightSettings`]():
+* [`Enable`](): Enables or disables highlighting on pointer hover. The default value is `false`.
+* [`Mode`](): Specifies which segments are highlighted together with the segment under the pointer. Use the [`SunburstHighlightMode`]() enum (`Single`, `Parent`, `Child`, or `All`). The default value is `All`.
+* [`Color`](): Sets the color applied to highlighted segments. Any valid CSS color value (named, hex, RGB, or RGBA) is accepted. The default value is empty; when empty, the highlighted segment uses its parent segment color (or its own color for the root segment).
+* [`Opacity`](): Sets the transparency of highlighted segments, from `0` (fully transparent) to `1` (fully opaque). The default value is `1`.
 
 N> When `Enable` is `true`, the non-highlighted segments are always dimmed. That dim is a fixed visual effect and is not controlled by `Color` or `Opacity`; it just gives the active segment extra emphasis while the user moves the pointer over the chart.
 
@@ -249,9 +249,9 @@ When `Color` is left empty, the highlighted segment falls back to its parent seg
 
 ## Tooltip highlighting
 
-The Sunburst Chart highlights the segment associated with the active tooltip when the `EnableHighlight` property of `SunburstTooltipSettings` is set to `true`. The default value is `false`. When the tooltip is shown for a segment, that segment is visually emphasized using the same highlight behavior.
+The Sunburst Chart highlights the segment associated with the active tooltip when the [`EnableHighlight`]() property of [`SunburstTooltipSettings`]() is set to `true`. The default value is `false`. When the tooltip is shown for a segment, that segment is visually emphasized using the same highlight behavior.
 
-`EnableHighlight` is independent of `SunburstHighlightSettings.Enable`, and both can be active at the same time. Setting `EnableHighlight="false"` disables tooltip-driven highlighting while leaving pointer-hover highlighting unaffected when `SunburstHighlightSettings.Enable` is `true`. If both properties are disabled, no highlighting is rendered.
+`EnableHighlight` is independent of [`SunburstHighlightSettings.Enable`](), and both can be active at the same time. Setting `EnableHighlight="false"` disables tooltip-driven highlighting while leaving pointer-hover highlighting unaffected when `SunburstHighlightSettings.Enable` is `true`. If both properties are disabled, no highlighting is rendered.
 
 ```cshtml
 

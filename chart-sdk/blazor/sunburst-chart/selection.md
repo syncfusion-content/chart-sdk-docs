@@ -13,13 +13,13 @@ appliesto: UI Component Suite, Chart SDK
 
 The selection feature provides clear visual emphasis on a Sunburst segment and its related hierarchy branch when a user selects it. The selected state stays visible after the pointer leaves the segment, and is cleared only when the selection changes or the user drills down/up a level.
 
-The selection of the `Blazor Sunburst Chart` can be enabled and customized using the `SunburstSelectionSettings` child component.
+The selection of the `Blazor Sunburst Chart` can be enabled and customized using the [`SunburstSelectionSettings`]() child component.
 
-N> **Default behavior:** `Enable` is `false`, so selection is disabled until it is explicitly turned on. When `Enable` is `true`, other segments are dimmed while the selected segment stays full-color, so users can clearly see which segment is selected.
+N> **Default behavior:** [`Enable`]() is `false`, so selection is disabled until it is explicitly turned on. When `Enable` is `true`, other segments are dimmed while the selected segment stays full-color, so users can clearly see which segment is selected.
 
 ## Enable selection
 
-Selection is hidden by default. Set the `Enable` property of `SunburstSelectionSettings` to `true` to let users select any Sunburst segment by clicking on it.
+Selection is hidden by default. Set the [`Enable`]() property of [`SunburstSelectionSettings`]() to `true` to let users select any Sunburst segment by clicking on it.
 
 ```cshtml
 
@@ -87,7 +87,7 @@ Selection is hidden by default. Set the `Enable` property of `SunburstSelectionS
 
 ## Selection mode
 
-Use the `Mode` property to decide which related segments are selected together with the segment clicked by the user. The mode is a `SunburstSelectionMode` enum value.
+Use the [`Mode`]() property to decide which related segments are selected together with the segment clicked by the user. The mode is a [`SunburstSelectionMode`]() enum value.
 
 * `Single` – Selects only the clicked segment. Use this when you want a strict one-segment focus.
 * `Parent` – Selects the clicked segment along with its parent segment. Use this when you want the immediate parent to remain selected while inspecting a segment.
@@ -171,11 +171,11 @@ You can customize the selection appearance using the following properties.
 
 Configure the main selection appearance:
 
-In the `SunburstSelectionSettings`:
-* `Enable`: Enables or disables segment selection. The default value is `false`.
-* `Mode`: Decides which segments are affected by the selection. Use the `SunburstSelectionMode` enum (`All`, `Parent`, `Child`, or `Single`). The default value is `Single`.
-* `Color`: Sets the color applied to the selected segment. Any valid CSS color value (named, hex, RGB, or RGBA) is accepted. The default value is empty; when empty, the selected segment uses its parent segment color (or its own color for the root segment).
-* `Opacity`: Sets the transparency of the selected segment, from `0` (fully transparent) to `1` (fully opaque). The default value is `1`.
+In the [`SunburstSelectionSettings`]():
+* [`Enable`](): Enables or disables segment selection. The default value is `false`.
+* [`Mode`](): Decides which segments are affected by the selection. Use the [`SunburstSelectionMode`]() enum (`All`, `Parent`, `Child`, or `Single`). The default value is `Single`.
+* [`Color`](): Sets the color applied to the selected segment. Any valid CSS color value (named, hex, RGB, or RGBA) is accepted. The default value is empty; when empty, the selected segment uses its parent segment color (or its own color for the root segment).
+* [`Opacity`](): Sets the transparency of the selected segment, from `0` (fully transparent) to `1` (fully opaque). The default value is `1`.
 
 ```cshtml
 
