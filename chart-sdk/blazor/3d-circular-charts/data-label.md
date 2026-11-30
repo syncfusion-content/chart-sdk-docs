@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Blazor 3D Circular Chart Data Label Examples | Syncfusion®
-description: Learn how to add and customize data labels in the Syncfusion Blazor 3D Circular Chart, including position, format, smart labels, connector lines, styling, rotation, and templates.
+description: Learn how to add and customize data labels in the Blazor 3D Circular Chart, including position, format, smart labels, connectors, styling, and templates.
 platform: chart-sdk
 control: 3D Circular Chart
 documentation: ug
@@ -500,4 +500,4 @@ The `Template` property of `CircularChart3DDataLabelSettings` replaces the defau
 * [Empty points](./empty-points)
 * [Legend](./legend)
 * [Tooltip](./tooltip)
-* [Getting started with Blazor Web App](./getting-started/blazor-web-app)
+* [Getting started with Blazor Web App](./getting-started-with-web-app)

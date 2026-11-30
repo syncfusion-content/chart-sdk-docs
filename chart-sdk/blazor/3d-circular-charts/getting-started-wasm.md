@@ -1,7 +1,7 @@
 ---
 layout: post
-title: Getting Started with Blazor 3D Circular Chart in WASM App | Syncfusion®
-description: Learn how to configure and render the Syncfusion Blazor 3D Circular Chart in a Blazor WebAssembly standalone application.
+title: Getting Started with Blazor 3D Circular Chart in WASM | Syncfusion®
+description: Learn how to configure and render the Blazor 3D Circular Chart in a Blazor WebAssembly standalone application.
 platform: chart-sdk
 control: 3D Circular Chart
 documentation: ug
@@ -236,5 +236,5 @@ Key mappings to configure:
 
 ## See also
 
-1. [Getting Started with Blazor for Client-Side in .NET Core CLI](https://blazor.syncfusion.com/documentation/getting-started/blazor-webassembly-app)
-2. [Getting Started with Blazor for Server-Side in Visual Studio](https://blazor.syncfusion.com/documentation/getting-started/blazor-server-side-visual-studio)
+1. [Getting Started with Blazor WebAssembly App](https://blazor.syncfusion.com/documentation/getting-started/blazor-webassembly-app)
+2. [Getting Started with Blazor Web App](https://blazor.syncfusion.com/documentation/getting-started/blazor-web-app)
