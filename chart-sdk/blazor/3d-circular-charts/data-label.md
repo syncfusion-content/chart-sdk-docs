@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Blazor 3D Circular Chart Data Label Examples | Syncfusion®
-description: Learn how to add and customize data labels in the Syncfusion Blazor 3D Circular Chart, including position, format, smart labels, connector lines, styling, rotation, and templates.
+description: Learn how to add and customize data labels in the Blazor 3D Circular Chart, including position, format, smart labels, connector lines, styling, rotation, and templates.
 platform: chart-sdk
 control: 3D Circular Chart
 documentation: ug
@@ -11,7 +11,7 @@ appliesto: UI Component Suite, Chart SDK
 
 # Blazor 3D Circular Chart Data Label
 
-Data labels display information about the data points directly on the slices of the `Blazor 3D Circular Chart`, such as the category name, the value, or the percentage share. You can show the labels inside or outside the slices, format their content, avoid collisions with smart labels, style the connector lines, and customize the label appearance or replace it completely with a template.
+Data labels display information about the data points directly on the slices of the [Blazor 3D Circular Chart](https://www.syncfusion.com/blazor-components/blazor-3d-charts), such as the category name, the value, or the percentage share. You can show the labels inside or outside the slices, format their content, avoid collisions with smart labels, style the connector lines, and customize the label appearance or replace it completely with a template.
 
 Data labels are configured through the `CircularChart3DDataLabelSettings` child component of `CircularChart3DSeries`. The connector, font, and border of the labels are configured through the `CircularChart3DConnector`, `CircularChart3DDataLabelFont`, and `CircularChart3DDataLabelBorder` components inside the data label settings.
 
@@ -500,4 +500,4 @@ The `Template` property of `CircularChart3DDataLabelSettings` replaces the defau
 * [Empty points](./empty-points)
 * [Legend](./legend)
 * [Tooltip](./tooltip)
-* [Getting started with Blazor Web App](./getting-started/blazor-web-app)
+* [Getting started with Blazor Web App](./getting-started-with-web-app)

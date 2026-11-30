@@ -1,11 +1,11 @@
 ---
 layout: post
 title: Blazor 3D Circular Chart Pie and Doughnut Examples | Syncfusion®
-description: Learn how to create 3D Pie and 3D Doughnut charts in Syncfusion Blazor 3D Circular Chart, and customize the radius, start and end angles, and point colors.
+description: Learn how to create 3D Pie and 3D Doughnut charts in Blazor 3D Circular Chart, and customize the radius, start and end angles, and point colors.
 platform: chart-sdk
 control: 3D Circular Chart
 documentation: ug
-keywords: Blazor 3D Pie Chart, Blazor 3D Doughnut Chart, SfCircularChart3D, Blazor 3D Circular Chart, Syncfusion Blazor Charts, Semi circular 3D chart
+keywords: Blazor 3D Pie Chart, Blazor 3D Doughnut Chart, SfCircularChart3D, Blazor 3D Circular Chart, Syncfusion Blazor Charts, Semi-circular 3D chart
 appliesto: UI Component Suite, Chart SDK
 ---
 
@@ -13,7 +13,7 @@ appliesto: UI Component Suite, Chart SDK
 
 ## 3D Pie Chart
 
-The 3D Pie Chart is used to represent numeric proportional data in divided slices rendered with depth. The [CircularChart3DSeries](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DSeries.html) renders a pie chart by default, since its `InnerRadius` property is `0%`.
+The 3D Pie Chart in the [Blazor 3D Circular Chart](https://www.syncfusion.com/blazor-components/blazor-3d-charts) is used to represent numeric proportional data in divided slices rendered with depth. The [CircularChart3DSeries](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DSeries.html) renders a pie chart by default, since its `InnerRadius` property is `0%`.
 
 ```cshtml
 
@@ -251,4 +251,4 @@ The fill color of each slice can be mapped from the data source by using the `Po
 
 * [Appearance](./appearance)
 * [Empty points](./empty-points)
-* [Getting started with Blazor Web App](./getting-started/blazor-web-app)
+* [Getting started with Blazor Web App](./getting-started-with-web-app)

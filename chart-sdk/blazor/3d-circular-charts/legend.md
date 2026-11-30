@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Blazor 3D Circular Chart Legend Examples | Syncfusion®
-description: Learn how to enable and customize the legend in the Syncfusion Blazor 3D Circular Chart, including position, alignment, toggling, highlighting, paging, title, shapes, and styling.
+description: Learn how to enable and customize the legend in the Blazor 3D Circular Chart, including position, alignment, toggling, highlighting, paging, title, shapes, and styling.
 platform: chart-sdk
 control: 3D Circular Chart
 documentation: ug
@@ -11,7 +11,7 @@ appliesto: UI Component Suite, Chart SDK
 
 # Blazor 3D Circular Chart Legend
 
-The legend of the `Blazor 3D Circular Chart` lists the slices of the series, each with a shape and the text of its point. It helps you identify the slices and interact with them. You can control its visibility, position, and alignment, enable interactions such as toggling and highlighting slices, and customize its title, shapes, text, and surrounding area.
+The legend of the [Blazor 3D Circular Chart](https://www.syncfusion.com/blazor-components/blazor-3d-charts) lists the slices of the series, each with a shape and the text of its point. It helps you identify the slices and interact with them. You can control its visibility, position, and alignment, enable interactions such as toggling and highlighting slices, and customize its title, shapes, text, and surrounding area.
 
 The legend is configured through the `CircularChart3DLegendSettings` child component of `SfCircularChart3D`.
 
@@ -513,4 +513,4 @@ The `CircularChart3DLegendTextStyle` component customizes the legend item text t
 * [Empty points](./empty-points)
 * [Data label](./data-label)
 * [Tooltip](./tooltip)
-* [Getting started with Blazor Web App](./getting-started/blazor-web-app)
+* [Getting started with Blazor Web App](./getting-started-with-web-app)

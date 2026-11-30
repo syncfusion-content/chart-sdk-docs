@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Getting Started with Blazor 3D Circular Chart in WASM App | Syncfusion®
-description: Learn how to configure and render the Syncfusion Blazor 3D Circular Chart in a Blazor WebAssembly standalone application.
+description: Learn how to configure and render the Blazor 3D Circular Chart in a Blazor WebAssembly standalone application.
 platform: chart-sdk
 control: 3D Circular Chart
 documentation: ug
@@ -13,7 +13,7 @@ appliesto: UI Component Suite, Chart SDK
 
 # Getting Started with Blazor 3D Circular Chart in WASM App
 
-This section briefly explains how to include the `Blazor 3D Circular Chart` component in a Blazor WebAssembly App using [Visual Studio](https://visualstudio.microsoft.com/vs/), [Visual Studio Code](https://code.visualstudio.com/), and the [.NET CLI](https://learn.microsoft.com/en-us/dotnet/core/tools/).
+This section briefly explains how to include the [Blazor 3D Circular Chart](https://www.syncfusion.com/blazor-components/blazor-3d-charts) component in a Blazor WebAssembly App using [Visual Studio](https://visualstudio.microsoft.com/vs/), [Visual Studio Code](https://code.visualstudio.com/), and the [.NET CLI](https://learn.microsoft.com/en-us/dotnet/core/tools/).
 
 > **Ready to streamline your Blazor development?** <br/>Discover the full potential of Blazor components with AI Coding Assistants. Effortlessly integrate, configure, and enhance your projects with intelligent, context-aware code suggestions, streamlined setups, and real-time insights—all seamlessly integrated into your preferred AI-powered IDEs like VS Code, Cursor, Code Studio and more. [Explore AI Coding Assistants](https://blazor.syncfusion.com/documentation/ai-coding-assistant/overview)
 
@@ -158,7 +158,7 @@ Include the required [script references](https://blazor.syncfusion.com/documenta
 
 ### Add Blazor 3D Circular Chart component
 
-Open a Razor file located in the **~/Pages/*.razor** (for example, **Home.razor**) and add the `Blazor 3D Circular Chart` component inside the razor file.
+Open a Razor file located in the **~/Pages/*.razor** (for example, **Home.razor**) and add the Blazor 3D Circular Chart component inside the razor file.
 
 {% tabs %}
 {% highlight razor tabtitle="Home.razor" %}
@@ -200,7 +200,7 @@ Open a Razor file located in the **~/Pages/*.razor** (for example, **Home.razor*
 
 {% tabcontent Visual Studio %}
 
-Press <kbd>Ctrl</kbd>+<kbd>F5</kbd> (Windows) or <kbd>⌘</kbd>+<kbd>F5</kbd> (macOS) to launch the application. The `Blazor 3D Circular Chart` component will render in your default web browser.
+Press <kbd>Ctrl</kbd>+<kbd>F5</kbd> (Windows) or <kbd>⌘</kbd>+<kbd>F5</kbd> (macOS) to launch the application. The Blazor 3D Circular Chart component will render in your default web browser.
 
 {% endtabcontent %}
 
@@ -224,7 +224,7 @@ dotnet run
 
 ## Populate 3D Circular Chart with data
 
-The `Blazor 3D Circular Chart` (`SfCircularChart3D`) visualizes categorical data distributions as 3D pie or doughnut slices with true perspective depth, horizontal tilt, and axial rotation. Slices are rendered as three-dimensional polygon meshes sorted dynamically using Binary Space Partitioning (BSP) trees for artifact-free depth sorting.
+The Blazor 3D Circular Chart (`SfCircularChart3D`) visualizes categorical data distributions as 3D pie or doughnut slices with true perspective depth, horizontal tilt, and axial rotation. Slices are rendered as three-dimensional polygon meshes sorted dynamically using Binary Space Partitioning (BSP) trees for artifact-free depth sorting.
 
 Key mappings to configure:
 
@@ -236,5 +236,5 @@ Key mappings to configure:
 
 ## See also
 
-1. [Getting Started with Blazor for Client-Side in .NET Core CLI](https://blazor.syncfusion.com/documentation/getting-started/blazor-webassembly-app)
-2. [Getting Started with Blazor for Server-Side in Visual Studio](https://blazor.syncfusion.com/documentation/getting-started/blazor-server-side-visual-studio)
+1. [Getting Started with Blazor WebAssembly App](https://blazor.syncfusion.com/documentation/getting-started/blazor-webassembly-app)
+2. [Getting Started with Blazor Web App](https://blazor.syncfusion.com/documentation/getting-started/blazor-web-app)

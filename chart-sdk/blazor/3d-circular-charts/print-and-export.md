@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Blazor 3D Circular Chart Print and Export Examples | Syncfusion®
-description: Learn how to print and export the Syncfusion Blazor 3D Circular Chart to PNG, JPEG, SVG, PDF, XLSX, and CSV by using the PrintAsync and ExportAsync methods.
+description: Learn how to print and export the Blazor 3D Circular Chart to PNG, JPEG, SVG, PDF, XLSX, and CSV by using the PrintAsync and ExportAsync methods.
 platform: chart-sdk
 control: 3D Circular Chart
 documentation: ug
@@ -11,7 +11,7 @@ appliesto: UI Component Suite, Chart SDK
 
 # Blazor 3D Circular Chart Print and Export
 
-The `Blazor 3D Circular Chart` can be printed directly from the browser and exported to image, document, and data formats. Both operations are available as methods on the `SfCircularChart3D` component, which you call through a component reference created with `@ref`.
+The [Blazor 3D Circular Chart](https://www.syncfusion.com/blazor-components/blazor-3d-charts) can be printed directly from the browser and exported to image, document, and data formats. Both operations are available as methods on the `SfCircularChart3D` component, which you call through a component reference created with `@ref`.
 
 N> **Default values:** The `fileName` parameter of `ExportAsync` is `CircularChart3D`, `orientation` is `null`, `allowDownload` is `true`, and `isBase64` is `false`.
 
@@ -288,4 +288,4 @@ N> The `ExportCompleted` and `PrintCompleted` events are described on the [Event
 * [Legend](./legend)
 * [Events](./events)
 * [Accessibility](./accessibility)
-* [Getting started with Blazor Web App](./getting-started/blazor-web-app)
+* [Getting started with Blazor Web App](./getting-started-with-web-app)

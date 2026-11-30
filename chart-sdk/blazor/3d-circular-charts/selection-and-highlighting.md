@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Blazor 3D Circular Chart Selection and Highlighting Examples | Syncfusion®
-description: Learn how to enable point selection, multi-selection, initial selection, hover highlighting, and tactile patterns in the Syncfusion Blazor 3D Circular Chart.
+description: Learn how to enable point selection, multi-selection, initial selection, hover highlighting, and tactile patterns in the Blazor 3D Circular Chart.
 platform: chart-sdk
 control: 3D Circular Chart
 documentation: ug
@@ -11,7 +11,7 @@ appliesto: UI Component Suite, Chart SDK
 
 # Blazor 3D Circular Chart Selection and Highlighting
 
-Selection and highlighting let users focus on individual slices of the `Blazor 3D Circular Chart`. Selection marks a slice when it is clicked or tapped, whereas highlighting emphasizes a slice while the pointer hovers over it. Both features can use a fill color or a tactile pattern so that the emphasized slice remains distinguishable without relying on color alone.
+Selection and highlighting let users focus on individual slices of the [Blazor 3D Circular Chart](https://www.syncfusion.com/blazor-components/blazor-3d-charts). Selection marks a slice when it is clicked or tapped, whereas highlighting emphasizes a slice while the pointer hovers over it. Both features can use a fill color or a tactile pattern so that the emphasized slice remains distinguishable without relying on color alone.
 
 Selection and highlighting are configured through properties on `SfCircularChart3D`. Slices that must be selected when the chart loads are defined with the `CircularChart3DSelectedDataIndexes` child component.
 
@@ -216,4 +216,4 @@ N> Use the `SelectionChanged` event to respond when the selection changes. Refer
 * [Tooltip](./tooltip)
 * [Accessibility](./accessibility)
 * [Events](./events)
-* [Getting started with Blazor Web App](./getting-started/blazor-web-app)
+* [Getting started with Blazor Web App](./getting-started-with-web-app)

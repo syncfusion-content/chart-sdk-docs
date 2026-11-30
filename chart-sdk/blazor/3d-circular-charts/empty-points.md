@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Blazor 3D Circular Chart Empty Points Examples | Syncfusion®
-description: Learn how to handle empty data points in Syncfusion Blazor 3D Circular Chart, including null and NaN values, and customize their rendering.
+description: Learn how to handle empty data points in Blazor 3D Circular Chart, including null and NaN values, and customize their rendering.
 platform: chart-sdk
 control: 3D Circular Chart
 documentation: ug
@@ -13,7 +13,7 @@ appliesto: UI Component Suite, Chart SDK
 
 # Blazor 3D Circular Chart Empty Points
 
-Data points that contain **NaN** or **null** value are considered as empty points. The empty data points can be ignored or not plotted in the chart. Those points can be customized using the `CircularChart3DEmptyPointSettings` in series.
+In the [Blazor 3D Circular Chart](https://www.syncfusion.com/blazor-components/blazor-3d-charts), data points that contain **NaN** or **null** value are considered as empty points. The empty data points can be ignored or not plotted in the chart. Those points can be customized using the `CircularChart3DEmptyPointSettings` in series.
 
 ```cshtml
 
@@ -144,4 +144,4 @@ The `Fill` property of the `CircularChart3DEmptyPointSettings` can be used to se
 
 * [Pie and Doughnut](./pie-and-donut)
 * [Appearance](./appearance)
-* [Getting started with Blazor Web App](./getting-started/blazor-web-app)
+* [Getting started with Blazor Web App](./getting-started-with-web-app)
