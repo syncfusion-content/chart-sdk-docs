@@ -13,13 +13,13 @@ appliesto: UI Component Suite, Chart SDK
 
 The legend provides a visual key for the top-level (root) categories of a `Blazor Sunburst Chart`. It helps users identify what each color in the chart represents, and clicking a legend item can interactively show or hide the related segment group. Legends are recommended whenever the chart contains more than one root category and is being read in a context where quick lookup is important. By making the chart an interactive Sunburst Chart, the legend becomes a powerful tool for understanding hierarchical data visualization across your multi-level pie chart.
 
-The legend of the Blazor Sunburst Chart can be enabled and customized using the [`SunburstLegendSettings`]() child component.
+The legend of the Blazor Sunburst Chart can be enabled and customized using the [SunburstLegendSettings]() child component.
 
-N> **Supported positions:** [`SunburstLegendSettings.Position`]() supports [`SunburstLegendPosition.Top`](), `Bottom`, `Left`, and `Right`. The default position is `Bottom`.
+N> **Supported positions:** [SunburstLegendSettings.Position]() supports [SunburstLegendPosition.Top](), `Bottom`, `Left`, and `Right`. The default position is `Bottom`.
 
 ## Enable the legend
 
-The legend is hidden by default. Set the [`Visible`]() property of [`SunburstLegendSettings`]() to `true` to render it.
+The legend is hidden by default. Set the [Visible]() property of [SunburstLegendSettings]() to `true` to render it.
 
 ```cshtml
 
@@ -93,30 +93,30 @@ You can customize the appearance of the legend using the following properties.
 
 Configure the main legend appearance:
 
-In the [`SunburstLegendSettings`]():
-* [`Visible`](): Enables or disables the display of the legend. Set to `true` to render the legend for the Blazor Sunburst Chart.
-* [`Position`](): Specifies the position of the legend in the Sunburst chart. Use the [`SunburstLegendPosition`]() enum (`Top`, `Bottom`, `Left`, or `Right`). The default value is `Bottom`.
-* [`Background`](): Specifies the background color of the legend container. Any valid CSS color value is accepted, for example a hex value like `#F5F5F5`, an RGB value like `rgb(173, 216, 230)`, or a named CSS color such as `skyblue`.
-* [`Opacity`](): Specifies the transparency of the legend container. The accepted range is `0` to `1`, where `0` is fully transparent and `1` is fully opaque. For example, set `Opacity="0.8"` for 80% opacity.
-* [`ShapeWidth`](): Specifies the width of the marker drawn beside each legend item, in pixels.
-* [`ShapeHeight`](): Specifies the height of the marker drawn beside each legend item, in pixels.
-* [`ItemPadding`](): Specifies the spacing between adjacent legend items, in pixels.
-* [`ToggleVisibility`](): When `true`, clicking a legend item toggles the visibility of its corresponding root-level segment group in the chart. Set to `false` to render an entirely non-interactive legend. The default value is `true`.
-* [`Focusable`](): Specifies whether the legend can receive keyboard focus. The default value is `true`.
-* [`AccessibilityDescription`](): Specifies additional descriptive text for the legend. The default value is `null`.
-* [`AccessibilityRole`](): Specifies the semantic accessibility role applied to the legend. The default value is `null`.
+In the [SunburstLegendSettings]():
+* [Visible](): Enables or disables the display of the legend. Set to `true` to render the legend for the Blazor Sunburst Chart.
+* [Position](): Specifies the position of the legend in the Sunburst chart. Use the [SunburstLegendPosition]() enum (`Top`, `Bottom`, `Left`, or `Right`). The default value is `Bottom`.
+* [Background](): Specifies the background color of the legend container. Any valid CSS color value is accepted, for example a hex value like `#F5F5F5`, an RGB value like `rgb(173, 216, 230)`, or a named CSS color such as `skyblue`.
+* [Opacity](): Specifies the transparency of the legend container. The accepted range is `0` to `1`, where `0` is fully transparent and `1` is fully opaque. For example, set `Opacity="0.8"` for 80% opacity.
+* [ShapeWidth](): Specifies the width of the marker drawn beside each legend item, in pixels.
+* [ShapeHeight](): Specifies the height of the marker drawn beside each legend item, in pixels.
+* [ItemPadding](): Specifies the spacing between adjacent legend items, in pixels.
+* [ToggleVisibility](): When `true`, clicking a legend item toggles the visibility of its corresponding root-level segment group in the chart. Set to `false` to render an entirely non-interactive legend. The default value is `true`.
+* [Focusable](): Specifies whether the legend can receive keyboard focus. The default value is `true`.
+* [AccessibilityDescription](): Specifies additional descriptive text for the legend. The default value is `null`.
+* [AccessibilityRole](): Specifies the semantic accessibility role applied to the legend. The default value is `null`.
 
-In the [`SunburstLegendTextStyle`]():
-* [`FontSize`](): Specifies the font size of the legend text, in pixels (for example `"14px"`). When unset, the value falls back to the active Syncfusion theme.
-* [`FontFamily`](): Specifies the font family of the legend text. Multiple families can be specified as a comma-separated list.
-* [`FontWeight`](): Specifies the font weight of the legend text. Valid values include `Normal`, `Bold`, `Bolder`, `Lighter`, and numeric values such as `400`, `500`, and `700`. When unset, the value falls back to the active theme.
-* [`FontStyle`](): Specifies the font style of the legend text. Valid values include `Normal`, `Italic`, and `Oblique`. When unset, the value falls back to the active theme.
-* [`Color`](): Specifies the color of the legend text. Any valid CSS color value is accepted. When unset, the value falls back to the active theme.
-* `Opacity`: Specifies the transparency of the legend text. The accepted range is `0` to `1`.
+In the [SunburstLegendTextStyle]():
+* [FontSize](): Specifies the font size of the legend text, in pixels (for example `"14px"`). When unset, the value falls back to the active Syncfusion theme.
+* [FontFamily](): Specifies the font family of the legend text. Multiple families can be specified as a comma-separated list.
+* [FontWeight](): Specifies the font weight of the legend text. Valid values include `Normal`, `Bold`, `Bolder`, `Lighter`, and numeric values such as `400`, `500`, and `700`. When unset, the value falls back to the active theme.
+* [FontStyle](): Specifies the font style of the legend text. Valid values include `Normal`, `Italic`, and `Oblique`. When unset, the value falls back to the active theme.
+* [Color](): Specifies the color of the legend text. Any valid CSS color value is accepted. When unset, the value falls back to the active theme.
+* Opacity: Specifies the transparency of the legend text. The accepted range is `0` to `1`.
 
-In the [`SunburstLegendBorder`]():
-* `Color`: Specifies the color of the border drawn around the legend container. Any valid CSS color value is accepted.
-* [`Width`](): Specifies the width of the border around the legend container, in pixels. The border is only rendered when `Width` is greater than `0`.
+In the [SunburstLegendBorder]():
+* Color: Specifies the color of the border drawn around the legend container. Any valid CSS color value is accepted.
+* [Width](): Specifies the width of the border around the legend container, in pixels. The border is only rendered when Width is greater than `0`.
 
 ```cshtml
 
@@ -199,7 +199,7 @@ In the [`SunburstLegendBorder`]():
 
 ## Toggle segment visibility from the legend
 
-When [`ToggleVisibility`]() is `true`, selecting a legend item hides or restores its corresponding hierarchy branch and descendants. The chart recalculates the visible layout based on the remaining visible branches.
+When [ToggleVisibility]() is `true`, selecting a legend item hides or restores its corresponding hierarchy branch and descendants. The chart recalculates the visible layout based on the remaining visible branches.
 
 ```cshtml
 

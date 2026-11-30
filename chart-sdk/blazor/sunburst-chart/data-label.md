@@ -15,11 +15,11 @@ Data labels on the `Blazor Sunburst Chart` display textual information about eac
 
 The data labels of the Blazor Sunburst Chart can be enabled and customized using the [`SunburstDataLabelSettings`](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstDataLabelSettings.html) child component.
 
-N> **Default behavior:** by default, [`Visible`]() is `false`, so no data labels are rendered until explicitly enabled.
+N> **Default behavior:** by default, [Visible]() is `false`, so no data labels are rendered until explicitly enabled.
 
 ## Enable the data label
 
-Data labels are hidden by default. Set [`Visible`](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstDataLabelSettings.html#Syncfusion_Blazor_Charts_SunburstDataLabelSettings_Visible) of `SunburstDataLabelSettings` to `true` so that each segment's label is rendered directly on the Sunburst Chart (for example, the city name beside each population segment). This lets users read values at a glance without hovering over the chart.
+Data labels are hidden by default. Set [Visible](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstDataLabelSettings.html#Syncfusion_Blazor_Charts_SunburstDataLabelSettings_Visible) of `SunburstDataLabelSettings` to `true` so that each segment's label is rendered directly on the Sunburst Chart (for example, the city name beside each population segment). This lets users read values at a glance without hovering over the chart.
 
 ```cshtml
 
@@ -234,16 +234,16 @@ For example, a wide chart with many segments may look more balanced with `Angle`
 
 ## Customization
 
-You can customize how the data label text looks by using the [`SunburstDataLabelTextStyle`](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstDataLabelTextStyle.html) child component inside `SunburstDataLabelSettings`. This is useful when you want labels to match your application's typography or stand out against dark segment colors.
+You can customize how the data label text looks by using the [SunburstDataLabelTextStyle](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstDataLabelTextStyle.html) child component inside `SunburstDataLabelSettings`. This is useful when you want labels to match your application's typography or stand out against dark segment colors.
 
-In the [`SunburstDataLabelTextStyle`]():
+In the [SunburstDataLabelTextStyle]():
 
-* [`FontSize`](): Sets the label text size in pixels (for example `"14px"`). Falls back to the active theme if unset.
-* [`FontFamily`](): Sets the label text font family. Multiple families can be specified as a comma-separated list.
-* [`FontWeight`](): Specifies the font weight of the label text. Valid values include `Normal`, `Bold`, `Bolder`, `Lighter`, and numeric values such as `400`, `500`, and `700`. Falls back to the active theme if unset.
-* [`FontStyle`](): Sets the label text style. Use `Normal`, `Italic`, or `Oblique`. Falls back to the active theme if unset.
-* [`Color`](): Sets the label text color using any valid CSS color value. Falls back to the active theme if unset.
-* [`Opacity`](): Sets the label text transparency, from `0` (fully transparent) to `1` (fully opaque).
+* [FontSize](): Sets the label text size in pixels (for example `"14px"`). Falls back to the active theme if unset.
+* [FontFamily](): Sets the label text font family. Multiple families can be specified as a comma-separated list.
+* [FontWeight](): Specifies the font weight of the label text. Valid values include `Normal`, `Bold`, `Bolder`, `Lighter`, and numeric values such as `400`, `500`, and `700`. Falls back to the active theme if unset.
+* [FontStyle](): Sets the label text style. Use `Normal`, `Italic`, or `Oblique`. Falls back to the active theme if unset.
+* [Color](): Sets the label text color using any valid CSS color value. Falls back to the active theme if unset.
+* [Opacity](): Sets the label text transparency, from `0` (fully transparent) to `1` (fully opaque).
 
 ```cshtml
 

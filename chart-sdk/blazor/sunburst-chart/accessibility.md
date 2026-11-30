@@ -66,12 +66,12 @@ The Blazor Sunburst Chart component follows the [WAI-ARIA tree view pattern](htt
 
 In addition to the standard ARIA attributes, the Blazor Sunburst Chart component also exposes the following accessibility-aware properties, which let you customize how the chart is announced by assistive technologies:
 
-* [`AccessibilityDescription`]() - Provides a text description for the Sunburst Chart root element, enhancing screen reader support.
-* [`AccessibilityRole`]() - Specifies the role of the Sunburst Chart, helping assistive technologies to identify the element appropriately.
-* [`Focusable`]() - Allows the Sunburst Chart to receive focus so it can participate in keyboard navigation.
-* [`FocusBorderColor`]() - Defines the color of the focus indicator that surrounds the focused segment.
-* [`FocusBorderMargin`]() - Defines the margin between the focused segment and its focus indicator.
-* [`FocusBorderWidth`]() - Defines the width of the focus indicator that surrounds the focused segment.
+* [AccessibilityDescription]() - Provides a text description for the Sunburst Chart root element, enhancing screen reader support.
+* [AccessibilityRole]() - Specifies the role of the Sunburst Chart, helping assistive technologies to identify the element appropriately.
+* [Focusable]() - Allows the Sunburst Chart to receive focus so it can participate in keyboard navigation.
+* [FocusBorderColor]() - Defines the color of the focus indicator that surrounds the focused segment.
+* [FocusBorderMargin]() - Defines the margin between the focused segment and its focus indicator.
+* [FocusBorderWidth]() - Defines the width of the focus indicator that surrounds the focused segment.
 
 ## Keyboard navigation
 
@@ -101,7 +101,7 @@ Beyond ARIA attributes and keyboard navigation, the Blazor Sunburst Chart compon
 * **Focus restoration** - After a drill-down, drill-up, or data refresh, focus is restored to the equivalent logical segment so keyboard users do not lose their place in the hierarchy.
 * **Accessible segment names** - Every segment exposes a meaningful accessible name that combines its hierarchy path and value, so screen readers can announce what the focused wedge represents.
 * **Keyboard-accessible tooltip** - The tooltip information for the focused or hovered segment is also announced to assistive technologies, so users who cannot rely on pointer hover still see hierarchy path and value.
-* **Drill activation** - The drill-down and drill-up operations are triggered by a double-click on a Sunburst segment, by a double-tap (two taps within 400 ms) on a touchscreen, by a click on a breadcrumb in the breadcrumb bar, and by <kbd>Enter</kbd> on a keyboard-focused segment. <kbd>Space</kbd> and <kbd>Escape</kbd> are not bound to drill navigation. When the chart routes `Enter` to drill, it still fires the standard drill events and [`PointClick`]() is not raised for the activation.
+* **Drill activation** - The drill-down and drill-up operations are triggered by a double-click on a Sunburst segment, by a double-tap (two taps within 400 ms) on a touchscreen, by a click on a breadcrumb in the breadcrumb bar, and by <kbd>Enter</kbd> on a keyboard-focused segment. <kbd>Space</kbd> and <kbd>Escape</kbd> are not bound to drill navigation. When the chart routes `Enter` to drill, it still fires the standard drill events and [PointClick]() is not raised for the activation.
 * **Reduced motion support** - Animations honor the user's `prefers-reduced-motion` setting, so users sensitive to motion are not exposed to non-essential transitions.
 * **Non-color state indicators** - Selection, highlight, and focus are indicated by more than color alone (for example, opacity, border, or ring emphasis) so the chart remains usable for users with color-vision deficiencies.
 * **Forced-colors support** - Focus indicators, selection, and segment borders remain visible when the operating system is in a high-contrast or forced-colors mode.
