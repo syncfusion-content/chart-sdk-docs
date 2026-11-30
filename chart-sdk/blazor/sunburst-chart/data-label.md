@@ -19,7 +19,7 @@ N> **Default behavior:** by default, [Visible]() is `false`, so no data labels a
 
 ## Enable the data label
 
-Data labels are hidden by default. Set [Visible](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstDataLabelSettings.html#Syncfusion_Blazor_Charts_SunburstDataLabelSettings_Visible) of `SunburstDataLabelSettings` to `true` so that each segment's label is rendered directly on the Sunburst Chart (for example, the city name beside each population segment). This lets users read values at a glance without hovering over the chart.
+Data labels are hidden by default. Set [Visible]() of SunburstDataLabelSettings to `true` so that each segment's label is rendered directly on the Sunburst Chart (for example, the city name beside each population segment). This lets users read values at a glance without hovering over the chart.
 
 ```cshtml
 
@@ -234,7 +234,7 @@ For example, a wide chart with many segments may look more balanced with `Angle`
 
 ## Customization
 
-You can customize how the data label text looks by using the [SunburstDataLabelTextStyle](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstDataLabelTextStyle.html) child component inside `SunburstDataLabelSettings`. This is useful when you want labels to match your application's typography or stand out against dark segment colors.
+You can customize how the data label text looks by using the [SunburstDataLabelTextStyle]() child component inside SunburstDataLabelSettings. This is useful when you want labels to match your application's typography or stand out against dark segment colors.
 
 In the [SunburstDataLabelTextStyle]():
 
