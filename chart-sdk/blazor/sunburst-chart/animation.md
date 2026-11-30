@@ -11,15 +11,15 @@ appliesto: UI Component Suite, Chart SDK
 
 # Blazor Sunburst Chart Animation
 
-The animation feature adds an entrance effect to the Blazor Sunburst Chart, so the rings and segments are revealed smoothly when the chart first renders. It is most useful when you want the chart to feel responsive and visually engaging on the page rather than appearing suddenly.
+The animation feature adds an entrance effect to the `Blazor Sunburst Chart`, so the rings and segments are revealed smoothly when the chart first renders. It is most useful when you want the chart to feel responsive and visually engaging on the page rather than appearing suddenly.
 
-The animation of the Blazor Sunburst Chart can be enabled and customized using the [EnableAnimation]() and [AnimationType]() properties on [SfSunburstChart]().
+The animation of the Blazor Sunburst Chart can be enabled and customized using the [`EnableAnimation`]() and [`AnimationType`]() properties on [`SfSunburstChart`]().
 
-N> **Default behavior:** EnableAnimation is true, so the Sunburst Chart renders with the default entrance animation. When disabled, the chart renders without animation. When enabled, the animation runs during the initial rendering of the chart.
+N> **Default behavior:** `EnableAnimation` is `true`, so the Sunburst Chart renders with the default entrance animation. When disabled, the chart renders without animation. When enabled, the animation runs during the initial rendering of the chart.
 
 ## Enable animation
 
-Animation is enabled by default. Set the [EnableAnimation]() property of [SfSunburstChart]() to false to render the chart without animation.
+Animation is enabled by default. Set the [`EnableAnimation`]() property of [`SfSunburstChart`]() to `false` to render the chart without animation.
 
 ```cshtml
 
@@ -89,12 +89,12 @@ N> Disabling animation can improve rendering performance when working with large
 
 ## Animation type
 
-Use the [AnimationType]() property to choose how the entrance animation reveals the Sunburst Chart. The animation style is a [SunburstAnimationType]() enum value. AnimationType is applied only when [EnableAnimation]() is true.
+Use the [`AnimationType`]() property to choose how the entrance animation reveals the Sunburst Chart. The animation style is a [`SunburstAnimationType`]() enum value. `AnimationType` is applied only when [`EnableAnimation`]() is `true`.
 
-* Rotation – Displays the chart segments using a rotational animation effect. This is the default value.
-* FadeIn – Gradually displays the chart segments using a fade-in effect.
+* `Rotation` – Displays the chart segments using a rotational animation effect. This is the default value.
+* `FadeIn` – Gradually displays the chart segments using a fade-in effect.
 
-The following example uses the FadeIn animation.
+The following example uses the `FadeIn` animation.
 
 ```cshtml
 

@@ -11,12 +11,12 @@ appliesto: UI Component Suite, Chart SDK
 
 # Blazor Sunburst Chart Dimensions
 
-The size of the Blazor Sunburst Chart determines how much space the chart occupies on the page and how the rings of the Sunburst fit within the available area. You can size the chart to fit its container, specify a fixed size in pixels, or use percentage values relative to its parent. Ring geometry inside that area is controlled separately by the [Radius]() and [InnerRadius]() properties, which are documented in the [Appearance](./appearance#radius-and-inner-radius) page. Proper dimensions are essential for displaying hierarchical data visualization effectively, especially when building an interactive Sunburst Chart that must accommodate multiple levels in your multi-level pie chart structure.
+The size of the `Blazor Sunburst Chart` determines how much space the chart occupies on the page and how the rings of the Sunburst fit within the available area. You can size the chart to fit its container, specify a fixed size in pixels, or use percentage values relative to its parent. Ring geometry inside that area is controlled separately by the [`Radius`]() and [`InnerRadius`]() properties, which are documented in the [Appearance](./appearance#radius-and-inner-radius) page. Proper dimensions are essential for displaying hierarchical data visualization effectively, especially when building an interactive Sunburst Chart that must accommodate multiple levels in your multi-level pie chart structure.
 
-The dimensions of the Blazor Sunburst Chart are configured using the [Width]() and [Height]() properties of [SfSunburstChart]().
+The dimensions of the Blazor Sunburst Chart are configured using the [`Width`]() and [`Height`]() properties of [`SfSunburstChart`]().
 
 N>
-* **Default values:** When Width and Height are not specified, the chart sizes to its parent container (100% width and 100% height).
+* **Default values:** When `Width` and `Height` are not specified, the chart sizes to its parent container (`100%` width and `100%` height).
 
 ## Size for container
 
@@ -74,11 +74,11 @@ The Sunburst Chart can be scaled to fit its container. As shown in the example b
 
 ## Size for chart
 
-The [Width]() and [Height]() properties of [SfSunburstChart]() specify the size of the chart in pixels or as a percentage of the parent container, and are applied directly to the chart element.
+The [`Width`]() and [`Height`]() properties of [`SfSunburstChart`]() specify the size of the chart in pixels or as a percentage of the parent container, and are applied directly to the chart element.
 
 ### In pixels
 
-Set the [Width]() and [Height]() properties in pixels to define a fixed size for the Sunburst Chart, as shown in the example below.
+Set the [`Width`]() and [`Height`]() properties in pixels to define a fixed size for the Sunburst Chart, as shown in the example below.
 
 ```cshtml
 
@@ -130,7 +130,7 @@ Set the [Width]() and [Height]() properties in pixels to define a fixed size for
 
 ### In percentage values
 
-By setting the [Width]() and [Height]() properties to percentage values, the chart dimensions are calculated relative to its parent container. For example, setting Width and Height to 100% makes the chart fill the available width and height of its parent container.
+By setting the [`Width`]() and [`Height`]() properties to percentage values, the chart dimensions are calculated relative to its parent container. For example, setting `Width` and `Height` to `100%` makes the chart fill the available width and height of its parent container.
 
 ```cshtml
 
