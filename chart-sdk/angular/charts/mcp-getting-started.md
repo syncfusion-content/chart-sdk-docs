@@ -184,19 +184,19 @@ export class AppComponent {
 <br>
 Add [`webMcpSettings`](https://ej2.syncfusion.com/angular/documentation/api/chart/index-default#webmcpsettings) to assign a unique [`name`](https://ej2.syncfusion.com/angular/documentation/api/chart/chartwebmcpsettings#name) and expose only the required Chart [`tools`](https://ej2.syncfusion.com/angular/documentation/api/chart/chartwebmcpsettings#tools).
 
-In Angular Charts, features such as exporting, zooming, tooltips, legends, indicators, and annotations are provided by modular services (`ExportService`, `ZoomService`, `TooltipService`, `LegendService`, etc.). When a WebMCP tool executes an operation corresponding to a feature, the required service must be registered in the component's `providers` array. For example, exposing the `exportChart` tool requires `ExportService` to be injected; if the service is missing, the tool cannot perform the export operation.
+In Angular Charts, features such as exporting, zooming, tooltips, legends, indicators, and annotations are provided by modular services (`ExportService`, `ZoomService`, `TooltipService`, `LegendService`, etc.). When a WebMCP tool executes an operation corresponding to a feature, the required service must be registered in the component's `providers` array. For example, exposing the `export` tool requires `ExportService` to be injected; if the service is missing, the tool cannot perform the export operation.
 
 The table below lists the available Chart tools and the corresponding feature modules or services required for each category:
 
 <table>
 <tr><th>Category</th><th>Available Chart Tools</th><th>Purpose</th><th>Required Feature Module / Service</th></tr>
-<tr><td><strong>Chart inspection</strong></td><td><code>getChartInfo</code>, <code>getAxes</code>, <code>getLegend</code>, <code>getIndicators</code>, <code>getStriplines</code>, <code>getAnnotations</code></td><td>Inspect chart configuration, axis ranges, indicator settings, and visual metadata</td><td>Core chart services, <code>LegendService</code> (for legend details)</td></tr>
+<tr><td><strong>Chart inspection</strong></td><td><code>getInfo</code>, <code>getAxes</code>, <code>getLegend</code>, <code>getIndicators</code>, <code>getStriplines</code>, <code>getAnnotations</code></td><td>Inspect chart configuration, axis ranges, indicator settings, and visual metadata</td><td>Core chart services, <code>LegendService</code> (for legend details)</td></tr>
 <tr><td><strong>Series and data</strong></td><td><code>addSeries</code>, <code>updateSeries</code>, <code>removeSeries</code>, <code>clearSeries</code>, <code>toggleSeriesVisibility</code>, <code>getSeriesData</code>, <code>appendData</code>, <code>updateDataSource</code>, <code>getPoint</code>, <code>updatePoint</code>, <code>removePoints</code></td><td>Manage series definitions, update data sources, and manipulate individual data points</td><td>Relevant series services (e.g. <code>LineSeriesService</code>, <code>SplineSeriesService</code>, <code>ColumnSeriesService</code>)</td></tr>
 <tr><td><strong>Axes and zoom</strong></td><td><code>addAxis</code>, <code>updateAxis</code>, <code>removeAxis</code>, <code>configureZoom</code>, <code>resetZoom</code></td><td>Configure axis ranges, intervals, titles, and manage zooming and panning states</td><td><code>ZoomService</code> (for zoom operations), relevant axis services (e.g. <code>CategoryService</code>, <code>DateTimeService</code>)</td></tr>
 <tr><td><strong>Annotations</strong></td><td><code>addAnnotation</code>, <code>updateAnnotation</code>, <code>removeAnnotation</code></td><td>Add, modify, or remove custom text and shape annotations</td><td><code>ChartAnnotationService</code></td></tr>
 <tr><td><strong>Selection and interaction</strong></td><td><code>selectPoints</code>, <code>clearSelection</code>, <code>getSelectedData</code>, <code>showTooltip</code>, <code>hideTooltip</code>, <code>showCrosshair</code>, <code>hideCrosshair</code></td><td>Control point selection, trigger or dismiss tooltips, and display crosshair lines</td><td><code>SelectionService</code>, <code>TooltipService</code>, <code>CrosshairService</code></td></tr>
 <tr><td><strong>Chart configuration</strong></td><td><code>updateProperties</code>, <code>updateTitle</code>, <code>animate</code></td><td>Update chart-level properties such as title, subtitle, themes, and re-trigger animation</td><td>Core chart services</td></tr>
-<tr><td><strong>Export and output</strong></td><td><code>exportChart</code>, <code>printChart</code></td><td>Export the chart to PNG, JPEG, SVG, or PDF formats, or trigger browser printing</td><td><code>ExportService</code></td></tr>
+<tr><td><strong>Export and output</strong></td><td><code>export</code>, <code>print</code></td><td>Export the chart to PNG, JPEG, SVG, or PDF formats, or trigger browser printing</td><td><code>ExportService</code></td></tr>
 </table>
 <br>
 {% tabs %}
@@ -225,7 +225,7 @@ export class AppComponent {
     ];
     public primaryXAxis: object = { valueType: 'Category' };
     public tooltip: object = { enable: true, shared: true };
-    public webMcpSettings: object = { name: 'revenueChart', tools: ['getChartInfo', 'getSeriesData', 'getAxes', 'updateTitle', 'toggleSeriesVisibility', 'exportChart'] };
+    public webMcpSettings: object = { name: 'revenueChart', tools: ['getInfo', 'getSeriesData', 'getAxes', 'updateTitle', 'toggleSeriesVisibility', 'export'] };
 }
 {% endraw %}
 {% endhighlight %}
@@ -281,10 +281,10 @@ export class AppComponent {
     ];
     public primaryXAxis: object = { valueType: 'Category' };
     public tooltip: object = { enable: true, shared: true };
-    public webMcpSettings: object = { name: 'revenueChart', tools: ['getChartInfo', 'getSeriesData', 'getAxes', 'updateTitle', 'toggleSeriesVisibility', 'exportChart'] };
+    public webMcpSettings: object = { name: 'revenueChart', tools: ['getInfo', 'getSeriesData', 'getAxes', 'updateTitle', 'toggleSeriesVisibility', 'export'] };
 
     public beforeWebMcpToolExecute(args: WebMcpToolExecuteEventArgs): void {
-        if (args.toolName === 'exportChart') {
+        if (args.toolName === 'export') {
             args.cancel = !window.confirm(
                 'Do you want to export the chart?'
             );
@@ -319,7 +319,7 @@ export class AppComponent {
 
 ## Supported features
 <br>
-The Chart exposes WebMCP tools for inspection, data management, configuration, interaction, and output. A tool can use a Chart feature only when the corresponding module or service is injected. For example, `exportChart` requires `ExportService` in Angular Charts and `Export` in TypeScript, React, and Vue.
+The Chart exposes WebMCP tools for inspection, data management, configuration, interaction, and output. A tool can use a Chart feature only when the corresponding module or service is injected. For example, `export` requires `ExportService` in Angular Charts and `Export` in TypeScript, React, and Vue.
 
 ## Writing effective prompts
 <br>
@@ -345,10 +345,10 @@ The Chart exposes WebMCP tools for inspection, data management, configuration, i
 <br>
 ## Best practices
 <br>
-- Expose only the tools required by the application. Register the corresponding Chart feature module or service for tools such as `exportChart`.
+- Expose only the tools required by the application. Register the corresponding Chart feature module or service for tools such as `export`.
 - Assign a unique [`webMcpSettings.name`](https://ej2.syncfusion.com/angular/documentation/api/chart/chartwebmcpsettings#name) when multiple Chart instances are present.
-- Require confirmation for mutating and output operations such as `updateTitle`, `toggleSeriesVisibility`, and `exportChart`.
-- Allow read-only operations such as `getChartInfo`, `getSeriesData`, and `getAxes` to run without unnecessary confirmation.
+- Require confirmation for mutating and output operations such as `updateTitle`, `toggleSeriesVisibility`, and `export`.
+- Allow read-only operations such as `getInfo`, `getSeriesData`, and `getAxes` to run without unnecessary confirmation.
 - Keep application authentication, authorization, validation, and auditing in place.
 <br>
 <br>
