@@ -239,12 +239,13 @@ Any HTML elements can be displayed within the tooltip by using the [Template](ht
 
 ![Blazor StepLine Chart with Tooltip Template](images/tooltip/blazor-shared-tooltip-template.webp)
 
-## Highlight closest series in shared tooltip
+## Highlight the nearest series in a shared tooltip
 
-When using a shared tooltip in Blazor Charts, the tooltip indicator for the series closest to the pointer can be highlighted to draw focus to the nearest data point while still displaying information for all series at the same X-axis value.
+Set the `HighlightNearestSeries` property to **true** to highlight the tooltip indicator of the series closest to the pointer. The shared tooltip still shows all series at the same X-axis value, so the highlight draws attention to the nearest data point. The default value is **false**.
 
-* [Shared](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartTooltipSettings.html#Syncfusion_Blazor_Charts_ChartTooltipSettings_Shared): Enables or disables the shared tooltip. Set to **true** to display tooltip information for all series at the same X-axis value.
-* `HighlightNearestSeries`: Determines whether the tooltip indicator for the series closest to the pointer is highlighted. Set to **true** to highlight the nearest series indicator in the shared tooltip. The default value is **false**.
+This option works only when the [Shared](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartTooltipSettings.html#Syncfusion_Blazor_Charts_ChartTooltipSettings_Shared) property is **true**.
+
+N> In the [SharedTooltipRender](./events#sharedtooltiprender) event, the `IsNearestSeries` property of each `PointInfo` item in `Data` indicates which point belongs to the nearest series.
 
 ```cshtml
 
@@ -304,7 +305,7 @@ When using a shared tooltip in Blazor Charts, the tooltip indicator for the seri
 
     public class Temperature
     {
-        public string Month { get; set; }
+        public string Month { get; set; } = string.Empty;
         public double London { get; set; }
         public double Tokyo { get; set; }
         public double NewYork { get; set; }
