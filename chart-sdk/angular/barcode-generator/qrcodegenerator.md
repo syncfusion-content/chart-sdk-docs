@@ -78,7 +78,7 @@ In QR code generators, the display text shown below the QR code can be customize
 
 GS1 QR Code is a special variant of the standard QR Code that encodes data using GS1 Application Identifiers (AIs). This enables supply chain data to be encoded in a standardized, machine-readable format. GS1 QR Codes include a GS1 prefix indicator and support multiple AIs within a single QR code, making them ideal for product identification, tracking, and information exchange in supply chain and retail environments.
 
-Use the [`enableGS1`](https://ej2.syncfusion.com/angular/documentation/api/barcode/barcodeGeneratorModel#enablegs1) property on the [`QRCodeGenerator`](https://ej2.syncfusion.com/angular/documentation/api/barcode/qRCodeGenerator) to switch the control into GS1 mode.
+Use the [`enableGS1`](https://ej2.syncfusion.com/angular/documentation/api/qrcode-generator/index-default#enablegs1) property on the [`QRCodeGenerator`](https://ej2.syncfusion.com/angular/documentation/api/qrcode-generator/index-default) to switch the control into GS1 mode.
 
 **Allowed Input Characters:** GS1 QR Code supports numeric, alphabetic, and supported special characters. Data is encoded using GS1 Application Identifiers (AIs), allowing structured information such as product identifiers, batch numbers, expiration dates, serial numbers, and other business data to be stored within a single QR Code.
 
