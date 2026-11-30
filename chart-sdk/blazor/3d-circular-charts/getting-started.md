@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Getting Started with Blazor 3D Circular Chart in Server App | Syncfusion®
+title: Getting Started with Blazor 3D Circular Chart in Server | Syncfusion®
 description: Learn how to get started with Blazor 3D Circular Chart in a Blazor Server App. Explore setup, NuGet packages, registration, and first chart example.
 platform: chart-sdk
 control: 3D Circular Chart

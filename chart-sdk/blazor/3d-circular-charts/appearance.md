@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Blazor 3D Circular Chart Appearance Examples | Syncfusion®
-description: Learn how to customize the appearance of the Blazor 3D Circular Chart using Theme, Palettes, Background, Border, Margin, Depth, Tilt, RotationAngle, slice explosion, animation, and title styling.
+description: Learn how to customize the appearance of the Blazor 3D Circular Chart, including theme, palettes, background, border, margin, depth, tilt, and rotation.
 platform: chart-sdk
 control: 3D Circular Chart
 documentation: ug

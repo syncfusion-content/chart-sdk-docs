@@ -158,7 +158,7 @@ Beyond ARIA attributes and keyboard navigation, the Blazor 3D Circular Chart com
 
 * **WCAG 2.2 AA target** - The component targets the WCAG 2.2 AA criteria used to evaluate charts, including color contrast, non-color state indicators, and focus visibility.
 * **Semantic roles** - The root SVG container carries `role="region"` and an accessible name matching `Title` or `AccessibilityDescription` so screen readers identify the chart landmark properly.
-* **Keyboard-focusable slices** - Each 3D slice polygon is keyboard focusable with `tabindex="0"`, allowing keyboard users to systematically explore each slice in sequence.
+* **Keyboard-focusable slices** - Each 3D slice polygon is keyboard focusable, allowing keyboard users to systematically explore each slice in sequence.
 * **Accessible slice names** - Every slice polygon exposes a descriptive `aria-label` containing its category name, numeric value, and percentage share.
 * **Keyboard-accessible legend** - Legend items are focusable and can be toggled using <kbd>Enter</kbd> or <kbd>Space</kbd> with full angular re-flow of remaining active slices.
 * **Reduced motion support** - Animations automatically honor the user's CSS `prefers-reduced-motion` media query by bypassing sweep transitions for users sensitive to motion.
@@ -166,7 +166,7 @@ Beyond ARIA attributes and keyboard navigation, the Blazor 3D Circular Chart com
 
 ## Ensuring accessibility
 
-The Blazor 3D Circular Chart component's accessibility levels are ensured through automated [axe-core](../common/accessibility#ensuring-accessibility) checks combined with manual keyboard and screen reader testing. The automated accessibility gate verifies zero critical or serious WCAG accessibility violations, WCAG 2.2 AA target compliance, keyboard focusability (`tabindex="0"`), accessible ARIA labels, non-color tactile pattern distinction, reduced motion honoring, and high-contrast theme compatibility.
+The Blazor 3D Circular Chart component's accessibility levels are ensured through automated [axe-core](../common/accessibility#ensuring-accessibility) checks combined with manual keyboard and screen reader testing. The automated accessibility gate verifies zero critical or serious WCAG accessibility violations, WCAG 2.2 AA target compliance, keyboard focus support, accessible ARIA labels, non-color tactile pattern distinction, reduced motion honoring, and high-contrast theme compatibility.
 
 
 ## See also
