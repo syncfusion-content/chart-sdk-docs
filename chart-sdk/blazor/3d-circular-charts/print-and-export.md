@@ -11,7 +11,7 @@ appliesto: UI Component Suite, Chart SDK
 
 # Blazor 3D Circular Chart Print and Export
 
-The Blazor 3D Circular Chart can be printed directly from the browser and exported to image, document, and data formats. Both operations are available as methods on the `SfCircularChart3D` component, which you call through a component reference created with `@ref`.
+The `Blazor 3D Circular Chart` can be printed directly from the browser and exported to image, document, and data formats. Both operations are available as methods on the `SfCircularChart3D` component, which you call through a component reference created with `@ref`.
 
 N> **Default values:** The `fileName` parameter of `ExportAsync` is `CircularChart3D`, `orientation` is `null`, `allowDownload` is `true`, and `isBase64` is `false`.
 

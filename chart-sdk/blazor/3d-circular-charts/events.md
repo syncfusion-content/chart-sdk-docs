@@ -11,7 +11,7 @@ appliesto: UI Component Suite, Chart SDK
 
 # Blazor 3D Circular Chart Events
 
-This section lists the events of the Blazor 3D Circular Chart and shows how to handle them. The events are available as parameters of the `SfCircularChart3D` component, and each handler receives an argument object that describes the action.
+This section lists the events of the `Blazor 3D Circular Chart` and shows how to handle them. The events are available as parameters of the `SfCircularChart3D` component, and each handler receives an argument object that describes the action.
 
 Event Name | Argument Type
 -----|-----
