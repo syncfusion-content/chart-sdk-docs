@@ -278,7 +278,7 @@ By default, the exported file is downloaded by the browser. Set `allowDownload` 
 
 ```
 
-![Blazor 3D Circular Chart - Allow download and Base64 output](images/print-and-export/blazor-3d-circular-chart-allow-download-and-base64-output.webp)
+![Blazor 3D Circular Chart - Base64 export without download](images/print-and-export/blazor-3d-circular-chart-allow-download-and-base64-output.webp)
 
 N> The `ExportCompleted` and `PrintCompleted` events are described on the [Events](./events#interaction-and-export-events) page.
 
