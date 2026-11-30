@@ -7,7 +7,7 @@ new Vue({
     el: '#app',
     template: `
     <div id="app" class="barcodeStyle">
-        <ejs-barcodesgenerator
+        <ejs-barcodegenerator
             id="barcode"
             ref="barcodeControl"
             :width="width"
@@ -17,7 +17,7 @@ new Vue({
             :mode="mode"
             :enableGS1="enableGS1"
             :displayText="displayText"
-        ></ejs-barcodesgenerator>
+        ></ejs-barcodegenerator>
     </div>
 `,
     data() {
