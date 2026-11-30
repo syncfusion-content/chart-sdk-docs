@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Blazor 3D Circular Chart Accessibility | Syncfusion®
-description: Learn about Syncfusion Blazor 3D Circular Chart accessibility compliance. Review WCAG 2.2, Section 508, screen reader, and keyboard navigation support.
+description: Learn about Blazor 3D Circular Chart accessibility compliance. Review WCAG 2.2, Section 508, screen reader, and keyboard navigation support.
 platform: chart-sdk
 control: 3D Circular Chart
 documentation: ug
@@ -20,7 +20,7 @@ The accessibility compliance for the Blazor 3D Circular Chart component is outli
 | [WCAG 2.2 Support](../common/accessibility#accessibility-standards) | AA |
 | [Section 508 Support](../common/accessibility#accessibility-standards) | <img src="https://cdn.syncfusion.com/content/images/landing-page/yes.png" alt="Yes"> |
 | [Screen Reader Support](../common/accessibility#screen-reader-support) | <img src="https://cdn.syncfusion.com/content/images/landing-page/yes.png" alt="Yes">  |
-| [Right-To-Left Support](../common/accessibility#right-to-left-support) | <img src="https://cdn.syncfusion.com/content/images/landing-page/yes.png" alt="Yes"> |
+| [Right-to-Left Support](../common/accessibility#right-to-left-support) | <img src="https://cdn.syncfusion.com/content/images/landing-page/yes.png" alt="Yes"> |
 | [Color Contrast](../common/accessibility#color-contrast) | <img src="https://cdn.syncfusion.com/content/images/landing-page/yes.png" alt="Yes"> |
 | [Mobile Device Support](../common/accessibility#mobile-device-support) | <img src="https://cdn.syncfusion.com/content/images/landing-page/yes.png" alt="Yes"> |
 | [Keyboard Navigation Support](../common/accessibility#keyboard-navigation-support) |<img src="https://cdn.syncfusion.com/content/images/landing-page/yes.png" alt="Yes"> |
@@ -166,7 +166,7 @@ Beyond ARIA attributes and keyboard navigation, the Blazor 3D Circular Chart com
 
 ## Ensuring accessibility
 
-The Blazor 3D Circular Chart component's accessibility levels are ensured through automated [axe-core](https://www.nuget.org/packages/Deque.AxeCore.Playwright) checks combined with manual keyboard and screen reader testing. The automated accessibility gate verifies zero critical or serious WCAG accessibility violations, WCAG 2.2 AA target compliance, keyboard focusability (`tabindex="0"`), accessible ARIA labels, non-color tactile pattern distinction, reduced motion honoring, and high-contrast theme compatibility.
+The Blazor 3D Circular Chart component's accessibility levels are ensured through automated [axe-core](../common/accessibility#ensuring-accessibility) checks combined with manual keyboard and screen reader testing. The automated accessibility gate verifies zero critical or serious WCAG accessibility violations, WCAG 2.2 AA target compliance, keyboard focusability (`tabindex="0"`), accessible ARIA labels, non-color tactile pattern distinction, reduced motion honoring, and high-contrast theme compatibility.
 
 
 ## See also

@@ -1,6 +1,6 @@
 layout: post
 title: Getting Started with Blazor 3D Circular Chart in Web App | Syncfusion®
-description: Learn how to get started with Syncfusion Blazor 3D Circular Chart in a Blazor Web App. Explore setup, configuration, and first 3D Circular Chart example.
+description: Learn how to get started with Blazor 3D Circular Chart in a Blazor Web App. Explore setup, configuration, and first 3D Circular Chart example.
 platform: chart-sdk
 control: 3D Circular Chart
 documentation: ug
@@ -268,5 +268,5 @@ Key mappings to configure:
 
 ## See also
 
-1. [Getting Started with Blazor Web Assembly App in Visual Studio or .NET CLI](https://blazor.syncfusion.com/documentation/getting-started/blazor-webassembly-app)
-2. [Getting Started with Blazor Web App in Visual Studio or .NET CLI](https://blazor.syncfusion.com/documentation/getting-started/blazor-web-app)
+1. [Getting Started with Blazor WebAssembly App](https://blazor.syncfusion.com/documentation/getting-started/blazor-webassembly-app)
+2. [Getting Started with Blazor Web App](https://blazor.syncfusion.com/documentation/getting-started/blazor-web-app)

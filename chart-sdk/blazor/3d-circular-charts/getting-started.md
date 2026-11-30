@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Getting Started with Blazor 3D Circular Chart in Server App | Syncfusion®
-description: Learn how to get started with Syncfusion Blazor 3D Circular Chart in a Blazor Server App. Explore setup, NuGet packages, registration, and first chart example.
+description: Learn how to get started with Blazor 3D Circular Chart in a Blazor Server App. Explore setup, NuGet packages, registration, and first chart example.
 platform: chart-sdk
 control: 3D Circular Chart
 documentation: ug
@@ -65,7 +65,7 @@ N> Configure the appropriate [Interactive render mode](https://learn.microsoft.c
 
 ### Install the required Blazor package
 
-Install the [Syncfusion.Blazor.Chart3D](https://www.nuget.org/packages/Syncfusion.Blazor.Chart3D/) NuGet package. This package delivers every Syncfusion Blazor 3D chart component, including the `Blazor 3D Circular Chart`. All Syncfusion Blazor packages are available on [nuget.org](https://www.nuget.org/packages?q=syncfusion.blazor). See the [NuGet packages](https://blazor.syncfusion.com/documentation/nuget-packages) topic for details.
+Install the [Syncfusion.Blazor.Chart3D](https://www.nuget.org/packages/Syncfusion.Blazor.Chart3D/) NuGet package. This package delivers every Blazor 3D chart component, including the `Blazor 3D Circular Chart`. All Syncfusion Blazor packages are available on [nuget.org](https://www.nuget.org/packages?q=syncfusion.blazor). See the [NuGet packages](https://blazor.syncfusion.com/documentation/nuget-packages) topic for details.
 
 {% tabcontents %}
 
@@ -250,5 +250,5 @@ Key mappings to configure:
 
 ## See also
 
-1. [Getting Started with Blazor Web Assembly App in Visual Studio or .NET CLI](https://blazor.syncfusion.com/documentation/getting-started/blazor-webassembly-app)
-2. [Getting Started with Blazor Web App in Visual Studio or .NET CLI](https://blazor.syncfusion.com/documentation/getting-started/blazor-web-app)
+1. [Getting Started with Blazor WebAssembly App](https://blazor.syncfusion.com/documentation/getting-started/blazor-webassembly-app)
+2. [Getting Started with Blazor Web App](https://blazor.syncfusion.com/documentation/getting-started/blazor-web-app)

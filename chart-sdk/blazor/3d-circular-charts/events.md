@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Blazor 3D Circular Chart Events Examples and Reference | Syncfusion®
-description: Learn how to handle the lifecycle, rendering, interaction, and export events of the Syncfusion Blazor 3D Circular Chart.
+description: Learn how to handle the lifecycle, rendering, interaction, and export events of the Blazor 3D Circular Chart.
 platform: chart-sdk
 control: 3D Circular Chart
 documentation: ug
@@ -737,4 +737,4 @@ The `PrintCompleted` event is raised after the chart is printed by the `PrintAsy
 * [Data label](./data-label)
 * [Legend](./legend)
 * [Tooltip](./tooltip)
-* [Getting started with Blazor Web App](./getting-started/blazor-web-app)
+* [Getting started with Blazor Web App](./getting-started-with-web-app)

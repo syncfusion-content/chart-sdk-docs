@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Blazor 3D Circular Chart Legend Examples | Syncfusion®
-description: Learn how to enable and customize the legend in the Syncfusion Blazor 3D Circular Chart, including position, alignment, toggling, highlighting, paging, title, shapes, and styling.
+description: Learn how to enable and customize the legend in the Blazor 3D Circular Chart, including position, alignment, toggling, highlighting, paging, title, shapes, and styling.
 platform: chart-sdk
 control: 3D Circular Chart
 documentation: ug
@@ -513,4 +513,4 @@ The `CircularChart3DLegendTextStyle` component customizes the legend item text t
 * [Empty points](./empty-points)
 * [Data label](./data-label)
 * [Tooltip](./tooltip)
-* [Getting started with Blazor Web App](./getting-started/blazor-web-app)
+* [Getting started with Blazor Web App](./getting-started-with-web-app)

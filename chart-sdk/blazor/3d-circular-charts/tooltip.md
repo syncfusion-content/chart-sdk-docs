@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Blazor 3D Circular Chart Tooltip Examples | Syncfusion®
-description: Learn how to enable and customize tooltips in the Syncfusion Blazor 3D Circular Chart, including format, header, text mapping, animation, styling, and templates.
+description: Learn how to enable and customize tooltips in the Blazor 3D Circular Chart, including format, header, text mapping, animation, styling, and templates.
 platform: chart-sdk
 control: 3D Circular Chart
 documentation: ug
@@ -327,4 +327,4 @@ The `Template` property of `CircularChart3DTooltipSettings` replaces the default
 * [Empty points](./empty-points)
 * [Data label](./data-label)
 * [Legend](./legend)
-* [Getting started with Blazor Web App](./getting-started/blazor-web-app)
+* [Getting started with Blazor Web App](./getting-started-with-web-app)

@@ -575,4 +575,4 @@ In the `CircularChart3DSubTitleStyle`:
 
 * [Pie and Doughnut](./pie-and-donut)
 * [Empty points](./empty-points)
-* [Getting started with Blazor Web App](./getting-started/blazor-web-app)
+* [Getting started with Blazor Web App](./getting-started-with-web-app)
