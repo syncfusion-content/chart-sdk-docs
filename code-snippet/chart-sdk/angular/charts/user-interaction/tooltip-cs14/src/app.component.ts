@@ -16,7 +16,7 @@ import { Component, OnInit } from '@angular/core';
             </ejs-chart>`
 })
 
-export class AppComponent implements OnInit {
+export class AppComponent {
     
 public chartData: Object[] = [
     { x: new Date(1975, 0, 1), y: 16, y1: 10, y2: 4.5 },
