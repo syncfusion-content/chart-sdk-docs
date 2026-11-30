@@ -13,7 +13,7 @@ appliesto: UI Component Suite, Chart SDK
 
 ## 3D Pie Chart
 
-The 3D Pie Chart in the [Blazor 3D Circular Chart](https://www.syncfusion.com/blazor-components/blazor-3d-charts) is used to represent numeric proportional data in divided slices rendered with depth. The [CircularChart3DSeries](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DSeries.html) renders a pie chart by default, since its `InnerRadius` property is `0%`.
+The 3D Pie Chart is used to represent numeric proportional data in divided slices rendered with depth. The [CircularChart3DSeries](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DSeries.html) renders a pie chart by default, since its `InnerRadius` property is `0%`.
 
 ```cshtml
 
