@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Blazor 3D Circular Chart Selection and Highlighting Examples | Syncfusion®
+title: Blazor 3D Circular Chart Selection and Highlighting | Syncfusion®
 description: Learn how to enable point selection, multi-selection, initial selection, hover highlighting, and tactile patterns in the Blazor 3D Circular Chart.
 platform: chart-sdk
 control: 3D Circular Chart

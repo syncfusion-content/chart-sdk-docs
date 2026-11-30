@@ -1,3 +1,4 @@
+---
 layout: post
 title: Getting Started with Blazor 3D Circular Chart in Web App | Syncfusion®
 description: Learn how to get started with Blazor 3D Circular Chart in a Blazor Web App. Explore setup, configuration, and first 3D Circular Chart example.
