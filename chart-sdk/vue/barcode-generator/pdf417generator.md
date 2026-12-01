@@ -33,6 +33,7 @@ To use the PDF417 Generator in Vue, ensure the required Syncfusion Essential JS 
 
 ```javascript
 |-- @syncfusion/ej2-vue-barcode-generator
+    |-- @syncfusion/ej2-barcode-generator
     |-- @syncfusion/ej2-base
 ```
 
@@ -57,7 +58,7 @@ The following example creates a PDF417 barcode that encodes the specified value.
 {% endhighlight %}
 {% endtabs %}
 
-{% previewsample "page.domainurl/code-snippet/barcode/pdf417generator/pdf417-cs1" %}
+{% previewsample "https://help.syncfusion.com/code-snippet/chart-sdk/vue/barcode-generator/pdf417generator/pdf417-cs1" %}
 
 For most applications:
 * `value` specifies the data to encode.
@@ -124,14 +125,14 @@ If the selected compaction mode contains unsupported characters, the barcode is 
 
 {% tabs %}
 {% highlight html tabtitle="Composition API (~/src/App.vue)" %}
-{% include code-snippet/chart-sdk/vue/barcode-generator/pdf417generator/pdf417-cs1/app-composition.vue %}
+{% include code-snippet/chart-sdk/vue/barcode-generator/pdf417generator/pdf417-cs6/app-composition.vue %}
 {% endhighlight %}
 {% highlight html tabtitle="Options API (~/src/App.vue)" %}
-{% include code-snippet/chart-sdk/vue/barcode-generator/pdf417generator/pdf417-cs1/app.vue %}
+{% include code-snippet/chart-sdk/vue/barcode-generator/pdf417generator/pdf417-cs6/app.vue %}
 {% endhighlight %}
 {% endtabs %}
 
-{% previewsample "page.domainurl/code-snippet/barcode/pdf417generator/pdf417-cs1" %}
+{% previewsample "https://help.syncfusion.com/code-snippet/chart-sdk/vue/barcode-generator/pdf417generator/pdf417-cs6" %}
 
 ### Error Correction Levels
 
@@ -160,7 +161,7 @@ PDF417 uses Reed-Solomon error correction. Higher levels add more error-correcti
 {% endhighlight %}
 {% endtabs %}
 
-{% previewsample "page.domainurl/code-snippet/barcode/pdf417generator/pdf417-cs2" %}
+{% previewsample "https://help.syncfusion.com/code-snippet/chart-sdk/vue/barcode-generator/pdf417generator/pdf417-cs2" %}
 
 ### Row Height Ratio
 
@@ -181,7 +182,7 @@ The minimum supported value is `3`, which follows the PDF417 specification.
 {% endhighlight %}
 {% endtabs %}
 
-{% previewsample "page.domainurl/code-snippet/barcode/pdf417generator/pdf417-cs3" %}
+{% previewsample "https://help.syncfusion.com/code-snippet/chart-sdk/vue/barcode-generator/pdf417generator/pdf417-cs3" %}
 
 ### Compact PDF417
 
@@ -203,7 +204,7 @@ Enable compact mode through the `isCompact` property:
 {% endhighlight %}
 {% endtabs %}
 
-{% previewsample "page.domainurl/code-snippet/barcode/pdf417generator/pdf417-cs4" %}
+{% previewsample "https://help.syncfusion.com/code-snippet/chart-sdk/vue/barcode-generator/pdf417generator/pdf417-cs4" %}
 
 ### Rows and Columns
 
@@ -225,7 +226,7 @@ You can specify fixed values when a particular barcode layout is required.
 {% endhighlight %}
 {% endtabs %}
 
-{% previewsample "page.domainurl/code-snippet/barcode/pdf417generator/pdf417-cs5" %}
+{% previewsample "https://help.syncfusion.com/code-snippet/chart-sdk/vue/barcode-generator/pdf417generator/pdf417-cs5" %}
 
 ## Barcode Customization
 
