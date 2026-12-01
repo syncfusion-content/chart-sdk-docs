@@ -241,8 +241,6 @@ You can specify fixed values when a particular barcode layout is required.
 | `rows` | 3 to 90 |
 | `columns` | 1 to 30 |
 
-{% if page.publishingplatform == "typescript" %}
-
 {% tabs %}
 {% highlight ts tabtitle="index.ts" %}
 {% include code-snippet/chart-sdk/typescript/barcode-generator/Pdf417-cs5/index.ts %}
