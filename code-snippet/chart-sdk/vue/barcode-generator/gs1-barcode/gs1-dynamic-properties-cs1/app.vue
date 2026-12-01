@@ -2,7 +2,7 @@
     <div id="app">
         <div class="content-wrapper">
             <div class="barcodeStyle">
-                <ejs-barcodesgenerator
+                <ejs-barcodegenerator
                     id="barcode"
                     ref="barcodeControl"
                     :width="width"
@@ -11,7 +11,7 @@
                     :type="type"
                     :mode="mode"
                     :displayText="displayText"
-                ></ejs-barcodesgenerator>
+                ></ejs-barcodegenerator>
             </div>
             <div class="buttonStyle">
                 <button @click="updateValue">Update Value</button>
@@ -43,7 +43,7 @@ import { BarcodeGeneratorComponent } from '@syncfusion/ej2-vue-barcode-generator
 export default {
     name: "App",
     components: {
-        "ejs-barcodesgenerator": BarcodeGeneratorComponent
+        "ejs-barcodegenerator": BarcodeGeneratorComponent
     },
     data() {
         return {
