@@ -66,12 +66,12 @@ The Blazor Sunburst Chart component follows the [WAI-ARIA tree view pattern](htt
 
 In addition to the standard ARIA attributes, the Blazor Sunburst Chart component also exposes the following accessibility-aware properties, which let you customize how the chart is announced by assistive technologies:
 
-* [AccessibilityDescription]() - Provides a text description for the Sunburst Chart root element, enhancing screen reader support.
-* [AccessibilityRole]() - Specifies the role of the Sunburst Chart, helping assistive technologies to identify the element appropriately.
-* [Focusable]() - Allows the Sunburst Chart to receive focus so it can participate in keyboard navigation.
-* [FocusBorderColor]() - Defines the color of the focus indicator that surrounds the focused segment.
-* [FocusBorderMargin]() - Defines the margin between the focused segment and its focus indicator.
-* [FocusBorderWidth]() - Defines the width of the focus indicator that surrounds the focused segment.
+* [AccessibilityDescription](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_AccessibilityDescription) - Provides a text description for the Sunburst Chart root element, enhancing screen reader support.
+* [AccessibilityRole](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_AccessibilityRole) - Specifies the role of the Sunburst Chart, helping assistive technologies to identify the element appropriately.
+* [Focusable](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_Focusable) - Allows the Sunburst Chart to receive focus so it can participate in keyboard navigation.
+* [FocusBorderColor](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_FocusBorderColor) - Defines the color of the focus indicator that surrounds the focused segment.
+* [FocusBorderMargin](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_FocusBorderMargin) - Defines the margin between the focused segment and its focus indicator.
+* [FocusBorderWidth](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_FocusBorderWidth) - Defines the width of the focus indicator that surrounds the focused segment.
 
 ## Keyboard navigation
 

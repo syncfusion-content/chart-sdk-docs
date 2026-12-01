@@ -13,13 +13,13 @@ appliesto: UI Component Suite, Chart SDK
 
 The appearance of the `Blazor Sunburst Chart` determines how segments, rings, and the surrounding chart area are rendered on the page. You can adjust the visual style using built-in themes, a custom color palette, a background color, an outer border, layout margins, and the angular geometry of the Sunburst rings. Together these properties let the chart blend in with any application theme and adapt to small or large data sets. As an interactive Sunburst Chart, customizing appearance helps create an intuitive hierarchical data visualization that makes multi-level pie chart segments distinct and visually appealing.
 
-The appearance of the Blazor Sunburst Chart is configured through properties on [SfSunburstChart]() and through the [SunburstChartBorder]() and [SunburstChartMargin]() child components.
+The appearance of the Blazor Sunburst Chart is configured through properties on [SfSunburstChart](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart) and through the [SunburstChartBorder](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstChartBorder.html) and [SunburstChartMargin](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstChartMargin.html) child components.
 
-N> **Default values:** [Theme]() is `Material`, [Background]() is `null` and uses the background resolved from the active theme, [SunburstChartBorder.Color]() is `transparent`, [SunburstChartBorder.Width]() is `0`, the default margins are `10` on each side of SunburstChartMargin, [Radius]() is `1`, [InnerRadius]() is `0.2`, [StartAngle]() is `0`, and [EndAngle]() is `360`.
+N> **Default values:** [Theme](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_Theme) is `Material`, [Background](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_Background) is `null` and uses the background resolved from the active theme, [SunburstChartBorder.Color](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstChartBorder.html#Syncfusion_Blazor_Charts_SunburstChartBorder_Color) is `transparent`, [SunburstChartBorder.Width](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstChartBorder.html#Syncfusion_Blazor_Charts_SunburstChartBorder_Width) is `0`, the default margins are `10` on each side of SunburstChartMargin, [Radius](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_Radius) is `1`, [InnerRadius](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_InnerRadius) is `0.2`, [StartAngle](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_StartAngle) is `0`, and [EndAngle](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_EndAngle) is `360`.
 
 ## Built-in themes
 
-The Sunburst Chart ships with built-in themes that control the overall look and feel of the chart, including segment colors, fonts, backgrounds, and supporting elements such as tooltips and legends. Set [Theme]() on [SfSunburstChart]() to one of the available Syncfusion themes to match the visual style of your application.
+The Sunburst Chart ships with built-in themes that control the overall look and feel of the chart, including segment colors, fonts, backgrounds, and supporting elements such as tooltips and legends. Set [Theme](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_Theme) on [SfSunburstChart](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html) to one of the available Syncfusion themes to match the visual style of your application.
 
 ```cshtml
 
@@ -72,7 +72,7 @@ The Sunburst Chart ships with built-in themes that control the overall look and 
 
 ## Custom color palette
 
-The Sunburst Chart applies colors from the active theme by default. Pass an array of color values to the [Palette]() property of [SfSunburstChart]() to define a custom palette. Colors are applied sequentially to the root-level segments. Child segments inherit the color of their root-level segment.
+The Sunburst Chart applies colors from the active theme by default. Pass an array of color values to the [Palette]() property of [SfSunburstChart](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html) to define a custom palette. Colors are applied sequentially to the root-level segments. Child segments inherit the color of their root-level segment.
 
 ```cshtml
 
