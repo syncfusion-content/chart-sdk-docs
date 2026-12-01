@@ -774,6 +774,69 @@ To use, add a `LegendItemTemplate` inside any [ChartSeries](https://help.syncfus
 ```
 ![Legend Template in Blazor Column Chart](images/legend/blazor-column-chart-legend-template.webp)
 
+## Linked series legend
+
+Assign the same non-empty string to the `LegendGroup` property of each related [ChartSeries](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartSeries.html) to combine them into one legend item. Users can then toggle, select, or highlight the related series together. The series data and the way each series renders do not change.
+
+* **Grouping and label**: Series with the same `LegendGroup` value share one legend item labeled with that value. Leading and trailing spaces are ignored, and the comparison is case-sensitive, so `Sales` and `sales` are different groups. Series with an empty, null, or whitespace `LegendGroup` keep their own legend item, labeled with the series [Name](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartSeries.html#Syncfusion_Blazor_Charts_ChartSeries_Name).
+* **Visibility toggle**: When [ToggleVisibility](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartLegendSettings.html#Syncfusion_Blazor_Charts_ChartLegendSettings_ToggleVisibility) is **true**, clicking the shared legend item shows or hides all series in the group together. If any series in the group is visible, the click hides all of them. If all are hidden, the click shows all of them.
+* **Selection and highlight**: In [SelectionMode](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfChart.html#Syncfusion_Blazor_Charts_SfChart_SelectionMode) `Series` or [HighlightMode](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfChart.html#Syncfusion_Blazor_Charts_SfChart_HighlightMode), interacting with the shared legend item or with any series in the group selects or highlights every series in the group. Unrelated series and legend items fade.
+* **Legend appearance**: The first series of the group, in declaration order, supplies the legend shape and style. If any series in the group defines a `LegendItemTemplate`, the first series with a template supplies the legend item.
+* **Legend click event**: The [OnLegendClick](./events#onlegendclick) event is raised once per legend item, for the first series of the group. Use the `IsLegendGrouped`, `LegendGroup`, and `LegendSeriesIndexes` properties of the event arguments to identify the group.
+
+N> Trendline and technical indicator series are excluded from `LegendGroup` grouping and retain their independent legend behavior.
+
+```cshtml
+@using Syncfusion.Blazor.Charts
+
+<SfChart Title="Regional Electrified Vehicle Sales"
+         SelectionMode="SelectionMode.Series"
+         HighlightMode="HighlightMode.Series">
+    <ChartPrimaryXAxis ValueType="Syncfusion.Blazor.Charts.ValueType.Category" />
+    <ChartPrimaryYAxis Title="Units Sold (Thousands)" />
+
+    <ChartLegendSettings Visible="true" ToggleVisibility="true" EnableHighlight="true" />
+
+    <ChartSeriesCollection>
+        <ChartSeries DataSource="@VehicleSales" Name="Battery EV (H1)" XName="Region" YName="BevH1"
+                     Type="ChartSeriesType.StackingColumn" StackingGroup="H1" Fill="#0284C7" LegendGroup="Battery EV" />
+        <ChartSeries DataSource="@VehicleSales" Name="Plug-in Hybrid (H1)" XName="Region" YName="PhevH1"
+                     Type="ChartSeriesType.StackingColumn" StackingGroup="H1" Fill="#059669" LegendGroup="Plug-in Hybrid" />
+        <ChartSeries DataSource="@VehicleSales" Name="Standard Hybrid (H1)" XName="Region" YName="HevH1"
+                     Type="ChartSeriesType.StackingColumn" StackingGroup="H1" Fill="#D97706" LegendGroup="Standard Hybrid" />
+
+        <ChartSeries DataSource="@VehicleSales" Name="Battery EV (H2)" XName="Region" YName="BevH2"
+                     Type="ChartSeriesType.StackingColumn" StackingGroup="H2" Fill="#38BDF8" LegendGroup="Battery EV" />
+        <ChartSeries DataSource="@VehicleSales" Name="Plug-in Hybrid (H2)" XName="Region" YName="PhevH2"
+                     Type="ChartSeriesType.StackingColumn" StackingGroup="H2" Fill="#34D399" LegendGroup="Plug-in Hybrid" />
+        <ChartSeries DataSource="@VehicleSales" Name="Standard Hybrid (H2)" XName="Region" YName="HevH2"
+                     Type="ChartSeriesType.StackingColumn" StackingGroup="H2" Fill="#FBBF24" LegendGroup="Standard Hybrid" />
+    </ChartSeriesCollection>
+</SfChart>
+
+@code {
+    public class RegionalSales
+    {
+        public string Region { get; set; } = string.Empty;
+        public double BevH1 { get; set; }
+        public double PhevH1 { get; set; }
+        public double HevH1 { get; set; }
+        public double BevH2 { get; set; }
+        public double PhevH2 { get; set; }
+        public double HevH2 { get; set; }
+    }
+
+    public List<RegionalSales> VehicleSales { get; set; } = new()
+    {
+        new() { Region = "North America", BevH1 = 42, PhevH1 = 18, HevH1 = 35, BevH2 = 54, PhevH2 = 22, HevH2 = 41 },
+        new() { Region = "Europe",        BevH1 = 58, PhevH1 = 29, HevH1 = 31, BevH2 = 67, PhevH2 = 34, HevH2 = 36 },
+        new() { Region = "Asia Pacific",  BevH1 = 64, PhevH1 = 26, HevH1 = 28, BevH2 = 79, PhevH2 = 31, HevH2 = 33 }
+    };
+}
+```
+
+![Linked Series Legend in Blazor Stacked Column Chart](images/legend/blazor-stacked-column-chart-linked-series-legend.webp)
+
 N> Refer to the [Blazor Charts](https://www.syncfusion.com/blazor-components/blazor-charts) feature tour page for its groundbreaking feature representations and also explore the [Blazor Chart Example](https://blazor.syncfusion.com/demos/chart/line?theme=fluent2) to know various Blazor Chart types and how to represent time-dependent data, showing trends at equal intervals.
 
 ## See also
