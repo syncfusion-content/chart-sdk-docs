@@ -13,21 +13,21 @@ appliesto: UI Component Suite, Chart SDK
 
 # Blazor Sunburst Chart Working with Data
 
-The `Blazor Sunburst Chart` accepts a flat collection as its `DataSource` and infers the hierarchy from four member paths: `IdMemberPath`, `ParentIdMemberPath`, `LabelMemberPath`, and `ValueMemberPath`. Each row in the collection represents a node in the hierarchy. The component then traverses the flat collection to construct the rendered hierarchy at runtime.
+The `Blazor Sunburst Chart` accepts a flat collection as its [DataSource](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_DataSource) and infers the hierarchy from four member paths: [IdMemberPath](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_IdMemberPath), [ParentIdMemberPath](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_ParentIdMemberPath), [LabelMemberPath](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_LabelMemberPath), and [ValueMemberPath](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_ValueMemberPath). Each row in the collection represents a node in the hierarchy. The component then traverses the flat collection to construct the rendered hierarchy at runtime.
 
 ## Required member paths
 
-`IdMemberPath`, `ParentIdMemberPath`, `LabelMemberPath`, and `ValueMemberPath` are all marked `[EditorRequired]`. The chart falls back to its empty-state placeholder if any of them is empty.
+[IdMemberPath](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_IdMemberPath), [ParentIdMemberPath](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_ParentIdMemberPath), [LabelMemberPath](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_LabelMemberPath), and [ValueMemberPath](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_ValueMemberPath) are all marked `[EditorRequired]`. The chart falls back to its empty-state placeholder if any of them is empty.
 
 | Parameter | Purpose |
 |---|---|
-| `DataSource` | An `IEnumerable<TItem>` providing the rows to render. When `null`, the chart shows the loaded-state message; when an empty collection, it shows the no-data message. |
-| `IdMemberPath` | Field providing each row's stable identifier. Comparison is ordinal and case-sensitive; values are trimmed. Duplicate normalized ids invalidate the hierarchy. |
-| `ParentIdMemberPath` | Field referencing the `IdMemberPath` value of the row's parent. Null, empty, or whitespace values identify source roots attached to the synthetic root. |
-| `LabelMemberPath` | Field providing the display text used in segments, data labels, legends, breadcrumbs, tooltip paths, event payloads, and accessible names. Null, empty, or whitespace values are normalized to the localized "Sunburst_Unknown" text. |
-| `ValueMemberPath` | Field providing the numeric value for each row. Non-leaf rows aggregate their descendants. |
+| [DataSource](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_DataSource) | An [IEnumerable<TItem>]() providing the rows to render. When `null`, the chart shows the loaded-state message; when an empty collection, it shows the no-data message. |
+| IdMemberPath | Field providing each row's stable identifier. Comparison is ordinal and case-sensitive; values are trimmed. Duplicate normalized ids invalidate the hierarchy. |
+| ParentIdMemberPath | Field referencing the IdMemberPath value of the row's parent. Null, empty, or whitespace values identify source roots attached to the synthetic root. |
+| LabelMemberPath | Field providing the display text used in segments, data labels, legends, breadcrumbs, tooltip paths, event payloads, and accessible names. Null, empty, or whitespace values are normalized to the localized "Sunburst_Unknown" text. |
+| ValueMemberPath | Field providing the numeric value for each row. Non-leaf rows aggregate their descendants. |
 
-N> The chart does not auto-generate or fall back to synthetic ids. If `IdMemberPath` is missing or duplicates are present, hierarchy construction fails and the chart renders the invalid-configuration state.
+N> The chart does not auto-generate or fall back to synthetic ids. If IdMemberPath is missing or duplicates are present, hierarchy construction fails and the chart renders the invalid-configuration state.
 
 ## Basic binding
 
@@ -79,15 +79,15 @@ N> The chart does not auto-generate or fall back to synthetic ids. If `IdMemberP
 
 When binding flat data, the chart applies the following deterministic validation rules:
 
-- **Missing or duplicate ids** — If `IdMemberPath` resolves to null, empty, or whitespace for any row, or if two rows resolve to the same normalized id, the complete hierarchy is invalidated. The chart emits one deterministic configuration diagnostic and renders the invalid-configuration state. No partial hierarchy is rendered.
-- **Self-references and cycles** — A row whose `ParentIdMemberPath` resolves to its own id, or whose parent chain contains itself, invalidates the hierarchy. The chart does not attempt to recover or break cycles.
-- **Unresolvable parents** — A row whose `ParentIdMemberPath` resolves to a value that does not match any other row's normalized id invalidates the hierarchy. Whitespace or case mismatches are not normalized away.
-- **Multiple roots** — Multiple rows whose `ParentIdMemberPath` resolves to null, empty, or whitespace are valid. Each root is attached to the synthetic hidden root at the center of the chart.
-- **Depth** — The chart supports a hard maximum hierarchy depth of **100** levels and recommends no more than **20** levels for usability and performance. The limit applies to the hierarchy inferred from `IdMemberPath` and `ParentIdMemberPath`, as documented in the `SfSunburstChart<TItem>` hierarchy construction contract.
+- **Missing or duplicate ids** — If [IdMemberPath](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_IdMemberPath) resolves to null, empty, or whitespace for any row, or if two rows resolve to the same normalized id, the complete hierarchy is invalidated. The chart emits one deterministic configuration diagnostic and renders the invalid-configuration state. No partial hierarchy is rendered.
+- **Self-references and cycles** — A row whose [ParentIdMemberPath](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_ParentIdMemberPath) resolves to its own id, or whose parent chain contains itself, invalidates the hierarchy. The chart does not attempt to recover or break cycles.
+- **Unresolvable parents** — A row whose ParentIdMemberPath resolves to a value that does not match any other row's normalized id invalidates the hierarchy. Whitespace or case mismatches are not normalized away.
+- **Multiple roots** — Multiple rows whose ParentIdMemberPath resolves to null, empty, or whitespace are valid. Each root is attached to the synthetic hidden root at the center of the chart.
+- **Depth** — The chart supports a hard maximum hierarchy depth of **100** levels and recommends no more than **20** levels for usability and performance. The limit applies to the hierarchy inferred from IdMemberPath and ParentIdMemberPath, as documented in the [SfSunburstChart<TItem>](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html) hierarchy construction contract.
 
 ## Bind via reflection on the model
 
-`IdMemberPath`, `ParentIdMemberPath`, `LabelMemberPath`, and `ValueMemberPath` use reflection at render time. Provide the property name as a string; the chart reads each row's corresponding property once during render.
+[IdMemberPath](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_IdMemberPath), [ParentIdMemberPath](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_ParentIdMemberPath), [LabelMemberPath](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_LabelMemberPath), and [ValueMemberPath](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_ValueMemberPath) use reflection at render time. Provide the property name as a string; the chart reads each row's corresponding property once during render.
 
 ```cshtml
 
@@ -109,7 +109,7 @@ Numeric values are read as `double`. The chart formats values with `CultureInfo.
 
 ## Updating data
 
-Update `DataSource` to add, remove, or change rows. The chart rebuilds the hierarchy on the next render and preserves node identity by `IdMemberPath`. Existing selections and drill focus are reset when the focused id is no longer present in the rebuilt hierarchy.
+Update [DataSource](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_DataSource) to add, remove, or change rows. The chart rebuilds the hierarchy on the next render and preserves node identity by [IdMemberPath](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_IdMemberPath). Existing selections and drill focus are reset when the focused id is no longer present in the rebuilt hierarchy.
 
 ## See also
 
