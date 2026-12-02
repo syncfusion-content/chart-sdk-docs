@@ -48,6 +48,17 @@ import { PDF417Generator } from '@syncfusion/ej2-barcode-generator';
 
 The following example creates a PDF417 barcode that encodes the specified value.
 
+{% tabs %}
+{% highlight ts tabtitle="index.ts" %}
+{% include code-snippet/chart-sdk/typescript/barcode-generator/Pdf417-cs1/index.ts %}
+{% endhighlight %}
+{% highlight html tabtitle="index.html" %}
+{% include code-snippet/chart-sdk/typescript/barcode-generator/Pdf417-cs1/ts/index.html %}
+{% endhighlight %}
+{% endtabs %}
+
+{% previewsample "https://help.syncfusion.com/code-snippet/chart-sdk/typescript/barcode-generator/Pdf417-cs1" %}
+
 ```typescript
 import { PDF417Generator } from '@syncfusion/ej2-barcode-generator';
 
@@ -188,8 +199,6 @@ For most scenarios, use the default `Auto` mode. It automatically selects the mo
 
 If the selected compaction mode contains unsupported characters, the barcode is not generated and the `invalid` event is triggered.
 
-{% if page.publishingplatform == "typescript" %}
-
 {% tabs %}
 {% highlight ts tabtitle="index.ts" %}
 {% include code-snippet/chart-sdk/typescript/barcode-generator/Pdf417-cs1/index.ts %}
@@ -199,21 +208,7 @@ If the selected compaction mode contains unsupported characters, the barcode is 
 {% endhighlight %}
 {% endtabs %}
 
-{% previewsample "page.domainurl/code-snippet/barcode/Pdf417-cs1" %}
-
-{% elsif page.publishingplatform == "javascript" %}
-
-{% tabs %}
-{% highlight js tabtitle="index.js" %}
-{% include code-snippet/chart-sdk/typescript/barcode-generator/Pdf417-cs1/index.js %}
-{% endhighlight %}
-{% highlight html tabtitle="index.html" %}
-{% include code-snippet/chart-sdk/typescript/barcode-generator/Pdf417-cs1/js/index.html %}
-{% endhighlight %}
-{% endtabs %}
-
-{% previewsample "page.domainurl/code-snippet/barcode/Pdf417-cs1" %}
-{% endif %}
+{% previewsample "https://help.syncfusion.com/code-snippet/chart-sdk/typescript/barcode-generator/Pdf417-cs1" %}
 
 ### Error Correction Levels
 
@@ -233,8 +228,6 @@ PDF417 uses Reed-Solomon error correction. Higher levels add more error-correcti
 - `Level7` adds 256 codewords
 - `Level8` adds 512 codewords
 
-{% if page.publishingplatform == "typescript" %}
-
 {% tabs %}
 {% highlight ts tabtitle="index.ts" %}
 {% include code-snippet/chart-sdk/typescript/barcode-generator/Pdf417-cs2/index.ts %}
@@ -244,21 +237,7 @@ PDF417 uses Reed-Solomon error correction. Higher levels add more error-correcti
 {% endhighlight %}
 {% endtabs %}
 
-{% previewsample "page.domainurl/code-snippet/barcode/Pdf417-cs2" %}
-
-{% elsif page.publishingplatform == "javascript" %}
-
-{% tabs %}
-{% highlight js tabtitle="index.js" %}
-{% include code-snippet/chart-sdk/typescript/barcode-generator/Pdf417-cs2/index.js %}
-{% endhighlight %}
-{% highlight html tabtitle="index.html" %}
-{% include code-snippet/chart-sdk/typescript/barcode-generator/Pdf417-cs2/js/index.html %}
-{% endhighlight %}
-{% endtabs %}
-
-{% previewsample "page.domainurl/code-snippet/barcode/Pdf417-cs2" %}
-{% endif %}
+{% previewsample "https://help.syncfusion.com/code-snippet/chart-sdk/typescript/barcode-generator/Pdf417-cs2" %}
 
 ### Row Height Ratio
 
@@ -270,8 +249,6 @@ The `rowHeightRatio` property controls the height of individual PDF417 rows.
 
 The minimum supported value is `3`, which follows the PDF417 specification.
 
-{% if page.publishingplatform == "typescript" %}
-
 {% tabs %}
 {% highlight ts tabtitle="index.ts" %}
 {% include code-snippet/chart-sdk/typescript/barcode-generator/Pdf417-cs3/index.ts %}
@@ -281,21 +258,7 @@ The minimum supported value is `3`, which follows the PDF417 specification.
 {% endhighlight %}
 {% endtabs %}
 
-{% previewsample "page.domainurl/code-snippet/barcode/Pdf417-cs3" %}
-
-{% elsif page.publishingplatform == "javascript" %}
-
-{% tabs %}
-{% highlight js tabtitle="index.js" %}
-{% include code-snippet/chart-sdk/typescript/barcode-generator/Pdf417-cs3/index.js %}
-{% endhighlight %}
-{% highlight html tabtitle="index.html" %}
-{% include code-snippet/chart-sdk/typescript/barcode-generator/Pdf417-cs3/js/index.html %}
-{% endhighlight %}
-{% endtabs %}
-
-{% previewsample "page.domainurl/code-snippet/barcode/Pdf417-cs3" %}
-{% endif %}
+{% previewsample "https://help.syncfusion.com/code-snippet/chart-sdk/typescript/barcode-generator/Pdf417-cs3" %}
 
 ### Compact PDF417
 
@@ -308,8 +271,6 @@ Enable compact mode through the `isCompact` property:
 | Better scanner compatibility | Saves horizontal space |
 | Recommended for most applications | Useful when label width is limited |
 
-{% if page.publishingplatform == "typescript" %}
-
 {% tabs %}
 {% highlight ts tabtitle="index.ts" %}
 {% include code-snippet/chart-sdk/typescript/barcode-generator/Pdf417-cs4/index.ts %}
@@ -319,21 +280,7 @@ Enable compact mode through the `isCompact` property:
 {% endhighlight %}
 {% endtabs %}
 
-{% previewsample "page.domainurl/code-snippet/barcode/Pdf417-cs4" %}
-
-{% elsif page.publishingplatform == "javascript" %}
-
-{% tabs %}
-{% highlight js tabtitle="index.js" %}
-{% include code-snippet/chart-sdk/typescript/barcode-generator/Pdf417-cs4/index.js %}
-{% endhighlight %}
-{% highlight html tabtitle="index.html" %}
-{% include code-snippet/chart-sdk/typescript/barcode-generator/Pdf417-cs4/js/index.html %}
-{% endhighlight %}
-{% endtabs %}
-
-{% previewsample "page.domainurl/code-snippet/barcode/Pdf417-cs4" %}
-{% endif %}
+{% previewsample "https://help.syncfusion.com/code-snippet/chart-sdk/typescript/barcode-generator/Pdf417-cs4" %}
 
 ### Rows and Columns
 
@@ -346,8 +293,6 @@ You can specify fixed values when a particular barcode layout is required.
 | `rows` | 3 to 90 |
 | `columns` | 1 to 30 |
 
-{% if page.publishingplatform == "typescript" %}
-
 {% tabs %}
 {% highlight ts tabtitle="index.ts" %}
 {% include code-snippet/chart-sdk/typescript/barcode-generator/Pdf417-cs5/index.ts %}
@@ -357,21 +302,7 @@ You can specify fixed values when a particular barcode layout is required.
 {% endhighlight %}
 {% endtabs %}
 
-{% previewsample "page.domainurl/code-snippet/barcode/Pdf417-cs5" %}
-
-{% elsif page.publishingplatform == "javascript" %}
-
-{% tabs %}
-{% highlight js tabtitle="index.js" %}
-{% include code-snippet/chart-sdk/typescript/barcode-generator/Pdf417-cs5/index.js %}
-{% endhighlight %}
-{% highlight html tabtitle="index.html" %}
-{% include code-snippet/chart-sdk/typescript/barcode-generator/Pdf417-cs5/js/index.html %}
-{% endhighlight %}
-{% endtabs %}
-
-{% previewsample "page.domainurl/code-snippet/barcode/Pdf417-cs5" %}
-{% endif %}
+{% previewsample "https://help.syncfusion.com/code-snippet/chart-sdk/typescript/barcode-generator/Pdf417-cs5" %}
 
 ## Barcode Customization
 
