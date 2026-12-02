@@ -39,12 +39,17 @@ export class AppComponent {
     };
 
     public tooltipRender(args: ITooltipRenderEventArgs): void {
-        const rawData: SalesData = args.data.rawData as SalesData;
-
-        if (rawData) {
-            args.text = 'Sales: <b>' + rawData.sales + '</b><br/>' +
-                'Country: <b>' + rawData.country + '</b><br/>' +
-                'Growth: <b>' + rawData.growth + '%</b>';
+        const pointIndex: number | undefined = args.data?.pointIndex;
+        if (pointIndex === undefined) {
+            return;
         }
+        const rawData: SalesData | undefined = this.chartData[pointIndex];
+        if (!rawData) {
+            return;
+        }
+        args.text =
+            `Sales: <b>${rawData.sales}</b><br/>` +
+            `Country: <b>${rawData.country}</b><br/>` +
+            `Growth: <b>${rawData.growth}%</b>`;
     }
 }

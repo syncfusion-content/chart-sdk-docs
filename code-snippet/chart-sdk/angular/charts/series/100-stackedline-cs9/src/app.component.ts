@@ -42,7 +42,7 @@ export class AppComponent implements OnInit {
     }
 
     public pointRender(args: IPointRenderEventArgs): void {
-        if (args.point.y !== undefined && args.point.y < 70) {
+        if (args.point.y !== undefined && args.point.y as number < 70) {
             args.fill = '#ff6347';
         } else {
             args.fill = '#009cb8';

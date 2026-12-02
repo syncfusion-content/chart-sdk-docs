@@ -53,19 +53,33 @@ provide: {
 },
 methods: {
   pointRenderHandler: function (args) {
-    const yValues = this.seriesData.map(d => d.sales);
-    const max = Math.max(...yValues);
-    const min = Math.min(...yValues);
+      var yValues = this.seriesData.map(function (data) {
+        return data.sales;
+      });
 
-    if (args.point && typeof args.point.y === 'number') {
-        if (args.point.y === max) {
-            args.fill = '#e74c3c';
-        } else if (args.point.y === min) {
-            args.fill = '#27ae60';
+      /*
+       * Use Function.prototype.apply instead of the spread
+       * operator because the online SystemJS parser does not
+       * support Math.max(...values).
+       */
+      var maximumValue = Math.max.apply(null, yValues);
+      var minimumValue = Math.min.apply(null, yValues);
+
+      if (
+        args &&
+        args.point &&
+        typeof args.point.y === "number"
+      ) {
+        if (args.point.y === maximumValue) {
+          // Maximum value: Aug, 55
+          args.fill = "#e74c3c";
+        } else if (args.point.y === minimumValue) {
+          // Minimum value: Nov, 25
+          args.fill = "#27ae60";
         }
+      }
     }
-}
-}
+  }
 };
 </script>
 <style>

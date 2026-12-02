@@ -87,10 +87,7 @@ export class AppComponent implements OnInit {
   public beforeExport(args: IExportEventArgs): void {
     console.log("before export event was triggered");
     // Customize export settings before the export happens
-    args.fileName = 'custom-export';
     args.width = 800;            // exported image/PDF width
     args.height = 600;           // exported image/PDF height
-    args.orientation = 'Landscape'; // for PDF exports
-    args.theme = 'MaterialDark';  // apply export theme
   }
 }

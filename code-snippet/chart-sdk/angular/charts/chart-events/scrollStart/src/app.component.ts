@@ -24,7 +24,7 @@ import {
   [legendSettings]="legendSettings"
   [title]="title"
   [zoomSettings]="zoomSettings"
-  (scrollStart)="onScrollStart($event)"">
+  (scrollStart)="onScrollStart($event)">
   <e-series-collection>
     <e-series
       [dataSource]="chartData"

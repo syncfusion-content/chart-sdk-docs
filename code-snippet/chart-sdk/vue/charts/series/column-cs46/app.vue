@@ -18,7 +18,7 @@
 </template>
 <script>
 
-import { ChartComponent, SeriesCollectionDirective, SeriesDirective, ColumnSeries, LineSeries, Category, Tooltip, DataLabel, Highlight, loaded } from "@syncfusion/ej2-vue-charts";
+import { ChartComponent, SeriesCollectionDirective, SeriesDirective, ColumnSeries, Category, LineSeries, Tooltip, DataLabel, Highlight, loaded } from "@syncfusion/ej2-vue-charts";
 import { ButtonComponent } from "@syncfusion/ej2-vue-buttons";
 
 export default {

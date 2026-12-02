@@ -53,11 +53,15 @@ export default {
   },
   methods: {
     pointMoveHandler: function (args) {
-        console.log('Point move event was triggered', {
-            x: args.point?.x,
-            y: args.point?.y
-        });
-      }
+      var point = args && args.point
+        ? args.point
+        : null;
+
+      console.log("Point move event was triggered", {
+        x: point ? point.x : null,
+        y: point ? point.y : null
+      });
+    }
   }
 };
 </script>

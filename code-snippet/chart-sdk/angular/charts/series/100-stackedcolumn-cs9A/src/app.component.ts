@@ -38,7 +38,7 @@
             this.title = 'Gross Domestic Product Growth';
         }
         public pointRender(args: IPointRenderEventArgs) {
-            if (args.point.y <= 250) {
+            if (args.point.y as number <= 250) {
                 args.fill = '#ff6347';
             }
             else {

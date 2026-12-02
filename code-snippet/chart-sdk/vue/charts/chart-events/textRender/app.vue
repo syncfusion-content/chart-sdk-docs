@@ -56,14 +56,19 @@ export default {
   },
   methods: {
     textRenderHandler: function (args) {
-        if (typeof args.point?.y === 'number') {
-            args.text = `$${args.point.y}K`;
-        }
-        if (args.point?.x === 'Aug') {
-            args.text = `${args.text} ★`;
-            args.color = '#e74c3c';
+      if (
+        args &&
+        args.point &&
+        typeof args.point.y === "number"
+      ) {
+        args.text = "$" + args.point.y + "K";
+
+        if (args.point.x === "Aug") {
+          args.text = args.text + " ★";
+          args.color = "#e74c3c";
         }
       }
+    }
   }
 };
 </script>
