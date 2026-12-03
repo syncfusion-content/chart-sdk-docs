@@ -1,7 +1,7 @@
 ---
 layout: post
-title: Character Display Types in .NET MAUI Digital Gauge | Syncfusion®
-description: Character Display Types in .NET MAUI Digital Gauge support various segment styles for rendering characters, enabling flexible and customizable digital displays.
+title: Character display types in .NET MAUI Digital Gauge | Syncfusion®
+description: Character display types in .NET MAUI Digital Gauge support various segment styles for rendering characters, enabling flexible and customizable digital displays.
 platform: chart-sdk
 control: DigitalGauge
 documentation: ug
@@ -9,7 +9,7 @@ keywords: .net maui, .net maui digital gauge, digital gauge, character segments,
 appliesto: UI Component Suite, Chart SDK
 ---
 
-# Character Display Types in .NET MAUI Digital Gauge
+# Character display types in .NET MAUI Digital Gauge
 
 The digital gauge displays numbers, the alphabet, and special characters, which are given in the [text](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.SfDigitalGauge.html#Syncfusion_Maui_Gauges_SfDigitalGauge_Text) property.
 
@@ -37,7 +37,7 @@ this.Content = digital;
 
 {% endtabs %}
 
-![display-number in .NET MAUI Digital Gauge](Images\display-number.png)
+![Number display in .NET MAUI Digital Gauge](Images/display-number.png)
 
 
 ## Display alphabets
@@ -64,7 +64,7 @@ this.Content = digital;
 
 {% endtabs %}
 
-![display-character in .NET MAUI Digital Gauge](Images\display-character.png)
+![Alphabet display in .NET MAUI Digital Gauge](Images/display-character.png)
 
 ## Display special characters
 
@@ -90,4 +90,4 @@ this.Content = digital;
 
 {% endtabs %}
 
-![display-special-character in .NET MAUI Digital Gauge](Images\display-special-character.png)
+![Special character display in .NET MAUI Digital Gauge](Images/display-special-character.png)

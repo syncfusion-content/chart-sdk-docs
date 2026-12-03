@@ -387,4 +387,3 @@ private void OnDataLabelTapped(object sender, DataLabelTappedEventArgs e)
 {% endtabs %}
 
 N> The `DataLabelTapped` event is triggered only when the [ShowDataLabels](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.ChartSeries.html#Syncfusion_Maui_Charts_ChartSeries_ShowDataLabels) property is set to `true`.
-

@@ -8,7 +8,7 @@ documentation: ug
 appliesto: UI Component Suite, Chart SDK
 ---
 
-# Legend API in .NET MAUI Circular Chart
+# Legend API in .NET MAUI Circular chart
 
 ## Properties
 

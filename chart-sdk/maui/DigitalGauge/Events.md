@@ -15,12 +15,12 @@ The [SfDigitalGauge](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.
 
 N> **Prerequisite:** Ensure that the required NuGet package is installed, the necessary namespaces are imported, and the **SfDigitalGauge** control is properly configured in your application. For detailed setup and configuration instructions, refer to the **[Getting Started](https://help.syncfusion.com/chart-sdk/maui/digitalgauge/getting-started)** guide.
 
-## TextChanged
+## Text changed
 
 The [TextChanged](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.SfDigitalGauge.html#Syncfusion_Maui_Gauges_SfDigitalGauge_TextChanged) event is triggered when the text is changed. The associated argument contains the following properties:
 
-* `sender` - Gets details of the sender.
-* [DigitalGaugeTextChangedEventArgs](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.DigitalGaugeTextChangedEventArgs.html) - Holds the text changed event arguments.
+* `sender`: Gets details of the sender.
+* [DigitalGaugeTextChangedEventArgs](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.DigitalGaugeTextChangedEventArgs.html): Holds the text changed event arguments.
 
 {% tabs %}
 

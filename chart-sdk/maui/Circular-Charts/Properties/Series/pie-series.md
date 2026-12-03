@@ -8,7 +8,7 @@ documentation: ug
 appliesto: UI Component Suite, Chart SDK
 ---
 
-# PieSeries API in .NET MAUI Circular Chart
+# PieSeries API in .NET MAUI Circular chart
 
 ## Properties
 

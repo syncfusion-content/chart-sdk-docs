@@ -9,7 +9,7 @@ keywords: .net maui circular chart, chart legend, legend-wrap, legend view, lege
 appliesto: UI Component Suite, Chart SDK
 ---
 
-# Legend in .NET MAUI Circular Chart
+# Legend in .NET MAUI Circular chart
 
 The [Legend](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.ChartBase.html#Syncfusion_Maui_Charts_ChartBase_Legend) provides a list of data points, helping to identify the corresponding data points in the chart. This guide explains how to define and customize the legend in the circular chart.
 
@@ -254,7 +254,7 @@ this.Content = chart;
 
 {% endtabs %}
 
-## Legend Title
+## Legend title
 
 The legend title can be displayed above the legend items using the [Title](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.ChartLegend.html#Syncfusion_Maui_Charts_ChartLegend_Title) property in the `ChartLegend` class. The `Title` property accepts either a `string` or a custom `View`.
 

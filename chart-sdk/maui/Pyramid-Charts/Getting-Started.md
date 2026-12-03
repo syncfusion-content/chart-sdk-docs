@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Getting Started with .NET MAUI Pyramid Chart | Syncfusion®
+title: Getting started with .NET MAUI Pyramid chart | Syncfusion®
 description: Learn how to get started with the Syncfusion® .NET MAUI Pyramid Chart control. Explore setup, customization, data labels, and visualization features.
 keywords: maui pyramid chart, getting started, setup, project creation, initialization
 platform: chart-sdk
@@ -9,7 +9,7 @@ documentation: ug
 appliesto: UI Component Suite, Chart SDK
 ---
 
-# Getting Started with .NET MAUI Pyramid Chart
+# Getting started with .NET MAUI Pyramid chart
 
 This section explains how to populate the pyramid chart with data, a title, data labels, a legend, and tooltips, as well as the essential aspects for getting started with the pyramid chart.
 
@@ -178,7 +178,7 @@ Create a `PyramidViewModel` instance and set it as the chart's `BindingContext`.
 
 N> Add the namespace of the `PyramidViewModel` class to your XAML Page if you prefer to set `BindingContext` in XAML.
 
-## Step 5: Import the Pyramid Chart namespace
+## Step 5: Import the Pyramid chart namespace
 
 Add the following namespace in your XAML or C#:
 
@@ -249,4 +249,4 @@ this.Content = chart;
 
 ![Pyramid chart in .NET MAUI Pyramid Chart](Getting-Started_Images/MAUI_pyramid_chart.png)
 
-You can download the Pyramid Charts Getting Started sample from [GitHub](https://github.com/SyncfusionExamples/Getting-Started-with-.NET-MAUI-Pyramid-Chart).
+You can download the Pyramid chart getting started sample from [GitHub](https://github.com/SyncfusionExamples/Getting-Started-with-.NET-MAUI-Pyramid-Chart).

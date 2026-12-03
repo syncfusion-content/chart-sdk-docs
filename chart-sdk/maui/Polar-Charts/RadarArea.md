@@ -8,7 +8,7 @@ documentation: ug
 appliesto: UI Component Suite, Chart SDK
 ---
 
-# Radar Area Chart in .NET MAUI Polar Chart
+# Radar area chart in .NET MAUI Polar chart
 
 ## Radar Area Chart
 

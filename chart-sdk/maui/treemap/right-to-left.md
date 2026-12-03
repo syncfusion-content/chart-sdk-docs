@@ -8,7 +8,7 @@ documentation: ug
 appliesto: UI Component Suite, Chart SDK
 ---
 
-# Right To Left in .NET MAUI TreeMap
+# Right-to-left in .NET MAUI Treemap
 
 SfTreeMap supports changing the flow to the right-to-left direction by setting the `FlowDirection` to RightToLeft.
 

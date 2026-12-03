@@ -1,6 +1,6 @@
 ---
 layout: post
-title: About Syncfusion® .NET MAUI Digital Gauge Control | Syncfusion®
+title: About Syncfusion® .NET MAUI Digital Gauge control | Syncfusion®
 description: Learn about the overview of Syncfusion® .NET MAUI Digital Gauge control, including character displays, customization options, events, and key features.
 platform: chart-sdk
 control: DigitalGauge
@@ -8,7 +8,7 @@ documentation: ug
 keywords: .net maui, .net maui digital gauge, digital gauge, character segments, digital character, character types, character display types
 appliesto: UI Component Suite, Chart SDK
 ---
-# About Syncfusion® .NET MAUI Digital Gauge Control
+# About Syncfusion® .NET MAUI Digital Gauge control
 
 The Syncfusion<sup>&reg;</sup> [.NET MAUI DigitalGauge](https://www.syncfusion.com/maui-controls/maui-digital-gauge) control is used to display alphanumeric characters in digital (LED display) mode. This control displays a range of values that use characters in combination with numbers.
 
@@ -16,18 +16,18 @@ The Syncfusion<sup>&reg;</sup> [.NET MAUI DigitalGauge](https://www.syncfusion.c
 
 ## Business use cases
 
-- Dashboard applications that display numeric values such as counters, timers, or measurements in LED format.  
-- Industrial and monitoring systems that require digital-style displays for real-time data representation.  
-- IoT and device interfaces that present sensor values or status indicators using segment-based displays.  
-- Entertainment or media applications that use stylized digital text for clocks, scoreboards, or indicators.  
+- Dashboard applications that display numeric values such as counters, timers, or measurements in LED format.
+- Industrial and monitoring systems that require digital-style displays for real-time data representation.
+- IoT and device interfaces that present sensor values or status indicators using segment-based displays.
+- Entertainment or media applications that use stylized digital text for clocks, scoreboards, or indicators.
 
-## Key features
+## Key capabilities
 
-- **Multiple segment types support** allows displaying characters using 7-segment, 14-segment, 16-segment, and 8x8 dot matrix formats.  
-- **7-segment display support** is optimized for rendering numeric values using a simple and clear digital format.  
-- **14-segment display support** allows displaying both numeric and alphabetical characters for extended representation.  
-- **16-segment display support** provides improved clarity for alphanumeric characters with enhanced segment detail.  
-- **8x8 dot matrix display support** allows rendering numbers, characters, and symbols using dot-based matrix patterns.  
+- Multiple segment types: Display characters using 7-segment, 14-segment, 16-segment, and 8x8 dot matrix formats.
+- 7-segment display: Render numeric values in a simple, clear digital format.
+- 14-segment display: Display numeric and alphabetical characters.
+- 16-segment display: Improve clarity for alphanumeric characters.
+- 8x8 dot matrix display: Render numbers, characters, and symbols.
 
 ## Globalization
 
@@ -69,7 +69,7 @@ The following table summarizes the globalization support available in this contr
 <th align="center">Keyboard navigation</th>
 </tr>
 <tr>
-<td><a href="/maui/digitalgauge/overview" aria-label="MAUI Digital Gauge Control overview">Digital Gauge</a></td>
+<td><a href="/maui/digitalgauge/overview" aria-label="MAUI Digital Gauge overview">Digital Gauge</a></td>
 <td align="center"><img src="../Images/no-support.svg" alt="no-support" width="16" /></td>
 <td align="center"><img src="../Images/no-support.svg" alt="no-support" width="16" /></td>
 <td align="center"><img src="../Images/no-support.svg" alt="no-support" width="16" /></td>
@@ -80,14 +80,14 @@ The following table summarizes the globalization support available in this contr
 
 ## Related controls
 
-- [Circular Charts](https://help.syncfusion.com/chart-sdk/maui/circular-charts/overview) for visualizing proportional data using circular charts.   
-- [Linear Gauge](https://help.syncfusion.com/chart-sdk/maui/linear-gauge/overview) for representing values using gauge-based visualization.  
+- [Circular Charts](https://help.syncfusion.com/chart-sdk/maui/circular-charts/overview) for visualizing proportional data using circular charts.
+- [Linear Gauge](https://help.syncfusion.com/chart-sdk/maui/linear-gauge/overview) for representing values using gauge-based visualization.
 - [Radial Gauge](https://help.syncfusion.com/chart-sdk/maui/radial-gauge/overview) for displaying progress values in a circular style.
 
-## See Also
+## See also
 
-- [Getting Started](https://help.syncfusion.com/chart-sdk/maui/digitalgauge/getting-started) shows a step‑by‑step guide to begin using the Digital Gauge control.  
-- [Segments Types](https://help.syncfusion.com/chart-sdk/maui/digitalgauge/character-segment-types) helps you understand different segment types and configurations.  
+- [Getting started](https://help.syncfusion.com/chart-sdk/maui/digitalgauge/getting-started) explains how to configure the Digital Gauge.
+- [Segment types](https://help.syncfusion.com/chart-sdk/maui/digitalgauge/character-segment-types) explain the available segment formats and configurations.
 - [Customization](https://help.syncfusion.com/chart-sdk/maui/digitalgauge/customization) explains how to customize appearance and behavior of the control.  
 - [UI Kit](https://www.syncfusion.com/demos/maui#maui-ui-control) provides interactive demos and ready‑made UI examples.
 

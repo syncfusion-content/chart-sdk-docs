@@ -523,7 +523,7 @@ The radial axis line can be customized using the [`AxisLineStyle`](https://help.
 * [`Fill`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.RadialLineStyle.html#Syncfusion_Maui_Gauges_RadialLineStyle_Fill), of type `Brush`, customizes the color of the axis line.
 * [`GradientStops`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.RadialLineStyle.html#Syncfusion_Maui_Gauges_RadialLineStyle_GradientStops), of type `ObservableCollection<GaugeGradientStop>`, allows you to apply a gradient brush to the axis line.
 
-### Axis line width in pixel
+### Axis line width in pixels
 
 If the [`ThicknessUnit`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.RadialLineStyle.html#Syncfusion_Maui_Gauges_RadialLineStyle_ThicknessUnit) is set as a pixel, the axis line will be rendered based on the pixel values given in [`Thickness`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.RadialLineStyle.html#Syncfusion_Maui_Gauges_RadialLineStyle_Thickness).
 
@@ -773,7 +773,7 @@ this.Content = sfRadialGauge;
 
 The following property of the axis allows you to customize the axis label text.
 
-* [`LabelFormat`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.RadialAxis.html#Syncfusion_Maui_Gauges_RadialAxis_LabelFormat) - Allows you to customize the axis label with the globalized label format.
+* [`LabelFormat`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.RadialAxis.html#Syncfusion_Maui_Gauges_RadialAxis_LabelFormat): Customizes axis labels using a globalized format.
 
 {% capture codesnippet1 %}
 
@@ -877,7 +877,7 @@ this.Content = sfRadialGauge;
 
 The [`LabelOffset`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.RadialAxis.html#Syncfusion_Maui_Gauges_RadialAxis_LabelOffset) property allows to adjust the distance between the axis line and the labels. The [`OffsetUnit`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.RadialAxis.html#Syncfusion_Maui_Gauges_RadialAxis_OffsetUnit) property of axis allows to specify the label offset either in factor or pixels. By default, the value of the label offset is `double.NaN`.
 
-#### Label offset in pixel
+#### Label offset in pixels
 
 If the [`OffsetUnit`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.RadialAxis.html#Syncfusion_Maui_Gauges_RadialAxis_OffsetUnit) is set as a pixel, the axis labels will be moved based on the pixel values given in [`LabelOffset`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.RadialAxis.html#Syncfusion_Maui_Gauges_RadialAxis_LabelOffset).
 
@@ -961,7 +961,7 @@ The major and minor tick lines of an axis can be customized using the [`MajorTic
 
 * [`StrokeDashArray`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.GaugeTickStyle.html#Syncfusion_Maui_Gauges_GaugeTickStyle_StrokeDashArray), of type `DoubleCollection`, specifies the dash array for the tick line.
 
-### Tick length in pixel
+### Tick length in pixels
 
 If the [`LengthUnit`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.RadialTickStyle.html#Syncfusion_Maui_Gauges_RadialTickStyle_LengthUnit) is set as a pixel, the tick lines will be rendered based on the pixel values given in [`Length`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.GaugeTickStyle.html#Syncfusion_Maui_Gauges_GaugeTickStyle_Length).
 
@@ -1204,7 +1204,7 @@ this.Content = sfRadialGauge;
 
 The [`OffsetUnit`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.RadialAxis.html#Syncfusion_Maui_Gauges_RadialAxis_OffsetUnit) property of axis allows you to specify the [`TickOffset`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.RadialAxis.html#Syncfusion_Maui_Gauges_RadialAxis_TickOffset) either in factor or pixels and the default value of [`OffsetUnit`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.RadialAxis.html#Syncfusion_Maui_Gauges_RadialAxis_OffsetUnit) and [`TickOffset`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.RadialAxis.html#Syncfusion_Maui_Gauges_RadialAxis_TickOffset) is pixel and `double.NaN`.
 
-#### Tick offset in pixel
+#### Tick offset in pixels
 
 If the [`OffsetUnit`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.RadialAxis.html#Syncfusion_Maui_Gauges_RadialAxis_OffsetUnit) is set as a pixel, the axis ticks will be moved based on the pixel values given in [`TickOffset`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.RadialAxis.html#Syncfusion_Maui_Gauges_RadialAxis_TickOffset).
 
@@ -1547,4 +1547,3 @@ The [`LabelCreated`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.
 {% endtabs %}
 
 ![Axis Events in .NET MAUI Radial Gauge](images/axis/maui-radial-gauge-axis-events.png)
-

@@ -1,14 +1,14 @@
 ---
 layout: post
-title: Two-Dimensional Symbology in .NET MAUI Barcode Generator | Syncfusion®
-description: Two-Dimensional Symbology in .NET MAUI Barcode Generator supports 2D barcode formats, enabling efficient encoding and storage of large amounts of data.
+title: Two-dimensional symbology in .NET MAUI Barcode Generator | Syncfusion®
+description: Two-dimensional symbology in .NET MAUI Barcode Generator supports 2D barcode formats, enabling efficient encoding and storage of large amounts of data.
 platform: chart-sdk
 control: SfBarcodeGenerator
 documentation: ug
 appliesto: UI Component Suite, Chart SDK
 ---
 
-# Two-Dimensional Symbology in .NET MAUI Barcode Generator
+# Two-dimensional symbology in .NET MAUI Barcode Generator
 
 The two-dimensional [.NET MAUI Barcode Generator](https://www.syncfusion.com/maui-controls/maui-barcodes) can represent more data per unit area compared to one-dimensional barcodes by using a two-dimensional layout. The barcode generator control supports the following two-dimensional symbology:
 
@@ -19,7 +19,7 @@ N> **Prerequisite:** Ensure that the required NuGet package is installed, the ne
 
 N> Like one-dimensional symbology, the two-dimensional symbology also supports the [`Module`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Barcode.SymbologyBase.html#Syncfusion_Maui_Barcode_SymbologyBase_Module) property. The property is used to define the size of the smallest module or dot of the barcode. If this property is not set, the size of the smallest dot of the barcode is automatically calculated based on the available size.
 
-## QR Code
+## QR code
 
 A [`QR Code`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Barcode.QRCode.html) is a two-dimensional barcode that consists of a grid of dark and light dots or blocks that form a square. The data encoded in the barcode can be numeric, alphanumeric, or Shift JIS characters.
 
@@ -68,11 +68,11 @@ The data that can be stored in the QR code depends upon the following properties
 
 The [`ErrorCorrectionLevel`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Barcode.QRCode.html#Syncfusion_Maui_Barcode_QRCode_ErrorCorrectionLevel) property employs error correction to generate a series of error correction codewords that are added to the data codeword sequence in order to enable the symbol to withstand damage without loss of data. By default, its value is set as [`Auto`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Barcode.ErrorCorrectionLevel.html#Syncfusion_Maui_Barcode_ErrorCorrectionLevel_Auto).
 
-* `Low` - recovers up to 7% of data.
-* `Medium` - recovers up to 15% of data.
-* `Quartile` - recovers up to 25% of data.
-* `High` - recovers up to 30% of data.
-* `Auto` - calculates error correction level automatically based on [`InputMode`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Barcode.QRCode.html#Syncfusion_Maui_Barcode_QRCode_InputMode) and [`CodeVersion`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Barcode.QRCode.html#Syncfusion_Maui_Barcode_QRCode_CodeVersion).
+* `Low`: Recovers up to 7% of data.
+* `Medium`: Recovers up to 15% of data.
+* `Quartile`: Recovers up to 25% of data.
+* `High`: Recovers up to 30% of data.
+* `Auto`: Calculates the error correction level automatically based on [`InputMode`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Barcode.QRCode.html#Syncfusion_Maui_Barcode_QRCode_InputMode) and [`CodeVersion`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Barcode.QRCode.html#Syncfusion_Maui_Barcode_QRCode_CodeVersion).
 
 {% tabs %}
 
@@ -83,7 +83,7 @@ The [`ErrorCorrectionLevel`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui
                             HeightRequest="300" 
                             WidthRequest="300">
     <barcode:SfBarcodeGenerator.Symbology>
-        <barcode:QRCode ErrorCorrectionLevel="High"/>          
+        <barcode:QRCode ErrorCorrectionLevel="High"/>
     </barcode:SfBarcodeGenerator.Symbology>
 </barcode:SfBarcodeGenerator>
 
@@ -119,10 +119,10 @@ The error correction level determines how much of the barcode can be damaged whi
 
 The [`InputMode`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Barcode.QRCode.html#Syncfusion_Maui_Barcode_QRCode_InputMode) property allows you to select a specific set of input characters. You can select the most suitable input mode. By default, its value is set as [`Auto`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Barcode.QRInputMode.html#Syncfusion_Maui_Barcode_QRInputMode_Auto).
 
-* `Numeric` - supports digits from 0 to 9.
-* `AlphaNumeric` - supports 0 to 9, A to Z, space, `$`, `%`, `*`, `+`, `-`, `.`, `/`, and `:`.
-* `Binary` - supports Shift JIS characters.
-* `Auto` - calculates input mode automatically based on [`CodeVersion`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Barcode.QRCode.html#Syncfusion_Maui_Barcode_QRCode_CodeVersion) and [`ErrorCorrectionLevel`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Barcode.QRCode.html#Syncfusion_Maui_Barcode_QRCode_ErrorCorrectionLevel).
+* `Numeric`: Supports digits from 0 to 9.
+* `AlphaNumeric`: Supports 0 to 9, A to Z, space, `$`, `%`, `*`, `+`, `-`, `.`, `/`, and `:`.
+* `Binary`: Supports Shift JIS characters.
+* `Auto`: Calculates the input mode automatically based on [`CodeVersion`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Barcode.QRCode.html#Syncfusion_Maui_Barcode_QRCode_CodeVersion) and [`ErrorCorrectionLevel`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Barcode.QRCode.html#Syncfusion_Maui_Barcode_QRCode_ErrorCorrectionLevel).
 
 {% tabs %}
 
@@ -235,25 +235,25 @@ this.Content = barcode;
 
 ### Data Matrix format
 
-* **Length** - DataMatrix can store up to 2335 alphanumeric characters or 3116 numbers from the ASCII range.
-* **Type** - DataMatrix supports the following data types:
+* **Length**: DataMatrix can store up to 2335 alphanumeric characters or 3116 numbers from the ASCII range.
+* **Type**: DataMatrix supports the following data types:
   * [`Numeric`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Barcode.QRInputMode.html#Syncfusion_Maui_Barcode_QRInputMode_Numeric)
   * [`AlphaNumeric`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Barcode.QRInputMode.html#Syncfusion_Maui_Barcode_QRInputMode_AlphaNumeric)
   * [`Binary`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Barcode.QRInputMode.html#Syncfusion_Maui_Barcode_QRInputMode_Binary)
-* **Size** - The [`Size`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Barcode.DataMatrix.html#Syncfusion_Maui_Barcode_DataMatrix_Size) depends upon the length and data type of the provided input values.
+* **Size**: The [`Size`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Barcode.DataMatrix.html#Syncfusion_Maui_Barcode_DataMatrix_Size) depends upon the length and data type of the provided input values.
 
 ### Encoding methods
 
 DataMatrix supports the following [`Encoding`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Barcode.DataMatrix.html#Syncfusion_Maui_Barcode_DataMatrix_Encoding) types:
 
-* [`Auto`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Barcode.DataMatrixEncoding.html#Syncfusion_Maui_Barcode_DataMatrixEncoding_Auto) - Default. Selects the encoding automatically based on the input.
-* [`ASCII`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Barcode.DataMatrixEncoding.html#Syncfusion_Maui_Barcode_DataMatrixEncoding_ASCII) - The codeword is calculated as follows:
+* [`Auto`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Barcode.DataMatrixEncoding.html#Syncfusion_Maui_Barcode_DataMatrixEncoding_Auto): Default. Selects the encoding automatically based on the input.
+* [`ASCII`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Barcode.DataMatrixEncoding.html#Syncfusion_Maui_Barcode_DataMatrixEncoding_ASCII): The codeword is calculated as follows:
   * `Codeword = ASCII value + 1`
   * The ASCII value ranges from 0 to 127.
-* [`ASCIINumeric`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Barcode.DataMatrixEncoding.html#Syncfusion_Maui_Barcode_DataMatrixEncoding_ASCIINumeric) - The codeword is calculated as follows:
+* [`ASCIINumeric`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Barcode.DataMatrixEncoding.html#Syncfusion_Maui_Barcode_DataMatrixEncoding_ASCIINumeric): The codeword is calculated as follows:
   * `Codeword = numerical value pair + 130`
   * The numerical value pair will be like 00, 01, 02, ... 99.
-* [`Base256`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Barcode.DataMatrixEncoding.html#Syncfusion_Maui_Barcode_DataMatrixEncoding_Base256) - The first codeword is calculated with the value 235, and the second codeword is calculated with `ASCII value - 127`. The `Base256` value ranges from 128 to 255.
+* [`Base256`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Barcode.DataMatrixEncoding.html#Syncfusion_Maui_Barcode_DataMatrixEncoding_Base256): The first codeword is calculated with the value 235, and the second codeword is calculated with `ASCII value - 127`. The `Base256` value ranges from 128 to 255.
 
 By default, the encoding type is [`Auto`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Barcode.DataMatrixEncoding.html#Syncfusion_Maui_Barcode_DataMatrixEncoding_Auto).
 

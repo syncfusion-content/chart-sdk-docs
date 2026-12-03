@@ -1,6 +1,6 @@
 ---
 layout: post
-title: About Syncfusion® .NET MAUI TreeMap Control | Syncfusion®
+title: About Syncfusion® .NET MAUI Treemap control | Syncfusion®
 description: Learn about the overview of Syncfusion® .NET MAUI TreeMap control, including hierarchical data visualization, layouts, legends, and customization features.
 platform: chart-sdk
 control: TreeMap (SfTreeMap)
@@ -8,30 +8,30 @@ documentation: ug
 appliesto: UI Component Suite, Chart SDK
 ---
  
-# About Syncfusion® .NET MAUI TreeMap Control
+# About Syncfusion® .NET MAUI Treemap control
 
-The Syncfusion® [.NET MAUI TreeMap](https://www.syncfusion.com/maui-controls/maui-tree-map) control allows you to visually represent hierarchical data with rectangles that are sized and colored based on underlying values. It efficiently displays grouped and nested data structures, offering various layout options, extensive customization options, and supports item selection, data binding to different sources, and more.
+The Syncfusion® [.NET MAUI TreeMap](https://www.syncfusion.com/maui-controls/maui-tree-map) displays hierarchical data with rectangles sized and colored based on underlying values. It supports grouped and nested data structures, layout options, item selection, and data binding.
 
 ![overview-of-maui-tree-map](images/overview/legend-in-maui-tree-map.png)
 
 ## Business use cases
 
-- Business intelligence applications that require visualizing hierarchical data, such as categories, subcategories, and performance metrics.  
-- Financial dashboards that display portfolio distribution, revenue contribution, or market segmentation.  
-- Analytics applications that require comparing proportional values across grouped datasets.  
-- Data-driven applications that need efficient visualization of large hierarchical datasets in a compact layout.  
+- Business intelligence applications that visualize categories, subcategories, and performance metrics.
+- Financial dashboards that display portfolio distribution, revenue contribution, or market segmentation.
+- Analytics applications that compare proportional values across grouped datasets.
+- Data-driven applications that visualize large hierarchical datasets in a compact layout.
   
-## Key Features
+## Key capabilities
  
-- **Data Binding** allows binding structured data with multiple levels and categories.
-- **Layout** allows choosing between layouts such as slice and dice or squarified for optimal visualization. 
-- **Levels** allows representing nested data structures with clear parent-child relationships. 
-- **Brush Settings** allows applying colors based on value ranges or categories for better interpretation.
-- **Legend** allows providing visual guidance for understanding color and data mapping. 
-- **Tooltip** allows displaying additional information on interaction with tree map items.
-- **Interaction** allows selecting and highlighting items for focused analysis.  
-- **Accessibility and keyboard** allows improving usability with keyboard navigation and inclusive design.  
-- **Appearance customization** allows modifying styles, layouts, and visual properties to match application requirements.
+- Data binding: Bind structured data with multiple levels and categories.
+- Layout: Choose layouts such as slice and dice or squarified.
+- Levels: Represent nested data with parent-child relationships.
+- Brush settings: Apply colors based on value ranges or categories.
+- Legend: Explain color and data mappings.
+- Tooltip: Display additional information when users interact with items.
+- Interaction: Select and highlight items for focused analysis.
+- Accessibility: Support keyboard navigation and inclusive design.
+- Appearance: Customize styles, layouts, and visual properties.
 
 ## Globalization
 
@@ -73,7 +73,7 @@ The following table summarizes the globalization support available in this contr
 <th align="center">Keyboard navigation</th>
 </tr>
 <tr>
-<td><a href="/maui/treemap/overview" aria-label="MAUI TreeMap Control overview">TreeMap</a></td>
+<td><a href="/maui/treemap/overview" aria-label="MAUI TreeMap overview">TreeMap</a></td>
 <td align="center"><img src="../Images/not-applicable.svg" alt="not-applicable" width="16" /></td>
 <td align="center"><a href="https://help.syncfusion.com/chart-sdk/maui/treemap/right-to-left" aria-label="MAUI TreeMap Control right-to-left support "><img src="../Images/full-support.svg" alt="full-support" width="16" /></a></td>
 <td align="center"><img src="../Images/not-applicable.svg" alt="not-applicable" width="16" /></td>
@@ -82,15 +82,15 @@ The following table summarizes the globalization support available in this contr
 </tr> 
 </table>
 
-## Related Controls
+## Related controls
 
 - [Sunburst Chart](https://help.syncfusion.com/chart-sdk/maui/sunburstchart/overview) for visualizing hierarchical data using a radial layout.
 - [.NET MAUI Cartesian Chart](https://help.syncfusion.com/chart-sdk/maui/cartesian-charts/overview) for analyzing data trends using axis-based charts.
 - [Maps](https://help.syncfusion.com/chart-sdk/maui/maps/overview) for visualizing location-based hierarchical data.
 
-## See Also
+## See also
 
-- [Getting Started](https://help.syncfusion.com/chart-sdk/maui/treemap/getting-started) shows a step‑by‑step guide to begin using the TreeMap control.
+- [Getting started](https://help.syncfusion.com/chart-sdk/maui/treemap/getting-started) explains how to configure a TreeMap.
 - [Layouts](https://help.syncfusion.com/chart-sdk/maui/treemap/layouts) explains how to configure layout types and data arrangement.
 - [Drilldown](https://help.syncfusion.com/chart-sdk/maui/treemap/drilldown) helps dive into details by exploring data hierarchies step by step.
 - [UI Kit](https://www.syncfusion.com/demos/maui#maui-ui-control) provides interactive demos and ready‑made UI examples.

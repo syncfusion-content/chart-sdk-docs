@@ -8,7 +8,7 @@ documentation: ug
 appliesto: UI Component Suite, Chart SDK
 ---
 
-# Content Pointers in .NET MAUI Radial Gauge
+# Content pointers in .NET MAUI Radial Gauge
 
 The [`ContentPointer`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.ContentPointer.html) in [`SfRadialGauge`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.SfRadialGauge.html) allows you to use any .NET MAUI content as a pointer. The following code sample uses a `RoundRectangle` and a `Label` as the content pointer.
 
@@ -148,7 +148,7 @@ sfRadialGauge.Axes.Add(radialAxis);
 
 ContentPointer pointer = new ContentPointer();
 pointer.Value = 45;
-pointer.Offset = -20;        
+pointer.Offset = -20;
 Grid grid = new Grid();
 grid.HeightRequest = 37;
 grid.WidthRequest = 37;
@@ -186,4 +186,3 @@ this.Content = sfRadialGauge;
 {% endtabs %}
 
 ![Content Pointer in .NET MAUI Radial Gauge](images/marker-pointers/maui-radial-gauge-content-pointer_offset.PNG)
-

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: About Syncfusion® .NET MAUI Linear Gauge Control | Syncfusion®
+title: About Syncfusion® .NET MAUI Linear Gauge control | Syncfusion®
 description: Learn about the overview of Syncfusion® .NET MAUI Linear Gauge control, including scales, pointers, ranges, labels, and customization features.
 platform: chart-sdk
 control: SfLinearGauge
@@ -8,11 +8,11 @@ documentation: ug
 appliesto: UI Component Suite, Chart SDK
 ---
 
-# About Syncfusion® .NET MAUI Linear Gauge Control
+# About Syncfusion® .NET MAUI Linear Gauge control
 
 N> **Prerequisite:** Ensure that the required NuGet package is installed, the necessary namespaces are imported, and the [.NET MAUI Linear Gauge](https://help.syncfusion.com/chart-sdk/maui/linear-gauge/getting-started) control is properly configured in your application. For detailed setup and configuration instructions, refer to the **[Getting Started](https://help.syncfusion.com/chart-sdk/maui/linear-gauge/getting-started)** guide.
 
-Syncfusion® [.NET MAUI Linear Gauge](https://www.syncfusion.com/maui-controls/maui-linear-gauge) is a data visualization control to display values on a linear scale. Use this control to craft high-quality mobile app user interfaces. The .NET MAUI Linear Gauge is supported on Windows, macOS, iOS, and Android.
+The Syncfusion® [.NET MAUI Linear Gauge](https://www.syncfusion.com/maui-controls/maui-linear-gauge) displays values on a linear scale. It is supported on Windows, macOS, iOS, and Android.
 
 ![Overview .NET MAUI Linear Gauge](images/getting-started/maui-linear-gauge.PNG)
 
@@ -23,16 +23,16 @@ Syncfusion® [.NET MAUI Linear Gauge](https://www.syncfusion.com/maui-controls/m
 - Business applications that visualize target versus actual values with clear range indicators.
 - Data-driven apps that require threshold-based representation for alerts and analysis.
 
-## Key features
+## Key capabilities
 
-- **Orientation** enables displaying the gauge in horizontal or vertical layouts based on UI requirements.
-- **Customizable scale** enables configuring thickness, edge styles, and reversing the scale direction.
-- **Labels and ticks** enables styling labels, major ticks, and minor ticks for better readability.
-- **[Range support](https://help.syncfusion.com/chart-sdk/maui/linear-gauge/range)** enables highlighting value intervals on the scale with different visual styles.
-- **[Pointer support](https://help.syncfusion.com/chart-sdk/maui/linear-gauge/pointers)** enables using shape marker, content marker, and bar pointers to indicate values.
-- **[Mirror mode](https://help.syncfusion.com/chart-sdk/maui/linear-gauge/mirror-linear-gauge)** enables rendering gauge elements in a mirrored layout for alternate visual representation.
-- **[Animation](https://help.syncfusion.com/chart-sdk/maui/linear-gauge/animation)** enables animating gauge elements during load or value changes for better user experience.
-- **Interactive pointer** enables you to adjust values dynamically through drag or swipe gestures.
+- Orientation: Display the gauge horizontally or vertically.
+- Customizable scale: Configure thickness, edge styles, and scale direction.
+- Labels and ticks: Style labels, major ticks, and minor ticks.
+- [Range support](https://help.syncfusion.com/chart-sdk/maui/linear-gauge/range): Highlight value intervals with different styles.
+- [Pointer support](https://help.syncfusion.com/chart-sdk/maui/linear-gauge/pointers): Use shape, content, and bar pointers.
+- [Mirror mode](https://help.syncfusion.com/chart-sdk/maui/linear-gauge/mirror-linear-gauge): Render gauge elements in a mirrored layout.
+- [Animation](https://help.syncfusion.com/chart-sdk/maui/linear-gauge/animation): Animate gauge elements during loading or value changes.
+- Interactive pointers: Adjust values through drag or swipe gestures.
 
 ## Globalization
 
@@ -89,9 +89,9 @@ The following table summarizes the globalization support available in this contr
 - [Circular Charts](https://help.syncfusion.com/chart-sdk/maui/circular-charts/overview) for visualizing proportional data using circular charts.
 - [Digital Gauge](https://help.syncfusion.com/chart-sdk/maui/digitalgauge/overview) for displaying numeric or character values using segmented digital display styles.
 
-## See Also
+## See also
 
-- [Getting Started](https://help.syncfusion.com/chart-sdk/maui/linear-gauge/getting-started) shows a step-by-step guide to begin using the Linear Gauge control.
+- [Getting started](https://help.syncfusion.com/chart-sdk/maui/linear-gauge/getting-started) explains how to configure a Linear Gauge.
 - [Range](https://help.syncfusion.com/chart-sdk/maui/linear-gauge/range) explains how to configure ranges and scale visualization.
 - [Pointers](https://help.syncfusion.com/chart-sdk/maui/linear-gauge/pointers) helps customize pointer types and behavior.
 - [UI Kit](https://www.syncfusion.com/demos/maui#maui-ui-control) provides interactive demos and ready-made UI examples.

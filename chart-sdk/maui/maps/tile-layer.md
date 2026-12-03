@@ -8,7 +8,7 @@ documentation: ug
 appliesto: UI Component Suite, Chart SDK
 ---
 
-# Tile Layer in .NET MAUI Maps
+# Tile layer in .NET MAUI Maps
 
 The tile layer renders the tiles returned from web map tile services such as Bing Maps, OpenStreetMaps, Google Maps, TomTom, etc.
 
@@ -22,7 +22,7 @@ To learn more about the .NET MAUI Maps tile layer, you can check the following v
 
 The [`MapTileLayer`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Maps.MapTileLayer.html) needs to be added to the [`Layer`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Maps.SfMaps.html#Syncfusion_Maui_Maps_SfMaps_Layer) in [`SfMaps`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Maps.SfMaps.html). The URL of the providers must be set in the [`MapTileLayer.UrlTemplate`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Maps.MapTileLayer.html#Syncfusion_Maui_Maps_MapTileLayer_UrlTemplate) property.
 
-The [`UrlTemplate`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Maps.MapTileLayer.html#Syncfusion_Maui_Maps_MapTileLayer_UrlTemplate) property accepts the URL in [`WMTS`](https://en.wikipedia.org/wiki/Web_Map_Tile_Service) format i.e. {z} - zoom level, {x} and {y} - tile coordinates. This URL might vary slightly depending on the providers. The formats can be,
+The [`UrlTemplate`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Maps.MapTileLayer.html#Syncfusion_Maui_Maps_MapTileLayer_UrlTemplate) property accepts a [`WMTS`](https://en.wikipedia.org/wiki/Web_Map_Tile_Service) URL: `{z}` is the zoom level, and `{x}` and `{y}` are the tile coordinates. The URL format can vary by provider:
     https://example_provider/{z}/{x}/{y}.png,
     https://example_provider/z={z}/x={x}/y={y}.png,
     https://example_provider/z={z}/x={x}/y={y}.png?key=subscription_key, etc.
@@ -216,7 +216,7 @@ tileLayer.DeleteTilesFromCache();
 
 You can add markers in the tile layer. The procedure is very similar to the shape layer. Kindly refer to the [markers](https://help.syncfusion.com/chart-sdk/maui/maps/markers) section.
 
-##  Event
+## Event
 
 **Center changed event**
 

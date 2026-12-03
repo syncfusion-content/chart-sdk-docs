@@ -8,7 +8,7 @@ documentation: ug
 appliesto: UI Component Suite, Chart SDK
 ---
 
-# RadialBarSeries API in .NET MAUI Circular Chart
+# RadialBarSeries API in .NET MAUI Circular chart
 
 ## Properties
 

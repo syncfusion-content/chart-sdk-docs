@@ -8,7 +8,7 @@ documentation: ug
 appliesto: UI Component Suite, Chart SDK
 ---
 
-# Axis Line in .NET MAUI Polar Chart
+# Axis line in .NET MAUI Polar chart
 
 ## Customization
 

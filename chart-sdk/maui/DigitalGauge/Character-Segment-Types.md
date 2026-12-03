@@ -1,7 +1,7 @@
 ---
 layout: post
-title: Character Types in .NET MAUI Digital Gauge | Syncfusion®
-description: Character Types in .NET MAUI Digital Gauge support different character formats for displaying numeric and alphanumeric values in digital gauge displays.
+title: Character types in .NET MAUI Digital Gauge | Syncfusion®
+description: Character types in .NET MAUI Digital Gauge support different character formats for displaying numeric and alphanumeric values in digital gauge displays.
 platform: chart-sdk
 control: DigitalGauge
 documentation: ug
@@ -9,7 +9,7 @@ keywords: .net maui, .net maui digital gauge, digital gauge, character segments,
 appliesto: UI Component Suite, Chart SDK
 ---
 
-# Character Types in .NET MAUI Digital Gauge
+# Character types in .NET MAUI Digital Gauge
 
 The digital characters can be displayed in the following four different segments by using the [CharacterType](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.SfDigitalGauge.html#Syncfusion_Maui_Gauges_SfDigitalGauge_CharacterType) property. The default value of the [CharacterType](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.SfDigitalGauge.html#Syncfusion_Maui_Gauges_SfDigitalGauge_CharacterType) property is [SevenSegment](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.DigitalGaugeCharacterType.html#Syncfusion_Maui_Gauges_DigitalGaugeCharacterType_SevenSegment).
 
@@ -20,7 +20,7 @@ The digital characters can be displayed in the following four different segments
 
 N> **Prerequisite:** Ensure that the required NuGet package is installed, the necessary namespaces are imported, and the **SfDigitalGauge** control is properly configured in your application. For detailed setup and configuration instructions, refer to the **[Getting Started](https://help.syncfusion.com/chart-sdk/maui/digitalgauge/getting-started)** guide.
 
-## Seven segment
+## Seven-segment
 
 The seven-segment type is capable of displaying numbers and a few uppercase letters efficiently by setting the [CharacterType](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.SfDigitalGauge.html#Syncfusion_Maui_Gauges_SfDigitalGauge_CharacterType) property to [SevenSegment](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.DigitalGaugeCharacterType.html#Syncfusion_Maui_Gauges_DigitalGaugeCharacterType_SevenSegment).
 {% tabs %}
@@ -43,9 +43,9 @@ this.Content = digital;
 
 {% endtabs %}
 
-![seven-segment in .NET MAUI Digital Gauge](Images\seven-segment.png)
+![Seven-segment display in .NET MAUI Digital Gauge](Images/seven-segment.png)
 
-## Fourteen segment
+## Fourteen-segment
 
 The fourteen-segment type is capable of displaying numbers and the alphabet efficiently by setting the [CharacterType](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.SfDigitalGauge.html#Syncfusion_Maui_Gauges_SfDigitalGauge_CharacterType) property to [FourteenSegment](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.DigitalGaugeCharacterType.html#Syncfusion_Maui_Gauges_DigitalGaugeCharacterType_FourteenSegment).
 
@@ -69,9 +69,9 @@ this.Content = digital;
 
 {% endtabs %}
 
-![fourteen-segment in .NET MAUI Digital Gauge](Images\fourteen-segment.png)
+![Fourteen-segment display in .NET MAUI Digital Gauge](Images/fourteen-segment.png)
 
-## Sixteen segment
+## Sixteen-segment
 
 The sixteen-segment type is capable of displaying numbers and the alphabet clearly by setting the [CharacterType](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.SfDigitalGauge.html#Syncfusion_Maui_Gauges_SfDigitalGauge_CharacterType) property to [SixteenSegment](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.DigitalGaugeCharacterType.html#Syncfusion_Maui_Gauges_DigitalGaugeCharacterType_SixteenSegment).
 
@@ -95,7 +95,7 @@ this.Content = digital;
 
 {% endtabs %}
 
-![sixteen-segment in .NET MAUI Digital Gauge](Images\sixteen-segment.png)
+![Sixteen-segment display in .NET MAUI Digital Gauge](Images/sixteen-segment.png)
 
 ## EightCrossEightDotMatrix segment
 
@@ -121,4 +121,4 @@ this.Content = digital;
 
 {% endtabs %}
 
-![eightcrosseightdotmatrix-segment in .NET MAUI Digital Gauge](Images\eightcrosseightdotmatrix-segment.png)
+![EightCrossEight dot matrix display in .NET MAUI Digital Gauge](Images/eightcrosseightdotmatrix-segment.png)

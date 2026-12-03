@@ -10,9 +10,9 @@ appliesto: UI Component Suite, Chart SDK
 
 # Migrate from Xamarin.Forms SfBarcode to .NET MAUI SfBarcodeGenerator
 
-To make the migration from the [Xamarin SfBarcode](https://www.syncfusion.com/xamarin-ui-controls/xamarin-barcode) to [.NET MAUI SfBarcodeGenerator](https://www.syncfusion.com/maui-controls/maui-barcodes) easier, most of the APIs from the Xamarin SfBarcode were kept in the .NET MAUI SfBarcodeGenerator. However, to maintain the consistency of API naming in the .NET MAUI SfBarcodeGenerator, some of the APIs have been renamed. Please find the difference in the following topics.
+To migrate from [Xamarin SfBarcode](https://www.syncfusion.com/xamarin-ui-controls/xamarin-barcode) to [.NET MAUI SfBarcodeGenerator](https://www.syncfusion.com/maui-controls/maui-barcodes), most Xamarin SfBarcode APIs are retained. Some APIs were renamed to maintain consistent .NET MAUI API naming. The following sections describe the differences.
 
-## Initialize control
+## Initialize the control
 
 To initialize the control, import the Barcode namespace and initialize SfBarcodeGenerator as shown in the following code sample.
 
@@ -68,7 +68,7 @@ SfBarcodeGenerator barcode = new SfBarcodeGenerator();
 </td></tr>
 </table>
 
-## Initialize Symbology
+## Initialize symbology
 
 <table>
 <tr>

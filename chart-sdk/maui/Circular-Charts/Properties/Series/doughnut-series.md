@@ -8,7 +8,7 @@ documentation: ug
 appliesto: UI Component Suite, Chart SDK
 ---
 
-# DoughnutSeries API in .NET MAUI Circular Chart
+# DoughnutSeries API in .NET MAUI Circular chart
 
 ## Properties
 

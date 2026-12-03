@@ -218,4 +218,3 @@ For more tips and best practices on improving chart design and rendering perform
 
 * [12 Chart Design Tips Every Developer Needs To Know](https://www.syncfusion.com/blogs/post/chart-design-tips-for-every-developer)
 * [How to optimize FastLine series performance in .NET MAUI Chart](https://support.syncfusion.com/kb/article/18844/how-to-optimize-fastline-series-performance-in-net-maui-chart)
-

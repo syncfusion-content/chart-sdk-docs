@@ -9,7 +9,7 @@ keywords: .net maui chart axis line, .net maui chart axis customization, .net ma
 appliesto: UI Component Suite, Chart SDK
 ---
 
-# Axis Line in .NET MAUI Cartesian Chart
+# Axis line in .NET MAUI Cartesian chart
 
 The axis line in .NET MAUI Cartesian Chart visually represents the axis itself in the chart area. You can customize its appearance, including stroke color, width, and dash patterns, using the [AxisLineStyle](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.ChartAxis.html#Syncfusion_Maui_Charts_ChartAxis_AxisLineStyle) property. Additionally, you can control the spacing between the axis and the chart area using the [AxisLineOffset](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.ChartAxis.html#Syncfusion_Maui_Charts_ChartAxis_AxisLineOffset) property.
 

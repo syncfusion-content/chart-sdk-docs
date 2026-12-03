@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Getting Started with .NET MAUI Maps | Syncfusion®
+title: Getting started with .NET MAUI Maps | Syncfusion®
 description: Learn how to get started with the Syncfusion® .NET MAUI Maps control. Explore setup, layers, markers, shapes, and geographic visualization features.
 platform: chart-sdk
 control: SfMaps
@@ -9,9 +9,9 @@ keywords: .net maui maps, .net maui maps library.
 appliesto: UI Component Suite, Chart SDK
 ---
 
-# Getting Started with .NET MAUI Maps
+# Getting started with .NET MAUI Maps
 
-This section explains the steps required to add the maps control with the shape layer and its elements such as data labels, tooltip, markers, and legends. This section covers only basic features needed to know to get started with Syncfusion® maps. Follow the steps below to add .NET MAUI Maps control to your project.
+This section explains how to add Maps with a shape layer and elements such as data labels, tooltips, markers, and legends.
 
 To get started quickly with our .NET MAUI Maps, you can check the below video.
 
@@ -143,7 +143,7 @@ Initialize the [`SfMaps`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Ma
 
 I> The Mercator projection is the default projection in the maps.
 
-### Set GeoJSON data or shapefile for the shape layer from various sources
+### Set GeoJSON or shapefile data for the shape layer
 
 The [`ShapesSource`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Maps.MapShapeLayer.html#Syncfusion_Maui_Maps_MapShapeLayer_ShapesSource) property is used to load shapes from different sources:
 
@@ -277,7 +277,7 @@ The following screenshot illustrates the result of the above code.
 
 ![.NET MAUI Maps basic view.](images/getting-started/net-maui-map-basic-view.png)
 
-You can download the Maps Getting Started sample from [GitHub](https://github.com/SyncfusionExamples/.NET-MAUI-Maps-Getting-Started).
+You can download the Maps getting started sample from [GitHub](https://github.com/SyncfusionExamples/.NET-MAUI-Maps-Getting-Started).
 
 N>
 * You can refer to our [.NET MAUI Maps](https://www.syncfusion.com/maui-controls/maui-maps) feature tour page for its groundbreaking feature representations. You can also explore our [.NET MAUI Maps Example](https://github.com/syncfusion/maui-demos/tree/master/MAUI/Maps) that shows you how to render the Maps in .NET MAUI.

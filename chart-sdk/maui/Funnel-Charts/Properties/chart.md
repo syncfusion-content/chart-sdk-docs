@@ -8,7 +8,7 @@ documentation: ug
 appliesto: UI Component Suite, Chart SDK
 ---
 
-# Chart API Reference for .NET MAUI Funnel Chart
+# Chart API reference for .NET MAUI Funnel chart
 
 ## Properties
 

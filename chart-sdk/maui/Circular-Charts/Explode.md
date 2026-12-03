@@ -8,7 +8,7 @@ documentation: ug
 appliesto: UI Component Suite, Chart SDK
 ---
 
-# Explode Segments in .NET MAUI Circular Chart
+# Explode segments in .NET MAUI Circular chart
 
 ## Exploding a segment
 

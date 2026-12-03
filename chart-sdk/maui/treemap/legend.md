@@ -8,7 +8,7 @@ documentation: ug
 appliesto: UI Component Suite, Chart SDK
 ---
 
-# Legend in .NET MAUI TreeMap
+# Legend in .NET MAUI Treemap
 
 The legend provides valuable information for interpreting TreeMap displays by presenting data through various colors, shapes, and other identifiers.
 

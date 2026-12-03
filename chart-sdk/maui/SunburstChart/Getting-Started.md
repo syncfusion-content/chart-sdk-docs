@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Getting Started with .NET MAUI Sunburst Chart | Syncfusion®
+title: Getting started with .NET MAUI Sunburst chart | Syncfusion®
 description: Learn how to get started with the Syncfusion® .NET MAUI Sunburst Chart control. Explore setup, drill-down, customization, and data visualization features.
 platform: chart-sdk
 control: SfSunburstChart
@@ -8,7 +8,7 @@ documentation: ug
 appliesto: UI Component Suite, Chart SDK
 ---
 
-# Getting Started with .NET MAUI Sunburst Chart
+# Getting started with .NET MAUI Sunburst chart
 
 This section explains how to populate the sunburst chart with data, a title, data labels, a legend, and a tooltip, as well as the essential aspects of getting started with the [Sunburst Chart](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SunburstChart.SfSunburstChart.html).
 
@@ -120,7 +120,7 @@ public static class MauiProgram
 
 N> The `ConfigureSyncfusionCore()` call registers all Syncfusion controls, including `SfSunburstChart`. No separate Sunburst-specific registration is required.
 
-## Step 4: Create the Model and ViewModel
+## Step 4: Create the model and view model
 
 Now, let us define a simple data Model and ViewModel that represents a data point in the sunburst chart.
 
@@ -170,7 +170,7 @@ Set the `SunburstViewModel` instance as the `BindingContext` of your page to bin
 
 N> Add the namespace of the `SunburstViewModel` class to your XAML page, if you prefer to set `BindingContext` in XAML.
 
-## Step 5: Import the Sunburst Chart namespace
+## Step 5: Import the Sunburst chart namespace
 
 Add the following namespaces to your XAML or C#.
 
@@ -187,7 +187,7 @@ using Syncfusion.Maui.SunburstChart;
 {% endhighlight %}
 {% endtabs %}
 
-## Step 6: Add the Sunburst Chart component
+## Step 6: Add the Sunburst chart component
 
 Initialize the [SfSunburstChart](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SunburstChart.SfSunburstChart.html) control and bind `DataSource` to the chart's [ItemsSource](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SunburstChart.SfSunburstChart.html#Syncfusion_Maui_SunburstChart_SfSunburstChart_ItemsSource) property from its `BindingContext`. Then, add [SunburstHierarchicalLevel](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SunburstChart.SunburstHierarchicalLevel.html) entries to the [Levels](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SunburstChart.SfSunburstChart.html#Syncfusion_Maui_SunburstChart_SfSunburstChart_Levels) collection. Each hierarchy level is formed based on the property specified in the [GroupMemberPath](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SunburstChart.SunburstHierarchicalLevel.html#Syncfusion_Maui_SunburstChart_SunburstHierarchicalLevel_GroupMemberPath) property, and each arc segment size is calculated using the [ValueMemberPath](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SunburstChart.SfSunburstChart.html#Syncfusion_Maui_SunburstChart_SfSunburstChart_ValueMemberPath) property.
 

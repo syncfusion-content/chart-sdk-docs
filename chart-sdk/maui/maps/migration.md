@@ -12,7 +12,7 @@ appliesto: UI Component Suite, Chart SDK
 
 To make the migration from the [Xamarin SfMaps](https://www.syncfusion.com/xamarin-ui-controls/xamarin-maps) to [.NET MAUI SfMaps](https://www.syncfusion.com/maui-controls/maui-maps) easier, most of the APIs from the Xamarin SfMaps are kept in the.NET MAUI SfMaps. However, some APIs have been renamed to maintain the consistency of API naming in the .NET MAUI SfMaps. Please find the difference in the following topics.
 
-## Initialize control
+## Initialize the control
 
 To initialize the control, import the map namespace and initialize the SfMaps as shown in the following code sample.
 
@@ -2551,7 +2551,7 @@ public MainPage()
 
 ## Vector layer
 
-### Polygon Layer
+### Polygon layer
 
 <table>
 <tr>
@@ -2734,7 +2734,7 @@ public MainPage()
 </td></tr>
 </table>
 
-### Polyline Layer
+### Polyline layer
 
 <table>
 <tr>
@@ -2934,7 +2934,7 @@ The following code example explains how to initialize the polyline layer and it'
 </td></tr>
 </table>
 
-### Line Layer
+### Line layer
 
 <table>
 <tr>
@@ -3085,7 +3085,7 @@ The following code example explains how to initialize the line layer and it's cu
 </td></tr>
 </table>
 
-### Arc Layer
+### Arc layer
 
 <table>
 <tr>
@@ -3228,7 +3228,7 @@ The following code example explains how to initialize the arc layer and it's cus
 </td></tr>
 </table>
 
-### Circle Layer
+### Circle layer
 
 <table>
 <tr>
@@ -3369,7 +3369,7 @@ public MainPage()
 </td></tr>
 </table>
 
-## Zooming and Panning
+## Zooming and panning
 
 <table>
 <tr>

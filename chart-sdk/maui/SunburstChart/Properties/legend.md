@@ -8,7 +8,7 @@ documentation: ug
 appliesto: UI Component Suite, Chart SDK
 ---
 
-# Legend API in .NET MAUI Sunburst Chart
+# Legend API in .NET MAUI Sunburst chart
 
 ## Properties
 

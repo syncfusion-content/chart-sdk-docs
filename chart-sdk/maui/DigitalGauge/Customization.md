@@ -1,7 +1,7 @@
 ---
 layout: post
-title: Customize Character Segments in .NET MAUI Digital Gauge | Syncfusion®
-description: Customize Character Segments in .NET MAUI Digital Gauge enables segment-level styling and appearance customization for flexible digital value displays.
+title: Customize character segments in .NET MAUI Digital Gauge | Syncfusion®
+description: Customize character segments in .NET MAUI Digital Gauge enables segment-level styling and appearance customization for flexible digital value displays.
 platform: chart-sdk
 control: DigitalGauge
 documentation: ug
@@ -9,7 +9,7 @@ keywords: .net maui, .net maui digital gauge, digital gauge, character segments,
 appliesto: UI Component Suite, Chart SDK
 ---
 
-# Customize Character Segments in .NET MAUI Digital Gauge
+# Customize character segments in .NET MAUI Digital Gauge
 
 The characters of a digital gauge can be customized in terms of [CharacterWidth](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.SfDigitalGauge.html#Syncfusion_Maui_Gauges_SfDigitalGauge_CharacterWidth), [CharacterHeight](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.SfDigitalGauge.html#Syncfusion_Maui_Gauges_SfDigitalGauge_CharacterHeight), [CharacterSpacing](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.SfDigitalGauge.html#Syncfusion_Maui_Gauges_SfDigitalGauge_CharacterSpacing), and [CharacterStroke](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.SfDigitalGauge.html#Syncfusion_Maui_Gauges_SfDigitalGauge_CharacterStroke).
 
@@ -41,9 +41,9 @@ this.Content = digital;
 
 {% endtabs %}
 
-![height-width-for-text in .NET MAUI Digital Gauge](Images\height-width-for-text.png)
+![Height and width customization for text in .NET MAUI Digital Gauge](Images/height-width-for-text.png)
 
-## Setting character spacing
+## Set character spacing
 
 The spacing between digital characters can be customized using the [CharacterSpacing](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.SfDigitalGauge.html#Syncfusion_Maui_Gauges_SfDigitalGauge_CharacterSpacing) property.
 
@@ -69,9 +69,9 @@ this.Content = digital;
 
 {% endtabs %}
 
-![character-spacing-digitalgauge in .NET MAUI Digital Gauge](Images\character-spacing-digitalgauge.png)
+![Character spacing in .NET MAUI Digital Gauge](Images/character-spacing-digitalgauge.png)
 
-## Customize character segment stroke
+## Customize the character segment stroke
 
 The color of the digital character segments can be customized using the [CharacterStroke](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.SfDigitalGauge.html#Syncfusion_Maui_Gauges_SfDigitalGauge_CharacterStroke) property.
 
@@ -95,9 +95,9 @@ this.Content = digital;
 
 {% endtabs %}
 
-![characterstroke-digitalgauge in .NET MAUI Digital Gauge](Images\characterstroke-digitalgauge.png)
+![Character stroke in .NET MAUI Digital Gauge](Images/characterstroke-digitalgauge.png)
 
-## Customize character segment width
+## Customize the character segment width
 
 The stroke width of the digital character segments can be customized using the [StrokeWidth](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.SfDigitalGauge.html#Syncfusion_Maui_Gauges_SfDigitalGauge_StrokeWidth) property.
 
@@ -121,9 +121,9 @@ this.Content = digital;
 
 {% endtabs %}
 
-![characterwidth-digitalgauge in .NET MAUI Digital Gauge](Images\characterwidth-digitalgauge.png)
+![Character width in .NET MAUI Digital Gauge](Images/characterwidth-digitalgauge.png)
 
-## Customize disabled segment
+## Customize the disabled segment
 
 The color and opacity of the disabled segments can be customized using the [DisabledSegmentStroke](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.SfDigitalGauge.html#Syncfusion_Maui_Gauges_SfDigitalGauge_DisabledSegmentStroke) and [DisabledSegmentAlpha](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.SfDigitalGauge.html#Syncfusion_Maui_Gauges_SfDigitalGauge_DisabledSegmentAlpha) properties.
 
@@ -149,9 +149,9 @@ this.Content = digital;
 
 {% endtabs %}
 
-![disabled-segment-stroke-digitalgauge in .NET MAUI Digital Gauge](Images\disabled-segment-stroke-digitalgauge.png)
+![Disabled segment stroke in .NET MAUI Digital Gauge](Images/disabled-segment-stroke-digitalgauge.png)
 
-## Customize background color of digital gauge
+## Customize the background color of the Digital Gauge
 
 The background color of the digital gauge can be customized using the `BackgroundColor` property.
 
@@ -176,4 +176,4 @@ this.Content = digital;
 
 {% endtabs %}
 
-![backgroundcolor-digitalgauge in .NET MAUI Digital Gauge](Images\backgroundcolor-digitalgauge.png)
+![Background color in .NET MAUI Digital Gauge](Images/backgroundcolor-digitalgauge.png)

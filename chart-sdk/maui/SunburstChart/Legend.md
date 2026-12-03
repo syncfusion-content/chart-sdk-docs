@@ -8,13 +8,13 @@ documentation: ug
 appliesto: UI Component Suite, Chart SDK
 ---
 
-# Legend in .NET MAUI Sunburst Chart
+# Legend in .NET MAUI Sunburst chart
 
 The legend provides information about the data points (segments) displayed in the sunburst chart. The [Legend](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SunburstChart.SfSunburstChart.html#Syncfusion_Maui_SunburstChart_SfSunburstChart_Legend) property of the [SfSunburstChart](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SunburstChart.SfSunburstChart.html) is used to enable the legend. By default, this property is `null`.
 
 N> **Prerequisite:** Ensure that the required NuGet package is installed, the necessary namespaces are imported, and the **Sunburst Chart** control is properly configured in your application. For detailed setup and configuration instructions, refer to the **[Getting Started](https://help.syncfusion.com/chart-sdk/maui/sunburstchart/getting-started)** guide.
 
-## Enable a Legend
+## Enable a legend
 
 To display a legend, set the [Legend](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SunburstChart.SfSunburstChart.html#Syncfusion_Maui_SunburstChart_SfSunburstChart_Legend) property to an instance of the [SunburstLegend](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SunburstChart.SunburstLegend.html) class. The legend reflects the data bound to the chart via the [ItemsSource](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SunburstChart.SfSunburstChart.html#Syncfusion_Maui_SunburstChart_SfSunburstChart_ItemsSource), [ValueMemberPath](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SunburstChart.SfSunburstChart.html#Syncfusion_Maui_SunburstChart_SfSunburstChart_ValueMemberPath), and [Levels](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SunburstChart.SfSunburstChart.html#Syncfusion_Maui_SunburstChart_SfSunburstChart_Levels) properties.
 
@@ -48,10 +48,10 @@ The placement of the legend relative to the chart area can be customized using t
 
 The [Placement](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SunburstChart.SunburstLegend.html#Syncfusion_Maui_SunburstChart_SunburstLegend_Placement) property uses the `LegendPlacement` enum with the following values:
 
-* `Top` - Places the legend above the chart plot area (default).
-* `Bottom` - Places the legend below the chart plot area.
-* `Left` - Places the legend to the left of the chart plot area.
-* `Right` - Places the legend to the right of the chart plot area.
+* `Top`: Places the legend above the chart plot area (default).
+* `Bottom`: Places the legend below the chart plot area.
+* `Left`: Places the legend to the left of the chart plot area.
+* `Right`: Places the legend to the right of the chart plot area.
 
 {% tabs %}
 
@@ -109,4 +109,4 @@ this.Content = sunburst;
 
 {% endhighlight %}
 
-{% endtabs %} 
+{% endtabs %}
