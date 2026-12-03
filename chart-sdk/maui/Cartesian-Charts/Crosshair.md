@@ -278,4 +278,3 @@ this.Content = chart;
 {% endtabs %}
 
 ![Crosshair axis labels customization in .NET MAUI Cartesian Chart](Crosshair_images/maui_chart_crosshair_label_customization.png)
-

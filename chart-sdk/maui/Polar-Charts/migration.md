@@ -684,14 +684,14 @@ this.Content = chart;
 
 ## Known issue 
 
-* #FB49487 - Gradient Support for Line-Based Series in .NET MAUI Chart.
+* #FB49487: Gradient support for line-based series in .NET MAUI Chart.
 
-## Unsupported Features and Limitations in .NET MAUI
+## Unsupported features and limitations in .NET MAUI
 
 The following features from Xamarin.Forms are not supported in .NET MAUI:
 
-* Data label creation events - Create a custom data label handler instead by using the [DrawDataLabel](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.ChartSeries.html#Syncfusion_Maui_Charts_ChartSeries_DrawDataLabel_Microsoft_Maui_Graphics_ICanvas_Microsoft_Maui_Controls_Brush_System_String_Microsoft_Maui_Graphics_PointF_System_Int32_) override method.
-* ChartDataPoint model class - Use your own custom data model instead.
+* Data label creation events: Create a custom data label handler using the [DrawDataLabel](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.ChartSeries.html#Syncfusion_Maui_Charts_ChartSeries_DrawDataLabel_Microsoft_Maui_Graphics_ICanvas_Microsoft_Maui_Controls_Brush_System_String_Microsoft_Maui_Graphics_PointF_System_Int32_) override method.
+* ChartDataPoint model class: Use a custom data model instead.
 
 ## Limitations
 
@@ -783,4 +783,4 @@ The following features from Xamarin.Forms are not supported in .NET MAUI:
 
 ## Support and feedback
 
-If you are unable to find the migration information you require in the self-help resources listed above, please contact us by creating a [support ticket](https://internalsupport.bolddesk.com/agent/tickets/create). Do not see what you need? Please request it in our [feedback portal](https://www.syncfusion.com/feedback/maui). 
+If you are unable to find the migration information you require in the self-help resources listed above, please contact us by creating a [support ticket](https://internalsupport.bolddesk.com/agent/tickets/create). Do not see what you need? Please request it in our [feedback portal](https://www.syncfusion.com/feedback/maui).

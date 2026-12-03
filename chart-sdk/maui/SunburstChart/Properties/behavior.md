@@ -8,7 +8,7 @@ documentation: ug
 appliesto: UI Component Suite, Chart SDK
 ---
 
-# SunburstTooltipBehaviors API in .NET MAUI Sunburst Chart
+# SunburstTooltipBehaviors API in .NET MAUI Sunburst chart
 
 ## Properties
 

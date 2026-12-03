@@ -8,7 +8,7 @@ documentation: ug
 appliesto: UI Component Suite, Chart SDK
 ---
 
-# Series API in .NET MAUI Circular Chart
+# Series API in .NET MAUI Circular chart
 
 This page lists the public properties, methods, and events of the CircularSeries base class and every circular series type derived from it.
 

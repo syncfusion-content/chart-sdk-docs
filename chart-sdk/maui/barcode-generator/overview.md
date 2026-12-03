@@ -1,6 +1,6 @@
 ---
 layout: post
-title: About Syncfusion® .NET MAUI Barcode Generator Control | Syncfusion®
+title: About Syncfusion® .NET MAUI Barcode Generator control | Syncfusion®
 description: Learn about the overview of Syncfusion® .NET MAUI Barcode Generator control, including barcode symbologies, customization options, and generation features.
 platform: chart-sdk
 control: SfBarcodeGenerator
@@ -8,13 +8,13 @@ documentation: ug
 appliesto: UI Component Suite, Chart SDK
 ---
 
-# About Syncfusion® .NET MAUI Barcode Generator Control
+# About Syncfusion® .NET MAUI Barcode Generator control
 
 The Syncfusion<sup>&reg;</sup> [.NET MAUI Barcode Generator](https://www.syncfusion.com/maui-controls/maui-barcodes) is a data visualization control used to generate and display data in a machine-readable format. It provides a perfect approach to encode text using supported symbology types.
 
-![.NET MAUI Barcode Genrator Control](images/overview/maui-one-dimensional-barcode.png)
+![.NET MAUI Barcode Generator control](images/overview/maui-one-dimensional-barcode.png)
 
-![.NET MAUI Barcode Genrator Control](images/overview/maui-two-dimensional-barcode.png)
+![.NET MAUI Barcode Generator control](images/overview/maui-two-dimensional-barcode.png)
 
 ## Business use cases
 
@@ -23,12 +23,12 @@ The Syncfusion<sup>&reg;</sup> [.NET MAUI Barcode Generator](https://www.syncfus
 - Logistics and shipment systems that rely on barcode labeling for packages and deliveries.
 - Ticketing and access control solutions that use QR codes or Data Matrix for validation and entry.
 
-## Key features
+## Key capabilities
 
-- **One-dimensional barcodes** support multiple linear symbologies such as [`Code128`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Barcode.Code128.html), [`EAN8`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Barcode.EAN8.html), [`EAN13`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Barcode.EAN13.html), [`UPC-A`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Barcode.UPCA.html), [`UPC-E`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Barcode.UPCE.html), [`Code39`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Barcode.Code39.html), [`Code39 Extended`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Barcode.Code39Extended.html), [`Code93`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Barcode.Code93.html), and [`Codabar`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Barcode.Codabar.html).
-- **Two-dimensional barcode** include [`QR code`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Barcode.QRCode.html) and [`Data Matrix`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Barcode.DataMatrix.html) formats for compact and high-density data encoding.
-- **Barcode customization** allows modifying properties such as `BackgroundColor`, [`ForegroundColor`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Barcode.SfBarcodeGenerator.html#Syncfusion_Maui_Barcode_SfBarcodeGenerator_ForegroundColor), and [`Module`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Barcode.SymbologyBase.html#Syncfusion_Maui_Barcode_SymbologyBase_Module) size for better readability.
-- **Text customization** enables displaying encoded values with configurable position and styling.
+- One-dimensional barcodes: Support linear symbologies such as [`Code128`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Barcode.Code128.html), [`EAN8`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Barcode.EAN8.html), [`EAN13`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Barcode.EAN13.html), [`UPC-A`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Barcode.UPCA.html), [`UPC-E`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Barcode.UPCE.html), [`Code39`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Barcode.Code39.html), [`Code39 Extended`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Barcode.Code39Extended.html), [`Code93`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Barcode.Code93.html), and [`Codabar`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Barcode.Codabar.html).
+- Two-dimensional barcodes: Support [`QR code`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Barcode.QRCode.html) and [`Data Matrix`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Barcode.DataMatrix.html) formats for compact and high-density data encoding.
+- Barcode customization: Modify properties such as `BackgroundColor`, [`ForegroundColor`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Barcode.SfBarcodeGenerator.html#Syncfusion_Maui_Barcode_SfBarcodeGenerator_ForegroundColor), and [`Module`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Barcode.SymbologyBase.html#Syncfusion_Maui_Barcode_SymbologyBase_Module) size for readability.
+- Text customization: Display encoded values with configurable positioning and styling.
 
 ## Globalization
 
@@ -74,7 +74,7 @@ The following table summarizes the globalization support available in this contr
 <th align="center">Keyboard navigation</th>
 </tr>
 <tr>
-<td><a href="/maui/barcode-generator/overview" aria-label="MAUI Barcode Generator Control overview">Barcode Generator</a></td>
+<td><a href="/maui/barcode-generator/overview" aria-label="MAUI Barcode Generator overview">Barcode Generator</a></td>
 <td align="center"><img src="../Images/not-applicable.svg" alt="not-applicable" width="16" /></td>
 <td align="center"><img src="../Images/full-support.svg" alt="full-support" width="16" /></td>
 <td align="center"><img src="../Images/full-support.svg" alt="full-support" width="16" /></td>
@@ -87,12 +87,12 @@ The following table summarizes the globalization support available in this contr
 
 - [TreeMap](https://help.syncfusion.com/chart-sdk/maui/treemap/overview) for visualize barcode usage or distribution patterns in a hierarchical, comparative view.
 
-## See Also
+## See also
 
-- [Getting Started](https://help.syncfusion.com/chart-sdk/maui/barcode-generator/getting-started) shows how to begin using the Barcode Generator step by step.  
-- [One Dimensional Symbology](https://help.syncfusion.com/chart-sdk/maui/barcode-generator/one-dimensional-symbology) explains supported linear barcode types and usage.  
+- [Getting started](https://help.syncfusion.com/chart-sdk/maui/barcode-generator/getting-started) shows how to begin using the Barcode Generator step by step.
+- [One-dimensional symbology](https://help.syncfusion.com/chart-sdk/maui/barcode-generator/one-dimensional-symbology) explains supported linear barcode types and usage.
 - [Customization](https://help.syncfusion.com/chart-sdk/maui/barcode-generator/customization) shows how to customize barcode appearance and behavior.
-- [UI Kit](https://www.syncfusion.com/demos/maui#maui-ui-control) provides interactive demos and ready-made UI examples.  
+- [UI Kit](https://www.syncfusion.com/demos/maui#maui-ui-control) provides interactive demos and ready-made UI examples.
 
 ## Resources
 

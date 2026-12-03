@@ -8,7 +8,7 @@ documentation: ug
 appliesto: UI Component Suite, Chart SDK
 ---
 
-# Polar Line Chart in .NET MAUI Polar Chart
+# Polar line chart in .NET MAUI Polar chart
 
 ## Polar Line Chart
 
@@ -66,9 +66,9 @@ this.Content = chart;
 
 You can customize the polar line series appearance using the following properties:
 
-* [Stroke](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.ChartSegment.html#Syncfusion_Maui_Charts_ChartSegment_Stroke) - Gets or sets the brush for the line color
-* [StrokeWidth](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.ChartSegment.html#Syncfusion_Maui_Charts_ChartSegment_StrokeWidth) - Gets or sets the thickness of the line
-* [StrokeDashArray](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.ChartSegment.html#Syncfusion_Maui_Charts_ChartSegment_StrokeDashArray) - Gets or sets the pattern for dashed lines
+* [Stroke](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.ChartSegment.html#Syncfusion_Maui_Charts_ChartSegment_Stroke): Gets or sets the line color.
+* [StrokeWidth](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.ChartSegment.html#Syncfusion_Maui_Charts_ChartSegment_StrokeWidth): Gets or sets the line thickness.
+* [StrokeDashArray](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.ChartSegment.html#Syncfusion_Maui_Charts_ChartSegment_StrokeDashArray): Gets or sets the dashed line pattern.
 
 The following code example demonstrates line customization:
 

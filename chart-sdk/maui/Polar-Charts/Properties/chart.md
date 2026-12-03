@@ -8,7 +8,7 @@ documentation: ug
 appliesto: UI Component Suite, Chart SDK
 ---
 
-# Polar Chart API in .NET MAUI Polar Chart
+# Polar chart API in .NET MAUI Polar chart
 
 ## Properties
 

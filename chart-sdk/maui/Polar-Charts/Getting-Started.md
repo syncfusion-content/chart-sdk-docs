@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Getting Started with .NET MAUI Polar Chart | Syncfusion®
+title: Getting started with .NET MAUI Polar chart | Syncfusion®
 description: Learn how to get started with the Syncfusion® .NET MAUI Polar Chart control. Explore setup, axis customization, chart types, and visualization features.
 platform: chart-sdk
 control: SfPolarChart
@@ -8,7 +8,7 @@ documentation: ug
 appliesto: UI Component Suite, Chart SDK
 ---
 
-# Getting Started with .NET MAUI Polar Chart
+# Getting started with .NET MAUI Polar chart
 
 This section explains how to populate the Polar chart with data, a title, data labels, a legend, tooltips, and markers. It also covers the essential aspects of getting started with the chart.
 
@@ -152,8 +152,8 @@ public class PlantModel
 {% endtabs %} 
 
 **Data model properties:**
-- `Direction` - Category name displayed on the primary axis (N, NE, E, SE, etc.)
-- `Tree`, `Flower`, `Weed` - Numeric values plotted on the secondary (radial) axis for each direction
+- `Direction`: Category name displayed on the primary axis (N, NE, E, SE, and so on).
+- `Tree`, `Flower`, `Weed`: Numeric values plotted on the secondary (radial) axis for each direction.
 
 Next, create a `PlantViewModel` class and initialize a list of `PlantModel` objects as follows.
 
@@ -201,7 +201,7 @@ using Syncfusion.Maui.Charts;
 {% endhighlight %}
 {% endtabs %}
 
-## Step 6: Populate Chart with data
+## Step 6: Populate the chart with data
 
 Initialize the [SfPolarChart](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.SfPolarChart.html) and you can add a [PolarLineSeries](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.PolarLineSeries.html) to the polar chart [Series](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.SfPolarChart.html#Syncfusion_Maui_Charts_SfPolarChart_Series) property of the chart, and  then bind the `PlantDetails` property of the above `PlantViewModel` to the `PolarLineSeries.ItemsSource` as follows.
 

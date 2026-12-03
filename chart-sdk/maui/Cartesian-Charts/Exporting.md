@@ -89,6 +89,3 @@ await chart.GetStreamAsync(ImageFileFormat.Jpeg);
 {% endtabs %}
 
 N> You can refer to our [.NET MAUI Charts](https://www.syncfusion.com/maui-controls) feature tour page for its groundbreaking feature representations. You can also explore our [.NET MAUI Charts example](https://github.com/syncfusion/maui-demos) to know various chart types and how to easily configure them with built-in support for creating stunning visual effects.
-
-
-

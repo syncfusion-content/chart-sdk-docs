@@ -1,16 +1,16 @@
 ---
 layout: post
-title: About Syncfusion® .NET MAUI Circular Chart Control | Syncfusion
-description: Learn about the overview of Syncfusion® .NET MAUI Circular Chart control, including chart types, customization options, and data visualization features.
+title: About Syncfusion® .NET MAUI Circular chart control | Syncfusion®
+description: Learn about the overview of Syncfusion® .NET MAUI Circular chart control, including chart types, customization options, and data visualization features.
 platform: chart-sdk
 control: SfCircularChart
 documentation: ug
 appliesto: UI Component Suite, Chart SDK
 ---
 
-# About Syncfusion® .NET MAUI Circular Chart Control
+# About Syncfusion® .NET MAUI Circular chart control
 
-Syncfusion® [.NET MAUI Circular Charts](https://www.syncfusion.com/maui-controls/maui-circular-charts) is used to create the chart with beautiful and enhanced UI visualization of data that are used in high-quality .NET MAUI applications.
+The Syncfusion® [.NET MAUI Circular Charts](https://www.syncfusion.com/maui-controls/maui-circular-charts) visualize proportions and distributions as pie, doughnut, and radial bar charts.
 
 ![.NET MAUI circular chart overview ](OverView_Images/circular-chart_overview.png)
 
@@ -21,13 +21,13 @@ Syncfusion® [.NET MAUI Circular Charts](https://www.syncfusion.com/maui-control
 - Analytics tools that present comparative insights using percentage-based charts.  
 - Reporting applications that require easy-to-understand graphical representation of segmented data.  
 
-## Key features
+## Key capabilities
 
-- **Circular chart types** support pie and doughnut series to represent data in intuitive and visually distinct formats.  
-- **User interaction support** includes selection, tooltip, and explode features to improve data exploration and usability.  
-- **Legend support** provides additional information about data points and helps users interpret chart values.  
-- **Dynamic data updates** allow updating the chart in real time or lazily based on changing data sources. 
-- **RadialBar chart** displays values using circular bars, making proportional comparisons visually clear and distinctive.
+- Circular chart types: Pie and doughnut series represent data in distinct segments.
+- User interaction: Selection, tooltip, and explode features improve data exploration.
+- Legend support: Provides information to help interpret chart values.
+- Dynamic data updates: Update the chart as data sources change.
+- Radial bar chart: Display proportional values as circular bars.
 
 ## Globalization
 
@@ -73,7 +73,7 @@ The following table summarizes the globalization support available in this contr
 <th align="center">Keyboard navigation</th>
 </tr>
 <tr>
-<td><a href="/maui/circular-charts/overview" aria-label="MAUI Circular Charts Control overview">Circular Charts</a></td>
+<td><a href="/maui/circular-charts/overview" aria-label="MAUI Circular charts overview">Circular charts</a></td>
 <td align="center"><img src="../Images/full-support.svg" alt="full-support" width="16" /></td>
 <td align="center"><img src="../Images/not-applicable.svg" alt="not-applicable" width="16" /></td>
 <td align="center"><img src="../Images/full-support.svg" alt="full-support" width="16" /></td>
@@ -88,12 +88,12 @@ The following table summarizes the globalization support available in this contr
 - [Funnel Charts](https://help.syncfusion.com/chart-sdk/maui/funnel-charts/overview) for visualizing stages in a process or pipeline.
 - [Pyramid Charts](https://help.syncfusion.com/chart-sdk/maui/pyramid-charts/overview) for hierarchical or comparative data representation.  
 
-## See Also
+## See also
 
-- [Getting Started](https://help.syncfusion.com/chart-sdk/maui/circular-charts/getting-started) shows a step‑by‑step guide to begin using the Circular Chart control.  
-- [Pie Chart](https://help.syncfusion.com/chart-sdk/maui/circular-charts/piechart) creates simple part‑to‑whole visualizations with clear category splits.  
-- [Doughnut Chart](https://help.syncfusion.com/chart-sdk/maui/circular-charts/doughnutchart) highlights proportions with a modern ring‑style chart for better readability.  
-- [RadialBar Chart](https://help.syncfusion.com/chart-sdk/maui/circular-charts/radialbarchart) displays values in a circular bar style, making comparisons visually clear and engaging.
+- [Getting started](https://help.syncfusion.com/chart-sdk/maui/circular-charts/getting-started) explains how to configure a circular chart.
+- [Pie chart](https://help.syncfusion.com/chart-sdk/maui/circular-charts/piechart) creates part-to-whole visualizations with category splits.
+- [Doughnut chart](https://help.syncfusion.com/chart-sdk/maui/circular-charts/doughnutchart) highlights proportions with a ring-style chart.
+- [Radial bar chart](https://help.syncfusion.com/chart-sdk/maui/circular-charts/radialbarchart) compares values using circular bars.
 - [UI Kit](https://www.syncfusion.com/demos/maui#maui-ui-control) provides interactive demos and ready‑made UI examples.
 
 ## Resources

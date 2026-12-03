@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Getting Started with .NET MAUI Linear Gauge | Syncfusion®
+title: Getting started with .NET MAUI Linear Gauge | Syncfusion®
 description: Learn how to get started with the Syncfusion® .NET MAUI Linear Gauge control. Explore setup, scales, pointers, ranges, and customization features.
 platform: chart-sdk
 control: SfLinearGauge
@@ -8,7 +8,7 @@ documentation: ug
 appliesto: UI Component Suite, Chart SDK
 ---
 
-# Getting Started with .NET MAUI Linear Gauge
+# Getting started with .NET MAUI Linear Gauge
 
 This section explains the steps required to add the [`.NET MAUI Linear Gauge`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.SfLinearGauge.html?tabs=tabid-1) control and its elements such as scale, range, and pointer. This section covers only basic features needed to get started with the Syncfusion® .NET MAUI Linear Gauge control. The .NET MAUI Linear Gauge is supported on Windows, macOS, iOS, and Android. Follow the steps below to add a .NET MAUI Linear Gauge control to your project.
 
@@ -124,7 +124,7 @@ using Syncfusion.Maui.Gauges;
 {% endhighlight %}
 {% endtabs %}
 
-## Step 5: Add a Linear Gauge with Pointers, Ranges, and Bar Pointers
+## Step 5: Add a Linear Gauge with pointers, ranges, and bar pointers
 
 Initialize the [SfLinearGauge](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.SfLinearGauge.html?tabs=tabid-1) to show values on a linear scale, with [ranges](https://help.syncfusion.com/chart-sdk/maui/linear-gauge/range) highlighting value segments and [pointers](https://help.syncfusion.com/chart-sdk/maui/linear-gauge/pointers) indicating specific values clearly. The [LinearRange](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.LinearRange.html) highlights a value segment, the [LinearShapePointer](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.LinearShapePointer.html) and [LinearContentPointer](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.LinearContentPointer.html) are marker pointers, and the [BarPointer](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.BarPointer.html) is a shaded bar from the minimum scale value to the specified value.
 
@@ -185,6 +185,6 @@ The following screenshot illustrates the result of the above code.
 
 ![Getting started with .NET MAUI Linear Gauge](images/getting-started/maui-linear-gauge.PNG)
 
-You can download the Linear Gauge Getting Started sample from [GitHub](https://github.com/SyncfusionExamples/getting-started-with-the-dotnet-maui-linear-gauge).
+You can download the Linear Gauge getting started sample from [GitHub](https://github.com/SyncfusionExamples/getting-started-with-the-dotnet-maui-linear-gauge).
 
 N> You can refer to our [.NET MAUI Linear Gauge](https://www.syncfusion.com/maui-controls/maui-linear-gauge) feature tour page for its groundbreaking feature representations. You can also explore our [.NET MAUI Linear Gauge Example](https://github.com/syncfusion/maui-demos/tree/master/MAUI/Gauges/SampleBrowser.Maui.Gauges/Samples/LinearGauge) that shows you how to render the Linear Gauge in .NET MAUI.

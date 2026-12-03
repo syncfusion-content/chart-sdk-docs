@@ -8,7 +8,7 @@ documentation: ug
 appliesto: UI Component Suite, Chart SDK
 ---
 
-# Data Labels in .NET MAUI Maps
+# Data labels in .NET MAUI Maps
 
 N> **Prerequisite:** Ensure that the required NuGet package is installed, the necessary namespaces are imported, and the **Maps** control is properly configured in your application. For detailed setup and configuration instructions, refer to the **[Getting Started](https://help.syncfusion.com/chart-sdk/maui/maps/getting-started)** guide.
 
@@ -109,9 +109,9 @@ public class Model
 
 You can trim or hide the data labels when a data label overflows the shape bounds, using the [`OverflowMode`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Maps.MapDataLabelSettings.html#Syncfusion_Maui_Maps_MapDataLabelSettings_OverflowMode) property. The possible values are [`None`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Maps.MapLabelOverflowMode.html#Syncfusion_Maui_Maps_MapLabelOverflowMode_None), [`Trim`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Maps.MapLabelOverflowMode.html#Syncfusion_Maui_Maps_MapLabelOverflowMode_Trim), and [`Hide`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Maps.MapLabelOverflowMode.html#Syncfusion_Maui_Maps_MapLabelOverflowMode_Hide). The default value of the [`OverflowMode`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Maps.MapDataLabelSettings.html#Syncfusion_Maui_Maps_MapDataLabelSettings_OverflowMode) property is [`MapLabelOverflowMode.None`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Maps.MapLabelOverflowMode.html#Syncfusion_Maui_Maps_MapLabelOverflowMode_None).
 
-* **None** - The data labels will render even if they overflow the shape bounds.
-* **Trim** - The data labels are truncated with an ellipsis when they exceed the shape bounds.
-* **Hide** - The data labels that exceed the shape bounds are not rendered.
+* **None**: Render labels even if they overflow the shape bounds.
+* **Trim**: Truncate labels with an ellipsis when they exceed the shape bounds.
+* **Hide**: Do not render labels that exceed the shape bounds.
 
 {% tabs %}
 

@@ -8,7 +8,7 @@ documentation: ug
 appliesto: UI Component Suite, Chart SDK
 ---
 
-# Tick Lines in .NET MAUI Polar Chart
+# Tick lines in .NET MAUI Polar chart
 
 Tick lines are the small lines drawn on the axis line to represent the axis labels. By default, tick lines are drawn outside of the axis.
 

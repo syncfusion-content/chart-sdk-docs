@@ -1,6 +1,6 @@
 ---
 layout: post
-title: About Syncfusion® .NET MAUI Cartesian Chart Control | Syncfusion®
+title: About Syncfusion® .NET MAUI Cartesian chart control | Syncfusion®
 description: Learn about the overview of Syncfusion® .NET MAUI Cartesian Chart control, including chart types, axes, interactivity, and visualization features.
 platform: chart-sdk
 control: SfCartesianChart
@@ -9,9 +9,9 @@ keywords: .net maui sfCartesianChart overview,  introduction to sfCartesianChart
 appliesto: UI Component Suite, Chart SDK
 ---
 
-# About Syncfusion® .NET MAUI Cartesian Chart Control
+# About Syncfusion® .NET MAUI Cartesian chart control
 
-The Syncfusion® [.NET MAUI Cartesian chart](https://www.syncfusion.com/maui-controls/maui-cartesian-charts) provides a perfect way to visualize data with a high level of user involvement that focuses on development, productivity, and simplicity of use. Chart also provides a wide variety of charting features that can be used to visualize large quantities of data, as well as flexibility in data binding and user customization.
+The Syncfusion® [.NET MAUI Cartesian chart](https://www.syncfusion.com/maui-controls/maui-cartesian-charts) displays data along horizontal and vertical axes. It supports data binding, interactive navigation, multiple series types, and visual customization.
 
 ![.NET MAUI cartesian chart overview ](Overview_Images/cartesian_chart.png)
 
@@ -22,17 +22,17 @@ The Syncfusion® [.NET MAUI Cartesian chart](https://www.syncfusion.com/maui-con
 - Reporting tools that display large volumes of data in an easy-to-understand visual format.  
 - Real-time monitoring applications that require dynamic updates and interactive chart exploration.
 
-## Key features
+## Key capabilities
 
-- **Rich chart types** include line, spline, column, bar, area, scatter, and combination series.
-- **MVVM-Friendly data binding** supports property path binding, collection binding, and dynamic updates.
-- **Interactive exploration** provides zooming, panning, tooltips, selection, and trackball interaction.
-- **Plot bands** highlight specific ranges on the chart to emphasize thresholds or target values.
-- **Trendlines** show statistical trends and patterns across data points for better analysis.
-- **Chart export** supports saving charts as images or documents for sharing and reporting purposes.
-- **Annotations** allow adding custom text, shapes, or markers to highlight important information on the chart.
-- **Multi-series visualization** enables comparison of multiple datasets and supports combining different chart types.
-- **Visual customization** offers styling for axes, gridlines, labels, legends, markers, and themes.
+- Rich chart types: Line, spline, column, bar, area, scatter, and combination series.
+- Data binding: Property path binding, collection binding, and dynamic updates.
+- Interactive exploration: Zooming, panning, tooltips, selection, and trackball interaction.
+- Plot bands: Highlight ranges to emphasize thresholds or target values.
+- Trendlines: Show statistical trends across data points.
+- Chart export: Save charts as images or documents.
+- Annotations: Add text, shapes, or markers to highlight chart areas.
+- Multi-series visualization: Compare datasets and combine chart types.
+- Visual customization: Style axes, gridlines, labels, legends, markers, and themes.
 
 ## Globalization
 
@@ -78,7 +78,7 @@ The following table summarizes the globalization support available in this contr
 <th align="center">Keyboard navigation</th>
 </tr>
 <tr>
-<td><a href="/maui/cartesian-charts/overview" aria-label="MAUI Cartesian Charts Control overview">Cartesian Charts</a></td>
+<td><a href="/maui/cartesian-charts/overview" aria-label="MAUI Cartesian charts overview">Cartesian charts</a></td>
 <td align="center"><img src="../Images/full-support.svg" alt="full-support" width="16" /></td>
 <td align="center"><img src="../Images/not-applicable.svg" alt="not-applicable" width="16" /></td>
 <td align="center"><img src="../Images/full-support.svg" alt="full-support" width="16" /></td>
@@ -93,10 +93,10 @@ The following table summarizes the globalization support available in this contr
 - [Funnel Charts](https://help.syncfusion.com/chart-sdk/maui/funnel-charts/overview) for visualizing stages in a process or pipeline.
 - [Pyramid Charts](https://help.syncfusion.com/chart-sdk/maui/pyramid-charts/overview) for hierarchical or comparative data representation.
 
-## See Also
+## See also
 
-- [Getting Started](https://help.syncfusion.com/chart-sdk/maui/cartesian-charts/getting-started) shows how to begin using the Cartesian chart control step by step.  
-- [Customization and Styling](https://help.syncfusion.com/chart-sdk/maui/cartesian-charts/appearance) shows how to configure chart appearance, axes, gridlines, labels, legends, and themes.  
+- [Getting started](https://help.syncfusion.com/chart-sdk/maui/cartesian-charts/getting-started) explains how to configure a Cartesian chart.
+- [Customization and styling](https://help.syncfusion.com/chart-sdk/maui/cartesian-charts/appearance) explains chart appearance, axes, gridlines, labels, legends, and themes.
 - [Labels](https://help.syncfusion.com/chart-sdk/maui/cartesian-charts/datalabels) display values directly on data points.
 - [Zooming & Panning](https://help.syncfusion.com/chart-sdk/maui/cartesian-charts/zooming-and-panning) provides interactive navigation to focus on specific ranges and move across large datasets smoothly.
 - [Annotation](https://help.syncfusion.com/chart-sdk/maui/cartesian-charts/annotation) adds custom text, shapes, or markers to highlight important areas or notes within the chart.

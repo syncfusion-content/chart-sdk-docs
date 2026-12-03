@@ -719,4 +719,4 @@ this.Content = chart;
 
 {% endtabs %}
 
-![Multiple trendlines in .NET MAUI Cartesian Chart](TrendlineS_images/multiple_trend.png) 
+![Multiple trendlines in .NET MAUI Cartesian Chart](TrendlineS_images/multiple_trend.png)

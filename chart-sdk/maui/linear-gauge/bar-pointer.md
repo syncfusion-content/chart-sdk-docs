@@ -8,7 +8,7 @@ documentation: ug
 appliesto: UI Component Suite, Chart SDK
 ---
 
-# Bar Pointer in .NET MAUI Linear Gauge
+# Bar pointer in .NET MAUI Linear Gauge
 
 A bar pointer is an accenting line or shaded background that can be placed on a Linear Gauge to mark any current value in the scale track. The bar pointers always start from the minimum value of the scale and end with the specified value. Therefore, the [`Value`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.LinearPointer.html#Syncfusion_Maui_Gauges_LinearPointer_Value) property is a required parameter for creating a bar pointer. Multiple bar pointers can be added to a single gauge.
 
@@ -176,7 +176,7 @@ this.Content = gauge;
 
 ![Customize .NET MAUI Linear Gauge bar pointer offset](images/bar-pointer/bar_pointer_offset.PNG)
 
-## Change the color of the bar pointer 
+## Change the color of the bar pointer
 
 The color of the bar pointer can be changed by the [`Fill`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.BarPointer.html#Syncfusion_Maui_Gauges_BarPointer_Fill) property. The following code sample demonstrates the same. 
 

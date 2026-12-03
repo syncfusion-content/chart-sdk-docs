@@ -1,14 +1,14 @@
 ---
 layout: post
-title: One-Dimensional Symbology in .NET MAUI Barcode Generator | Syncfusion®
-description: One-Dimensional Symbology in .NET MAUI Barcode Generator supports linear barcode formats, enabling accurate encoding and scanning of business data.
+title: One-dimensional symbology in .NET MAUI Barcode Generator | Syncfusion®
+description: One-dimensional symbology in .NET MAUI Barcode Generator supports linear barcode formats, enabling accurate encoding and scanning of business data.
 platform: chart-sdk
 control: SfBarcodeGenerator
 documentation: ug
 appliesto: UI Component Suite, Chart SDK
 ---
 
-# One-Dimensional Symbology in .NET MAUI Barcode Generator
+# One-dimensional symbology in .NET MAUI Barcode Generator
 
 The one-dimensional [.NET MAUI Barcode Generator](https://www.syncfusion.com/maui-controls/maui-barcodes) represents the data by varying the widths and spacings of the parallel lines. These barcode types are also known as linear barcode types. The Syncfusion<sup>&reg;</sup> .NET MAUI barcode generator supports the following one-dimensional barcode types:
 
@@ -169,7 +169,7 @@ As with [`Code39`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Barcode.C
 
 [`Code93`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Barcode.Code93.html) is designed to complement and enhance [`Code39`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Barcode.Code39.html). It represents the complete ASCII character set by using a combination of 2 characters. It is a continuous, variable-length symbology that produces a denser code.
 
-* Encodes character set of upper case alphabets (A-Z), digits (0-9), and special characters such as asterisk (*), dash (-), dollar ($), percent (%), space, dot (.), slash (/), plus (+), and so on.
+* Encodes the character set of uppercase alphabets (A-Z), digits (0-9), and special characters such as asterisk (*), dash (-), dollar ($), percent (%), space, dot (.), slash (/), plus (+), and so on.
 * The asterisk (*) is not a true encoding character, but it is the start and stop symbol for [`Code93`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Barcode.Code93.html) symbology.
 
 {% tabs %}
@@ -328,7 +328,7 @@ this.Content = barcode;
 
 SfBarcodeGenerator barcode = new SfBarcodeGenerator();
 barcode.HeightRequest = 150;
-barcode.Value = "1234567890";   
+barcode.Value = "1234567890";
 barcode.Symbology = new Code128C() { Module = 2 };
 barcode.ShowText = true;
 this.Content = barcode;

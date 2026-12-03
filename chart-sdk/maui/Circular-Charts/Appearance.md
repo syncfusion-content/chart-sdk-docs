@@ -45,7 +45,7 @@ this.Content = chart;
 
 {% endtabs %}  
 
-## Custom PaletteBrushes
+## Custom palette brushes
 
 The [SfCircularChart](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.SfCircularChart.html) provides support to define own brushes for series with preferred order by using the [PaletteBrushes](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.ChartSeries.html#Syncfusion_Maui_Charts_ChartSeries_PaletteBrushes) property as shown in the following code example.
 
@@ -176,7 +176,7 @@ public class ViewModel
 
 ![Gradient support in .NET MAUI Circular Chart](Appearance_images/MAUI_pie_chart_gradient.png)
 
-## Plotting Area Customization
+## Plotting area customization
 
 [SfCircularChart](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.SfCircularChart.html?tabs=tabid-1) allows you to add any view to the chart plot area, which is useful for adding any relevant data, a watermark, or a color gradient to the background of the chart.
 

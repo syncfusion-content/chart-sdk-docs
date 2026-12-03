@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Getting Started with .NET MAUI TreeMap | Syncfusion®
+title: Getting started with .NET MAUI TreeMap | Syncfusion®
 description: Learn how to get started with the Syncfusion® .NET MAUI TreeMap control. Explore setup, hierarchical data visualization, customization, and key features.
 platform: chart-sdk
 control: TreeMap (SfTreeMap)
@@ -8,7 +8,7 @@ documentation: ug
 appliesto: UI Component Suite, Chart SDK
 ---
 
-# Getting Started with .NET MAUI TreeMap
+# Getting started with .NET MAUI TreeMap
 
 This section provides a quick overview of how to get started with the [.NET MAUI TreeMap](https://www.syncfusion.com/maui-controls/maui-tree-map) and a walk-through to configure the .NET MAUI TreeMap in a real-time scenario. Follow the steps below to add the .NET MAUI TreeMap control to your project.
 
@@ -103,7 +103,7 @@ builder.ConfigureSyncfusionCore();
 {% endhighlight %} 
 {% endtabs %}
 
-## Step 4: Create a data model for TreeMap 
+## Step 4: Create a data model for TreeMap
 
 Create a simple data model in a new class file as shown in the following example code.
 
@@ -153,7 +153,7 @@ public class PopulationViewModel
 {% endhighlight %}
 {% endtabs %}
 
-## Step 6: Add the TreeMap Component
+## Step 6: Add the TreeMap component
 
 Initialize the `TreeMap` control and configure its properties to represent hierarchical data using a compact, space-efficient visualization. The TreeMap organizes data into nested rectangles, where each item's size and color can reflect specific values. To populate the TreeMap items, utilize the [DataSource](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeMap.SfTreeMap.html#Syncfusion_Maui_TreeMap_SfTreeMap_DataSource) property of [SfTreeMap](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeMap.SfTreeMap.html). Additionally, ensure that the [PrimaryValuePath](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeMap.SfTreeMap.html#Syncfusion_Maui_TreeMap_SfTreeMap_PrimaryValuePath) property of [SfTreeMap](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeMap.SfTreeMap.html) is mapped from the corresponding property in the [DataSource](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.TreeMap.SfTreeMap.html#Syncfusion_Maui_TreeMap_SfTreeMap_DataSource) while initializing the TreeMap control.
 

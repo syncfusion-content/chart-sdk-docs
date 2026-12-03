@@ -648,8 +648,8 @@ public class Model
 
 Customize the legend items using the following properties.
 
-* **IconType** - Used to change the icon shape. The default value of the [`IconType`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Maps.MapLegend.html#Syncfusion_Maui_Maps_MapLegend_IconType) property is [`ShapeType.Rectangle`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.ShapeType.html#Syncfusion_Maui_Core_ShapeType_Rectangle). The possible values are `Circle`, `Rectangle`, `Triangle`, and `Diamond`.
-* **IconSize** - Used to change the size of the icon. The default value of the [`IconSize`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Maps.MapLegend.html#Syncfusion_Maui_Maps_MapLegend_IconSize) property is `Size(12.0, 12.0)`, measured in device-independent units. For fully custom item rendering, see [Customize items template](#customize-items-template).
+* **IconType**: Changes the icon shape. The default value of [`IconType`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Maps.MapLegend.html#Syncfusion_Maui_Maps_MapLegend_IconType) is [`ShapeType.Rectangle`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.ShapeType.html#Syncfusion_Maui_Core_ShapeType_Rectangle). Possible values are `Circle`, `Rectangle`, `Triangle`, and `Diamond`.
+* **IconSize**: Changes the icon size. The default value of [`IconSize`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Maps.MapLegend.html#Syncfusion_Maui_Maps_MapLegend_IconSize) is `Size(12.0, 12.0)`, measured in device-independent units. For custom item rendering, see [Customize items template](#customize-items-template).
 
 {% tabs %}
 

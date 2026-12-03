@@ -1,6 +1,6 @@
 ---
 layout: post
-title: About Syncfusion® .NET MAUI Radial Gauge Control | Syncfusion®
+title: About Syncfusion® .NET MAUI Radial Gauge control | Syncfusion®
 description: Learn about the overview of Syncfusion® .NET MAUI Radial Gauge control, including axes, pointers, ranges, annotations, and customization features.
 platform: chart-sdk
 control: SfRadialGauge
@@ -8,27 +8,27 @@ documentation: ug
 appliesto: UI Component Suite, Chart SDK
 ---
 
-# About Syncfusion® .NET MAUI Radial Gauge Control
+# About Syncfusion® .NET MAUI Radial Gauge control
 
-The Syncfusion<sup>&reg;</sup> [.NET MAUI Radial Gauge](https://www.syncfusion.com/maui-controls/maui-radial-gauge) is a multi-purpose data visualization control, that displays numerical values on a circular scale. It has a rich set of features such as axes, ranges, pointers, and annotations that are fully customizable and extendable. Use it to create speedometers, temperature monitors, dashboards, meter gauges, multi axis clocks, watches, progress indicators, compasses, and more.
+The Syncfusion<sup>&reg;</sup> [.NET MAUI Radial Gauge](https://www.syncfusion.com/maui-controls/maui-radial-gauge) displays numerical values on a circular scale. It supports customizable axes, ranges, pointers, and annotations.
 
-![MAUI Radial Gauge Control](images/overview/maui-radial-gauge-control.png)
+![MAUI Radial Gauge control](images/overview/maui-radial-gauge-control.png)
 
 ## Business use cases
 
-- Dashboard applications that display key performance indicators using circular gauge visualization.  
-- Industrial and monitoring systems that require real-time tracking of values such as temperature, speed, or pressure.  
-- Automotive and IoT applications that use gauge visuals such as speedometers and meters.  
-- Business analytics apps that require intuitive representation of values and thresholds using radial layouts.  
+- Dashboard applications that display key performance indicators in a circular gauge.
+- Industrial and monitoring systems that track temperature, speed, pressure, or other values.
+- Automotive and IoT applications that use speedometers and meters.
+- Business analytics applications that represent values and thresholds in a radial layout.
 
-## Key features
+## Key capabilities
 
-- **Axis** allows displaying values along a circular scale with customizable labels, ticks, and axis lines.  
-- **Range** allows highlighting specific value intervals to represent thresholds and critical ranges.  
-- **Pointer** allows indicating values using needle, shape, content, and range pointers with full customization.  
-- **Pointer animation** allows smoothly animating value changes for better visual experience.  
-- **Pointer interaction** allows users to drag pointers to update values dynamically at runtime.  
-- **Annotation** allows adding text, images, or custom UI elements at specific positions on the gauge.  
+- Axis: Display values with customizable labels, ticks, and axis lines.
+- Range: Highlight value intervals for thresholds and critical ranges.
+- Pointer: Indicate values using needle, shape, content, and range pointers.
+- Pointer animation: Animate value changes smoothly.
+- Pointer interaction: Drag pointers to update values dynamically.
+- Annotation: Add text, images, or custom UI at specific gauge positions.
 
 ## Globalization
 
@@ -70,7 +70,7 @@ The following table summarizes the globalization support available in this contr
 <th align="center">Keyboard navigation</th>
 </tr>
 <tr>
-<td><a href="/maui/radial-gauge/overview" aria-label="MAUI Radial Gauge Control overview">Radial Gauge</a></td>
+<td><a href="/maui/radial-gauge/overview" aria-label="MAUI Radial Gauge overview">Radial Gauge</a></td>
 <td align="center"><img src="../Images/no-support.svg" alt="no-support" width="16" /></td>
 <td align="center"><img src="../Images/full-support.svg" alt="full-support" width="16" /></td>
 <td align="center"><img src="../Images/no-support.svg" alt="no-support" width="16" /></td>
@@ -82,14 +82,14 @@ The following table summarizes the globalization support available in this contr
 ## Related controls
 
 - [Linear Gauge](https://help.syncfusion.com/chart-sdk/maui/linear-gauge/overview) for displaying values along a linear scale. 
-- [Circular Charts](https://help.syncfusion.com/chart-sdk/maui/circular-charts/overview) for visualizing proportional data using circular charts.   
+- [Circular Charts](https://help.syncfusion.com/chart-sdk/maui/circular-charts/overview) for visualizing proportional data using circular charts.
 - [Digital Gauge](https://help.syncfusion.com/chart-sdk/maui/digitalgauge/overview) for displaying numeric or character values using segmented digital display styles. 
 
-## See Also
+## See also
 
-- [Getting Started](https://help.syncfusion.com/chart-sdk/maui/radial-gauge/getting-started) shows a step‑by‑step guide to begin using the Radial Gauge control.  
-- [Pointers](https://help.syncfusion.com/chart-sdk/maui/radial-gauge/pointers) explains how to configure different pointer types and behavior.  
-- [Annotation](https://help.syncfusion.com/chart-sdk/maui/radial-gauge/annotation) helps add labels, shapes, or custom content inside the gauge for context.  
+- [Getting started](https://help.syncfusion.com/chart-sdk/maui/radial-gauge/getting-started) explains how to configure a Radial Gauge.
+- [Pointers](https://help.syncfusion.com/chart-sdk/maui/radial-gauge/pointers) explains how to configure pointer types and behavior.
+- [Annotation](https://help.syncfusion.com/chart-sdk/maui/radial-gauge/annotation) helps add labels, shapes, or custom content inside the gauge for context.
 - [UI Kit](https://www.syncfusion.com/demos/maui#maui-ui-control) provides interactive demos and ready‑made UI examples.
 
 ## Resources

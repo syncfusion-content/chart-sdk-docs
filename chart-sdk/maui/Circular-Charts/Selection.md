@@ -8,7 +8,7 @@ documentation: ug
 appliesto: UI Component Suite, Chart SDK
 ---
 
-# Selection in .NET MAUI Circular Chart
+# Selection in .NET MAUI Circular chart
 
 The [SfCircularChart](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.SfCircularChart.html) provides selection behavior support, which allows you to select or highlight a segment (data points) in a series using the [DataPointSelectionBehavior](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.DataPointSelectionBehavior.html). When a user taps or clicks on a segment, the selection behavior highlights that data point with the specified selection brush color.
 
@@ -59,10 +59,10 @@ this.Content = chart;
 The following properties are used to customize the [ChartSelectionBehavior](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.ChartSelectionBehavior.html):
 
 * [Type](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.ChartSelectionBehavior.html#Syncfusion_Maui_Charts_ChartSelectionBehavior_Type), of type `ChartSelectionType`, specifies the selection mode. Both use the [ChartSelectionType](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.ChartSelectionType.html) enum with the following values:
-    * `Single` - The user can select only one item at a time
-    * `SingleDeselect` - The user can select and deselect only one item at a time.
-    * `Multiple` - The user can select and deselect multiple items at a time.
-    * `None` - The user can't select any item.
+    * `Single`: The user can select only one item at a time.
+    * `SingleDeselect`: The user can select and deselect only one item at a time.
+    * `Multiple`: The user can select and deselect multiple items at a time.
+    * `None`: The user can't select any item.
 * [SelectionBrush](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.ChartSelectionBehavior.html#Syncfusion_Maui_Charts_ChartSelectionBehavior_SelectionBrush), of type `Brush`, specifies the color that highlights the selected segment.
 * [SelectedIndex](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.ChartSelectionBehavior.html#Syncfusion_Maui_Charts_ChartSelectionBehavior_SelectedIndex), of type `int`, specifies the index of the data point to be selected programmatically.
 * [SelectedIndexes](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.ChartSelectionBehavior.html#Syncfusion_Maui_Charts_ChartSelectionBehavior_SelectedIndexes), of type `ObservableCollection<int>`, specifies a collection of indexes to be selected when using Multiple selection mode.

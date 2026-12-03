@@ -1,6 +1,6 @@
 ---
 layout: post
-title: About Syncfusion .NET MAUI Funnel Chart Control | Syncfusion®
+title: About Syncfusion® .NET MAUI Funnel chart control | Syncfusion®
 description: Learn about the overview of Syncfusion® .NET MAUI Funnel Chart control, including customization options, data labels, legends, and visualization features.
 platform: chart-sdk
 control: SfFunnelChart
@@ -8,9 +8,9 @@ documentation: ug
 appliesto: UI Component Suite, Chart SDK
 ---
 
-# About Syncfusion® .NET MAUI Funnel Chart Control
+# About Syncfusion® .NET MAUI Funnel chart control
 
-Syncfusion® [.NET MAUI Funnel Chart](https://www.syncfusion.com/maui-controls/maui-funnel-charts) (SfFunnelChart) is used to create the beautiful funnel segments to analyze the various stages in a process, which are used in high-quality .NET MAUI applications.
+The Syncfusion® [.NET MAUI Funnel Chart](https://www.syncfusion.com/maui-controls/maui-funnel-charts) displays sequential process stages or conversion rates as funnel segments.
 
 ![.NET MAUI funnel chart overview ](Overview_images/funnel_chart_overview.png)
 
@@ -21,12 +21,12 @@ Syncfusion® [.NET MAUI Funnel Chart](https://www.syncfusion.com/maui-controls/m
 - Workflow and pipeline management systems that display progress through sequential stages.  
 - Reporting applications that require clear visualization of step-based data distribution.  
 
-## Key features
+## Key capabilities
 
-- **User interaction support** allows enabling selection and tooltip features to improve data exploration and usability.  
-- **Interactive experience enhancements** allow highlighting segments and providing detailed information through tooltips.  
-- **Legend support** allows displaying additional information about funnel segments with scrolling for overflow content.  
-- **Rich customization options** allow configuring chart elements such as title, data labels, legends, and segment spacing.  
+- User interaction: Enable selection and tooltips to explore funnel segments.
+- Segment highlighting: Display additional segment information during interaction.
+- Legend support: Add segment descriptions and scroll legends when content overflows.
+- Customization: Configure titles, data labels, legends, and segment spacing.
 
 ## Globalization
 
@@ -72,7 +72,7 @@ The following table summarizes the globalization support available in this contr
 <th align="center">Keyboard navigation</th>
 </tr>
 <tr>
-<td><a href="/maui/funnel-charts/overview" aria-label="MAUI Funnel Charts Control overview">Funnel Charts</a></td>
+<td><a href="/maui/funnel-charts/overview" aria-label="MAUI Funnel charts overview">Funnel charts</a></td>
 <td align="center"><img src="../Images/not-applicable.svg" alt="not-applicable" width="16" /></td>
 <td align="center"><img src="../Images/not-applicable.svg" alt="not-applicable" width="16" /></td>
 <td align="center"><img src="../Images/full-support.svg" alt="full-support" width="16" /></td>
@@ -88,11 +88,11 @@ The following table summarizes the globalization support available in this contr
 - [TreeMap](https://help.syncfusion.com/chart-sdk/maui/treemap/overview) for displaying hierarchical and comparative data. 
 - [Pyramid Charts](https://help.syncfusion.com/chart-sdk/maui/pyramid-charts/overview) for hierarchical or comparative data representation.
 
-## See Also
+## See also
 
-- [Getting Started](https://help.syncfusion.com/chart-sdk/maui/funnel-charts/getting-started) shows a step‑by‑step guide to begin using the Funnel Chart control.  
-- [Appearance](https://help.syncfusion.com/chart-sdk/maui/funnel-charts/appearance) explains how to customize chart appearance and behavior.  
-- [Data Labels](https://help.syncfusion.com/chart-sdk/maui/funnel-charts/datalabels) helps configure data labels and segment display.  
+- [Getting started](https://help.syncfusion.com/chart-sdk/maui/funnel-charts/getting-started) explains how to configure a funnel chart.
+- [Appearance](https://help.syncfusion.com/chart-sdk/maui/funnel-charts/appearance) explains how to customize the chart appearance and behavior.
+- [Data labels](https://help.syncfusion.com/chart-sdk/maui/funnel-charts/datalabels) explains how to configure data labels and segment display.
 - [UI Kit](https://www.syncfusion.com/demos/maui#maui-ui-control) provides interactive demos and ready‑made UI examples. 
 
 ## Resources

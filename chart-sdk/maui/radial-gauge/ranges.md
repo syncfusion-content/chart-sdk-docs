@@ -8,7 +8,7 @@ documentation: ug
 appliesto: UI Component Suite, Chart SDK
 ---
 
-# Radial Range in .NET MAUI Radial Gauge
+# Radial range in .NET MAUI Radial Gauge
 
 A radial range is a visual element that helps to quickly visualize where a value falls on the axis.
 
@@ -112,15 +112,11 @@ this.Content = sfRadialGauge;
 
 The following properties are used to customize the range:
 
-* [`Fill`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.RadialRange.html#Syncfusion_Maui_Gauges_RadialRange_Fill) - Specifies the color of the range.
-
-* [`StartWidth`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.RadialRange.html#Syncfusion_Maui_Gauges_RadialRange_StartWidth) - Specifies the start width of the range either in pixels or factor.
-
-* [`EndWidth`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.RadialRange.html#Syncfusion_Maui_Gauges_RadialRange_EndWidth) - Specifies the end width of the range either in pixels or factor.
-
-* [`WidthUnit`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.RadialRange.html#Syncfusion_Maui_Gauges_RadialRange_WidthUnit) - Specifies whether the start width and end width of the range are set in pixels or factor.
-
-* [`GradientStops`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.RadialRange.html#Syncfusion_Maui_Gauges_RadialRange_GradientStops) - Specifies the gradient stops for the range.
+* [`Fill`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.RadialRange.html#Syncfusion_Maui_Gauges_RadialRange_Fill): Specifies the range color.
+* [`StartWidth`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.RadialRange.html#Syncfusion_Maui_Gauges_RadialRange_StartWidth): Specifies the range start width in pixels or factor.
+* [`EndWidth`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.RadialRange.html#Syncfusion_Maui_Gauges_RadialRange_EndWidth): Specifies the range end width in pixels or factor.
+* [`WidthUnit`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.RadialRange.html#Syncfusion_Maui_Gauges_RadialRange_WidthUnit): Specifies whether range widths use pixels or factor.
+* [`GradientStops`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.RadialRange.html#Syncfusion_Maui_Gauges_RadialRange_GradientStops): Specifies the range gradient stops.
 
 ### Equal range width
 

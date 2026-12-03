@@ -8,7 +8,7 @@ documentation: ug
 appliesto: UI Component Suite, Chart SDK
 ---
 
-# Grid Lines in .NET MAUI Polar Chart
+# Grid lines in .NET MAUI Polar chart
 
 ## Major grid lines
 

@@ -12,7 +12,7 @@ appliesto: UI Component Suite, Chart SDK
 
 To make the migration from the [Xamarin SfCircularGauge](https://help.syncfusion.com/cr/xamarin/Syncfusion.SfGauge.XForms.SfCircularGauge.html) to the [.NET MAUI SfRadialGauge](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.SfRadialGauge.html) easier, most of the APIs from the Xamarin SfCircularGauge were kept in the .NET MAUI SfRadialGauge. However, to maintain the consistency of API naming in the .NET MAUI SfRadialGauge, some of the APIs have been renamed. Find the differences in the following topics.
 
-## Initialize control
+## Initialize the control
 
 To initialize the control, import the gauge namespace and initialize SfRadialGauge as shown in the following code sample.
 

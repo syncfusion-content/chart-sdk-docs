@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Getting Started with .NET MAUI Barcode Generator | Syncfusion®
+title: Getting started with .NET MAUI Barcode Generator | Syncfusion®
 description: Learn how to get started with the Syncfusion® .NET MAUI Barcode Generator control. Explore setup, barcode symbologies, customization, and generation features.
 platform: chart-sdk
 control: SfBarcodeGenerator
@@ -8,7 +8,7 @@ documentation: ug
 appliesto: UI Component Suite, Chart SDK
 ---
 
-# Getting Started with .NET MAUI Barcode Generator
+# Getting started with .NET MAUI Barcode Generator
 
 This section explains how to add the [`.NET MAUI Barcode Generator`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Barcode.html) control to your project, set its symbology, and covers the essential features for getting started with the Syncfusion<sup>&reg;</sup> Barcode Generator control.
 
@@ -190,4 +190,4 @@ this.Content = barcode;
 
 N> The default symbology of .NET MAUI Barcode Generator is [`Code128`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Barcode.Code128.html). To render other symbologies such as `QRCode`, `DataMatrix`, or `Codabar`, set the `Symbology` property.
 
-You can download the complete Getting Started sample from [GitHub](https://github.com/SyncfusionExamples/getting-started-with-the-dotnet-maui-barcode-generator).
+You can download the complete getting started sample from [GitHub](https://github.com/SyncfusionExamples/getting-started-with-the-dotnet-maui-barcode-generator).

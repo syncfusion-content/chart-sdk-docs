@@ -9,7 +9,7 @@ keywords: maui pyramid chart, appearance, palette, gradient, title, customizatio
 appliesto: UI Component Suite, Chart SDK
 ---
 
-# Appearance in .NET MAUI Pyramid Chart
+# Appearance in .NET MAUI Pyramid chart
 
 The appearance of the [SfPyramidChart](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.SfPyramidChart.html) can be customized by using the custom palettes and gradients that enhance the visual appeal of the application.
 
@@ -52,7 +52,7 @@ this.Content = chart;
 
 {% endtabs %}  
 
-## Custom PaletteBrushes
+## Custom palette brushes
 
 The [SfPyramidChart](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.SfPyramidChart.html) allows you to define your own brushes with preferred order by using the [PaletteBrushes](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.SfPyramidChart.html#Syncfusion_Maui_Charts_SfPyramidChart_PaletteBrushes) property, as shown in the code below.
 

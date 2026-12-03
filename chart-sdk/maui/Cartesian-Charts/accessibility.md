@@ -85,7 +85,7 @@ To enable accessibility support on your device:
 </tr>
 </table>
 
-## Keyboard Navigation
+## Keyboard navigation
 
 ### Windows (Narrator)
 
@@ -133,7 +133,7 @@ To enable accessibility support on your device:
 </tr>
 </table>
 
-## Gesture Navigation
+## Gesture navigation
 
 ### Android (TalkBack)
 
@@ -185,6 +185,6 @@ To enable accessibility support on your device:
 </tr>
 </table>
 
-## Related Documentation
+## Related documentation
 
 - [Syncfusion MAUI Cartesian Charts Getting Started](https://help.syncfusion.com/maui/cartesian-charts/getting-started)

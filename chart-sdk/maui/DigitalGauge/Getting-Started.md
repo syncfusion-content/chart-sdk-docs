@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Getting Started with .NET MAUI Digital Gauge | Syncfusion®
+title: Getting started with .NET MAUI Digital Gauge | Syncfusion®
 description: Learn how to get started with the Syncfusion® .NET MAUI Digital Gauge control. Explore setup, character displays, customization, and key features.
 platform: chart-sdk
 control: DigitalGauge
@@ -8,7 +8,7 @@ documentation: ug
 keywords: .net maui, .net maui digital gauge, digital gauge, character segments, digital character, character types, character display types
 appliesto: UI Component Suite, Chart SDK
 ---
-# Getting Started with .NET MAUI Digital Gauge
+# Getting started with .NET MAUI Digital Gauge
 
 This section explains how to add the [.NET MAUI DigitalGauge](https://www.syncfusion.com/maui-controls/maui-digital-gauge) control. This section covers only the basic features needed to get started with Syncfusion<sup>&reg;</sup> DigitalGauge. Follow the steps below to add .NET MAUI DigitalGauge control to your project.
 
@@ -148,7 +148,7 @@ using Syncfusion.Maui.Gauges;
 {% endhighlight %}
 {% endtabs %}
 
-## Step 5: Display a value in DigitalGauge
+## Step 5: Display a value in Digital Gauge
 
 Initialize the [SfDigitalGauge](https://www.syncfusion.com/maui-controls/maui-digital-gauge) and display value using [Text](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.SfDigitalGauge.html#Syncfusion_Maui_Gauges_SfDigitalGauge_Text) property.
 
@@ -172,8 +172,8 @@ this.Content = digitalGauge;
 
 The following screenshot illustrates the result of the above code.
 
-![getting-started in .NET MAUI Digital Gauge](Images\getting-started.png)
+![Getting started in .NET MAUI Digital Gauge](Images/getting-started.png)
 
-You can download the DigitalGauge Getting Started sample from [GitHub](https://github.com/SyncfusionExamples/maui-digital-gauge).
+You can download the Digital Gauge getting started sample from [GitHub](https://github.com/SyncfusionExamples/maui-digital-gauge).
 
 N> You can refer to our [.NET MAUI Digital Gauge](https://www.syncfusion.com/maui-controls/maui-digital-gauge) feature tour page for its groundbreaking feature representations. You can also explore our [.NET MAUI Digital Gauge Example](https://github.com/syncfusion/maui-demos/tree/master/MAUI/Gauges/SampleBrowser.Maui.Gauges/Samples/DigitalGauge) that shows you how to render the Digital Gauge in .NET MAUI.

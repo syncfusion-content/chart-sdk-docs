@@ -8,7 +8,7 @@ documentation: ug
 appliesto: UI Component Suite, Chart SDK
 ---
 
-# API API Reference for .NET MAUI Pyramid Chart
+# API reference for .NET MAUI Pyramid chart
 
 The Pyramid Chart API is documented across the pages below. Each page lists the public properties, methods, and events declared by a related group of classes.
 

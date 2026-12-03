@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Getting Started with .NET MAUI Radial Gauge | Syncfusion®
+title: Getting started with .NET MAUI Radial Gauge | Syncfusion®
 description: Learn how to get started with the Syncfusion® .NET MAUI Radial Gauge control. Explore setup, axes, pointers, ranges, annotations, and customization features.
 platform: chart-sdk
 control: SfRadialGauge
@@ -8,7 +8,7 @@ documentation: ug
 appliesto: UI Component Suite, Chart SDK
 ---
 
-# Getting Started with .NET MAUI Radial Gauge
+# Getting started with .NET MAUI Radial Gauge
 
 This section explains the steps required to add the [`.NET MAUI Radial Gauge`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Gauges.SfRadialGauge.html) control and its elements such as axis, range, pointer, and annotation. This section covers only the basic features needed to get started with the Syncfusion® Radial Gauge control. Follow the steps below to add a .NET MAUI Radial Gauge control to your project.
 
@@ -130,7 +130,7 @@ public static class MauiProgram
 {% endhighlight %} 
 {% endtabs %}
 
-## Step 4: Import Radial Gauge namespace
+## Step 4: Import the Radial Gauge namespace
 
 Add the following namespace in your XAML or C#.
 
@@ -149,7 +149,7 @@ using Syncfusion.Maui.Gauges;
 
 ## Step 5: Add the Radial Gauge component
 
-Learn how to initialize the `Syncfusion .NET MAUI SfRadialGauge` control and configure its elements such as Axes, Ranges, Pointers, and Annotations to visualize data effectively.
+Initialize the `SfRadialGauge` control and configure axes, ranges, pointers, and annotations to visualize data.
 
 {% tabs %}
 {% highlight xaml %}
@@ -229,6 +229,6 @@ Content = gauge;
 
 <img alt = "MAUI Radial Gauge with Annotation" src = "images/getting-started/maui-radial-gauge-gettingstarted.png" width = "404" />
 
-You can download the Radial Gauge Getting Started sample from [GitHub](https://github.com/SyncfusionExamples/MAUI-Radial-Gauge-Getting-Started-).
+You can download the Radial Gauge getting started sample from [GitHub](https://github.com/SyncfusionExamples/MAUI-Radial-Gauge-Getting-Started-).
 
 N> You can refer to our [.NET MAUI Radial Gauge](https://www.syncfusion.com/maui-controls/maui-radial-gauge) feature tour page for its groundbreaking feature representations. You can also explore our [.NET MAUI Radial Gauge Example](https://github.com/syncfusion/maui-demos/tree/master/MAUI/Gauges/SampleBrowser.Maui.Gauges/Samples/RadialGauge) that shows you how to render the Radial Gauge in .NET MAUI.

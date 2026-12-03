@@ -14,7 +14,7 @@ appliesto: UI Component Suite, Chart SDK
 To make the migration from the [Xamarin SfDigitalGauge](https://www.nuget.org/packages/Syncfusion.Xamarin.SfGauge) to the [.NET MAUI SfDigitalGauge](https://www.syncfusion.com/maui-controls/maui-digital-gauge) easier, most of the similar APIs from the [Xamarin SfDigitalGauge](https://www.nuget.org/packages/Syncfusion.Xamarin.SfGauge) were kept in the [.NET MAUI SfDigitalGauge](https://www.syncfusion.com/maui-controls/maui-digital-gauge). Also, the APIs have been restructured by considering various use cases and maintaining API consistency. Please find the differences in the following topics.
 
 
-## Initialize control
+## Initialize the control
 
 To initialize the control, import the gauge namespace and initialize SfDigitalGauge as shown in the following code sample.
 
@@ -229,7 +229,7 @@ this.Content = digital;
 </tr>
 </table>
 
-## Character Types
+## Character types
 
 <table>
 <tr>

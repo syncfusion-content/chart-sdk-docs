@@ -8,7 +8,7 @@ documentation: ug
 appliesto: UI Component Suite, Chart SDK
 ---
 
-# ChartSelectionBehavior API in .NET MAUI Circular Chart
+# ChartSelectionBehavior API in .NET MAUI Circular chart
 
 ## Properties
 
