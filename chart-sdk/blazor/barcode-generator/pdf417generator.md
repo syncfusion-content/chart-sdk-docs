@@ -13,14 +13,13 @@ documentation: ug
 
 PDF417 is a stacked two-dimensional barcode that encodes data in multiple rows of codewords. It supports text, numeric, and binary data, along with error correction that helps recover the encoded information when part of the barcode is damaged. PDF417 is commonly used in identification documents, boarding passes, shipping labels, and inventory applications.
 
-The [`SfPdf417Generator`](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGenerator.SfPdf417Generator.html) component supports four PDF417 barcode types. The barcode type is specified using the [Type](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGenerator.SfPdf417Generator.html#Syncfusion_Blazor_BarcodeGenerator_SfPdf417Generator_Type) property:
+The [`SfPdf417Generator`](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGenerator.SfPdf417Generator.html) component supports three PDF417 barcode types. The barcode type is specified using the [Type](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGenerator.SfPdf417Generator.html#Syncfusion_Blazor_BarcodeGenerator_SfPdf417Generator_Type) property:
 
 | Type | Description |
 |---|---|
 | [`Standard`](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGenerator.Pdf417Type.html#Syncfusion_Blazor_BarcodeGenerator_Pdf417Type_Standard) | Full PDF417 symbol with a left row indicator, a right row indicator, and a full stop pattern. This is the default type. |
 | [`Compact`](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGenerator.Pdf417Type.html#Syncfusion_Blazor_BarcodeGenerator_Pdf417Type_Compact) | Compact (truncated) PDF417 symbol. It omits the right row indicator and uses a shortened stop pattern, so the symbol is narrower. |
 | [`Micro`](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGenerator.Pdf417Type.html#Syncfusion_Blazor_BarcodeGenerator_Pdf417Type_Micro) | Micro PDF417 symbol that uses predefined row and column combinations to generate compact barcodes for space-constrained applications. |
-| [`Macro`](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGenerator.Pdf417Type.html#Syncfusion_Blazor_BarcodeGenerator_Pdf417Type_Macro) | Macro PDF417 divides a logical value across an ordered set of linked PDF417 symbols. |
 
 ## Getting Started
 
@@ -37,7 +36,7 @@ Add the `SfPdf417Generator` component to a Razor page and set the [Value](https:
 
 ## PDF417 Types
 
-The PDF417 type determines the structure, capacity, and layout of the generated barcode. The [Type](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGenerator.SfPdf417Generator.html#Syncfusion_Blazor_BarcodeGenerator_SfPdf417Generator_Type) property supports Standard, Compact, Micro, and Macro PDF417 formats.
+The PDF417 type determines the structure, capacity, and layout of the generated barcode. The [Type](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGenerator.SfPdf417Generator.html#Syncfusion_Blazor_BarcodeGenerator_SfPdf417Generator_Type) property supports Standard, Compact, and Micro PDF417 formats. Macro PDF417 is configured with `Pdf417MacroSettings` components, as described in [Macro PDF417](#macro-pdf417).
 
 ### Standard PDF417
 
@@ -70,7 +69,7 @@ Micro PDF417 differs from Standard PDF417 in the following ways:
 - It supports 1 to 4 data columns and only predefined row and column combinations.
 - The selected format must have sufficient capacity for the encoded value.
 - The error correction level is determined by the selected Micro PDF417 format. Therefore, the [ErrorCorrectionLevel](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGenerator.SfPdf417Generator.html#Syncfusion_Blazor_BarcodeGenerator_SfPdf417Generator_ErrorCorrectionLevel) property does not affect a Micro PDF417 barcode.
-- When [RowHeightIndex](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGenerator.SfPdf417Generator.html#Syncfusion_Blazor_BarcodeGenerator_SfPdf417Generator_RowHeightIndex) is `0`, the default row height is twice the module width.
+- When [RowHeight](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGenerator.SfPdf417Generator.html#Syncfusion_Blazor_BarcodeGenerator_SfPdf417Generator_RowHeight) is `0`, the default row height is twice the module width.
 
 The following row and column combinations are supported:
 
@@ -97,43 +96,47 @@ Macro PDF417 divides a logical value across multiple linked PDF417 symbols. Each
 ```cshtml
 @using Syncfusion.Blazor.BarcodeGenerator
 
-<SfPdf417Generator Type="Pdf417Type.Macro" Width="400px" Height="420px"
+<SfPdf417Generator Type="Pdf417Type.Standard" Width="400px" Height="420px"
                    Value="This value is split across three linked PDF417 symbols to demonstrate Macro PDF417 generation.">
-    <MacroPdf417Settings>
-        <MacroSegment FileId="DOC001" SegmentIndex="0" LastSegment="false"></MacroSegment>
-        <MacroSegment FileId="DOC001" SegmentIndex="1" LastSegment="false"></MacroSegment>
-        <MacroSegment FileId="DOC001" SegmentIndex="2" LastSegment="true"></MacroSegment>
-    </MacroPdf417Settings>
+    <Pdf417MacroSettings FileName="DOC001" SegmentIndex="0" IsLastSegment="false" />
+
+    <Pdf417MacroSettings FileName="DOC001" SegmentIndex="1" IsLastSegment="false" />
+
+    <Pdf417MacroSettings FileName="DOC001" SegmentIndex="2" IsLastSegment="true" />
 </SfPdf417Generator>
 ```
 {% previewsample "https://blazorplayground.syncfusion.com/embed/PDF417_DUMMY_5?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[PDF417 Generator in Blazor Barcode](images/PDF417Macro.png)" %}
 
 #### Macro PDF417 Settings
 
-The [`MacroPdf417Settings`](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGenerator.MacroPdf417Settings.html) component is valid only when [Type](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGenerator.SfPdf417Generator.html#Syncfusion_Blazor_BarcodeGenerator_SfPdf417Generator_Type) is [`Pdf417Type.Macro`](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGenerator.Pdf417Type.html#Syncfusion_Blazor_BarcodeGenerator_Pdf417Type_Macro). It hosts the collection of [`MacroSegment`](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGenerator.MacroSegment.html) components.
+Each [`Pdf417MacroSettings`](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGenerator.Pdf417MacroSettings.html) component defines one segment of the Macro PDF417 set. Add the components as siblings inside `SfPdf417Generator`. Each component uses only the following properties:
+
+- [`FileName`](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGenerator.Pdf417MacroSettings.html#Syncfusion_Blazor_BarcodeGenerator_Pdf417MacroSettings_FileName): the identifier shared by every segment of the set.
+- [`SegmentIndex`](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGenerator.Pdf417MacroSettings.html#Syncfusion_Blazor_BarcodeGenerator_Pdf417MacroSettings_SegmentIndex): the zero-based position of the segment in the set.
+- [`IsLastSegment`](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGenerator.Pdf417MacroSettings.html#Syncfusion_Blazor_BarcodeGenerator_Pdf417MacroSettings_IsLastSegment): `true` for the final segment of the set.
 
 Use the following guidelines when configuring the segments:
 
-- Add at least two `MacroSegment` components. Each component represents one symbol in the Macro PDF417 set.
-- Assign the same non-empty [`FileId`](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGenerator.MacroSegment.html#Syncfusion_Blazor_BarcodeGenerator_MacroSegment_FileId) to every segment.
-- Assign unique and contiguous [`SegmentIndex`](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGenerator.MacroSegment.html#Syncfusion_Blazor_BarcodeGenerator_MacroSegment_SegmentIndex) values starting at `0`. For example, a set of three symbols uses `0`, `1`, and `2`.
-- Set [`LastSegment`](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGenerator.MacroSegment.html#Syncfusion_Blazor_BarcodeGenerator_MacroSegment_LastSegment) to `true` on exactly one segment, and it must be the segment with the highest index.
+- Add at least two `Pdf417MacroSettings` components. Each component represents one symbol in the Macro PDF417 set.
+- Assign the same non-empty `FileName` to every segment.
+- Assign unique and contiguous `SegmentIndex` values starting at `0`. For example, a set of three symbols uses `0`, `1`, and `2`.
+- Set `IsLastSegment` to `true` on exactly one segment, and it must be the segment with the highest index.
 
-## Encoding Mode
+## Compaction Mode
 
-The [EncodingMode](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGenerator.SfPdf417Generator.html#Syncfusion_Blazor_BarcodeGenerator_SfPdf417Generator_EncodingMode) property determines how the input value is converted into PDF417 codewords. It accepts a value from the [`Pdf417EncodingMode`](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGenerator.Pdf417EncodingMode.html) enumeration. The default value is **[Auto](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGenerator.Pdf417EncodingMode.html#Syncfusion_Blazor_BarcodeGenerator_Pdf417EncodingMode_Auto)**.
+The [CompactionMode](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGenerator.SfPdf417Generator.html#Syncfusion_Blazor_BarcodeGenerator_SfPdf417Generator_CompactionMode) property determines how the input value is converted into PDF417 codewords. It accepts a value from the [`Pdf417CompactionMode`](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGenerator.Pdf417CompactionMode.html) enumeration. The default value is **[Auto](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGenerator.Pdf417CompactionMode.html#Syncfusion_Blazor_BarcodeGenerator_Pdf417CompactionMode_Auto)**.
 
 | Value | Description |
 |---|---|
 | `Auto` | Automatically selects and switches between the supported compaction modes to encode the value efficiently. |
-| [`Text`](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGenerator.Pdf417EncodingMode.html#Syncfusion_Blazor_BarcodeGenerator_Pdf417EncodingMode_Text) | Text compaction for printable ASCII text. The value must contain only characters that text compaction supports. |
-| [`Numeric`](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGenerator.Pdf417EncodingMode.html#Syncfusion_Blazor_BarcodeGenerator_Pdf417EncodingMode_Numeric) | Numeric compaction. The value must contain only the digits 0 to 9. |
-| [`Byte`](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGenerator.Pdf417EncodingMode.html#Syncfusion_Blazor_BarcodeGenerator_Pdf417EncodingMode_Byte) | Encodes the value as bytes. Use this mode when the value contains characters that cannot be represented using Text or Numeric compaction. |
+| [`Text`](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGenerator.Pdf417CompactionMode.html#Syncfusion_Blazor_BarcodeGenerator_Pdf417CompactionMode_Text) | Text compaction for printable ASCII text. The value must contain only characters that text compaction supports. |
+| [`Numeric`](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGenerator.Pdf417CompactionMode.html#Syncfusion_Blazor_BarcodeGenerator_Pdf417CompactionMode_Numeric) | Numeric compaction. The value must contain only the digits 0 to 9. |
+| [`Byte`](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGenerator.Pdf417CompactionMode.html#Syncfusion_Blazor_BarcodeGenerator_Pdf417CompactionMode_Byte) | Encodes the value as bytes. Use this mode when the value contains characters that cannot be represented using Text or Numeric compaction. |
 
 ```cshtml
 @using Syncfusion.Blazor.BarcodeGenerator
 
-<SfPdf417Generator Width="400px" Height="200px" EncodingMode="Pdf417EncodingMode.Numeric" Value="012345678901234567890"></SfPdf417Generator>
+<SfPdf417Generator Width="400px" Height="200px" CompactionMode="Pdf417CompactionMode.Numeric" Value="012345678901234567890"></SfPdf417Generator>
 ```
 {% previewsample "https://blazorplayground.syncfusion.com/embed/PDF417_DUMMY_6?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
@@ -180,17 +183,17 @@ The generator validates the value and configuration before rendering the barcode
 Validation can fail in the following cases:
 
 - `Value` is empty or contains an invalid Unicode sequence.
-- The value is not supported by the selected `EncodingMode`, such as alphabetic characters in Numeric mode.
+- The value is not supported by the selected `CompactionMode`, such as alphabetic characters in Numeric mode.
 - The value exceeds the capacity of the selected PDF417 type or fixed layout.
 - `Rows` and `Columns` do not form a supported Micro PDF417 combination.
-- `Rows`, `Columns`, [`XDimension`](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGenerator.SfPdf417Generator.html#Syncfusion_Blazor_BarcodeGenerator_SfPdf417Generator_XDimension), [`QuietZone`](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGenerator.SfPdf417Generator.html#Syncfusion_Blazor_BarcodeGenerator_SfPdf417Generator_QuietZone), or `RowHeightIndex` is outside its supported range.
+- `Rows`, `Columns`, [`XDimension`](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGenerator.SfPdf417Generator.html#Syncfusion_Blazor_BarcodeGenerator_SfPdf417Generator_XDimension), [`QuietZone`](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGenerator.SfPdf417Generator.html#Syncfusion_Blazor_BarcodeGenerator_SfPdf417Generator_QuietZone), or `RowHeight` is outside its supported range.
 - The configured barcode cannot fit within the available component dimensions.
 - Macro PDF417 settings contain duplicate or non-contiguous segment indexes, inconsistent file identifiers, or an invalid last-segment configuration.
 
 ```cshtml
 @using Syncfusion.Blazor.BarcodeGenerator
 
-<SfPdf417Generator Width="300px" Height="150px" Type="Pdf417Type.Micro" EncodingMode="Pdf417EncodingMode.Numeric"
+<SfPdf417Generator Width="300px" Height="150px" Type="Pdf417Type.Micro" CompactionMode="Pdf417CompactionMode.Numeric"
                    Value="ABC123" OnValidationFailed="@OnValidationFailed"></SfPdf417Generator>
 
 @code
@@ -243,12 +246,12 @@ The [XDimension](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Barcode
 
 ### Row Height
 
-The [RowHeightIndex](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGenerator.SfPdf417Generator.html#Syncfusion_Blazor_BarcodeGenerator_SfPdf417Generator_RowHeightIndex) property sets the height of each row as a multiple of the module width. The default value is **0**.
+The [RowHeight](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGenerator.SfPdf417Generator.html#Syncfusion_Blazor_BarcodeGenerator_SfPdf417Generator_RowHeight) property sets the height of each row as a multiple of the module width. The default value is **0**.
 
 ```cshtml
 @using Syncfusion.Blazor.BarcodeGenerator
 
-<SfPdf417Generator Width="500px" Height="250px" XDimension="2" RowHeightIndex="5" Value="Taller rows"></SfPdf417Generator>
+<SfPdf417Generator Width="500px" Height="250px" XDimension="2" RowHeight="5" Value="Taller rows"></SfPdf417Generator>
 ```
 {% previewsample "https://blazorplayground.syncfusion.com/embed/PDF417_DUMMY_14?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
@@ -287,7 +290,7 @@ All properties accept double values that represent pixels.
 
 ### Display Text Customization
 
-The [DisplayText](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGenerator.SfPdf417Generator.html#Syncfusion_Blazor_BarcodeGenerator_SfPdf417Generator_DisplayText) property shows a line of text with the barcode. The [`Pdf417GeneratorDisplayText`](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGenerator.Pdf417GeneratorDisplayText.html) component provides the text options. The display text is hidden by default.
+The [DisplayText](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGenerator.SfPdf417Generator.html#Syncfusion_Blazor_BarcodeGenerator_SfPdf417Generator_DisplayText) property shows a line of text with the barcode. The [`Pdf417DisplayText`](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGenerator.Pdf417DisplayText.html) component provides the text options. The display text is hidden by default.
 
 #### Text Content
 
@@ -297,50 +300,50 @@ The `Text` property sets the text to show. When the property is empty, the barco
 @using Syncfusion.Blazor.BarcodeGenerator
 
 <SfPdf417Generator Width="400px" Height="220px" Value="SYNCFUSION">
-    <Pdf417GeneratorDisplayText Visibility="true" Text="Shipping Label"></Pdf417GeneratorDisplayText>
+    <Pdf417DisplayText Visibility="true" Text="Shipping Label"></Pdf417DisplayText>
 </SfPdf417Generator>
 ```
 {% previewsample "https://blazorplayground.syncfusion.com/embed/PDF417_DUMMY_17?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 #### Text Visibility
 
-The [`Visibility`](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGenerator.Pdf417GeneratorDisplayText.html#Syncfusion_Blazor_BarcodeGenerator_Pdf417GeneratorDisplayText_Visibility) property shows or hides the display text. Set it to `true` to show the text.
+The [`Visibility`](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGenerator.Pdf417DisplayText.html#Syncfusion_Blazor_BarcodeGenerator_Pdf417DisplayText_Visibility) property shows or hides the display text. Set it to `true` to show the text.
 
 #### Font Configuration
 
-The [`FontFamily`](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGenerator.Pdf417GeneratorDisplayText.html#Syncfusion_Blazor_BarcodeGenerator_Pdf417GeneratorDisplayText_FontFamily) property sets the font of the display text, and the [`FontSize`](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGenerator.Pdf417GeneratorDisplayText.html#Syncfusion_Blazor_BarcodeGenerator_Pdf417GeneratorDisplayText_FontSize) property sets its size in pixels. The text uses the `ForeColor` of the barcode.
+The [`FontFamily`](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGenerator.Pdf417DisplayText.html#Syncfusion_Blazor_BarcodeGenerator_Pdf417DisplayText_FontFamily) property sets the font of the display text, and the [`FontSize`](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGenerator.Pdf417DisplayText.html#Syncfusion_Blazor_BarcodeGenerator_Pdf417DisplayText_FontSize) property sets its size in pixels. The text uses the `ForeColor` of the barcode.
 
 ```cshtml
 @using Syncfusion.Blazor.BarcodeGenerator
 
 <SfPdf417Generator Width="400px" Height="220px" Value="SYNCFUSION">
-    <Pdf417GeneratorDisplayText Visibility="true" Text="Shipping Label" FontFamily="Arial" FontSize="18"></Pdf417GeneratorDisplayText>
+    <Pdf417DisplayText Visibility="true" Text="Shipping Label" FontFamily="Arial" FontSize="18"></Pdf417DisplayText>
 </SfPdf417Generator>
 ```
 {% previewsample "https://blazorplayground.syncfusion.com/embed/PDF417_DUMMY_18?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 #### Text Alignment
 
-The [`Alignment`](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGenerator.Pdf417GeneratorDisplayText.html#Syncfusion_Blazor_BarcodeGenerator_Pdf417GeneratorDisplayText_Alignment) property sets the horizontal alignment of the text. It accepts `Left`, `Center`, or `Right`. The default value is **Center**.
+The [`Alignment`](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGenerator.Pdf417DisplayText.html#Syncfusion_Blazor_BarcodeGenerator_Pdf417DisplayText_Alignment) property sets the horizontal alignment of the text. It accepts `Left`, `Center`, or `Right`. The default value is **Center**.
 
 ```cshtml
 @using Syncfusion.Blazor.BarcodeGenerator
 
 <SfPdf417Generator Width="400px" Height="220px" Value="SYNCFUSION">
-    <Pdf417GeneratorDisplayText Visibility="true" Text="Shipping Label" Alignment="Alignment.Left"></Pdf417GeneratorDisplayText>
+    <Pdf417DisplayText Visibility="true" Text="Shipping Label" Alignment="Alignment.Left"></Pdf417DisplayText>
 </SfPdf417Generator>
 ```
 {% previewsample "https://blazorplayground.syncfusion.com/embed/PDF417_DUMMY_19?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 #### Text Position
 
-The [`Position`](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGenerator.Pdf417GeneratorDisplayText.html#Syncfusion_Blazor_BarcodeGenerator_Pdf417GeneratorDisplayText_Position) property sets the position of the text relative to the barcode. It accepts `Top` or `Bottom`. The default value is **Bottom**.
+The [`Position`](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGenerator.Pdf417DisplayText.html#Syncfusion_Blazor_BarcodeGenerator_Pdf417DisplayText_Position) property sets the position of the text relative to the barcode. It accepts `Top` or `Bottom`. The default value is **Bottom**.
 
 ```cshtml
 @using Syncfusion.Blazor.BarcodeGenerator
 
 <SfPdf417Generator Width="400px" Height="220px" Value="SYNCFUSION">
-    <Pdf417GeneratorDisplayText Visibility="true" Text="Shipping Label" Position="TextPosition.Top"></Pdf417GeneratorDisplayText>
+    <Pdf417DisplayText Visibility="true" Text="Shipping Label" Position="TextPosition.Top"></Pdf417DisplayText>
 </SfPdf417Generator>
 ```
 {% previewsample "https://blazorplayground.syncfusion.com/embed/PDF417_DUMMY_20?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
@@ -360,9 +363,9 @@ The `Margin` property sets the space around the text. It accepts a [`Pdf417TextM
 @using Syncfusion.Blazor.BarcodeGenerator
 
 <SfPdf417Generator Width="400px" Height="220px" Value="SYNCFUSION">
-    <Pdf417GeneratorDisplayText Visibility="true" Text="Shipping Label">
+    <Pdf417DisplayText Visibility="true" Text="Shipping Label">
         <Pdf417TextMargin Left="0" Top="10" Right="0" Bottom="10"></Pdf417TextMargin>
-    </Pdf417GeneratorDisplayText>
+    </Pdf417DisplayText>
 </SfPdf417Generator>
 ```
 {% previewsample "https://blazorplayground.syncfusion.com/embed/PDF417_DUMMY_21?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
