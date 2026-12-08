@@ -11,7 +11,7 @@ appliesto: UI Component Suite, Chart SDK
 
 # Blazor Sunburst Chart Highlight
 
-Highlighting on the `Blazor Sunburst Chart` visually emphasizes the segment under the pointer so that users can immediately tell which part of the hierarchy they are inspecting. It is most useful when the chart contains many small segments or several nested levels, where the active segment can otherwise blend into its siblings and ancestors.
+Highlighting on the [Blazor Sunburst Chart](https://www.syncfusion.com/blazor-components/blazor-sunburst-chart) visually emphasizes the segment under the pointer so that users can immediately tell which part of the hierarchy they are inspecting. It is most useful when the chart contains many small segments or several nested levels, where the active segment can otherwise blend into its siblings and ancestors.
 
 Highlighting is driven by the [SunburstHighlightSettings](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstHighlightSettings.html) child component.
 

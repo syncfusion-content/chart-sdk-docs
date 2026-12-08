@@ -13,7 +13,7 @@ appliesto: UI Component Suite, Chart SDK
 
 The drill feature allows users to explore hierarchical data by focusing on a selected Sunburst segment and displaying its child segments. Users can drill down into a segment that contains child nodes and return to a previous hierarchy level using the focused segment or breadcrumb navigation.
 
-The drill functionality of the Blazor Sunburst Chart can be enabled and customized using the [SunburstDrillSettings](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstDrillSettings.html) child component.
+The drill functionality of the [Blazor Sunburst Chart](https://www.syncfusion.com/blazor-components/blazor-sunburst-chart) can be enabled and customized using the [SunburstDrillSettings](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstDrillSettings.html) child component.
 
 N> **Default behavior:** Drill-down is disabled by default because the default value of [Enable](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstDrillSettings.html#Syncfusion_Blazor_Charts_SunburstDrillSettings_Enable) is `false`. The [ShowBreadcrumbs](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstDrillSettings.html#Syncfusion_Blazor_Charts_SunburstDrillSettings_ShowBreadcrumbs) property is enabled by default, but breadcrumbs are displayed only when drilling is enabled and the chart is currently drilled into a hierarchy level.
 

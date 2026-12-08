@@ -11,9 +11,9 @@ appliesto: UI Component Suite, Chart SDK
 
 # Blazor Sunburst Chart Tooltip
 
-The tooltip on the `Blazor Sunburst Chart` displays additional information about a segment when users hover over or tap on it. It is most useful when the chart contains many small segments where data labels cannot fit, or when users need to inspect specific values such as the category name and the segment value.
+The tooltip on the [Blazor Sunburst Chart](https://www.syncfusion.com/blazor-components/blazor-sunburst-chart) displays additional information about a segment when users hover over or tap on it. It is most useful when the chart contains many small segments where data labels cannot fit, or when users need to inspect specific values such as the category name and the segment value.
 
-The tooltip of the `Blazor Sunburst Chart` can be enabled and customized using the [SunburstTooltipSettings](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstTooltipSettings.html) child component.
+The tooltip of the [Blazor Sunburst Chart](https://www.syncfusion.com/blazor-components/blazor-sunburst-chart) can be enabled and customized using the [SunburstTooltipSettings](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstTooltipSettings.html) child component.
 
 N> By default, the tooltip shows the segment label and its value in the format `${point.label} : ${point.value}`.
 

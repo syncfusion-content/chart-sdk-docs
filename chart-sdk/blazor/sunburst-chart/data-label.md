@@ -11,7 +11,7 @@ appliesto: UI Component Suite, Chart SDK
 
 # Blazor Sunburst Chart Data Label
 
-Data labels on the `Blazor Sunburst Chart` display textual information about each segment directly on the chart, helping users identify categories and values at a glance without relying solely on tooltips or legends. They are most useful on charts with medium-to-large segments where the label can be clearly read, and can be configured to overflow gracefully on smaller arcs. As part of an interactive Sunburst Chart, well-configured data labels transform hierarchical data visualization into an accessible multi-level pie chart where users can instantly recognize each level of the hierarchy.
+Data labels on the [Blazor Sunburst Chart](https://www.syncfusion.com/blazor-components/blazor-sunburst-chart) display textual information about each segment directly on the chart, helping users identify categories and values at a glance without relying solely on tooltips or legends. They are most useful on charts with medium-to-large segments where the label can be clearly read, and can be configured to overflow gracefully on smaller arcs. As part of an interactive Sunburst Chart, well-configured data labels transform hierarchical data visualization into an accessible multi-level pie chart where users can instantly recognize each level of the hierarchy.
 
 The data labels of the Blazor Sunburst Chart can be enabled and customized using the [SunburstDataLabelSettings](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstDataLabelSettings.html) child component.
 

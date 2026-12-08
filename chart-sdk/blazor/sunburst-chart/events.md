@@ -11,19 +11,19 @@ appliesto: UI Component Suite, Chart SDK
 
 # Blazor Sunburst Chart Events
 
-Events let you observe and customize the `Blazor Sunburst Chart` at well-defined points during interaction and rendering from clicks and legend toggling to data-label and segment painting. They are also useful for navigating between hierarchy levels with drill-down and drill-up. Use them when you want to intercept a default behavior, perform custom validation, or surface chart interactions in your own UI. These events are particularly valuable for interactive Sunburst Chart implementations where users explore hierarchical data visualization by drilling through multi-level pie chart segments.
+Events let you observe and customize the [Blazor Sunburst Chart](https://www.syncfusion.com/blazor-components/blazor-sunburst-chart) at well-defined points during interaction and rendering from clicks and legend toggling to data-label and segment painting. They are also useful for navigating between hierarchy levels with drill-down and drill-up. Use them when you want to intercept a default behavior, perform custom validation, or surface chart interactions in your own UI. These events are particularly valuable for interactive Sunburst Chart implementations where users explore hierarchical data visualization by drilling through multi-level pie chart segments.
 
-The events of the Blazor Sunburst Chart are configured directly on the [SfSunburstChart]() component by assigning the relevant callback parameters.
+The events of the Blazor Sunburst Chart are configured directly on the [SfSunburstChart](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html)  component by assigning the relevant callback parameters.
 
 N> **Default behavior:** No event callbacks are subscribed by default. The chart renders and behaves normally until at least one handler is attached to the relevant callback parameter. Cancelable events (`Cancel = true`) prevent the default action; the rest are observational.
 
-N> **Synchronous callbacks:** [LegendItemRendering](), [TooltipRendering](), [DataLabelRendering](), [SegmentRendering](), [Exporting](), [ExportCompleted](), and [PrintCompleted]() are exposed as `Action<>` delegates on SfSunburstChart and run synchronously on the Blazor render thread. [Loaded](), [LegendClick](), [PointClick](), [SelectionChanged](), [DrillDownStarting](), [DrillUpStarting](), [DrillDownCompleted](), and [DrillUpCompleted]() are exposed as `EventCallback<>` and follow the standard Blazor asynchronous semantics. Keep `Action<>` handlers short and avoid `async`/`await` inside them, because long-running work delays the next render frame.
+N> **Synchronous callbacks:** [LegendItemRendering](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_LegendItemRendering), [TooltipRendering](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_TooltipRendering), [DataLabelRendering](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_DataLabelRendering), [SegmentRendering](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_SegmentRendering), [Exporting](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_Exporting), [ExportCompleted](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_ExportCompleted), and [PrintCompleted](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_PrintCompleted) are exposed as `Action<>` delegates on SfSunburstChart and run synchronously on the Blazor render thread. [Loaded](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_Loaded), [LegendClick](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_LegendClick), [PointClick](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_PointClick), [SelectionChanged](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_SelectionChanged), [DrillDownStarting](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_DrillDownStarting), [DrillUpStarting](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_DrillUpStarting), [DrillDownCompleted](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_DrillDownCompleted), and [DrillUpCompleted](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_DrillUpCompleted) are exposed as `EventCallback<>` and follow the standard Blazor asynchronous semantics. Keep `Action<>` handlers short and avoid `async`/`await` inside them, because long-running work delays the next render frame.
 
 ## DrillDownStarting
 
-The [DrillDownStarting]() event is triggered when a user double-clicks a Sunburst segment that has one or more children. Use it to inspect the target segment, perform custom validation, or cancel the drill-down before navigation occurs.
+The [DrillDownStarting](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_DrillDownStarting) event is triggered when a user double-clicks a Sunburst segment that has one or more children. Use it to inspect the target segment, perform custom validation, or cancel the drill-down before navigation occurs.
 
-The event fires **after** the chart has confirmed the clicked segment has children and **before** the visual drill-down is applied. The corresponding event arguments are [SunburstDrillStartingEventArgs<TItem>]() (with `EventName = "DrillDownStarting"`).
+The event fires **after** the chart has confirmed the clicked segment has children and **before** the visual drill-down is applied. The corresponding event arguments are [SunburstDrillStartingEventArgs<TItem>](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstDrillStartingEventArgs-1.html) (with `EventName = "DrillDownStarting"`).
 
 ```cshtml
 
@@ -95,13 +95,13 @@ The event fires **after** the chart has confirmed the clicked segment has childr
 ```
 ![Blazor Sunburst Chart DrillDownStarting event](images/events/sunburst-chart-drill-down-starting.gif)
 
-N> Set `args.Cancel = true` to prevent the drill-down when, for example, the target value is below a threshold set by your application. The handler in the example receives `args.EventName`, `args.Point.Label`, `args.Point.ParentLabel`, `args.Point.RootLabel`, and `args.Point.Value`, which mirror the values in [SunburstDrillPointInfo<TItem>]().
+N> Set `args.Cancel = true` to prevent the drill-down when, for example, the target value is below a threshold set by your application. The handler in the example receives `args.EventName`, `args.Point.Label`, `args.Point.ParentLabel`, `args.Point.RootLabel`, and `args.Point.Value`, which mirror the values in [SunburstDrillPointInfo<TItem>](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstDrillPointInfo-1.html).
 
 ## DrillUpStarting
 
-The [DrillUpStarting]() event is triggered when a user double-clicks the currently focused root segment to navigate back to a higher level in the hierarchy. Use it to perform custom logic before navigation occurs or to cancel the drill-up entirely.
+The [DrillUpStarting](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_DrillUpStarting) event is triggered when a user double-clicks the currently focused root segment to navigate back to a higher level in the hierarchy. Use it to perform custom logic before navigation occurs or to cancel the drill-up entirely.
 
-The corresponding event arguments are [SunburstDrillStartingEventArgs<TItem>]() (with `EventName = "DrillUpStarting"`). If neither drill handler is attached, the chart performs the navigation by default.
+The corresponding event arguments are [SunburstDrillStartingEventArgs<TItem>](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstDrillStartingEventArgs-1.html) (with `EventName = "DrillUpStarting"`). If neither drill handler is attached, the chart performs the navigation by default.
 
 ```cshtml
 
@@ -183,43 +183,43 @@ The corresponding event arguments are [SunburstDrillStartingEventArgs<TItem>]() 
 
 ## DrillDownCompleted and DrillUpCompleted
 
-The [DrillDownCompleted]() and [DrillUpCompleted]() callbacks are triggered after the corresponding drill operation completes successfully. These callbacks are not triggered when the starting event is canceled or when the drill transition fails.
+The [DrillDownCompleted](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_DrillDownCompleted) and [DrillUpCompleted](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_DrillUpCompleted) callbacks are triggered after the corresponding drill operation completes successfully. These callbacks are not triggered when the starting event is canceled or when the drill transition fails.
 
-Both callbacks use [SunburstDrillEventArgs<TItem>](). The completed events are informational and do not support cancellation.
+Both callbacks use [SunburstDrillEventArgs<TItem>](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstDrillEventArgs-1.html). The completed events are informational and do not support cancellation.
 
 ### SunburstDrillEventArgs properties
 
 | Property | Type | Description |
 |---|---|---|
-| [EventName]() | `string` | Returns `"DrillDownCompleted"` or `"DrillUpCompleted"` based on the completed drill operation. |
-| [Point]() | [SunburstDrillPointInfo<TItem>]() | Gets information about the completed drill operation and the resulting drill state. |
+| [EventName](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstDrillEventArgs-1.html#Syncfusion_Blazor_Charts_SunburstDrillEventArgs_1_EventName) | `string` | Returns `"DrillDownCompleted"` or `"DrillUpCompleted"` based on the completed drill operation. |
+| [Point](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstDrillEventArgs-1.html#Syncfusion_Blazor_Charts_SunburstDrillEventArgs_1_Point) | [SunburstDrillPointInfo<TItem>](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstDrillPointInfo-1.html) | Gets information about the completed drill operation and the resulting drill state. |
 
 ## SunburstDrillStartingEventArgs properties
 
-[SunburstDrillStartingEventArgs<TItem>]() is the event argument type used by the starting drill-down and drill-up events. It exposes the following properties:
+[SunburstDrillStartingEventArgs<TItem>](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstDrillStartingEventArgs-1.html) is the event argument type used by the starting drill-down and drill-up events. It exposes the following properties:
 
 | Property | Type | Description |
 |---|---|---|
-| [EventName]() | `string` | Returns the literal `"DrillDownStarting"` or `"DrillUpStarting"` so the same handler can distinguish the direction. |
-| [Cancel]() | `bool` | Set to `true` to prevent the navigation triggered by the click. The default value is `false`. |
-| [Point]() | [SunburstDrillPointInfo<TItem>]() | Information about the segment the user double-clicked. |
+| [EventName](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstDrillEventArgs-1.html#Syncfusion_Blazor_Charts_SunburstDrillEventArgs_1_EventName) | `string` | Returns the literal `"DrillDownStarting"` or `"DrillUpStarting"` so the same handler can distinguish the direction. |
+| [Cancel](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstDrillStartingEventArgs-1.html#Syncfusion_Blazor_Charts_SunburstDrillStartingEventArgs_1_Cancel) | `bool` | Set to `true` to prevent the navigation triggered by the click. The default value is `false`. |
+| [Point](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstDrillEventArgs-1.html#Syncfusion_Blazor_Charts_SunburstDrillEventArgs_1_Point) | [SunburstDrillPointInfo<TItem>](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstDrillPointInfo-1.html) | Information about the segment the user double-clicked. |
 
 SunburstDrillPointInfo<TItem> exposes the following fields:
 
 | Property | Type | Description |
 |---|---|---|
-| [Label]() | `string` | The label of the segment that triggered the drill. |
-| [Value]() | `double` | The numeric value of the segment that triggered the drill. |
-| [ParentLabel]() | `string` | The label of the immediate parent segment of the click target. |
-| [RootLabel]() | `string` | The label of the top-level root segment that the click target belongs to. |
-| [PreviousRootLabel]() | `string` | Gets the label of the root segment that was active before the drill operation completed. It is empty when the previous root is the synthetic chart root. |
-| [Source]() | `TItem` | Gets the original data item associated with the drill point, or the default value when the point represents the synthetic root. |
+| [Label](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstDrillPointInfo-1.html#Syncfusion_Blazor_Charts_SunburstDrillPointInfo_1_Label) | `string` | The label of the segment that triggered the drill. |
+| [Value](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstDrillPointInfo-1.html#Syncfusion_Blazor_Charts_SunburstDrillPointInfo_1_Value) | `double` | The numeric value of the segment that triggered the drill. |
+| [ParentLabel](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstDrillPointInfo-1.html#Syncfusion_Blazor_Charts_SunburstDrillPointInfo_1_ParentLabel) | `string` | The label of the immediate parent segment of the click target. |
+| [RootLabel](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstDrillPointInfo-1.html#Syncfusion_Blazor_Charts_SunburstDrillPointInfo_1_RootLabel) | `string` | The label of the top-level root segment that the click target belongs to. |
+| [PreviousRootLabel](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstDrillPointInfo-1.html#Syncfusion_Blazor_Charts_SunburstDrillPointInfo_1_PreviousRootLabel) | `string` | Gets the label of the root segment that was active before the drill operation completed. It is empty when the previous root is the synthetic chart root. |
+| [Source](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstDrillPointInfo-1.html#Syncfusion_Blazor_Charts_SunburstDrillPointInfo_1_Source) | `TItem` | Gets the original data item associated with the drill point, or the default value when the point represents the synthetic root. |
 
 ## PointClick
 
-The [PointClick]() event is triggered when a user clicks a Sunburst segment. Use it to obtain information about the clicked segment or to perform custom actions based on the interaction.
+The [PointClick](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_PointClick) event is triggered when a user clicks a Sunburst segment. Use it to obtain information about the clicked segment or to perform custom actions based on the interaction.
 
-The corresponding event arguments are [SunburstPointClickEventArgs<TItem>](). This event is observational and does not support cancellation.
+The corresponding event arguments are [SunburstPointClickEventArgs<TItem>](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstPointClickEventArgs-1.html). This event is observational and does not support cancellation.
 
 ```cshtml
 
@@ -292,21 +292,21 @@ The corresponding event arguments are [SunburstPointClickEventArgs<TItem>](). Th
 
 ## SunburstPointClickEventArgs properties
 
-[SunburstPointClickEventArgs<TItem>]() is supplied to the [PointClick]() callback and exposes the following fields:
+[SunburstPointClickEventArgs<TItem>](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstPointClickEventArgs-1.html) is supplied to the [PointClick](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_PointClick) callback and exposes the following fields:
 
 | Property | Type | Description |
 |---|---|---|
-| [EventName]() | `string` | Returns the literal `"PointClick"`. Set by the chart — do not mutate. |
-| [Fill]() | `string` | Gets the fill color of the clicked segment. |
-| [Point]() | [SunburstPointInfo]() | Information about the clicked segment. Exposes [Label]() and [Value](). Set by the chart — do not reassign. |
-| [Font]() | [SunburstFontModel]() | Gets the font style associated with the clicked segment. |
-| [Source]() | `TItem` | Gets the original data item associated with the clicked segment. |
+| [EventName](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstPointClickEventArgs-1.html#Syncfusion_Blazor_Charts_SunburstPointClickEventArgs_1_EventName) | `string` | Returns the literal `"PointClick"`. Set by the chart — do not mutate. |
+| [Fill](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstPointClickEventArgs-1.html#Syncfusion_Blazor_Charts_SunburstPointClickEventArgs_1_Fill) | `string` | Gets the fill color of the clicked segment. |
+| [Point](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstPointClickEventArgs-1.html#Syncfusion_Blazor_Charts_SunburstPointClickEventArgs_1_Point) | [SunburstPointInfo](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstPointInfo.html) | Information about the clicked segment. Exposes [Label](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstPointInfo.html#Syncfusion_Blazor_Charts_SunburstPointInfo_Label) and [Value](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstPointInfo.html#Syncfusion_Blazor_Charts_SunburstPointInfo_Value). Set by the chart — do not reassign. |
+| [Font](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstPointClickEventArgs-1.html#Syncfusion_Blazor_Charts_SunburstPointClickEventArgs_1_Font) | [SunburstFontModel](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstFontModel.html) | Gets the font style associated with the clicked segment. |
+| [Source](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstPointClickEventArgs-1.html#Syncfusion_Blazor_Charts_SunburstPointClickEventArgs_1_Source) | `TItem` | Gets the original data item associated with the clicked segment. |
 
 ## SelectionChanged
 
-Use the [SelectionChanged]() callback on [SfSunburstChart]() to respond after the current selection state is committed. This event is raised after the chart updates the selected segment and is useful for reading the active selection state or updating other UI in your application.
+Use the [SelectionChanged](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_SelectionChanged) callback on [SfSunburstChart](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html)  to respond after the current selection state is committed. This event is raised after the chart updates the selected segment and is useful for reading the active selection state or updating other UI in your application.
 
-The corresponding event arguments are [SunburstSelectionChangedEventArgs<TItem>](). The callback is observational and does not support cancellation.
+The corresponding event arguments are [SunburstSelectionChangedEventArgs<TItem>](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstSelectionChangedEventArgs-1.html). The callback is observational and does not support cancellation.
 
 ```cshtml
 @using Syncfusion.Blazor.Charts
@@ -381,22 +381,22 @@ The corresponding event arguments are [SunburstSelectionChangedEventArgs<TItem>]
 
 ![Blazor Sunburst Chart SelectionChanged event](images/events/sunburst-chart-selection-changed.webp)
 
-The SunburstSelectionChangedEventArgs<TItem> instance exposes the current selection state after the interaction completes:
+The [SunburstSelectionChangedEventArgs<TItem>](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstSelectionChangedEventArgs-1.html) instance exposes the current selection state after the interaction completes:
 
-* [EventName]() – Returns the literal `"SelectionChanged"`.
-* [SelectedPoint]() – The selected segment information, or `null` when the current selection is cleared.
-* [PreviousPoint]() – The previously selected segment information, or `null` when there was no prior selection.
-* [Source]() – The data item for the currently selected segment, or the default value when selection is cleared.
-* [PreviousSource]() – The data item for the previously selected segment, or the default value when there was no prior selection.
-* [HasSelection]() – Indicates whether the chart currently has an active selection.
+* [EventName](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstSelectionChangedEventArgs-1.html#Syncfusion_Blazor_Charts_SunburstSelectionChangedEventArgs_1_EventName) – Returns the literal `"SelectionChanged"`.
+* [SelectedPoint](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstSelectionChangedEventArgs-1.html#Syncfusion_Blazor_Charts_SunburstSelectionChangedEventArgs_1_SelectedPoint) – The selected segment information, or `null` when the current selection is cleared.
+* [PreviousPoint](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstSelectionChangedEventArgs-1.html#Syncfusion_Blazor_Charts_SunburstSelectionChangedEventArgs_1_PreviousPoint) – The previously selected segment information, or `null` when there was no prior selection.
+* [Source](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstSelectionChangedEventArgs-1.html#Syncfusion_Blazor_Charts_SunburstSelectionChangedEventArgs_1_Source) – The data item for the currently selected segment, or the default value when selection is cleared.
+* [PreviousSource](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstSelectionChangedEventArgs-1.html#Syncfusion_Blazor_Charts_SunburstSelectionChangedEventArgs_1_PreviousSource) – The data item for the previously selected segment, or the default value when there was no prior selection.
+* [HasSelection](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstSelectionChangedEventArgs-1.html#Syncfusion_Blazor_Charts_SunburstSelectionChangedEventArgs_1_HasSelection) – Indicates whether the chart currently has an active selection.
 
 N> Clicking the currently selected segment again clears the selection, and the SelectionChanged callback fires with the cleared state so external UI can synchronize with the chart.
 
 ## LegendClick
 
-The [LegendClick]() event is triggered when a user clicks a legend item. Use it to update external UI, log telemetry, or cancel the default visibility toggle that hides the related root-level hierarchy branch.
+The [LegendClick](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_LegendClick) event is triggered when a user clicks a legend item. Use it to update external UI, log telemetry, or cancel the default visibility toggle that hides the related root-level hierarchy branch.
 
-The corresponding event arguments are [SunburstLegendClickEventArgs<TItem>]().
+The corresponding event arguments are [SunburstLegendClickEventArgs<TItem>](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstLegendClickEventArgs-1.html).
 
 ```cshtml
 
@@ -477,20 +477,20 @@ The corresponding event arguments are [SunburstLegendClickEventArgs<TItem>]().
 
 ## SunburstLegendClickEventArgs properties
 
-[SunburstLegendClickEventArgs<TItem>]() is supplied to the [LegendClick]() callback and exposes the following fields:
+[SunburstLegendClickEventArgs<TItem>](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstLegendClickEventArgs-1.html) is supplied to the [LegendClick](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_LegendClick) callback and exposes the following fields:
 
 | Property | Type | Description |
 |---|---|---|
-| [EventName]() | `string` | Returns the literal `"LegendClick"`. Set by the chart — do not mutate. |
-| [Cancel]() | `bool` | Set to `true` to prevent the default visibility toggle for the legend item's root-level hierarchy branch. The default value is `false`. |
-| [LegendIndex]() | `int` | The zero-based index of the clicked legend item. Set by the chart. |
-| [Text]() | `string` | The label text of the clicked legend item. |
-| [ShapeColor]() | `string` | The marker color of the clicked legend item. |
-| [Source]() | `TItem` | Gets the original data item associated with the clicked legend item. |
+| [EventName](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstLegendClickEventArgs-1.html#Syncfusion_Blazor_Charts_SunburstLegendClickEventArgs_1_EventName) | `string` | Returns the literal `"LegendClick"`. Set by the chart — do not mutate. |
+| [Cancel](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstLegendClickEventArgs-1.html#Syncfusion_Blazor_Charts_SunburstLegendClickEventArgs_1_Cancel) | `bool` | Set to `true` to prevent the default visibility toggle for the legend item's root-level hierarchy branch. The default value is `false`. |
+| [LegendIndex](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstLegendClickEventArgs-1.html#Syncfusion_Blazor_Charts_SunburstLegendClickEventArgs_1_LegendIndex) | `int` | The zero-based index of the clicked legend item. Set by the chart. |
+| [Text](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstLegendClickEventArgs-1.html#Syncfusion_Blazor_Charts_SunburstLegendClickEventArgs_1_Text) | `string` | The label text of the clicked legend item. |
+| [ShapeColor](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstLegendClickEventArgs-1.html#Syncfusion_Blazor_Charts_SunburstLegendClickEventArgs_1_ShapeColor) | `string` | The marker color of the clicked legend item. |
+| [Source](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstLegendClickEventArgs-1.html#Syncfusion_Blazor_Charts_SunburstLegendClickEventArgs_1_Source) | `TItem` | Gets the original data item associated with the clicked legend item. |
 
 ## LegendItemRendering
 
-The [LegendItemRendering]() event fires before each legend item is rendered. Use it to customize the legend text, text color, and marker color. Setting [Cancel]() to `true` prevents that legend item from being rendered.
+The [LegendItemRendering](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_LegendItemRendering) event fires before each legend item is rendered. Use it to customize the legend text, text color, and marker color. Setting [Cancel](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstLegendItemRenderingEventArgs-1.html#Syncfusion_Blazor_Charts_SunburstLegendItemRenderingEventArgs_1_Cancel) to `true` prevents that legend item from being rendered.
 
 ```cshtml
 
@@ -571,21 +571,21 @@ The [LegendItemRendering]() event fires before each legend item is rendered. Use
 
 ## SunburstLegendItemRenderingEventArgs properties
 
-[SunburstLegendItemRenderingEventArgs<TItem>]() is supplied to the [LegendItemRendering]() callback and exposes the following fields:
+[SunburstLegendItemRenderingEventArgs<TItem>](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstLegendItemRenderingEventArgs-1.html) is supplied to the [LegendItemRendering](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_LegendItemRendering) callback and exposes the following fields:
 
 | Property | Type | Description |
 |---|---|---|
-| [EventName]() | `string` | Returns the literal `"LegendItemRendering"`. Set by the chart — do not mutate. |
-| [Cancel]() | `bool` | Set to `true` to prevent the legend item from being rendered. The default value is `false`. |
-| [LegendIndex]() | `int` | The zero-based index of the legend item being rendered. Set by the chart. |
-| [Text]() | `string` | The text of the legend item. Mutate to override the rendered label. |
-| [TextColor]() | `string` | The color of the legend item's text. Mutate to override. |
-| [ShapeColor]() | `string` | The color of the legend item's marker. Mutate to override. |
-| [Source]() | `TItem` | Gets the original data item associated with the legend item. |
+| [EventName](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstLegendItemRenderingEventArgs-1.html#Syncfusion_Blazor_Charts_SunburstLegendItemRenderingEventArgs_1_EventName) | `string` | Returns the literal `"LegendItemRendering"`. Set by the chart — do not mutate. |
+| [Cancel](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstLegendItemRenderingEventArgs-1.html#Syncfusion_Blazor_Charts_SunburstLegendItemRenderingEventArgs_1_Cancel) | `bool` | Set to `true` to prevent the legend item from being rendered. The default value is `false`. |
+| [LegendIndex](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstLegendItemRenderingEventArgs-1.html#Syncfusion_Blazor_Charts_SunburstLegendItemRenderingEventArgs_1_LegendIndex) | `int` | The zero-based index of the legend item being rendered. Set by the chart. |
+| [Text](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstLegendItemRenderingEventArgs-1.html#Syncfusion_Blazor_Charts_SunburstLegendItemRenderingEventArgs_1_Text) | `string` | The text of the legend item. Mutate to override the rendered label. |
+| [TextColor](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstLegendItemRenderingEventArgs-1.html#Syncfusion_Blazor_Charts_SunburstLegendItemRenderingEventArgs_1_TextColor) | `string` | The color of the legend item's text. Mutate to override. |
+| [ShapeColor](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstLegendItemRenderingEventArgs-1.html#Syncfusion_Blazor_Charts_SunburstLegendItemRenderingEventArgs_1_ShapeColor) | `string` | The color of the legend item's marker. Mutate to override. |
+| [Source](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstLegendItemRenderingEventArgs-1.html#Syncfusion_Blazor_Charts_SunburstLegendItemRenderingEventArgs_1_Source) | `TItem` | Gets the original data item associated with the legend item. |
 
 ## DataLabelRendering
 
-The [DataLabelRendering]() event fires before each data label is rendered. Use it to override the rendered text or font style, or cancel the label entirely.
+The [DataLabelRendering](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_DataLabelRendering) event fires before each data label is rendered. Use it to override the rendered text or font style, or cancel the label entirely.
 
 ```cshtml
 
@@ -664,19 +664,19 @@ The [DataLabelRendering]() event fires before each data label is rendered. Use i
 
 ## SunburstDataLabelRenderingEventArgs properties
 
-[SunburstDataLabelRenderingEventArgs<TItem>]() is supplied to the [DataLabelRendering]() callback and exposes the following fields:
+[SunburstDataLabelRenderingEventArgs<TItem>](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstDataLabelRenderingEventArgs-1.html) is supplied to the [DataLabelRendering](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_DataLabelRendering) callback and exposes the following fields:
 
 | Property | Type | Description |
 |---|---|---|
-| [EventName]() | `string` | Returns the literal `"DataLabelRendering"`. Set by the chart — do not mutate. |
-| [Cancel]() | `bool` | Set to `true` to prevent the data label from being rendered. The default value is `false`. |
-| [Text]() | `string` | The text of the data label. Mutate to override the rendered text. |
-| [Font]() | [SunburstFontModel]() | The font style applied to the data label. Mutate [Color](), [FontSize](), [FontFamily](), [FontWeight](), [FontStyle](), or [Opacity]() to override the appearance. |
-| [Source]() | `TItem` | Gets the original data item associated with the data label. |
+| [EventName](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstDataLabelRenderingEventArgs-1.html#Syncfusion_Blazor_Charts_SunburstDataLabelRenderingEventArgs_1_EventName) | `string` | Returns the literal `"DataLabelRendering"`. Set by the chart — do not mutate. |
+| [Cancel](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstDataLabelRenderingEventArgs-1.html#Syncfusion_Blazor_Charts_SunburstDataLabelRenderingEventArgs_1_Cancel) | `bool` | Set to `true` to prevent the data label from being rendered. The default value is `false`. |
+| [Text](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstDataLabelRenderingEventArgs-1.html#Syncfusion_Blazor_Charts_SunburstDataLabelRenderingEventArgs_1_Text) | `string` | The text of the data label. Mutate to override the rendered text. |
+| [Font](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstDataLabelRenderingEventArgs-1.html#Syncfusion_Blazor_Charts_SunburstDataLabelRenderingEventArgs_1_Font) | [SunburstFontModel](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstFontModel.html) | The font style applied to the data label. Mutate [Color](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstFontModel.html#Syncfusion_Blazor_Charts_SunburstFontModel_Color), [FontSize](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstFontModel.html#Syncfusion_Blazor_Charts_SunburstFontModel_FontSize), [FontFamily](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstFontModel.html#Syncfusion_Blazor_Charts_SunburstFontModel_FontFamily), [FontWeight](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstFontModel.html#Syncfusion_Blazor_Charts_SunburstFontModel_FontWeight), [FontStyle](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstFontModel.html#Syncfusion_Blazor_Charts_SunburstFontModel_FontStyle), or [Opacity](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstFontModel.html#Syncfusion_Blazor_Charts_SunburstFontModel_Opacity) to override the appearance. |
+| [Source](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstDataLabelRenderingEventArgs-1.html#Syncfusion_Blazor_Charts_SunburstDataLabelRenderingEventArgs_1_Source) | `TItem` | Gets the original data item associated with the data label. |
 
 ## SegmentRendering
 
-The [SegmentRendering]() event fires before each Sunburst segment is rendered. Use it to override the segment color based on its level or root label, or to skip individual segments.
+The [SegmentRendering](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_SegmentRendering) event fires before each Sunburst segment is rendered. Use it to override the segment color based on its level or root label, or to skip individual segments.
 
 ```cshtml
 
@@ -752,20 +752,20 @@ The [SegmentRendering]() event fires before each Sunburst segment is rendered. U
 
 ## SunburstSegmentRenderingEventArgs properties
 
-[SunburstSegmentRenderingEventArgs<TItem>]() is supplied to the [SegmentRendering]() callback and exposes the following fields:
+[SunburstSegmentRenderingEventArgs<TItem>](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstSegmentRenderingEventArgs-1.html) is supplied to the [SegmentRendering](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_SegmentRendering) callback and exposes the following fields:
 
 | Property | Type | Description |
 |---|---|---|
-| [EventName]() | `string` | Returns the literal `"SegmentRendering"`. Set by the chart — do not mutate. |
-| [Cancel]() | `bool` | Set to `true` to prevent the segment from being rendered. The default value is `false`. |
-| [Color]() | `string` | The fill color of the segment. Mutate to override based on level or root label. |
-| [LevelIndex]() | `int` | The zero-based index of the hierarchy level being rendered. The top-level, innermost ring is `0`. Set by the chart. |
-| [RootLabel]() | `string` | The label of the segment's top-level ancestor. Set by the chart. |
-| [Source]() | `TItem` | Gets the original data item associated with the segment. |
+| [EventName](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstSegmentRenderingEventArgs-1.html#Syncfusion_Blazor_Charts_SunburstSegmentRenderingEventArgs_1_EventName) | `string` | Returns the literal `"SegmentRendering"`. Set by the chart — do not mutate. |
+| [Cancel](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstSegmentRenderingEventArgs-1.html#Syncfusion_Blazor_Charts_SunburstSegmentRenderingEventArgs_1_Cancel) | `bool` | Set to `true` to prevent the segment from being rendered. The default value is `false`. |
+| [Color](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstSegmentRenderingEventArgs-1.html#Syncfusion_Blazor_Charts_SunburstSegmentRenderingEventArgs_1_Color) | `string` | The fill color of the segment. Mutate to override based on level or root label. |
+| [LevelIndex](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstSegmentRenderingEventArgs-1.html#Syncfusion_Blazor_Charts_SunburstSegmentRenderingEventArgs_1_LevelIndex) | `int` | The zero-based index of the hierarchy level being rendered. The top-level, innermost ring is `0`. Set by the chart. |
+| [RootLabel](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstSegmentRenderingEventArgs-1.html#Syncfusion_Blazor_Charts_SunburstSegmentRenderingEventArgs_1_RootLabel) | `string` | The label of the segment's top-level ancestor. Set by the chart. |
+| [Source](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstSegmentRenderingEventArgs-1.html#Syncfusion_Blazor_Charts_SunburstSegmentRenderingEventArgs_1_Source) | `TItem` | Gets the original data item associated with the segment. |
 
 ## TooltipRendering
 
-The [TooltipRendering]() event fires before each tooltip is rendered. Use it to override the tooltip text and appearance, or cancel the tooltip entirely.
+The [TooltipRendering](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_TooltipRendering) event fires before each tooltip is rendered. Use it to override the tooltip text and appearance, or cancel the tooltip entirely.
 
 ```cshtml
 
@@ -842,25 +842,25 @@ The [TooltipRendering]() event fires before each tooltip is rendered. Use it to 
 
 ## SunburstTooltipRenderingEventArgs properties
 
-[SunburstTooltipRenderingEventArgs<TItem>]() is supplied to the [TooltipRendering]() callback and exposes the following fields:
+[SunburstTooltipRenderingEventArgs<TItem>](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstTooltipRenderingEventArgs-1.html) is supplied to the [TooltipRendering](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_TooltipRendering) callback and exposes the following fields:
 
 | Property | Type | Description |
 |---|---|---|
-| [EventName]() | `string` | Returns the literal `"TooltipRendering"`. Set by the chart — do not mutate. |
-| [Cancel]() | `bool` | Set to `true` to prevent the tooltip from being displayed. The default value is `false`. |
-| [Text]() | `string` | The body text of the tooltip. Mutate to override. |
-| [HeaderText]() | `string` | The header text of the tooltip. Mutate to override. |
-| [Fill]() | `string` | The background fill color of the tooltip. Mutate to override. The default value is `string.Empty`, which uses the theme-defined tooltip background. |
-| [Opacity]() | `double` | The opacity of the tooltip, between `0` and `1`. The default value is `0.75`. |
-| [Font]() | [SunburstFontModel]() | The font style applied to the tooltip body text. Mutate fields to override. |
-| [HeaderFont]() | SunburstFontModel | The font style applied to the tooltip header line. Mutate fields to override. |
-| [HeaderLineColor]() | `string` | The color of the separator line drawn between the header and body when [SunburstTooltipSettings.ShowHeaderLine]() is true. The default value is `string.Empty`. |
-| [Point]() | [SunburstPointInfo]() | Information about the data point under the cursor. Exposes [Label]() and [Value](). Set by the chart — do not reassign. |
-| [Source]() | `TItem` | Gets the original data item associated with the tooltip. |
+| [EventName](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstTooltipRenderingEventArgs-1.html#Syncfusion_Blazor_Charts_SunburstTooltipRenderingEventArgs_1_EventName) | `string` | Returns the literal `"TooltipRendering"`. Set by the chart — do not mutate. |
+| [Cancel](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstTooltipRenderingEventArgs-1.html#Syncfusion_Blazor_Charts_SunburstTooltipRenderingEventArgs_1_Cancel) | `bool` | Set to `true` to prevent the tooltip from being displayed. The default value is `false`. |
+| [Text](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstTooltipRenderingEventArgs-1.html#Syncfusion_Blazor_Charts_SunburstTooltipRenderingEventArgs_1_Text) | `string` | The body text of the tooltip. Mutate to override. |
+| [HeaderText](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstTooltipRenderingEventArgs-1.html#Syncfusion_Blazor_Charts_SunburstTooltipRenderingEventArgs_1_HeaderText) | `string` | The header text of the tooltip. Mutate to override. |
+| [Fill](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstTooltipRenderingEventArgs-1.html#Syncfusion_Blazor_Charts_SunburstTooltipRenderingEventArgs_1_Fill) | `string` | The background fill color of the tooltip. Mutate to override. The default value is `string.Empty`, which uses the theme-defined tooltip background. |
+| [Opacity](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstTooltipRenderingEventArgs-1.html#Syncfusion_Blazor_Charts_SunburstTooltipRenderingEventArgs_1_Opacity) | `double` | The opacity of the tooltip, between `0` and `1`. The default value is `0.75`. |
+| [Font](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstTooltipRenderingEventArgs-1.html#Syncfusion_Blazor_Charts_SunburstTooltipRenderingEventArgs_1_Font) | [SunburstFontModel](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstFontModel.html) | The font style applied to the tooltip body text. Mutate fields to override. |
+| [HeaderFont](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstTooltipRenderingEventArgs-1.html#Syncfusion_Blazor_Charts_SunburstTooltipRenderingEventArgs_1_HeaderFont) | SunburstFontModel | The font style applied to the tooltip header line. Mutate fields to override. |
+| [HeaderLineColor](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstTooltipRenderingEventArgs-1.html#Syncfusion_Blazor_Charts_SunburstTooltipRenderingEventArgs_1_HeaderLineColor) | `string` | The color of the separator line drawn between the header and body when [SunburstTooltipSettings.ShowHeaderLine](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstTooltipSettings.html#Syncfusion_Blazor_Charts_SunburstTooltipSettings_ShowHeaderLine) is true. The default value is `string.Empty`. |
+| [Point](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstTooltipRenderingEventArgs-1.html#Syncfusion_Blazor_Charts_SunburstTooltipRenderingEventArgs_1_Point) | [SunburstPointInfo](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstPointInfo.html) | Information about the data point under the cursor. Exposes [Label](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstPointInfo.html#Syncfusion_Blazor_Charts_SunburstPointInfo_Label) and [Value](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstPointInfo.html#Syncfusion_Blazor_Charts_SunburstPointInfo_Value). Set by the chart — do not reassign. |
+| [Source](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstTooltipRenderingEventArgs-1.html#Syncfusion_Blazor_Charts_SunburstTooltipRenderingEventArgs_1_Source) | `TItem` | Gets the original data item associated with the tooltip. |
 
 ## Loaded
 
-The [Loaded]() event fires once after the Sunburst chart has been initialized and rendered. It is the right place to run post-load configuration or toast the user that the chart is ready.
+The [Loaded](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_Loaded) event fires once after the Sunburst chart has been initialized and rendered. It is the right place to run post-load configuration or toast the user that the chart is ready.
 
 ```cshtml
 
@@ -933,19 +933,19 @@ The [Loaded]() event fires once after the Sunburst chart has been initialized an
 
 ## SunburstLoadedEventArgs properties
 
-[SunburstLoadedEventArgs]() is supplied to the [Loaded]() callback and exposes the following field:
+[SunburstLoadedEventArgs](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstLoadedEventArgs.html) is supplied to the [Loaded](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_Loaded) callback and exposes the following field:
 
 | Property | Type | Description |
 |---|---|---|
-| [EventName]() | `string` | Returns the literal `"Loaded"`. Read-only. |
+| [EventName](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstLoadedEventArgs.html#Syncfusion_Blazor_Charts_SunburstLoadedEventArgs_EventName) | `string` | Returns the literal [Loaded](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_Loaded). Read-only. |
 
 ## PrintCompleted and exporting hooks
 
-The Blazor Sunburst Chart exposes synchronous `Action` callbacks for the print and export workflows initiated by [PrintAsync]() and [ExportAsync](). They are not `EventCallback` instances because they are invoked by internal orchestration rather than by a user gesture.
+The Blazor Sunburst Chart exposes synchronous `Action` callbacks for the print and export workflows initiated by [PrintAsync](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_PrintAsync) and [ExportAsync](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_ExportAsync_Syncfusion_Blazor_Charts_ExportType_System_String_System_Nullable_Syncfusion_PdfExport_PdfPageOrientation__System_Boolean_System_Boolean_). They are not `EventCallback` instances because they are invoked by internal orchestration rather than by a user gesture.
 
-* [PrintCompleted]() (`Action`) – Fires after the chart's print workflow has been submitted to the browser.
-* [Exporting]() (`Action<ChartExportEventArgs>`) – Fires before an export is performed. Use `Cancel = true` to skip the export, or override [Width](), [Height](), or the in-progress `Workbook` for visual / data exports.
-* [ExportCompleted]() (`Action<ExportEventArgs>`) – Fires after the export completes. Receives the resulting [DataUrl]() when ExportAsync was called with `allowDownload = false`.
+* [PrintCompleted](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_PrintCompleted) (`Action`) – Fires after the chart's print workflow has been submitted to the browser.
+* [Exporting](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_Exporting) (`Action<ChartExportEventArgs>`) – Fires before an export is performed. Use `Cancel = true` to skip the export, or override [Width](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartExportEventArgs.html#Syncfusion_Blazor_Charts_ChartExportEventArgs_Height), [Height](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartExportEventArgs.html#Syncfusion_Blazor_Charts_ChartExportEventArgs_Width), or the in-progress [Workbook](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartExportEventArgs.html#Syncfusion_Blazor_Charts_ChartExportEventArgs_Workbook) for visual / data exports.
+* [ExportCompleted](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_ExportCompleted) (`Action<ExportEventArgs>`) – Fires after the export completes. Receives the resulting `DataUrl` when ExportAsync was called with `allowDownload = false`.
 
 ```cshtml
 
@@ -1036,39 +1036,39 @@ The Blazor Sunburst Chart exposes synchronous `Action` callbacks for the print a
 
 ## SfSunburstChart event callbacks
 
-The following tables list the callbacks exposed by the [SfSunburstChart]() component, the event arguments they receive, and the default [EventName]() value.
+The following tables list the callbacks exposed by the [SfSunburstChart](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html)  component, the event arguments they receive, and the default EventName value.
 
 ### Interaction events
 
 | Event | EventArgs | EventName | Cancelable |
 |---|---|---|---|
-| [Loaded]() | [SunburstLoadedEventArgs]() | Loaded | No |
-| [PointClick]() | [SunburstPointClickEventArgs<TItem>]() | PointClick | No |
-| [LegendClick]() | [SunburstLegendClickEventArgs<TItem>]() | LegendClick | Yes |
-| [SelectionChanged]() | [SunburstSelectionChangedEventArgs<TItem>]() | SelectionChanged | No |
-| [DrillDownStarting]() | [SunburstDrillStartingEventArgs<TItem>]() | DrillDownStarting | Yes |
-| [DrillDownCompleted]() | [SunburstDrillEventArgs<TItem>]() | DrillDownCompleted | No |
-| [DrillUpStarting]() | SunburstDrillStartingEventArgs<TItem> | DrillUpStarting | Yes |
-| [DrillUpCompleted]() | SunburstDrillEventArgs<TItem> | DrillUpCompleted | No |
-| [PrintCompleted]() | `Action` (no args) | n/a | No |
+| [Loaded](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_Loaded) | [SunburstLoadedEventArgs](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstLoadedEventArgs.html) | Loaded | No |
+| [PointClick](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_PointClick) | [SunburstPointClickEventArgs<TItem>](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstPointClickEventArgs-1.html) | PointClick | No |
+| [LegendClick](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_LegendClick) | [SunburstLegendClickEventArgs<TItem>](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstLegendClickEventArgs-1.html) | LegendClick | Yes |
+| [SelectionChanged](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_SelectionChanged) | [SunburstSelectionChangedEventArgs<TItem>](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstSelectionChangedEventArgs-1.html) | SelectionChanged | No |
+| [DrillDownStarting](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_DrillDownStarting) | [SunburstDrillStartingEventArgs<TItem>](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstDrillStartingEventArgs-1.html) | DrillDownStarting | Yes |
+| [DrillDownCompleted](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_DrillDownCompleted) | [SunburstDrillEventArgs<TItem>](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstDrillEventArgs-1.html) | DrillDownCompleted | No |
+| [DrillUpStarting](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_DrillUpStarting) | [SunburstDrillStartingEventArgs<TItem>](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstDrillStartingEventArgs-1.html) | DrillUpStarting | Yes |
+| [DrillUpCompleted](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_DrillUpCompleted) | [SunburstDrillEventArgs<TItem>](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstDrillEventArgs-1.html) | DrillUpCompleted | No |
+| [PrintCompleted](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_PrintCompleted) | `Action` (no args) | n/a | No |
 
 ### Rendering events
 
 | Event | EventArgs | EventName | Cancelable |
 |---|---|---|---|
-| [LegendItemRendering]() | [SunburstLegendItemRenderingEventArgs<TItem>]() | LegendItemRendering | Yes |
-| [DataLabelRendering]() | [SunburstDataLabelRenderingEventArgs<TItem>]() | DataLabelRendering | Yes |
-| [SegmentRendering]() | [SunburstSegmentRenderingEventArgs<TItem>]() | SegmentRendering | Yes |
-| [TooltipRendering]() | [SunburstTooltipRenderingEventArgs<TItem>]() | TooltipRendering | Yes |
+| [LegendItemRendering](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_LegendItemRendering) | [SunburstLegendItemRenderingEventArgs<TItem>](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstLegendItemRenderingEventArgs-1.html) | LegendItemRendering | Yes |
+| [DataLabelRendering](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_DataLabelRendering) | [SunburstDataLabelRenderingEventArgs<TItem>](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstDataLabelRenderingEventArgs-1.html) | DataLabelRendering | Yes |
+| [SegmentRendering](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_SegmentRendering) | [SunburstSegmentRenderingEventArgs<TItem>](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstSegmentRenderingEventArgs-1.html) | SegmentRendering | Yes |
+| [TooltipRendering](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_TooltipRendering) | [SunburstTooltipRenderingEventArgs<TItem>](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstTooltipRenderingEventArgs-1.html) | TooltipRendering | Yes |
 
 ### Export hooks
 
 | Event | EventArgs | Cancelable |
 |---|---|---|
-| [Exporting]() | `ChartExportEventArgs` | Yes ([Cancel]()) |
-| [ExportCompleted]() | `ExportEventArgs` | No |
+| [Exporting](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_Exporting) | `ChartExportEventArgs` | Yes |
+| [ExportCompleted](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_ExportCompleted) | `ExportEventArgs` | No |
 
-N> `Action` callbacks ([LegendItemRendering](), [DataLabelRendering](), [SegmentRendering](), [TooltipRendering](), Exporting, ExportCompleted, [PrintCompleted]()) are invoked synchronously by the chart. `EventCallback` callbacks ([Loaded](), [PointClick](), [LegendClick](), [SelectionChanged](), [DrillDownStarting](), [DrillDownCompleted](), [DrillUpStarting](), [DrillUpCompleted]()) support Blazor's asynchronous dispatch and can be used with `async` / `await`.
+N> `Action` callbacks ([LegendItemRendering](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_LegendItemRendering), [DataLabelRendering](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_DataLabelRendering), [SegmentRendering](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_SegmentRendering), [TooltipRendering](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_TooltipRendering), Exporting, ExportCompleted, [PrintCompleted](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_PrintCompleted)) are invoked synchronously by the chart. `EventCallback` callbacks ([Loaded](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_Loaded), [PointClick](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_PointClick), [LegendClick](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_LegendClick), [SelectionChanged](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_SelectionChanged), [DrillDownStarting](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_DrillDownStarting), [DrillDownCompleted](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_DrillDownCompleted), [DrillUpStarting](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_DrillUpStarting), [DrillUpCompleted](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_DrillUpCompleted)) support Blazor's asynchronous dispatch and can be used with `async` / `await`.
 
 ## See also
 

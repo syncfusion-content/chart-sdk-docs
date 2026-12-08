@@ -11,7 +11,7 @@ appliesto: UI Component Suite, Chart SDK
 
 # Blazor Sunburst Chart Legend
 
-The legend provides a visual key for the top-level (root) categories of a `Blazor Sunburst Chart`. It helps users identify what each color in the chart represents, and clicking a legend item can interactively show or hide the related segment group. Legends are recommended whenever the chart contains more than one root category and is being read in a context where quick lookup is important. By making the chart an interactive Sunburst Chart, the legend becomes a powerful tool for understanding hierarchical data visualization across your multi-level pie chart.
+The legend provides a visual key for the top-level (root) categories of a [Blazor Sunburst Chart](https://www.syncfusion.com/blazor-components/blazor-sunburst-chart). It helps users identify what each color in the chart represents, and clicking a legend item can interactively show or hide the related segment group. Legends are recommended whenever the chart contains more than one root category and is being read in a context where quick lookup is important. By making the chart an interactive Sunburst Chart, the legend becomes a powerful tool for understanding hierarchical data visualization across your multi-level pie chart.
 
 The legend of the Blazor Sunburst Chart can be enabled and customized using the [SunburstLegendSettings](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstLegendSettings.html) child component.
 

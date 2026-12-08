@@ -11,13 +11,13 @@ appliesto: UI Component Suite, Chart SDK
 
 # Blazor Sunburst Chart Print and Export
 
-The print and export features capture the rendered `Blazor Sunburst Chart` so it can be shared, archived, or embedded in reports and presentations. Printing sends the current chart to the browser print dialog, while exporting generates a file in a chosen format without altering the live chart state.
+The print and export features capture the rendered [Blazor Sunburst Chart](https://www.syncfusion.com/blazor-components/blazor-sunburst-chart) so it can be shared, archived, or embedded in reports and presentations. Printing sends the current chart to the browser print dialog, while exporting generates a file in a chosen format without altering the live chart state.
 
-The Blazor Sunburst Chart can be printed and exported using the [PrintAsync]() and [ExportAsync]() methods of [SfSunburstChart]().
+The Blazor Sunburst Chart can be printed and exported using the [PrintAsync](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_PrintAsync) and [ExportAsync](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_ExportAsync_Syncfusion_Blazor_Charts_ExportType_System_String_System_Nullable_Syncfusion_PdfExport_PdfPageOrientation__System_Boolean_System_Boolean_) methods of [SfSunburstChart]().
 
 ## Print
 
-The [PrintAsync]() method opens the browser print dialog and lets users print the Sunburst Chart with the current drill state, title, data labels, legend, breadcrumbs, and theme applied. The appearance and availability of the print options are determined by the user's browser and operating system.
+The [PrintAsync](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_PrintAsync) method opens the browser print dialog and lets users print the Sunburst Chart with the current drill state, title, data labels, legend, breadcrumbs, and theme applied. The appearance and availability of the print options are determined by the user's browser and operating system.
 
 ```cshtml
 
@@ -94,13 +94,13 @@ The [PrintAsync]() method opens the browser print dialog and lets users print th
 
 ## Export
 
-The [ExportAsync]() method exports the currently rendered Sunburst Chart to the specified file format. It accepts the following parameters:
+The [ExportAsync](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_ExportAsync_Syncfusion_Blazor_Charts_ExportType_System_String_System_Nullable_Syncfusion_PdfExport_PdfPageOrientation__System_Boolean_System_Boolean_) method exports the currently rendered Sunburst Chart to the specified file format. It accepts the following parameters:
 
-* [Type]() – The export format as an [ExportType]() enum value: `PNG`, `JPEG`, `SVG`, `PDF`, `XLSX`, or `CSV`.
-* [FileName]() – The name of the exported file. The file extension is appended automatically based on the selected format.
-* [Orientation]() – The page orientation for `PDF` export: `PdfPageOrientation.Portrait` or `PdfPageOrientation.Landscape`. This parameter is ignored for other formats.
-* [AllowDownload]() – When `true`, the browser downloads the exported file. When `false`, the generated content is returned as a Data URL string instead. The default value is `true`.
-* [IsBase64]() – When `true` and AllowDownload is `false`, the generated content is returned as a Base64 string instead of a Data URL. The default value is `false`.
+* `Type` – The export format as an [ExportType](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ExportType.html) enum value: `PNG`, `JPEG`, `SVG`, `PDF`, `XLSX`, or `CSV`.
+* `FileName` – The name of the exported file. The file extension is appended automatically based on the selected format.
+* `Orientation` – The page orientation for `PDF` export: `PdfPageOrientation.Portrait` or `PdfPageOrientation.Landscape`. This parameter is ignored for other formats.
+* `AllowDownload` – When `true`, the browser downloads the exported file. When `false`, the generated content is returned as a Data URL string instead. The default value is `true`.
+* `IsBase64` – When `true` and AllowDownload is `false`, the generated content is returned as a Base64 string instead of a Data URL. The default value is `false`.
 
 The following example exports the chart as a `PNG` image.
 
@@ -179,7 +179,7 @@ The following example exports the chart as a `PNG` image.
 
 ### Export to PDF with page orientation
 
-The `PDF` export supports page orientation through the [Orientation]() parameter. Set `PdfPageOrientation.Landscape` or `PdfPageOrientation.Portrait` to control the layout of the exported page. The Orientation parameter requires the `Syncfusion.PdfExport` namespace.
+The `PDF` export supports page orientation through the `Orientation` parameter. Set `PdfPageOrientation.Landscape` or `PdfPageOrientation.Portrait` to control the layout of the exported page. The Orientation parameter requires the `Syncfusion.PdfExport` namespace.
 
 ```cshtml
 
@@ -255,11 +255,11 @@ The `PDF` export supports page orientation through the [Orientation]() parameter
 
 ![Blazor Sunburst Chart exported as PDF](images/print-export/sunburst-chart-export-pdf.webp)
 
-N> **Supported export formats:** [ExportAsync]() renders the visual chart to `PNG`, `JPEG`, `SVG`, and `PDF`, and writes the generated hierarchy data to `XLSX` and `CSV`.
+N> **Supported export formats:** [ExportAsync](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_ExportAsync_Syncfusion_Blazor_Charts_ExportType_System_String_System_Nullable_Syncfusion_PdfExport_PdfPageOrientation__System_Boolean_System_Boolean_) renders the visual chart to `PNG`, `JPEG`, `SVG`, and `PDF`, and writes the generated hierarchy data to `XLSX` and `CSV`.
 
 ## Export the hierarchy data as XLSX or CSV
 
-The Blazor Sunburst Chart supports exporting not only the rendered chart, but also the generated hierarchical data. Passing `ExportType.XLSX` or `ExportType.CSV` to the [ExportAsync]() method writes a parent-first flattened representation of the hierarchy with [Id](), [ParentId](), [Label](), and [Value]() columns. This is useful when the underlying data needs to be shared for further analysis in a spreadsheet.
+The Blazor Sunburst Chart supports exporting not only the rendered chart, but also the generated hierarchical data. Passing `ExportType.XLSX` or `ExportType.CSV` to the [ExportAsync](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_ExportAsync_Syncfusion_Blazor_Charts_ExportType_System_String_System_Nullable_Syncfusion_PdfExport_PdfPageOrientation__System_Boolean_System_Boolean_) method writes a parent-first flattened representation of the hierarchy with [Id](), [ParentId](), [Label](), and [Value]() columns. This is useful when the underlying data needs to be shared for further analysis in a spreadsheet.
 
 ```cshtml
 
@@ -334,7 +334,7 @@ The Blazor Sunburst Chart supports exporting not only the rendered chart, but al
 
 ![Blazor Sunburst Chart exported as XLSX](images/print-export/sunburst-chart-export-xlsx.webp)
 
-N> You can customize or cancel an export through the [Exporting]() event and get notified when the print or export workflow finishes through the [PrintCompleted]() and [ExportCompleted]() events. For details and code examples, see the [PrintCompleted and exporting hooks](./events#printcompleted-and-exporting-hooks) section of the Events page.
+N> You can customize or cancel an export through the [Exporting](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_Exporting) event and get notified when the print or export workflow finishes through the [PrintCompleted](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_PrintCompleted) and [ExportCompleted](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_ExportCompleted) events. For details and code examples, see the [PrintCompleted and exporting hooks](./events#printcompleted-and-exporting-hooks) section of the Events page.
 
 ## See also
 

@@ -11,7 +11,7 @@ appliesto: UI Component Suite, Chart SDK
 
 # Blazor Sunburst Chart Animation
 
-The animation feature adds an entrance effect to the `Blazor Sunburst Chart`, so the rings and segments are revealed smoothly when the chart first renders. It is most useful when you want the chart to feel responsive and visually engaging on the page rather than appearing suddenly.
+The animation feature adds an entrance effect to the [Blazor Sunburst Chart](https://www.syncfusion.com/blazor-components/blazor-sunburst-chart), so the rings and segments are revealed smoothly when the chart first renders. It is most useful when you want the chart to feel responsive and visually engaging on the page rather than appearing suddenly.
 
 The animation of the Blazor Sunburst Chart can be enabled and customized using the [EnableAnimation](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_EnableAnimation) and [AnimationType](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_AnimationType) properties on [SfSunburstChart](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart).
 
