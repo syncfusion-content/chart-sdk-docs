@@ -15,7 +15,7 @@ The appearance of the `Blazor 3D Circular Chart` determines how slices and the s
 
 The appearance of the Blazor 3D Circular Chart is configured through properties on `SfCircularChart3D` and `CircularChart3DSeries`, and through the `CircularChart3DBorder`, `CircularChart3DMargin`, `CircularChart3DTitleStyle`, and `CircularChart3DSubTitleStyle` child components.
 
-N> **Default values:** `Depth` is `30`, `Tilt` is `-45`, `RotationAngle` is `0`, `EnableRotation` is `false`, `Theme` is `Bootstrap5`, `Background` is empty and uses the background resolved from the active theme, `CircularChart3DBorder.Color` is `transparent`, `CircularChart3DBorder.Width` is `0`, the default margins are `10` on each side of `CircularChart3DMargin`, `EnableAnimation` is `true`, and `ExplodeOffset` is `30%`.
+N> **Default values:** `Depth` is `50`, `Tilt` is `0`, `RotationAngle` is `0`, `EnableRotation` is `false`, `Theme` is `Bootstrap5`, `Background` is empty and uses the background resolved from the active theme, `CircularChart3DBorder.Color` is empty, which renders a transparent border, `CircularChart3DBorder.Width` is `0`, the default margins are `10` on each side of `CircularChart3DMargin`, `EnableAnimation` is `true`, and `ExplodeOffset` is `30%`.
 
 ## Built-in themes
 
@@ -223,7 +223,7 @@ Use the `BackgroundImage` property of `SfCircularChart3D` to render an image beh
 
 ## Chart border
 
-Add a visible border around the chart area using the `CircularChart3DBorder` child component. Set the `Color` and `Width` of the border; the border is rendered only when `Width` is greater than `0`. The default value of `Color` is `transparent` and the default value of `Width` is `0`.
+Add a visible border around the chart area using the `CircularChart3DBorder` child component. Set the `Color` and `Width` of the border; the border is rendered only when `Width` is greater than `0`. The default value of `Color` is an empty string, which renders a transparent border, and the default value of `Width` is `0`.
 
 ```cshtml
 
@@ -305,8 +305,8 @@ Use the `CircularChart3DMargin` child component to control the spacing between t
 
 The 3D view of the chart is controlled by the `Depth`, `Tilt`, and `RotationAngle` properties of `SfCircularChart3D`. Together these properties define the thickness of the slices and the angle from which the chart is viewed.
 
-* `Depth`: Specifies the thickness of the slices in pixels. The default value is `30`. Setting it to `0` renders a flat equivalent of the chart.
-* `Tilt`: Specifies the tilt angle in degrees about the horizontal axis. The default value is `-45`. Negative values expose the top face and the front wall of the slices.
+* `Depth`: Specifies the thickness of the slices in pixels. The default value is `50`. Setting it to `0` renders a flat equivalent of the chart.
+* `Tilt`: Specifies the tilt angle in degrees about the horizontal axis. The default value is `0`, which looks straight at the top face. Negative values expose the top face and the front wall of the slices.
 * `RotationAngle`: Specifies the rotation angle in degrees about the central axis. The default value is `0`.
 
 ```cshtml

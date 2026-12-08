@@ -15,7 +15,7 @@ The tooltip of the `Blazor 3D Circular Chart` displays information about a slice
 
 The tooltip is configured through the `CircularChart3DTooltipSettings` child component of `SfCircularChart3D`. Its text style and border are configured through the `CircularChart3DTooltipTextStyle` and `CircularChart3DBorder` components.
 
-N> **Default values:** `Enable` is `false`, `Format` is `${point.x} : <b>${point.y}</b>`, `Opacity` is `0.9`, `EnableAnimation` is `true`, `Duration` is `300`, `FadeOutDuration` is `1000`, `EnableTextWrap` is `false`, and `EnableMarker` is `true`.
+N> **Default values:** `Enable` is `false`, `Format` is empty, which uses `${point.x} : <b>${point.y}</b>`, `Opacity` is `null`, which uses the theme value, `EnableAnimation` is `true`, `Duration` is `300`, `FadeOutDuration` is `1000`, `EnableTextWrap` is `false`, and `EnableMarker` is `true`.
 
 ## Enabling tooltips
 

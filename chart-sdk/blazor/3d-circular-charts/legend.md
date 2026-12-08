@@ -267,7 +267,7 @@ When the legend items do not fit in the available area, the legend is split into
 
 ### Legend title
 
-The `Title` property adds a title to the legend. The `TitlePosition` property places it at the `Top`, `Left`, or `Right` of the legend by using the `Chart3DLegendTitlePosition` enum. The `MaximumTitleWidth` property restricts the title width in pixels, and the `CircularChart3DLegendTitleStyle` component customizes the title font through the `Size`, `Color`, `FontFamily`, `FontWeight`, `FontStyle`, and `Opacity` properties.
+The `Title` property adds a title to the legend. The `TitlePosition` property places it at the `Top`, `Bottom`, `Right`, or `Left` of the legend by using the `Chart3DLegendTitlePosition` enum. The `MaximumTitleWidth` property restricts the title width in pixels, and the `CircularChart3DLegendTitleStyle` component customizes the title font through the `Size`, `Color`, `FontFamily`, `FontWeight`, `FontStyle`, and `Opacity` properties.
 
 ```cshtml
 
@@ -386,7 +386,7 @@ The `ShapeWidth` and `ShapeHeight` properties set the size of the legend shape i
 
 ### Text wrap and overflow
 
-The `TextWrap` property wraps long legend text, and the `TextOverflow` property specifies whether text that still exceeds the available width is shortened with `Clip` or `Ellipse`. Use the `MaximumLabelWidth` property to restrict the width of each legend label in pixels.
+The `TextWrap` property wraps long legend text, and the `TextOverflow` property specifies whether text that still exceeds the available width is shortened with `Clip` or `Ellipse`. Use the `MaxWidth` property to restrict the width of each legend label in pixels.
 
 ```cshtml
 
@@ -394,7 +394,7 @@ The `TextWrap` property wraps long legend text, and the `TextOverflow` property 
 @using Syncfusion.Blazor.Chart3D
 
 <SfCircularChart3D Title="Mobile Browser Statistics">
-    <CircularChart3DLegendSettings Visible="true" Position="LegendPosition.Right" MaximumLabelWidth="80" TextWrap="TextWrap.Wrap" TextOverflow="LabelOverflow.Ellipse"></CircularChart3DLegendSettings>
+    <CircularChart3DLegendSettings Visible="true" Position="LegendPosition.Right" MaxWidth="80" TextWrap="TextWrap.Wrap" TextOverflow="LabelOverflow.Ellipse"></CircularChart3DLegendSettings>
     <CircularChart3DSeriesCollection>
         <CircularChart3DSeries DataSource="@StatisticsDetails" XName="Browser" YName="Users" Name="Browser">
         </CircularChart3DSeries>
