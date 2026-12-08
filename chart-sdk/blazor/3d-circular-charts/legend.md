@@ -101,6 +101,43 @@ The `Position` property places the legend by using the `LegendPosition` enum. Th
 
 ![Blazor 3D Circular Chart - Legend position](images/legend/blazor-3d-circular-chart-legend-position.webp)
 
+To place the legend at a specific location, set `Position` to `LegendPosition.Custom` and add the `CircularChart3DLocation` component inside `CircularChart3DLegendSettings`. Its `X` and `Y` properties specify the horizontal and vertical position of the legend in pixels. The default value of both properties is `0`.
+
+```cshtml
+
+@using Syncfusion.Blazor
+@using Syncfusion.Blazor.Chart3D
+
+<SfCircularChart3D Title="Mobile Browser Statistics">
+    <CircularChart3DLegendSettings Visible="true" Position="LegendPosition.Custom">
+        <CircularChart3DLocation X="100" Y="40"></CircularChart3DLocation>
+    </CircularChart3DLegendSettings>
+    <CircularChart3DSeriesCollection>
+        <CircularChart3DSeries DataSource="@StatisticsDetails" XName="Browser" YName="Users" Name="Browser">
+        </CircularChart3DSeries>
+    </CircularChart3DSeriesCollection>
+</SfCircularChart3D>
+
+@code {
+    public class Statistics
+    {
+        public string Browser { get; set; }
+        public double Users { get; set; }
+    }
+
+    public List<Statistics> StatisticsDetails = new List<Statistics>
+    {
+        new Statistics { Browser = "Chrome", Users = 37 },
+        new Statistics { Browser = "UC Browser", Users = 17 },
+        new Statistics { Browser = "iPhone", Users = 19 },
+        new Statistics { Browser = "Others", Users = 4 },
+        new Statistics { Browser = "Opera", Users = 11 },
+        new Statistics { Browser = "Android", Users = 12 },
+    };
+}
+
+```
+
 ### Legend alignment
 
 The `Alignment` property aligns the legend relative to the chart by using the `Alignment` enum. The available values are `Near`, `Center`, and `Far`.
@@ -345,6 +382,44 @@ The `LegendShape` property of `CircularChart3DSeries` changes the shape of the l
 
 ![Blazor 3D Circular Chart - Legend shape](images/legend/blazor-3d-circular-chart-legend-shape.webp)
 
+### Legend image
+
+Use the `LegendImageUrl` property of `CircularChart3DSeries` to specify the URL of an image used as the legend icon. When it is set, the image is drawn instead of the `LegendShape` glyph. The default value is an empty string.
+
+```cshtml
+
+@using Syncfusion.Blazor
+@using Syncfusion.Blazor.Chart3D
+
+<SfCircularChart3D Title="Mobile Browser Statistics">
+    <CircularChart3DSeriesCollection>
+        <CircularChart3DSeries DataSource="@StatisticsDetails" XName="Browser" YName="Users" Name="Browser" LegendImageUrl="images/legend-icon.png">
+        </CircularChart3DSeries>
+    </CircularChart3DSeriesCollection>
+
+    <CircularChart3DLegendSettings Visible="true"></CircularChart3DLegendSettings>
+</SfCircularChart3D>
+
+@code {
+    public class Statistics
+    {
+        public string Browser { get; set; }
+        public double Users { get; set; }
+    }
+
+    public List<Statistics> StatisticsDetails = new List<Statistics>
+    {
+        new Statistics { Browser = "Chrome", Users = 37 },
+        new Statistics { Browser = "UC Browser", Users = 17 },
+        new Statistics { Browser = "iPhone", Users = 19 },
+        new Statistics { Browser = "Others", Users = 4 },
+        new Statistics { Browser = "Opera", Users = 11 },
+        new Statistics { Browser = "Android", Users = 12 },
+    };
+}
+
+```
+
 ### Shape size
 
 The `ShapeWidth` and `ShapeHeight` properties set the size of the legend shape in pixels. The `ShapePadding` property sets the space between the shape and its text.
@@ -464,6 +539,43 @@ The `Background` and `Opacity` properties set the fill of the legend area. The `
 ```
 
 ![Blazor 3D Circular Chart - Background, border, and margin](images/legend/blazor-3d-circular-chart-background-border-and-margin.webp)
+
+### Legend item order
+
+The `Reverse` property reverses the order of the legend items, and the `IsInversed` property lays out the legend items in the inverse (right-to-left) direction. The default value of both properties is `false`.
+
+```cshtml
+
+@using Syncfusion.Blazor
+@using Syncfusion.Blazor.Chart3D
+
+<SfCircularChart3D Title="Mobile Browser Statistics">
+    <CircularChart3DLegendSettings Visible="true" Reverse="true" IsInversed="true"></CircularChart3DLegendSettings>
+    <CircularChart3DSeriesCollection>
+        <CircularChart3DSeries DataSource="@StatisticsDetails" XName="Browser" YName="Users" Name="Browser">
+        </CircularChart3DSeries>
+    </CircularChart3DSeriesCollection>
+</SfCircularChart3D>
+
+@code {
+    public class Statistics
+    {
+        public string Browser { get; set; }
+        public double Users { get; set; }
+    }
+
+    public List<Statistics> StatisticsDetails = new List<Statistics>
+    {
+        new Statistics { Browser = "Chrome", Users = 37 },
+        new Statistics { Browser = "UC Browser", Users = 17 },
+        new Statistics { Browser = "iPhone", Users = 19 },
+        new Statistics { Browser = "Others", Users = 4 },
+        new Statistics { Browser = "Opera", Users = 11 },
+        new Statistics { Browser = "Android", Users = 12 },
+    };
+}
+
+```
 
 ### Legend text style
 

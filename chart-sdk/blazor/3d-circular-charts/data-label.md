@@ -493,6 +493,42 @@ The `Template` property of `CircularChart3DDataLabelSettings` replaces the defau
 
 ![Blazor 3D Circular Chart - Label template](images/data-label/blazor-3d-circular-chart-label-template.webp)
 
+## Grouping separator
+
+Set the `EnableGroupingSeparator` property of `SfCircularChart3D` to `true` to format numeric values in data labels and tooltips with the group separator of the current culture. The default value is `false`.
+
+```cshtml
+
+@using Syncfusion.Blazor.Chart3D
+
+<SfCircularChart3D Title="Mobile Browser Statistics" EnableGroupingSeparator="true">
+    <CircularChart3DSeriesCollection>
+        <CircularChart3DSeries DataSource="@StatisticsDetails" XName="Browser" YName="Users" Name="Browser">
+            <CircularChart3DDataLabelSettings Visible="true"></CircularChart3DDataLabelSettings>
+        </CircularChart3DSeries>
+    </CircularChart3DSeriesCollection>
+</SfCircularChart3D>
+
+@code {
+    public class Statistics
+    {
+        public string Browser { get; set; }
+        public double Users { get; set; }
+    }
+
+    public List<Statistics> StatisticsDetails = new List<Statistics>
+    {
+        new Statistics { Browser = "Chrome", Users = 37 },
+        new Statistics { Browser = "UC Browser", Users = 17 },
+        new Statistics { Browser = "iPhone", Users = 19 },
+        new Statistics { Browser = "Others", Users = 4 },
+        new Statistics { Browser = "Opera", Users = 11 },
+        new Statistics { Browser = "Android", Users = 12 },
+    };
+}
+
+```
+
 ## See also
 
 * [Appearance](./appearance)

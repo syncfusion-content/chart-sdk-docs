@@ -93,6 +93,45 @@ Set the `AllowMultiSelection` property to `true` to select more than one slice. 
 
 ![Blazor 3D Circular Chart - Multiple selection](images/selection-and-highlighting/blazor-3d-circular-chart-multiple-selection.webp)
 
+### Initial selection
+
+Use the `CircularChart3DSelectedDataIndexes` component to select slices when the chart is rendered. Add a `CircularChart3DSelectedDataIndex` for each slice, and set its `Series` and `Point` properties to the zero-based indexes of the series and the point. The default value of both properties is `0`.
+
+```cshtml
+
+@using Syncfusion.Blazor
+@using Syncfusion.Blazor.Chart3D
+
+<SfCircularChart3D Title="Mobile Browser Statistics" EnableSelection="true">
+    <CircularChart3DSeriesCollection>
+        <CircularChart3DSeries DataSource="@StatisticsDetails" XName="Browser" YName="Users" Name="Browser">
+        </CircularChart3DSeries>
+    </CircularChart3DSeriesCollection>
+    <CircularChart3DSelectedDataIndexes>
+        <CircularChart3DSelectedDataIndex Series="0" Point="0"></CircularChart3DSelectedDataIndex>
+    </CircularChart3DSelectedDataIndexes>
+</SfCircularChart3D>
+
+@code {
+    public class Statistics
+    {
+        public string Browser { get; set; }
+        public double Users { get; set; }
+    }
+
+    public List<Statistics> StatisticsDetails = new List<Statistics>
+    {
+        new Statistics { Browser = "Chrome", Users = 37 },
+        new Statistics { Browser = "UC Browser", Users = 17 },
+        new Statistics { Browser = "iPhone", Users = 19 },
+        new Statistics { Browser = "Others", Users = 4 },
+        new Statistics { Browser = "Opera", Users = 11 },
+        new Statistics { Browser = "Android", Users = 12 },
+    };
+}
+
+```
+
 ### Selection pattern
 
 The `SelectionPattern` property fills the selected slices with a tactile SVG pattern, which helps users who cannot distinguish the selected state by color. The available patterns are `None`, `Chessboard`, `Dots`, `DiagonalForward`, `Crosshatch`, `Pacman`, `DiagonalBackward`, `Grid`, `Turquoise`, `Star`, `Triangle`, `Circle`, `Tile`, `HorizontalDash`, `VerticalDash`, `Rectangle`, `Box`, `VerticalStripe`, and `Cluster`.

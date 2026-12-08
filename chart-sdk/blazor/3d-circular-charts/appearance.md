@@ -143,6 +143,84 @@ Set the `Palettes` property of `CircularChart3DSeries` to apply the palette to a
 
 ![Blazor 3D Circular Chart - Series-level palette](images/appearance/blazor-3d-circular-chart-series-level-palette.webp)
 
+## Chart size
+
+Use the `Width` and `Height` properties of `SfCircularChart3D` to set the size of the chart in pixels (for example, `"600px"`) or as a percentage of the parent element (for example, `"100%"`). The default value of both properties is `100%`. A percentage height needs a parent element with a definite height; otherwise, a height of `450` pixels is used. Changing either value at runtime re-measures and re-renders the chart.
+
+```cshtml
+
+@using Syncfusion.Blazor.Chart3D
+
+<SfCircularChart3D Title="Mobile Browser Statistics" Width="600px" Height="400px">
+    <CircularChart3DSeriesCollection>
+        <CircularChart3DSeries DataSource="@StatisticsDetails" XName="Browser" YName="Users" Name="Browser">
+        </CircularChart3DSeries>
+    </CircularChart3DSeriesCollection>
+
+    <CircularChart3DLegendSettings Visible="true"></CircularChart3DLegendSettings>
+</SfCircularChart3D>
+
+@code {
+    public class Statistics
+    {
+        public string Browser { get; set; }
+        public double Users { get; set; }
+    }
+
+    public List<Statistics> StatisticsDetails = new List<Statistics>
+    {
+        new Statistics { Browser = "Chrome", Users = 37 },
+        new Statistics { Browser = "UC Browser", Users = 17 },
+        new Statistics { Browser = "iPhone", Users = 19 },
+        new Statistics { Browser = "Others", Users = 4 },
+        new Statistics { Browser = "Opera", Users = 11 },
+        new Statistics { Browser = "Android", Users = 12 },
+    };
+}
+
+```
+
+## Chart element attributes
+
+Use the following properties of `SfCircularChart3D` to configure the chart container element:
+
+* `ID`: Sets the `id` attribute of the chart container. When it is not set, the chart uses a generated id made of `circularchart3d-` followed by eight characters.
+* `CustomClass`: Adds a CSS class to the chart container. The default value is an empty string.
+* `TabIndex`: Sets the `tabindex` attribute of the chart container. The default value is `0`.
+
+```cshtml
+
+@using Syncfusion.Blazor.Chart3D
+
+<SfCircularChart3D ID="browserChart" Title="Mobile Browser Statistics" CustomClass="browser-chart" TabIndex="0">
+    <CircularChart3DSeriesCollection>
+        <CircularChart3DSeries DataSource="@StatisticsDetails" XName="Browser" YName="Users" Name="Browser">
+        </CircularChart3DSeries>
+    </CircularChart3DSeriesCollection>
+
+    <CircularChart3DLegendSettings Visible="true"></CircularChart3DLegendSettings>
+</SfCircularChart3D>
+
+@code {
+    public class Statistics
+    {
+        public string Browser { get; set; }
+        public double Users { get; set; }
+    }
+
+    public List<Statistics> StatisticsDetails = new List<Statistics>
+    {
+        new Statistics { Browser = "Chrome", Users = 37 },
+        new Statistics { Browser = "UC Browser", Users = 17 },
+        new Statistics { Browser = "iPhone", Users = 19 },
+        new Statistics { Browser = "Others", Users = 4 },
+        new Statistics { Browser = "Opera", Users = 11 },
+        new Statistics { Browser = "Android", Users = 12 },
+    };
+}
+
+```
+
 ## Background color
 
 Use the `Background` property of `SfCircularChart3D` to set the background color of the chart area. Any valid CSS color value is accepted, including named colors, hexadecimal values, RGB values, and RGBA values. The default value is an empty string, which uses the background resolved from the active theme.
@@ -466,6 +544,48 @@ Use the `EnableAnimation` property of `SfCircularChart3D` to enable or disable t
 ```
 
 ![Blazor 3D Circular Chart - Animation](images/appearance/blazor-3d-circular-chart-animation.webp)
+
+### Series animation settings
+
+Use the `CircularChart3DAnimation` child component of `CircularChart3DSeries` to configure the entry animation of a series with the following properties:
+
+* `Enable`: Specifies whether the series is animated. The default value is `true`.
+* `Duration`: Specifies the animation duration in milliseconds. The default value is `1000`.
+* `Delay`: Specifies the delay, in milliseconds, before the animation starts. The default value is `0`.
+
+```cshtml
+
+@using Syncfusion.Blazor.Chart3D
+
+<SfCircularChart3D Title="Mobile Browser Statistics">
+    <CircularChart3DSeriesCollection>
+        <CircularChart3DSeries DataSource="@StatisticsDetails" XName="Browser" YName="Users" Name="Browser">
+            <CircularChart3DAnimation Enable="true" Duration="2000" Delay="500"></CircularChart3DAnimation>
+        </CircularChart3DSeries>
+    </CircularChart3DSeriesCollection>
+
+    <CircularChart3DLegendSettings Visible="true"></CircularChart3DLegendSettings>
+</SfCircularChart3D>
+
+@code {
+    public class Statistics
+    {
+        public string Browser { get; set; }
+        public double Users { get; set; }
+    }
+
+    public List<Statistics> StatisticsDetails = new List<Statistics>
+    {
+        new Statistics { Browser = "Chrome", Users = 37 },
+        new Statistics { Browser = "UC Browser", Users = 17 },
+        new Statistics { Browser = "iPhone", Users = 19 },
+        new Statistics { Browser = "Others", Users = 4 },
+        new Statistics { Browser = "Opera", Users = 11 },
+        new Statistics { Browser = "Android", Users = 12 },
+    };
+}
+
+```
 
 ## Title and subtitle
 
