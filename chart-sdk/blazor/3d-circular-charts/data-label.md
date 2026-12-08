@@ -367,7 +367,16 @@ The `Fill` property of `CircularChart3DDataLabelSettings` sets the background co
 
 ### Font
 
-The `CircularChart3DDataLabelFont` component customizes the label text through the `Size`, `Color`, `FontFamily`, `FontWeight`, `FontStyle`, and `Opacity` properties.
+The `CircularChart3DDataLabelFont` component customizes the label text through the `Size`, `Color`, `FontFamily`, `FontWeight`, `FontStyle`, and `Opacity` properties. It also provides the following properties:
+
+* `TextAlignment`: Specifies the alignment of the text lines within a multi-line data label by using the `Alignment` enum. The default value is `Alignment.Center`. The available values are:
+    * `Near` - Aligns the text to the near (start) edge.
+    * `Center` - Aligns the text to the center.
+    * `Far` - Aligns the text to the far (end) edge.
+* `TextOverflow`: Specifies how data label text that exceeds the available width is handled by using the `TextOverflow` enum. The default value is `TextOverflow.Wrap`. The available values are:
+    * `None` - Displays the text as it is, even when it exceeds the available width.
+    * `Trim` - Trims the text that exceeds the available width.
+    * `Wrap` - Wraps the text onto multiple lines when it exceeds the available width.
 
 ```cshtml
 

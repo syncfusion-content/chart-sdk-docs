@@ -253,6 +253,7 @@ Use the following properties of `CircularChart3DSeries` to control how the serie
 
 * `Visible`: Shows or hides the series. The default value is `true`. Only the first series whose `Visible` is `true` is drawn and shown in the legend.
 * `Opacity`: Specifies the opacity of the slices, from `0` (transparent) to `1` (opaque). The default value is `1`.
+* `ExplodeAll`: Explodes all the slices of the series. The type is `bool` and the default value is `false`. It requires `Explode` to be `true`.
 
 ```cshtml
 

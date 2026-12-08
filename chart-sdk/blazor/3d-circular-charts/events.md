@@ -131,7 +131,12 @@ The `CircularChart3DResizedEventArgs` provides the following properties:
 
 ## Rendering customization events
 
-The rendering events are raised before an element is drawn. Their argument types derive from a cancelable base class, so each one provides a `Cancel` property. Set `Cancel` to `true` to skip the default rendering of that element, or change the style properties of the argument to override how it is drawn.
+The rendering events are raised before an element is drawn. Their argument types derive from the `CircularChart3DCancelEventArgs` class, so each one provides a `Cancel` property. Set `Cancel` to `true` to skip the default rendering of that element, or change the style properties of the argument to override how it is drawn.
+
+The `CircularChart3DCancelEventArgs` class derives from `EventArgs` and is also the base class of `CircularChart3DLegendClickEventArgs` and `CircularChart3DMouseEventArgs`. It provides the following properties:
+
+* `Name`: The name of the event, for example `PointRendering` or `LegendClick`. For `SeriesRendering`, it is the name of the series.
+* `Cancel`: Set to `true` to cancel the default action of the event. The default value is `false`. Whether `Cancel` has an effect depends on the event.
 
 ### SeriesRendering
 
@@ -530,8 +535,12 @@ The `SelectionChanged` event is raised after the selection of slices changes.
 
 The `CircularChart3DSelectionChangedEventArgs` provides the following properties:
 
-* `SelectedDataIndexes`: The series and point indexes of the selected slices.
-* `SelectedDataValues`: The values of the selected slices.
+* `SelectedDataIndexes`: The series and point indexes of the selected slices. Each item is a `CircularChart3DSelectedDataIndex` with the `Series` and `Point` properties, which are the zero-based indexes of the series and the point.
+* `SelectedDataValues`: The values of the selected slices. Each item is a `CircularChart3DSelectedDataValue`, which provides the following properties:
+    * `X`: The x value (category) of the selected point.
+    * `Y`: The y value of the selected point.
+    * `SeriesIndex`: The zero-based index of the series.
+    * `PointIndex`: The zero-based index of the point.
 
 ```cshtml
 
@@ -729,6 +738,27 @@ The `PrintCompleted` event is raised after the chart is printed by the `PrintAsy
 ```
 
 ![Blazor 3D Circular Chart - PrintCompleted](images/events/blazor-3d-circular-chart-printcompleted.webp)
+
+## Point information
+
+The `Point` property of the event arguments is a `CircularChart3DPointInfo` object. The data label and tooltip templates also receive it as `context`. It provides the following read-only properties:
+
+* `X`: The x value (category) of the point.
+* `Y`: The y value of the point. It is `null` for empty points.
+* `Index`: The zero-based index of the point in the data source.
+* `SeriesIndex`: The index of the series that owns the point.
+* `Percentage`: The percentage of the point relative to the sum of the visible points.
+* `StartAngle`: The start angle of the slice, in degrees, measured clockwise from 3 o'clock.
+* `EndAngle`: The end angle of the slice, in degrees, measured clockwise from 3 o'clock.
+* `MidAngle`: The mid angle of the slice, in degrees, measured clockwise from 3 o'clock.
+* `Degree`: The angular span of the slice, in degrees.
+* `Color`: The fill color of the point.
+* `Tooltip`: The tooltip text mapped through the `TooltipMappingName` property of the series.
+* `Label`: The data label text of the point.
+* `Visible`: Indicates whether the point is visible, that is, not hidden through the legend and not a gap.
+* `IsEmpty`: Indicates whether the point is an empty point.
+* `IsExploded`: Indicates whether the point is exploded.
+* `Data`: The source data item of the point.
 
 ## See also
 

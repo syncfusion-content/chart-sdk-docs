@@ -134,7 +134,28 @@ Use the `CircularChart3DSelectedDataIndexes` component to select slices when the
 
 ### Selection pattern
 
-The `SelectionPattern` property fills the selected slices with a tactile SVG pattern, which helps users who cannot distinguish the selected state by color. The available patterns are `None`, `Chessboard`, `Dots`, `DiagonalForward`, `Crosshatch`, `Pacman`, `DiagonalBackward`, `Grid`, `Turquoise`, `Star`, `Triangle`, `Circle`, `Tile`, `HorizontalDash`, `VerticalDash`, `Rectangle`, `Box`, `VerticalStripe`, and `Cluster`.
+The `SelectionPattern` property fills the selected slices with a tactile SVG pattern, which helps users who cannot distinguish the selected state by color. The available patterns are:
+
+* `None` - Applies no pattern; the slice keeps its fill color. This is the default value.
+* `Chessboard` - Fills the slice with the chessboard pattern.
+* `Dots` - Fills the slice with the dots pattern.
+* `DiagonalForward` - Fills the slice with the diagonal forward pattern.
+* `Crosshatch` - Fills the slice with the crosshatch pattern.
+* `Pacman` - Fills the slice with the Pacman pattern.
+* `DiagonalBackward` - Fills the slice with the diagonal backward pattern.
+* `Grid` - Fills the slice with the grid pattern.
+* `Turquoise` - Fills the slice with the turquoise pattern.
+* `Star` - Fills the slice with the star pattern.
+* `Triangle` - Fills the slice with the triangle pattern.
+* `Circle` - Fills the slice with the circle pattern.
+* `Tile` - Fills the slice with the tile pattern.
+* `HorizontalDash` - Fills the slice with the horizontal dash pattern.
+* `VerticalDash` - Fills the slice with the vertical dash pattern.
+* `Rectangle` - Fills the slice with the rectangle pattern.
+* `Box` - Fills the slice with the box pattern.
+* `VerticalStripe` - Fills the slice with the vertical stripe pattern.
+* `HorizontalStripe` - Fills the slice with the horizontal stripe pattern.
+* `Bubble` - Fills the slice with the bubble pattern.
 
 ```cshtml
 

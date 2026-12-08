@@ -197,6 +197,8 @@ Use the following properties of `CircularChart3DTooltipSettings` to customize th
 
 The `CircularChart3DTooltipTextStyle` component customizes the tooltip text through the `Size`, `Color`, `FontFamily`, `FontWeight`, `FontStyle`, and `Opacity` properties, and the `CircularChart3DBorder` component adds a border through the `Color` and `Width` properties.
 
+N> The `CircularChart3DTooltipBorder` component can also be used inside `CircularChart3DTooltipSettings` instead of `CircularChart3DBorder`. It derives from `CircularChart3DBorder` and has the same `Color` (default is an empty string) and `Width` (default is `0`) properties.
+
 ```cshtml
 
 @using Syncfusion.Blazor
@@ -273,6 +275,45 @@ The tooltip moves smoothly between slices when `EnableAnimation` is `true`. The 
 ```
 
 ![Blazor 3D Circular Chart - Animation](images/tooltip/blazor-3d-circular-chart-animation.gif)
+
+### Tooltip location
+
+The `CircularChart3DLocation` component is also accepted inside `CircularChart3DTooltipSettings`. The tooltip is then placed at the `X` and `Y` coordinates, which are specified in pixels. The default value of both properties is `0`.
+
+```cshtml
+
+@using Syncfusion.Blazor.Chart3D
+
+<SfCircularChart3D Title="Mobile Browser Statistics">
+    <CircularChart3DSeriesCollection>
+        <CircularChart3DSeries DataSource="@StatisticsDetails" XName="Browser" YName="Users" Name="Browser">
+        </CircularChart3DSeries>
+    </CircularChart3DSeriesCollection>
+
+    <CircularChart3DTooltipSettings Enable="true">
+        <CircularChart3DLocation X="100" Y="40"></CircularChart3DLocation>
+    </CircularChart3DTooltipSettings>
+</SfCircularChart3D>
+
+@code {
+    public class Statistics
+    {
+        public string Browser { get; set; }
+        public double Users { get; set; }
+    }
+
+    public List<Statistics> StatisticsDetails = new List<Statistics>
+    {
+        new Statistics { Browser = "Chrome", Users = 37 },
+        new Statistics { Browser = "UC Browser", Users = 17 },
+        new Statistics { Browser = "iPhone", Users = 19 },
+        new Statistics { Browser = "Others", Users = 4 },
+        new Statistics { Browser = "Opera", Users = 11 },
+        new Statistics { Browser = "Android", Users = 12 },
+    };
+}
+
+```
 
 ### Tooltip template
 

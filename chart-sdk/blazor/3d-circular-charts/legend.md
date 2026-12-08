@@ -140,7 +140,11 @@ To place the legend at a specific location, set `Position` to `LegendPosition.Cu
 
 ### Legend alignment
 
-The `Alignment` property aligns the legend relative to the chart by using the `Alignment` enum. The available values are `Near`, `Center`, and `Far`.
+The `Alignment` property aligns the legend relative to the chart by using the `Alignment` enum. The available values are:
+
+* `Near` - Aligns the legend to the near (start) edge.
+* `Center` - Aligns the legend to the center. This is the default value.
+* `Far` - Aligns the legend to the far (end) edge.
 
 ```cshtml
 
@@ -345,7 +349,23 @@ The `Title` property adds a title to the legend. The `TitlePosition` property pl
 
 ### Legend shape
 
-The `LegendShape` property of `CircularChart3DSeries` changes the shape of the legend icons. The available values include `SeriesType`, `Circle`, `Rectangle`, `Triangle`, and `Diamond`. To use your own icon, set the `LegendImageUrl` property of the series to the URL of an image.
+The `LegendShape` property of `CircularChart3DSeries` changes the shape of the legend icons. The default value is `LegendShape.SeriesType`. The available values are:
+
+* `SeriesType` - Displays the default shape for the series type, which is a pie or doughnut glyph for the 3D Circular Chart.
+* `Circle` - Displays a circle.
+* `Rectangle` - Displays a rectangle.
+* `Triangle` - Displays a triangle.
+* `Diamond` - Displays a diamond.
+* `Cross` - Displays a cross.
+* `Multiply` - Displays a multiplication sign.
+* `ActualRect` - Displays an actual rectangle shape.
+* `TargetRect` - Displays a target rectangle shape.
+* `HorizontalLine` - Displays a horizontal line.
+* `VerticalLine` - Displays a vertical line.
+* `Pentagon` - Displays a pentagon.
+* `InvertedTriangle` - Displays an inverted triangle.
+
+To use your own icon, set the `LegendImageUrl` property of the series to the URL of an image.
 
 ```cshtml
 
@@ -461,7 +481,12 @@ The `ShapeWidth` and `ShapeHeight` properties set the size of the legend shape i
 
 ### Text wrap and overflow
 
-The `TextWrap` property wraps long legend text, and the `TextOverflow` property specifies whether text that still exceeds the available width is shortened with `Clip` or `Ellipse`. Use the `MaxWidth` property to restrict the width of each legend label in pixels.
+The `TextWrap` property wraps long legend text, and the `TextOverflow` property specifies whether text that still exceeds the available width is shortened by using the `LabelOverflow` enum. The default value is `LabelOverflow.Ellipse`. The available values are:
+
+* `Ellipse` - Trims legend text that does not fit and ends it with an ellipsis.
+* `Clip` - Cuts legend text after the last character that fits.
+
+Use the `MaxWidth` property to restrict the width of each legend label in pixels.
 
 ```cshtml
 
@@ -501,6 +526,8 @@ The `TextWrap` property wraps long legend text, and the `TextOverflow` property 
 ### Background, border, and margin
 
 The `Background` and `Opacity` properties set the fill of the legend area. The `CircularChart3DBorder` component adds a border with the `Color` and `Width` properties, and the `CircularChart3DLegendMargin` component sets the `Left`, `Right`, `Top`, and `Bottom` space around the legend. The `Padding` and `ItemPadding` properties adjust the inner spacing of the legend and the gap between items.
+
+N> The `CircularChart3DLegendBorder` component can also be used inside `CircularChart3DLegendSettings` instead of `CircularChart3DBorder`. It derives from `CircularChart3DBorder` and has the same `Color` (default is an empty string) and `Width` (default is `0`) properties.
 
 ```cshtml
 
