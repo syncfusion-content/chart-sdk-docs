@@ -118,13 +118,13 @@ The event arguments provide the following details:
 * `message`: A localized description of the error.
 * `reason`: The specific error reason code indicating the failure cause:
   * `EmptyValue`: The value is empty, undefined, or null.
-  * `InvalidValueType`: The value provided is not a string or number.
+  * `InvalidValueType`: The value provided is not a string.
   * `InvalidSymbolForm`: The specified symbol form is invalid.
   * `InvalidLayers`: The layer count is out of range for the selected symbol form.
   * `InvalidErrorCorrection`: The error correction percentage is outside 5 to 95.
-  * `EncodingFailed`: The input contains unsupported characters that cannot be encoded.
+  * `UnsupportedCharacters`: The input contains unsupported characters that cannot be encoded.
   * `CapacityExceeded`: The data payload exceeds the capacity of the symbol.
-  * `EncoderError`: An unexpected error occurred during encoding.
+  * `InternalError`: An unexpected error occurred during encoding.
   * `InsufficientSize`: The rendering element is too small to draw the symbol clearly.
 
 The following example demonstrates how to handle the `invalid` event in Aztec barcode generator:
