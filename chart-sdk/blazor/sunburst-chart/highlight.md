@@ -87,7 +87,7 @@ Set [Enable](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.Sunb
 
 ## Supported highlight modes
 
-Use [Mode](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstHighlightSettings.html#Syncfusion_Blazor_Charts_SunburstHighlightSettings_Mode) to decide which related segments are highlighted together with the segment under the pointer. The mode is a [SunburstHighlightMode]() enum value.
+Use [Mode](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstHighlightSettings.html#Syncfusion_Blazor_Charts_SunburstHighlightSettings_Mode) to decide which related segments are highlighted together with the segment under the pointer. The mode is a [SunburstHighlightMode](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstHighlightMode.html) enum value.
 
 * `Single` – Highlights only the segment under the pointer. Use this when you want a strict one-segment focus.
 * `Parent` – Highlights the segment under the pointer and its parent segments. Use this when you want the segment's hierarchy path to remain visible.
@@ -170,7 +170,7 @@ Configure the main highlight appearance:
 
 In the [SunburstHighlightSettings](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstHighlightSettings.html):
 * [Enable](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstHighlightSettings.html#Syncfusion_Blazor_Charts_SunburstHighlightSettings_Enable): Enables or disables highlighting on pointer hover. The default value is `false`.
-* [Mode](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstHighlightSettings.html#Syncfusion_Blazor_Charts_SunburstHighlightSettings_Mode): Specifies which segments are highlighted together with the segment under the pointer. Use the [SunburstHighlightMode]() enum (`Single`, `Parent`, `Child`, or `All`). The default value is `All`.
+* [Mode](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstHighlightSettings.html#Syncfusion_Blazor_Charts_SunburstHighlightSettings_Mode): Specifies which segments are highlighted together with the segment under the pointer. Use the [SunburstHighlightMode](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstHighlightMode.html) enum (`Single`, `Parent`, `Child`, or `All`). The default value is `All`.
 * [Color](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstHighlightSettings.html#Syncfusion_Blazor_Charts_SunburstHighlightSettings_Color): Sets the color applied to highlighted segments. Any valid CSS color value (named, hex, RGB, or RGBA) is accepted. The default value is empty; when empty, the highlighted segment uses its parent segment color (or its own color for the root segment).
 * [Opacity](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstHighlightSettings.html#Syncfusion_Blazor_Charts_SunburstHighlightSettings_Opacity): Sets the transparency of highlighted segments, from `0` (fully transparent) to `1` (fully opaque). The default value is `1`.
 
@@ -251,7 +251,7 @@ When Color is left empty, the highlighted segment falls back to its parent segme
 
 The Sunburst Chart highlights the segment associated with the active tooltip when the [EnableHighlight](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstTooltipSettings.html#Syncfusion_Blazor_Charts_SunburstTooltipSettings_EnableHighlight) property of [SunburstTooltipSettings](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstTooltipSettings.html#Syncfusion_Blazor_Charts_SunburstTooltipSettings) is set to `true`. The default value is `false`. When the tooltip is shown for a segment, that segment is visually emphasized using the same highlight behavior.
 
-EnableHighlight is independent of [SunburstHighlightSettings.Enable](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstTooltipSettings.html#Syncfusion_Blazor_Charts_SunburstTooltipSettings_EnableHighlight), and both can be active at the same time. Setting `EnableHighlight="false"` disables tooltip-driven highlighting while leaving pointer-hover highlighting unaffected when SunburstHighlightSettings.Enable is `true`. If both properties are disabled, no highlighting is rendered.
+EnableHighlight is independent of [SunburstHighlightSettings.Enable](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstHighlightSettings.html#Syncfusion_Blazor_Charts_SunburstHighlightSettings_Enable), and both can be active at the same time. Setting `EnableHighlight="false"` disables tooltip-driven highlighting while leaving pointer-hover highlighting unaffected when SunburstHighlightSettings.Enable is `true`. If both properties are disabled, no highlighting is rendered.
 
 ```cshtml
 

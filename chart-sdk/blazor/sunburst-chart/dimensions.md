@@ -13,7 +13,7 @@ appliesto: UI Component Suite, Chart SDK
 
 The size of the [Blazor Sunburst Chart](https://www.syncfusion.com/blazor-components/blazor-sunburst-chart) determines how much space the chart occupies on the page and how the rings of the Sunburst fit within the available area. You can size the chart to fit its container, specify a fixed size in pixels, or use percentage values relative to its parent. Ring geometry inside that area is controlled separately by the [Radius](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_Radius) and [InnerRadius](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_InnerRadius) properties, which are documented in the [Appearance](./appearance#radius-and-inner-radius) page. Proper dimensions are essential for displaying hierarchical data visualization effectively, especially when building an interactive Sunburst Chart that must accommodate multiple levels in your multi-level pie chart structure.
 
-The dimensions of the Blazor Sunburst Chart are configured using the [Width](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_Width) and [Height](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_Height) properties of [SfSunburstChart](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart).
+The dimensions of the Blazor Sunburst Chart are configured using the [Width](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_Width) and [Height](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_Height) properties of [SfSunburstChart](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html).
 
 N>
 * **Default values:** When Width and Height are not specified, the chart sizes to its parent container (`100%` width and `100%` height).
@@ -74,7 +74,7 @@ The Sunburst Chart can be scaled to fit its container. As shown in the example b
 
 ## Size for chart
 
-The [Width](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_Width)  and [Height](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_Height) properties of [SfSunburstChart](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart) specify the size of the chart in pixels or as a percentage of the parent container, and are applied directly to the chart element.
+The [Width](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_Width)  and [Height](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_Height) properties of [SfSunburstChart](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html) specify the size of the chart in pixels or as a percentage of the parent container, and are applied directly to the chart element.
 
 ### In pixels
 

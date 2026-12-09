@@ -13,7 +13,7 @@ appliesto: UI Component Suite, Chart SDK
 
 The appearance of the [Blazor Sunburst Chart](https://www.syncfusion.com/blazor-components/blazor-sunburst-chart) determines how segments, rings, and the surrounding chart area are rendered on the page. You can adjust the visual style using built-in themes, a custom color palette, a background color, an outer border, layout margins, and the angular geometry of the Sunburst rings. Together these properties let the chart blend in with any application theme and adapt to small or large data sets. As an interactive Sunburst Chart, customizing appearance helps create an intuitive hierarchical data visualization that makes multi-level pie chart segments distinct and visually appealing.
 
-The appearance of the Blazor Sunburst Chart is configured through properties on [SfSunburstChart](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart) and through the [SunburstChartBorder](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstChartBorder.html) and [SunburstChartMargin](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstChartMargin.html) child components.
+The appearance of the Blazor Sunburst Chart is configured through properties on [SfSunburstChart](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html) and through the [SunburstChartBorder](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstChartBorder.html) and [SunburstChartMargin](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstChartMargin.html) child components.
 
 N> **Default values:** [Theme](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_Theme) is `Material`, [Background](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_Background) is `null` and uses the background resolved from the active theme, [SunburstChartBorder.Color](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstChartBorder.html#Syncfusion_Blazor_Charts_SunburstChartBorder_Color) is `transparent`, [SunburstChartBorder.Width](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstChartBorder.html#Syncfusion_Blazor_Charts_SunburstChartBorder_Width) is `0`, the default margins are `10` on each side of SunburstChartMargin, [Radius](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_Radius) is `1`, [InnerRadius](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_InnerRadius) is `0.2`, [StartAngle](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_StartAngle) is `0`, and [EndAngle](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_EndAngle) is `360`.
 
@@ -476,7 +476,7 @@ Setting EndAngle to less than `360` rotates the segments so the chart occupies a
 
 ## Animation
 
-Use [EnableAnimation](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_EnableAnimation) to enable or disable the initial rendering animation. The default value is `true`. Use [AnimationType](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstAnimationType.html) to select the animation effect. Supported values are `SunburstAnimationType.Rotation` and `SunburstAnimationType.FadeIn`; the default value is SunburstAnimationType.Rotation.
+Use [EnableAnimation](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_EnableAnimation) to enable or disable the initial rendering animation. The default value is `true`. Use [AnimationType](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_AnimationType) to select the animation effect. Supported values are `SunburstAnimationType.Rotation` and `SunburstAnimationType.FadeIn`; the default value is SunburstAnimationType.Rotation.
 
 ## Title and subtitle
 
@@ -599,7 +599,7 @@ In the [SunburstSubtitleSettings](https://help.syncfusion.com/cr/blazor/Syncfusi
 
 ## Accessibility of the title and subtitle
 
-Both [SunburstTitleSettings](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstTitleSettings.html) and [SunburstSubtitleSettings]() accept accessibility-oriented properties so the heading can be properly exposed to assistive technologies.
+Both [SunburstTitleSettings](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstTitleSettings.html) and [SunburstSubtitleSettings](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstSubtitleSettings.html) accept accessibility-oriented properties so the heading can be properly exposed to assistive technologies.
 
 ### Accessibility properties
 
@@ -609,8 +609,8 @@ In the [SunburstTitleSettings](https://help.syncfusion.com/cr/blazor/Syncfusion.
 * [Focusable](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstTitleSettings.html#Syncfusion_Blazor_Charts_SunburstTitleSettings_Focusable): When `true`, the title can receive keyboard focus.
 
 In the [SunburstSubtitleSettings](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstSubtitleSettings.html):
-* AccessibilityDescription: Adds a text description that screen readers announce along with the subtitle.
-* AccessibilityRole: Sets the ARIA role for the subtitle element (for example, `heading`).
+* [AccessibilityDescription](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstSubtitleSettings.html#Syncfusion_Blazor_Charts_SunburstSubtitleSettings_AccessibilityDescription): Adds a text description that screen readers announce along with the subtitle.
+* [AccessibilityRole](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstSubtitleSettings.html#Syncfusion_Blazor_Charts_SunburstSubtitleSettings_AccessibilityRole): Sets the ARIA role for the subtitle element (for example, `heading`).
 * Focusable: When `true`, the subtitle can receive keyboard focus. The default value is `true`.
 
 ```cshtml

@@ -241,7 +241,7 @@ dotnet run
 
 ## Populate the Sunburst Chart with data
 
-The [Blazor Sunburst Chart](https://www.syncfusion.com/blazor-components/blazor-sunburst-chart) renders hierarchical data as concentric rings. As shown in the previous example, the hierarchy is described through a single flat IEnumerable<TItem> collection, and the chart derives the levels from how each row's `ParentId` maps to another row's `Id`. Each root row (`ParentId` is `null`) becomes the innermost ring, and each level of children becomes the next outer ring.
+The [Blazor Sunburst Chart](https://www.syncfusion.com/blazor-components/blazor-sunburst-chart) renders hierarchical data as concentric rings. As shown in the previous example, the hierarchy is described through a single flat `IEnumerable<TItem>` collection, and the chart derives the levels from how each row's `ParentId` maps to another row's `Id`. Each root row (`ParentId` is `null`) becomes the innermost ring, and each level of children becomes the next outer ring.
 
 Key mappings to configure:
 

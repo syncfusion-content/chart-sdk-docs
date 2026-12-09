@@ -21,7 +21,7 @@ The [Blazor Sunburst Chart](https://www.syncfusion.com/blazor-components/blazor-
 
 | Parameter | Purpose |
 |---|---|
-| [DataSource](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_DataSource) | An [IEnumerable<TItem>]() providing the rows to render. When `null`, the chart shows the loaded-state message; when an empty collection, it shows the no-data message. |
+| [DataSource](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_DataSource) | An `IEnumerable<TItem>` providing the rows to render. When `null`, the chart shows the loaded-state message; when an empty collection, it shows the no-data message. |
 | IdMemberPath | Field providing each row's stable identifier. Comparison is ordinal and case-sensitive; values are trimmed. Duplicate normalized ids invalidate the hierarchy. |
 | ParentIdMemberPath | Field referencing the IdMemberPath value of the row's parent. Null, empty, or whitespace values identify source roots attached to the synthetic root. |
 | LabelMemberPath | Field providing the display text used in segments, data labels, legends, breadcrumbs, tooltip paths, event payloads, and accessible names. Null, empty, or whitespace values are normalized to the localized "Sunburst_Unknown" text. |
