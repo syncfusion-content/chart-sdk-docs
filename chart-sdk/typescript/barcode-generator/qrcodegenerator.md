@@ -115,7 +115,7 @@ In barcode generators You can customize the barcode text by using display text p
 
 GS1 QR Code is a special variant of the standard QR Code that encodes data using GS1 Application Identifiers (AIs). This enables supply chain data to be encoded in a standardized, machine-readable format. GS1 QR Codes include a GS1 prefix indicator and support multiple AIs within a single QR code, making them ideal for product identification, tracking, and information exchange in supply chain and retail environments.
 
-Use the [`enableGS1`](https://ej2.syncfusion.com/javascript/documentation/api/barcode/barcodeGenerator#enablegs1) property on the [`BarcodeGenerator`](https://ej2.syncfusion.com/javascript/documentation/api/barcode/barcodeGenerator) to switch the control into GS1 mode.
+Use the [`enableGS1`](https://ej2.syncfusion.com/javascript/documentation/api/barcode/barcodegenerator#enablegs1) property on the [`BarcodeGenerator`](https://ej2.syncfusion.com/javascript/documentation/api/barcode/barcodegenerator) to switch the control into GS1 mode.
 
 **Allowed Input Characters:** GS1 QR Code supports numeric, alphabetic, and supported special characters. Data is encoded using GS1 Application Identifiers (AIs), allowing structured information such as product identifiers, batch numbers, expiration dates, serial numbers, and other business data to be stored within a single QR Code.
 
@@ -128,7 +128,7 @@ Use the [`enableGS1`](https://ej2.syncfusion.com/javascript/documentation/api/ba
 {% endhighlight %}
 {% endtabs %}
 
-{% previewsample "page.domainurl/code-snippet/chart-sdk/typescript/barcode-generator/QRCodeGS1-cs1" %}
+{% previewsample "https://help.syncfusion.com/code-snippet/chart-sdk/typescript/barcode-generator/QRCodeGS1-cs1" %}
 
 ![GS1 QR Code](images/Gs1-QrCode.png)
 
@@ -145,7 +145,7 @@ Combining GS1 encoding with error correction levels:
 {% endhighlight %}
 {% endtabs %}
 
-{% previewsample "page.domainurl/code-snippet/chart-sdk/typescript/barcode-generator/QRCodeGS1ErrorCorrection-cs1" %}
+{% previewsample "https://help.syncfusion.com/code-snippet/chart-sdk/typescript/barcode-generator/QRCodeGS1ErrorCorrection-cs1" %}
 
 This configuration provides robust scanning even with partial damage to the QR code.
 
