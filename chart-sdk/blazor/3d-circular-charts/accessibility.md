@@ -114,7 +114,7 @@ Each slice polygon in the 3D Circular Chart is keyboard focusable (`tabindex="0"
 |-----|-----|-----|
 | <kbd>Tab</kbd> | <kbd>Tab</kbd> | Moves focus to the next focusable element in the 3D Circular Chart, such as slices and legend items. |
 | <kbd>Shift</kbd> + <kbd>Tab</kbd> | <kbd>⇧</kbd> + <kbd>Tab</kbd> | Moves focus to the previous focusable element in the 3D Circular Chart. |
-| <kbd>Enter</kbd> / <kbd>Space</kbd> (slice) | <kbd>Enter</kbd> / <kbd>Space</kbd> (slice) | Selects or toggles selection for the focused slice when `SelectionMode` is enabled. |
+| <kbd>Enter</kbd> / <kbd>Space</kbd> (slice) | <kbd>Enter</kbd> / <kbd>Space</kbd> (slice) | Selects or toggles selection for the focused slice when `EnableSelection` is `true`. |
 | <kbd>Enter</kbd> / <kbd>Space</kbd> (legend) | <kbd>Enter</kbd> / <kbd>Space</kbd> (legend) | Toggles the visibility of the slice represented by the focused legend item when `ToggleVisibility` is enabled. |
 
 ```cshtml
@@ -122,7 +122,7 @@ Each slice polygon in the 3D Circular Chart is keyboard focusable (`tabindex="0"
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
 
-<SfCircularChart3D Title="Mobile Browser Statistics" SelectionMode="SelectionMode.Point">
+<SfCircularChart3D Title="Mobile Browser Statistics" EnableSelection="true">
     <CircularChart3DSeriesCollection>
         <CircularChart3DSeries DataSource="@StatisticsDetails" XName="Browser" YName="Users" Name="Browser">
         </CircularChart3DSeries>

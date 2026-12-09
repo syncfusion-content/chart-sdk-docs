@@ -5,7 +5,7 @@ description: Learn how to handle the lifecycle, rendering, interaction, and expo
 platform: chart-sdk
 control: 3D Circular Chart
 documentation: ug
-keywords: Blazor 3D Circular Chart, SfCircularChart3D, events, Created, SizeChanged, PointRendering, DataLabelRendering, TooltipRendering, LegendItemRendering, PointClick, LegendClick, SelectionChanged, ExportCompleted, Syncfusion Blazor Charts
+keywords: Blazor 3D Circular Chart, SfCircularChart3D, events, Loaded, SizeChanged, PointRendering, DataLabelRendering, TooltipRendering, LegendItemRendering, PointClick, LegendClick, SelectionChanged, ExportCompleted, Syncfusion Blazor Charts
 appliesto: UI Component Suite, Chart SDK
 ---
 
@@ -15,25 +15,25 @@ This section lists the events of the `Blazor 3D Circular Chart` and shows how to
 
 Event Name | Argument Type
 -----|-----
-[Created](#created) | `CircularChart3DLoadedEventArgs`
-[SizeChanged](#sizechanged) | `CircularChart3DResizeEventArgs`
+[Loaded](#loaded) | `CircularChart3DLoadedEventArgs`
+[SizeChanged](#sizechanged) | `CircularChart3DResizedEventArgs`
 [SeriesRendering](#seriesrendering) | `CircularChart3DSeriesRenderEventArgs`
 [PointRendering](#pointrendering) | `CircularChart3DPointRenderEventArgs`
-[DataLabelRendering](#datalabelrendering) | `CircularChart3DTextRenderEventArgs`
+[DataLabelRendering](#datalabelrendering) | `CircularChart3DDataLabelRenderEventArgs`
 [TooltipRendering](#tooltiprendering) | `CircularChart3DTooltipRenderEventArgs`
 [LegendItemRendering](#legenditemrendering) | `CircularChart3DLegendRenderEventArgs`
-[PointClick](#pointclick) | `CircularChart3DPointEventArgs`
+[PointClick](#pointclick) | `CircularChart3DPointClickEventArgs`
 [LegendClick](#legendclick) | `CircularChart3DLegendClickEventArgs`
-[SelectionChanged](#selectionchanged) | `CircularChart3DSelectionCompleteEventArgs`
+[SelectionChanged](#selectionchanged) | `CircularChart3DSelectionChangedEventArgs`
 [MouseClick, MouseDown, MouseUp, and MouseMove](#mouse-events) | `CircularChart3DMouseEventArgs`
-[ExportCompleted](#exportcompleted) | `CircularChart3DExportEventArgs`
+[ExportCompleted](#exportcompleted) | `CircularChart3DExportedEventArgs`
 [PrintCompleted](#printcompleted) | No arguments
 
 ## Lifecycle and layout events
 
-### Created
+### Loaded
 
-The `Created` event is raised after the chart completes its initial rendering. Use it to run logic that depends on the chart being available.
+The `Loaded` event is raised after the chart completes its initial rendering. Use it to run logic that depends on the chart being available.
 
 The `CircularChart3DLoadedEventArgs` provides the following properties:
 
@@ -46,7 +46,7 @@ The `CircularChart3DLoadedEventArgs` provides the following properties:
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
 
-<SfCircularChart3D Title="Mobile Browser Statistics" Created="@OnCreated">
+<SfCircularChart3D Title="Mobile Browser Statistics" Loaded="@OnLoaded">
     <CircularChart3DSeriesCollection>
         <CircularChart3DSeries DataSource="@StatisticsDetails" XName="Browser" YName="Users" Name="Browser">
         </CircularChart3DSeries>
@@ -54,7 +54,7 @@ The `CircularChart3DLoadedEventArgs` provides the following properties:
 </SfCircularChart3D>
 
 @code {
-    public void OnCreated(CircularChart3DLoadedEventArgs args)
+    public void OnLoaded(CircularChart3DLoadedEventArgs args)
     {
         // The chart is rendered and ready to use.
     }
@@ -78,13 +78,13 @@ The `CircularChart3DLoadedEventArgs` provides the following properties:
 
 ```
 
-![Blazor 3D Circular Chart - Created](images/events/blazor-3d-circular-chart-created.webp)
+![Blazor 3D Circular Chart - Loaded](images/events/blazor-3d-circular-chart-created.webp)
 
 ### SizeChanged
 
 The `SizeChanged` event is raised when the size of the chart element changes, for example when the browser window is resized.
 
-The `CircularChart3DResizeEventArgs` provides the following properties:
+The `CircularChart3DResizedEventArgs` provides the following properties:
 
 * `Chart`: The `SfCircularChart3D` instance.
 * `PreviousSize`: The size of the chart before the change.
@@ -103,7 +103,7 @@ The `CircularChart3DResizeEventArgs` provides the following properties:
 </SfCircularChart3D>
 
 @code {
-    public void OnSizeChanged(CircularChart3DResizeEventArgs args)
+    public void OnSizeChanged(CircularChart3DResizedEventArgs args)
     {
         // Compare args.PreviousSize and args.CurrentSize to adapt the layout.
     }
@@ -131,17 +131,22 @@ The `CircularChart3DResizeEventArgs` provides the following properties:
 
 ## Rendering customization events
 
-The rendering events are raised before an element is drawn. Their argument types derive from a cancelable base class, so each one provides a `Cancel` property. Set `Cancel` to `true` to skip the default rendering of that element, or change the style properties of the argument to override how it is drawn.
+The rendering events are raised before an element is drawn. Their argument types derive from the `CircularChart3DCancelEventArgs` class, so each one provides a `Cancel` property. Set `Cancel` to `true` to skip the default rendering of that element, or change the style properties of the argument to override how it is drawn.
+
+The `CircularChart3DCancelEventArgs` class derives from `EventArgs` and is also the base class of `CircularChart3DLegendClickEventArgs` and `CircularChart3DMouseEventArgs`. It provides the following properties:
+
+* `Name`: The name of the event, for example `PointRendering` or `LegendClick`. For `SeriesRendering`, it is the name of the series.
+* `Cancel`: Set to `true` to cancel the default action of the event. The default value is `false`. Whether `Cancel` has an effect depends on the event.
 
 ### SeriesRendering
 
-The `SeriesRendering` event is raised before a series is rendered. Use it to inspect or change the data, or to cancel the rendering of the series.
+The `SeriesRendering` event is raised before a series is rendered. Use it to inspect the data, or to cancel the rendering of the series.
 
 The `CircularChart3DSeriesRenderEventArgs` provides the following properties:
 
 * `Series`: The series that is being rendered.
-* `Data`: The data of the series, which can be modified.
-* `Cancel`: Set to `true` to cancel the rendering of the series.
+* `Data`: The data of the series. This property is read-only.
+* `Cancel`: Set to `true` to render the series without any points.
 
 ```cshtml
 
@@ -158,7 +163,7 @@ The `CircularChart3DSeriesRenderEventArgs` provides the following properties:
 @code {
     public void OnSeriesRendering(CircularChart3DSeriesRenderEventArgs args)
     {
-        // args.Data can be modified before the series is drawn.
+        // args.Data is read-only. Set args.Cancel to true to render the series without points.
         args.Cancel = false;
     }
 
@@ -245,7 +250,7 @@ The `CircularChart3DPointRenderEventArgs` provides the following properties:
 
 The `DataLabelRendering` event is raised before each data label is rendered. Use it to change the label text and its style, or to cancel the label.
 
-The `CircularChart3DTextRenderEventArgs` provides the following properties:
+The `CircularChart3DDataLabelRenderEventArgs` provides the following properties:
 
 * `Point`: The point of the data label.
 * `Series`: The series the point belongs to.
@@ -271,7 +276,7 @@ The `CircularChart3DTextRenderEventArgs` provides the following properties:
 </SfCircularChart3D>
 
 @code {
-    public void OnDataLabelRendering(CircularChart3DTextRenderEventArgs args)
+    public void OnDataLabelRendering(CircularChart3DDataLabelRenderEventArgs args)
     {
         args.Text = args.Point.X + " - " + args.Point.Y + "%";
         args.Color = "#ffffff";
@@ -421,14 +426,14 @@ The `CircularChart3DLegendRenderEventArgs` provides the following properties:
 
 The `PointClick` event is raised when a slice is clicked.
 
-The `CircularChart3DPointEventArgs` provides the following properties:
+The `CircularChart3DPointClickEventArgs` provides the following properties:
 
 * `Point`: The clicked point.
 * `Series`: The series the point belongs to.
 * `Chart`: The `SfCircularChart3D` instance.
 * `SeriesIndex and PointIndex`: The indexes of the series and the point.
-* `X and Y`: The x and y values of the point.
-* `PageX and PageY`: The page coordinates of the click.
+* `X and Y`: The coordinates of the pointer relative to the chart.
+* `PageX and PageY`: The coordinates of the pointer relative to the page.
 
 ```cshtml
 
@@ -443,7 +448,7 @@ The `CircularChart3DPointEventArgs` provides the following properties:
 </SfCircularChart3D>
 
 @code {
-    public void OnPointClick(CircularChart3DPointEventArgs args)
+    public void OnPointClick(CircularChart3DPointClickEventArgs args)
     {
         // args.PointIndex identifies the clicked slice.
     }
@@ -528,17 +533,21 @@ The `CircularChart3DLegendClickEventArgs` provides the following properties:
 
 The `SelectionChanged` event is raised after the selection of slices changes.
 
-The `CircularChart3DSelectionCompleteEventArgs` provides the following properties:
+The `CircularChart3DSelectionChangedEventArgs` provides the following properties:
 
-* `SelectedDataIndexes`: The series and point indexes of the selected slices.
-* `SelectedDataValues`: The values of the selected slices.
+* `SelectedDataIndexes`: The series and point indexes of the selected slices. Each item is a `CircularChart3DSelectedDataIndex` with the `Series` and `Point` properties, which are the zero-based indexes of the series and the point.
+* `SelectedDataValues`: The values of the selected slices. Each item is a `CircularChart3DSelectedDataValue`, which provides the following properties:
+    * `X`: The x value (category) of the selected point.
+    * `Y`: The y value of the selected point.
+    * `SeriesIndex`: The zero-based index of the series.
+    * `PointIndex`: The zero-based index of the point.
 
 ```cshtml
 
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
 
-<SfCircularChart3D Title="Mobile Browser Statistics" SelectionChanged="@OnSelectionChanged" SelectionMode="SelectionMode.Point">
+<SfCircularChart3D Title="Mobile Browser Statistics" SelectionChanged="@OnSelectionChanged" EnableSelection="true">
     <CircularChart3DSeriesCollection>
         <CircularChart3DSeries DataSource="@StatisticsDetails" XName="Browser" YName="Users" Name="Browser">
         </CircularChart3DSeries>
@@ -546,7 +555,7 @@ The `CircularChart3DSelectionCompleteEventArgs` provides the following propertie
 </SfCircularChart3D>
 
 @code {
-    public void OnSelectionChanged(CircularChart3DSelectionCompleteEventArgs args)
+    public void OnSelectionChanged(CircularChart3DSelectionChangedEventArgs args)
     {
         // args.SelectedDataIndexes lists the selected slices.
     }
@@ -576,9 +585,9 @@ The `CircularChart3DSelectionCompleteEventArgs` provides the following propertie
 
 The `MouseClick`, `MouseDown`, `MouseUp`, and `MouseMove` events are raised when the pointer interacts with the chart surface. They share the `CircularChart3DMouseEventArgs` argument type, which provides the following properties:
 
-* `Target`: The name of the element under the pointer.
+* `Target`: The id of the element under the pointer.
 * `X` and `Y`: The coordinates of the pointer relative to the chart.
-* `Cancel`: Set to `true` to cancel the default action.
+* `Cancel`: Has no effect, because the event is raised after the pointer action.
 
 ```cshtml
 
@@ -626,7 +635,7 @@ The `MouseClick`, `MouseDown`, `MouseUp`, and `MouseMove` events are raised when
 
 ### ExportCompleted
 
-The `ExportCompleted` event is raised after the chart is exported by the `ExportAsync` method. The `CircularChart3DExportEventArgs` provides the `Type`, `FileName`, `DataUrl`, and `Base64` properties.
+The `ExportCompleted` event is raised after the chart is exported by the `ExportAsync` method. The `CircularChart3DExportedEventArgs` provides the `Type`, `FileName`, `DataUrl`, and `Base64` properties.
 
 ```cshtml
 
@@ -651,7 +660,7 @@ The `ExportCompleted` event is raised after the chart is exported by the `Export
         await Chart.ExportAsync(ExportType.PNG, "BrowserStatistics");
     }
 
-    public void OnExportCompleted(CircularChart3DExportEventArgs args)
+    public void OnExportCompleted(CircularChart3DExportedEventArgs args)
     {
         // args.FileName and args.Type describe the exported file.
     }
@@ -729,6 +738,27 @@ The `PrintCompleted` event is raised after the chart is printed by the `PrintAsy
 ```
 
 ![Blazor 3D Circular Chart - PrintCompleted](images/events/blazor-3d-circular-chart-printcompleted.webp)
+
+## Point information
+
+The `Point` property of the event arguments is a `CircularChart3DPointInfo` object. The data label and tooltip templates also receive it as `context`. It provides the following read-only properties:
+
+* `X`: The x value (category) of the point.
+* `Y`: The y value of the point. It is `null` for empty points.
+* `Index`: The zero-based index of the point in the data source.
+* `SeriesIndex`: The index of the series that owns the point.
+* `Percentage`: The percentage of the point relative to the sum of the visible points.
+* `StartAngle`: The start angle of the slice, in degrees, measured clockwise from 3 o'clock.
+* `EndAngle`: The end angle of the slice, in degrees, measured clockwise from 3 o'clock.
+* `MidAngle`: The mid angle of the slice, in degrees, measured clockwise from 3 o'clock.
+* `Degree`: The angular span of the slice, in degrees.
+* `Color`: The fill color of the point.
+* `Tooltip`: The tooltip text mapped through the `TooltipMappingName` property of the series.
+* `Label`: The data label text of the point.
+* `Visible`: Indicates whether the point is visible, that is, not hidden through the legend and not a gap.
+* `IsEmpty`: Indicates whether the point is an empty point.
+* `IsExploded`: Indicates whether the point is exploded.
+* `Data`: The source data item of the point.
 
 ## See also
 

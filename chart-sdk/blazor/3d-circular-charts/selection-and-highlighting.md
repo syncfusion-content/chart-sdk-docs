@@ -5,7 +5,7 @@ description: Learn how to enable point selection, multi-selection, initial selec
 platform: chart-sdk
 control: 3D Circular Chart
 documentation: ug
-keywords: Blazor 3D Circular Chart, SfCircularChart3D, selection, highlight, SelectionMode, SelectionPattern, HighlightMode, HighlightPattern, SelectedDataIndex, Syncfusion Blazor Charts
+keywords: Blazor 3D Circular Chart, SfCircularChart3D, selection, highlight, EnableSelection, SelectionPattern, EnableHighlight, HighlightPattern, SelectedDataIndex, Syncfusion Blazor Charts
 appliesto: UI Component Suite, Chart SDK
 ---
 
@@ -15,18 +15,18 @@ Selection and highlighting let users focus on individual slices of the `Blazor 3
 
 Selection and highlighting are configured through properties on `SfCircularChart3D`. Slices that must be selected when the chart loads are defined with the `CircularChart3DSelectedDataIndexes` child component.
 
-N> **Default values:** `SelectionMode` is `SelectionMode.None`, `SelectionPattern` is `SelectionPattern.None`, `AllowMultiSelection` is `false`, `HighlightMode` is `SelectionMode.None`, `HighlightPattern` is `SelectionPattern.None`, and `HighlightColor` is empty, which keeps the series color.
+N> **Default values:** `EnableSelection` is `false`, `SelectionPattern` is `SelectionPattern.None`, `AllowMultiSelection` is `false`, `EnableHighlight` is `false`, `HighlightPattern` is `SelectionPattern.None`, and `HighlightColor` is empty, which keeps the series color.
 
 ## Point selection
 
-Set the `SelectionMode` property of `SfCircularChart3D` to `SelectionMode.Point` to select a slice by clicking or tapping it. Clicking the selected slice again clears the selection.
+Set the `EnableSelection` property of `SfCircularChart3D` to `true` to select a slice by clicking or tapping it. Clicking the selected slice again clears the selection.
 
 ```cshtml
 
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
 
-<SfCircularChart3D Title="Mobile Browser Statistics" SelectionMode="SelectionMode.Point">
+<SfCircularChart3D Title="Mobile Browser Statistics" EnableSelection="true">
     <CircularChart3DSeriesCollection>
         <CircularChart3DSeries DataSource="@StatisticsDetails" XName="Browser" YName="Users" Name="Browser">
         </CircularChart3DSeries>
@@ -64,7 +64,7 @@ Set the `AllowMultiSelection` property to `true` to select more than one slice. 
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
 
-<SfCircularChart3D Title="Mobile Browser Statistics" SelectionMode="SelectionMode.Point" AllowMultiSelection="true">
+<SfCircularChart3D Title="Mobile Browser Statistics" EnableSelection="true" AllowMultiSelection="true">
     <CircularChart3DSeriesCollection>
         <CircularChart3DSeries DataSource="@StatisticsDetails" XName="Browser" YName="Users" Name="Browser">
         </CircularChart3DSeries>
@@ -93,16 +93,76 @@ Set the `AllowMultiSelection` property to `true` to select more than one slice. 
 
 ![Blazor 3D Circular Chart - Multiple selection](images/selection-and-highlighting/blazor-3d-circular-chart-multiple-selection.webp)
 
-### Selection pattern
+### Initial selection
 
-The `SelectionPattern` property fills the selected slices with a tactile SVG pattern, which helps users who cannot distinguish the selected state by color. The available patterns are `None`, `Chessboard`, `Dots`, `DiagonalForward`, `Crosshatch`, `Pacman`, `DiagonalBackward`, `Grid`, `Turquoise`, `Star`, `Triangle`, `Circle`, `Tile`, `HorizontalDash`, `VerticalDash`, `Rectangle`, `Box`, `VerticalStripe`, and `Cluster`.
+Use the `CircularChart3DSelectedDataIndexes` component to select slices when the chart is rendered. Add a `CircularChart3DSelectedDataIndex` for each slice, and set its `Series` and `Point` properties to the zero-based indexes of the series and the point. The default value of both properties is `0`.
 
 ```cshtml
 
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
 
-<SfCircularChart3D Title="Mobile Browser Statistics" SelectionMode="SelectionMode.Point" SelectionPattern="SelectionPattern.Dots">
+<SfCircularChart3D Title="Mobile Browser Statistics" EnableSelection="true">
+    <CircularChart3DSeriesCollection>
+        <CircularChart3DSeries DataSource="@StatisticsDetails" XName="Browser" YName="Users" Name="Browser">
+        </CircularChart3DSeries>
+    </CircularChart3DSeriesCollection>
+    <CircularChart3DSelectedDataIndexes>
+        <CircularChart3DSelectedDataIndex Series="0" Point="0"></CircularChart3DSelectedDataIndex>
+    </CircularChart3DSelectedDataIndexes>
+</SfCircularChart3D>
+
+@code {
+    public class Statistics
+    {
+        public string Browser { get; set; }
+        public double Users { get; set; }
+    }
+
+    public List<Statistics> StatisticsDetails = new List<Statistics>
+    {
+        new Statistics { Browser = "Chrome", Users = 37 },
+        new Statistics { Browser = "UC Browser", Users = 17 },
+        new Statistics { Browser = "iPhone", Users = 19 },
+        new Statistics { Browser = "Others", Users = 4 },
+        new Statistics { Browser = "Opera", Users = 11 },
+        new Statistics { Browser = "Android", Users = 12 },
+    };
+}
+
+```
+
+### Selection pattern
+
+The `SelectionPattern` property fills the selected slices with a tactile SVG pattern, which helps users who cannot distinguish the selected state by color. The available patterns are:
+
+* `None` - Applies no pattern; the slice keeps its fill color. This is the default value.
+* `Chessboard` - Fills the slice with the chessboard pattern.
+* `Dots` - Fills the slice with the dots pattern.
+* `DiagonalForward` - Fills the slice with the diagonal forward pattern.
+* `Crosshatch` - Fills the slice with the crosshatch pattern.
+* `Pacman` - Fills the slice with the Pacman pattern.
+* `DiagonalBackward` - Fills the slice with the diagonal backward pattern.
+* `Grid` - Fills the slice with the grid pattern.
+* `Turquoise` - Fills the slice with the turquoise pattern.
+* `Star` - Fills the slice with the star pattern.
+* `Triangle` - Fills the slice with the triangle pattern.
+* `Circle` - Fills the slice with the circle pattern.
+* `Tile` - Fills the slice with the tile pattern.
+* `HorizontalDash` - Fills the slice with the horizontal dash pattern.
+* `VerticalDash` - Fills the slice with the vertical dash pattern.
+* `Rectangle` - Fills the slice with the rectangle pattern.
+* `Box` - Fills the slice with the box pattern.
+* `VerticalStripe` - Fills the slice with the vertical stripe pattern.
+* `HorizontalStripe` - Fills the slice with the horizontal stripe pattern.
+* `Bubble` - Fills the slice with the bubble pattern.
+
+```cshtml
+
+@using Syncfusion.Blazor
+@using Syncfusion.Blazor.Chart3D
+
+<SfCircularChart3D Title="Mobile Browser Statistics" EnableSelection="true" SelectionPattern="SelectionPattern.Dots">
     <CircularChart3DSeriesCollection>
         <CircularChart3DSeries DataSource="@StatisticsDetails" XName="Browser" YName="Users" Name="Browser">
         </CircularChart3DSeries>
@@ -133,7 +193,7 @@ The `SelectionPattern` property fills the selected slices with a tactile SVG pat
 
 ## Hover highlighting
 
-Set the `HighlightMode` property to `SelectionMode.Point` to emphasize the slice under the pointer. Use the `HighlightColor` property to change the fill color of the highlighted slice, or the `HighlightPattern` property to fill it with a tactile pattern. When neither is set, the series color is kept.
+Set the `EnableHighlight` property to `true` to emphasize the slice under the pointer. Use the `HighlightColor` property to change the fill color of the highlighted slice, or the `HighlightPattern` property to fill it with a tactile pattern. When neither is set, the series color is kept.
 
 ### Highlight color
 
@@ -142,7 +202,7 @@ Set the `HighlightMode` property to `SelectionMode.Point` to emphasize the slice
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
 
-<SfCircularChart3D Title="Mobile Browser Statistics" HighlightMode="SelectionMode.Point" HighlightColor="#ff6b6b">
+<SfCircularChart3D Title="Mobile Browser Statistics" EnableHighlight="true" HighlightColor="#ff6b6b">
     <CircularChart3DSeriesCollection>
         <CircularChart3DSeries DataSource="@StatisticsDetails" XName="Browser" YName="Users" Name="Browser">
         </CircularChart3DSeries>
@@ -178,7 +238,7 @@ Set the `HighlightMode` property to `SelectionMode.Point` to emphasize the slice
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
 
-<SfCircularChart3D Title="Mobile Browser Statistics" HighlightMode="SelectionMode.Point" HighlightPattern="SelectionPattern.Crosshatch">
+<SfCircularChart3D Title="Mobile Browser Statistics" EnableHighlight="true" HighlightPattern="SelectionPattern.Crosshatch">
     <CircularChart3DSeriesCollection>
         <CircularChart3DSeries DataSource="@StatisticsDetails" XName="Browser" YName="Users" Name="Browser">
         </CircularChart3DSeries>

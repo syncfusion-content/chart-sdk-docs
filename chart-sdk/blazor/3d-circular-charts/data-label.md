@@ -15,7 +15,7 @@ Data labels display information about the data points directly on the slices of 
 
 Data labels are configured through the `CircularChart3DDataLabelSettings` child component of `CircularChart3DSeries`. The connector, font, and border of the labels are configured through the `CircularChart3DConnector`, `CircularChart3DDataLabelFont`, and `CircularChart3DDataLabelBorder` components inside the data label settings.
 
-N> **Default values:** `Visible` is `false`, `Position` is `CircularChart3DLabelPosition.Inside`, `Fill` is `transparent`, `EnableRotation` is `false`, `Angle` is `0`, and `MaximumLabelWidth` is `0`, which means the label width is not restricted.
+N> **Default values:** `Visible` is `false`, `Position` is `CircularChart3DLabelPosition.Inside`, `Fill` is `transparent`, `EnableRotation` is `false`, `Angle` is `0`, and `MaxWidth` is `0`, which means the label width is not restricted.
 
 ## Data labels
 
@@ -192,7 +192,7 @@ The `Format` property customizes the label content by using the following tokens
 
 ### Maximum label width
 
-When the label text is longer than the available space, use the `MaximumLabelWidth` property to restrict the label width in pixels. Text that exceeds the width is wrapped or trimmed based on the `TextOverflow` property of `CircularChart3DDataLabelFont`.
+When the label text is longer than the available space, use the `MaxWidth` property to restrict the label width in pixels. Text that exceeds the width is wrapped or trimmed based on the `TextOverflow` property of `CircularChart3DDataLabelFont`.
 
 ```cshtml
 
@@ -202,7 +202,7 @@ When the label text is longer than the available space, use the `MaximumLabelWid
     <CircularChart3DLegendSettings Visible="false"></CircularChart3DLegendSettings>
     <CircularChart3DSeriesCollection>
         <CircularChart3DSeries DataSource="@StatisticsDetails" XName="Browser" YName="Users" Name="Browser">
-            <CircularChart3DDataLabelSettings Visible="true" Name="Text" Position="CircularChart3DLabelPosition.Outside" MaximumLabelWidth="80"></CircularChart3DDataLabelSettings>
+            <CircularChart3DDataLabelSettings Visible="true" Name="Text" Position="CircularChart3DLabelPosition.Outside" MaxWidth="80"></CircularChart3DDataLabelSettings>
         </CircularChart3DSeries>
     </CircularChart3DSeriesCollection>
 </SfCircularChart3D>
@@ -367,7 +367,16 @@ The `Fill` property of `CircularChart3DDataLabelSettings` sets the background co
 
 ### Font
 
-The `CircularChart3DDataLabelFont` component customizes the label text through the `Size`, `Color`, `FontFamily`, `FontWeight`, `FontStyle`, and `Opacity` properties.
+The `CircularChart3DDataLabelFont` component customizes the label text through the `Size`, `Color`, `FontFamily`, `FontWeight`, `FontStyle`, and `Opacity` properties. It also provides the following properties:
+
+* `TextAlignment`: Specifies the alignment of the text lines within a multi-line data label by using the `Alignment` enum. The default value is `Alignment.Center`. The available values are:
+    * `Near` - Aligns the text to the near (start) edge.
+    * `Center` - Aligns the text to the center.
+    * `Far` - Aligns the text to the far (end) edge.
+* `TextOverflow`: Specifies how data label text that exceeds the available width is handled by using the `TextOverflow` enum. The default value is `TextOverflow.Wrap`. The available values are:
+    * `None` - Displays the text as it is, even when it exceeds the available width.
+    * `Trim` - Trims the text that exceeds the available width.
+    * `Wrap` - Wraps the text onto multiple lines when it exceeds the available width.
 
 ```cshtml
 
@@ -492,6 +501,42 @@ The `Template` property of `CircularChart3DDataLabelSettings` replaces the defau
 ```
 
 ![Blazor 3D Circular Chart - Label template](images/data-label/blazor-3d-circular-chart-label-template.webp)
+
+## Grouping separator
+
+Set the `EnableGroupingSeparator` property of `SfCircularChart3D` to `true` to format numeric values in data labels and tooltips with the group separator of the current culture. The default value is `false`.
+
+```cshtml
+
+@using Syncfusion.Blazor.Chart3D
+
+<SfCircularChart3D Title="Mobile Browser Statistics" EnableGroupingSeparator="true">
+    <CircularChart3DSeriesCollection>
+        <CircularChart3DSeries DataSource="@StatisticsDetails" XName="Browser" YName="Users" Name="Browser">
+            <CircularChart3DDataLabelSettings Visible="true"></CircularChart3DDataLabelSettings>
+        </CircularChart3DSeries>
+    </CircularChart3DSeriesCollection>
+</SfCircularChart3D>
+
+@code {
+    public class Statistics
+    {
+        public string Browser { get; set; }
+        public double Users { get; set; }
+    }
+
+    public List<Statistics> StatisticsDetails = new List<Statistics>
+    {
+        new Statistics { Browser = "Chrome", Users = 37 },
+        new Statistics { Browser = "UC Browser", Users = 17 },
+        new Statistics { Browser = "iPhone", Users = 19 },
+        new Statistics { Browser = "Others", Users = 4 },
+        new Statistics { Browser = "Opera", Users = 11 },
+        new Statistics { Browser = "Android", Users = 12 },
+    };
+}
+
+```
 
 ## See also
 

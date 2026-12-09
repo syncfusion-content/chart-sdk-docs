@@ -101,9 +101,50 @@ The `Position` property places the legend by using the `LegendPosition` enum. Th
 
 ![Blazor 3D Circular Chart - Legend position](images/legend/blazor-3d-circular-chart-legend-position.webp)
 
+To place the legend at a specific location, set `Position` to `LegendPosition.Custom` and add the `CircularChart3DLocation` component inside `CircularChart3DLegendSettings`. Its `X` and `Y` properties specify the horizontal and vertical position of the legend in pixels. The default value of both properties is `0`.
+
+```cshtml
+
+@using Syncfusion.Blazor
+@using Syncfusion.Blazor.Chart3D
+
+<SfCircularChart3D Title="Mobile Browser Statistics">
+    <CircularChart3DLegendSettings Visible="true" Position="LegendPosition.Custom">
+        <CircularChart3DLocation X="100" Y="40"></CircularChart3DLocation>
+    </CircularChart3DLegendSettings>
+    <CircularChart3DSeriesCollection>
+        <CircularChart3DSeries DataSource="@StatisticsDetails" XName="Browser" YName="Users" Name="Browser">
+        </CircularChart3DSeries>
+    </CircularChart3DSeriesCollection>
+</SfCircularChart3D>
+
+@code {
+    public class Statistics
+    {
+        public string Browser { get; set; }
+        public double Users { get; set; }
+    }
+
+    public List<Statistics> StatisticsDetails = new List<Statistics>
+    {
+        new Statistics { Browser = "Chrome", Users = 37 },
+        new Statistics { Browser = "UC Browser", Users = 17 },
+        new Statistics { Browser = "iPhone", Users = 19 },
+        new Statistics { Browser = "Others", Users = 4 },
+        new Statistics { Browser = "Opera", Users = 11 },
+        new Statistics { Browser = "Android", Users = 12 },
+    };
+}
+
+```
+
 ### Legend alignment
 
-The `Alignment` property aligns the legend relative to the chart by using the `Alignment` enum. The available values are `Near`, `Center`, and `Far`.
+The `Alignment` property aligns the legend relative to the chart by using the `Alignment` enum. The available values are:
+
+* `Near` - Aligns the legend to the near (start) edge.
+* `Center` - Aligns the legend to the center. This is the default value.
+* `Far` - Aligns the legend to the far (end) edge.
 
 ```cshtml
 
@@ -267,7 +308,7 @@ When the legend items do not fit in the available area, the legend is split into
 
 ### Legend title
 
-The `Title` property adds a title to the legend. The `TitlePosition` property places it at the `Top`, `Left`, or `Right` of the legend by using the `Chart3DLegendTitlePosition` enum. The `MaximumTitleWidth` property restricts the title width in pixels, and the `CircularChart3DLegendTitleStyle` component customizes the title font through the `Size`, `Color`, `FontFamily`, `FontWeight`, `FontStyle`, and `Opacity` properties.
+The `Title` property adds a title to the legend. The `TitlePosition` property places it at the `Top`, `Bottom`, `Right`, or `Left` of the legend by using the `Chart3DLegendTitlePosition` enum. The `MaximumTitleWidth` property restricts the title width in pixels, and the `CircularChart3DLegendTitleStyle` component customizes the title font through the `Size`, `Color`, `FontFamily`, `FontWeight`, `FontStyle`, and `Opacity` properties.
 
 ```cshtml
 
@@ -308,7 +349,23 @@ The `Title` property adds a title to the legend. The `TitlePosition` property pl
 
 ### Legend shape
 
-The `LegendShape` property of `CircularChart3DSeries` changes the shape of the legend icons. The available values include `SeriesType`, `Circle`, `Rectangle`, `Triangle`, and `Diamond`. To use your own icon, set the `LegendImageUrl` property of the series to the URL of an image.
+The `LegendShape` property of `CircularChart3DSeries` changes the shape of the legend icons. The default value is `LegendShape.SeriesType`. The available values are:
+
+* `SeriesType` - Displays the default shape for the series type, which is a pie or doughnut glyph for the 3D Circular Chart.
+* `Circle` - Displays a circle.
+* `Rectangle` - Displays a rectangle.
+* `Triangle` - Displays a triangle.
+* `Diamond` - Displays a diamond.
+* `Cross` - Displays a cross.
+* `Multiply` - Displays a multiplication sign.
+* `ActualRect` - Displays an actual rectangle shape.
+* `TargetRect` - Displays a target rectangle shape.
+* `HorizontalLine` - Displays a horizontal line.
+* `VerticalLine` - Displays a vertical line.
+* `Pentagon` - Displays a pentagon.
+* `InvertedTriangle` - Displays an inverted triangle.
+
+To use your own icon, set the `LegendImageUrl` property of the series to the URL of an image.
 
 ```cshtml
 
@@ -344,6 +401,44 @@ The `LegendShape` property of `CircularChart3DSeries` changes the shape of the l
 ```
 
 ![Blazor 3D Circular Chart - Legend shape](images/legend/blazor-3d-circular-chart-legend-shape.webp)
+
+### Legend image
+
+Use the `LegendImageUrl` property of `CircularChart3DSeries` to specify the URL of an image used as the legend icon. When it is set, the image is drawn instead of the `LegendShape` glyph. The default value is an empty string.
+
+```cshtml
+
+@using Syncfusion.Blazor
+@using Syncfusion.Blazor.Chart3D
+
+<SfCircularChart3D Title="Mobile Browser Statistics">
+    <CircularChart3DSeriesCollection>
+        <CircularChart3DSeries DataSource="@StatisticsDetails" XName="Browser" YName="Users" Name="Browser" LegendImageUrl="images/legend-icon.png">
+        </CircularChart3DSeries>
+    </CircularChart3DSeriesCollection>
+
+    <CircularChart3DLegendSettings Visible="true"></CircularChart3DLegendSettings>
+</SfCircularChart3D>
+
+@code {
+    public class Statistics
+    {
+        public string Browser { get; set; }
+        public double Users { get; set; }
+    }
+
+    public List<Statistics> StatisticsDetails = new List<Statistics>
+    {
+        new Statistics { Browser = "Chrome", Users = 37 },
+        new Statistics { Browser = "UC Browser", Users = 17 },
+        new Statistics { Browser = "iPhone", Users = 19 },
+        new Statistics { Browser = "Others", Users = 4 },
+        new Statistics { Browser = "Opera", Users = 11 },
+        new Statistics { Browser = "Android", Users = 12 },
+    };
+}
+
+```
 
 ### Shape size
 
@@ -386,7 +481,12 @@ The `ShapeWidth` and `ShapeHeight` properties set the size of the legend shape i
 
 ### Text wrap and overflow
 
-The `TextWrap` property wraps long legend text, and the `TextOverflow` property specifies whether text that still exceeds the available width is shortened with `Clip` or `Ellipse`. Use the `MaximumLabelWidth` property to restrict the width of each legend label in pixels.
+The `TextWrap` property wraps long legend text, and the `TextOverflow` property specifies whether text that still exceeds the available width is shortened by using the `LabelOverflow` enum. The default value is `LabelOverflow.Ellipse`. The available values are:
+
+* `Ellipse` - Trims legend text that does not fit and ends it with an ellipsis.
+* `Clip` - Cuts legend text after the last character that fits.
+
+Use the `MaxWidth` property to restrict the width of each legend label in pixels.
 
 ```cshtml
 
@@ -394,7 +494,7 @@ The `TextWrap` property wraps long legend text, and the `TextOverflow` property 
 @using Syncfusion.Blazor.Chart3D
 
 <SfCircularChart3D Title="Mobile Browser Statistics">
-    <CircularChart3DLegendSettings Visible="true" Position="LegendPosition.Right" MaximumLabelWidth="80" TextWrap="TextWrap.Wrap" TextOverflow="LabelOverflow.Ellipse"></CircularChart3DLegendSettings>
+    <CircularChart3DLegendSettings Visible="true" Position="LegendPosition.Right" MaxWidth="80" TextWrap="TextWrap.Wrap" TextOverflow="LabelOverflow.Ellipse"></CircularChart3DLegendSettings>
     <CircularChart3DSeriesCollection>
         <CircularChart3DSeries DataSource="@StatisticsDetails" XName="Browser" YName="Users" Name="Browser">
         </CircularChart3DSeries>
@@ -426,6 +526,8 @@ The `TextWrap` property wraps long legend text, and the `TextOverflow` property 
 ### Background, border, and margin
 
 The `Background` and `Opacity` properties set the fill of the legend area. The `CircularChart3DBorder` component adds a border with the `Color` and `Width` properties, and the `CircularChart3DLegendMargin` component sets the `Left`, `Right`, `Top`, and `Bottom` space around the legend. The `Padding` and `ItemPadding` properties adjust the inner spacing of the legend and the gap between items.
+
+N> The `CircularChart3DLegendBorder` component can also be used inside `CircularChart3DLegendSettings` instead of `CircularChart3DBorder`. It derives from `CircularChart3DBorder` and has the same `Color` (default is an empty string) and `Width` (default is `0`) properties.
 
 ```cshtml
 
@@ -464,6 +566,43 @@ The `Background` and `Opacity` properties set the fill of the legend area. The `
 ```
 
 ![Blazor 3D Circular Chart - Background, border, and margin](images/legend/blazor-3d-circular-chart-background-border-and-margin.webp)
+
+### Legend item order
+
+The `Reverse` property reverses the order of the legend items, and the `IsInversed` property lays out the legend items in the inverse (right-to-left) direction. The default value of both properties is `false`.
+
+```cshtml
+
+@using Syncfusion.Blazor
+@using Syncfusion.Blazor.Chart3D
+
+<SfCircularChart3D Title="Mobile Browser Statistics">
+    <CircularChart3DLegendSettings Visible="true" Reverse="true" IsInversed="true"></CircularChart3DLegendSettings>
+    <CircularChart3DSeriesCollection>
+        <CircularChart3DSeries DataSource="@StatisticsDetails" XName="Browser" YName="Users" Name="Browser">
+        </CircularChart3DSeries>
+    </CircularChart3DSeriesCollection>
+</SfCircularChart3D>
+
+@code {
+    public class Statistics
+    {
+        public string Browser { get; set; }
+        public double Users { get; set; }
+    }
+
+    public List<Statistics> StatisticsDetails = new List<Statistics>
+    {
+        new Statistics { Browser = "Chrome", Users = 37 },
+        new Statistics { Browser = "UC Browser", Users = 17 },
+        new Statistics { Browser = "iPhone", Users = 19 },
+        new Statistics { Browser = "Others", Users = 4 },
+        new Statistics { Browser = "Opera", Users = 11 },
+        new Statistics { Browser = "Android", Users = 12 },
+    };
+}
+
+```
 
 ### Legend text style
 

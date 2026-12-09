@@ -68,7 +68,13 @@ The `PrintAsync` method opens the browser print dialog for the rendered chart. C
 
 The `ExportAsync` method exports the rendered chart. It accepts the following parameters:
 
-* `type`: The file format of the exported chart, specified by using the `ExportType` enum. The supported values are `ExportType.PNG`, `ExportType.JPEG`, `ExportType.SVG`, `ExportType.PDF`, `ExportType.XLSX`, and `ExportType.CSV`.
+* `type`: The file format of the exported chart, specified by using the `ExportType` enum. The supported values are:
+    * `ExportType.PNG` - Exports the chart as a PNG image.
+    * `ExportType.JPEG` - Exports the chart as a JPEG image.
+    * `ExportType.SVG` - Exports the chart as an SVG vector image.
+    * `ExportType.PDF` - Exports the chart to a PDF document.
+    * `ExportType.XLSX` - Exports the chart points to an Excel workbook.
+    * `ExportType.CSV` - Exports the chart points to a comma-separated values file.
 * `fileName`: The name of the exported file, without the extension.
 * `orientation`: The page orientation of the exported PDF document, specified by using `PdfPageOrientation`. It applies only to the `ExportType.PDF` format.
 * `allowDownload`: Set this parameter to `true` to show the browser download prompt, or to `false` to get the exported content without downloading it.

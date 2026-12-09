@@ -247,6 +247,47 @@ The fill color of each slice can be mapped from the data source by using the `Po
 
 ![Blazor 3D Circular Chart - Point color mapping](images/pie-and-donut/blazor-3d-circular-chart-point-color-mapping.webp)
 
+## Series visibility and opacity
+
+Use the following properties of `CircularChart3DSeries` to control how the series is drawn:
+
+* `Visible`: Shows or hides the series. The default value is `true`. Only the first series whose `Visible` is `true` is drawn and shown in the legend.
+* `Opacity`: Specifies the opacity of the slices, from `0` (transparent) to `1` (opaque). The default value is `1`.
+* `ExplodeAll`: Explodes all the slices of the series. The type is `bool` and the default value is `false`. It requires `Explode` to be `true`.
+
+```cshtml
+
+@using Syncfusion.Blazor.Chart3D
+
+<SfCircularChart3D Title="Mobile Browser Statistics">
+    <CircularChart3DSeriesCollection>
+        <CircularChart3DSeries DataSource="@StatisticsDetails" XName="Browser" YName="Users" Name="Browser" Opacity="0.7">
+        </CircularChart3DSeries>
+    </CircularChart3DSeriesCollection>
+
+    <CircularChart3DLegendSettings Visible="true"></CircularChart3DLegendSettings>
+</SfCircularChart3D>
+
+@code {
+    public class Statistics
+    {
+        public string Browser { get; set; }
+        public double Users { get; set; }
+    }
+
+    public List<Statistics> StatisticsDetails = new List<Statistics>
+    {
+        new Statistics { Browser = "Chrome", Users = 37 },
+        new Statistics { Browser = "UC Browser", Users = 17 },
+        new Statistics { Browser = "iPhone", Users = 19 },
+        new Statistics { Browser = "Others", Users = 4 },
+        new Statistics { Browser = "Opera", Users = 11 },
+        new Statistics { Browser = "Android", Users = 12 },
+    };
+}
+
+```
+
 ## See also
 
 * [Appearance](./appearance)
