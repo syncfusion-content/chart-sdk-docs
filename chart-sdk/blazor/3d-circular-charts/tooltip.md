@@ -315,6 +315,8 @@ The `CircularChart3DLocation` component is also accepted inside `CircularChart3D
 
 ```
 
+![Blazor 3D Circular Chart - Tooltip location](images/tooltip/blazor-3d-circular-chart-tooltip-location.webp)
+
 ### Tooltip template
 
 The `Template` property of `CircularChart3DTooltipSettings` replaces the default tooltip with custom HTML content. The template receives the point information as `context`, and you can use the `X`, `Y`, and `Percentage` members of the point to build the content.

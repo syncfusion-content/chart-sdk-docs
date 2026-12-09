@@ -132,6 +132,8 @@ Use the `CircularChart3DSelectedDataIndexes` component to select slices when the
 
 ```
 
+![Blazor 3D Circular Chart - Initial selection](images/selection-and-highlighting/blazor-3d-circular-chart-initial-selection.webp)
+
 ### Selection pattern
 
 The `SelectionPattern` property fills the selected slices with a tactile SVG pattern, which helps users who cannot distinguish the selected state by color. The available patterns are:

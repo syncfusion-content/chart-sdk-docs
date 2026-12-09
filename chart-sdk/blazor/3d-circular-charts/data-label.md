@@ -538,6 +538,8 @@ Set the `EnableGroupingSeparator` property of `SfCircularChart3D` to `true` to f
 
 ```
 
+![Blazor 3D Circular Chart - Grouping separator](images/data-label/blazor-3d-circular-chart-grouping-separator.webp)
+
 ## See also
 
 * [Appearance](./appearance)
