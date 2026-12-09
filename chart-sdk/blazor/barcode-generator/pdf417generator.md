@@ -86,7 +86,7 @@ The following row and column combinations are supported:
 
 ### Macro PDF417
 
-Macro PDF417 divides a logical value across multiple linked PDF417 symbols. Each symbol contains a segment index and a shared file identifier, allowing a compatible scanner to identify the segments and reconstruct the complete value in the correct order.
+Macro PDF417 divides a logical value across multiple linked PDF417 symbols. Each symbol contains a shared file identifier, allowing a compatible scanner to identify the symbols that belong to the same set and reconstruct the complete value.
 
 ```cshtml
 @using Syncfusion.Blazor.BarcodeGenerator
@@ -108,15 +108,13 @@ Macro PDF417 divides a logical value across multiple linked PDF417 symbols. Each
 Each [`Pdf417MacroSettings`](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGenerator.Pdf417MacroSettings.html) component defines one segment of the Macro PDF417 set. Add the components as siblings inside `SfPdf417Generator`. Each component uses only the following properties:
 
 - [`FileName`](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGenerator.Pdf417MacroSettings.html#Syncfusion_Blazor_BarcodeGenerator_Pdf417MacroSettings_FileName): the identifier shared by every segment of the set.
-- [`SegmentIndex`](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGenerator.Pdf417MacroSettings.html#Syncfusion_Blazor_BarcodeGenerator_Pdf417MacroSettings_SegmentIndex): the zero-based position of the segment in the set.
 - [`IsLastSegment`](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGenerator.Pdf417MacroSettings.html#Syncfusion_Blazor_BarcodeGenerator_Pdf417MacroSettings_IsLastSegment): `true` for the final segment of the set.
 
 Use the following guidelines when configuring the segments:
 
 - Add at least two `Pdf417MacroSettings` components. Each component represents one symbol in the Macro PDF417 set.
 - Assign the same non-empty `FileName` to every segment.
-- Assign unique and contiguous `SegmentIndex` values starting at `0`. For example, a set of three symbols uses `0`, `1`, and `2`.
-- Set `IsLastSegment` to `true` on exactly one segment, and it must be the segment with the highest index.
+- Set `IsLastSegment` to `true` on exactly one segment.
 
 ## Compaction Mode
 
@@ -199,7 +197,7 @@ Validation can fail in the following cases:
 - `Rows` and `Columns` do not form a supported Micro PDF417 combination.
 - `Rows`, `Columns`, [`XDimension`](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGenerator.SfPdf417Generator.html#Syncfusion_Blazor_BarcodeGenerator_SfPdf417Generator_XDimension), [`QuietZone`](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGenerator.SfPdf417Generator.html#Syncfusion_Blazor_BarcodeGenerator_SfPdf417Generator_QuietZone), or `RowHeight` is outside its supported range.
 - The configured barcode cannot fit within the available component dimensions.
-- Macro PDF417 settings contain duplicate or non-contiguous segment indexes, inconsistent file identifiers, or an invalid last-segment configuration.
+- Macro PDF417 settings contain inconsistent file identifiers, or an invalid last-segment configuration.
 
 ```cshtml
 @using Syncfusion.Blazor.BarcodeGenerator
