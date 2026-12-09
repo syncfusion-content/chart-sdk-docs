@@ -60,13 +60,13 @@ The Blazor 3D Circular Chart component follows the WAI-ARIA pattern for interact
 * aria-label (attribute)
 * aria-hidden (attribute)
 * aria-pressed (attribute)
-* aria-describedby (attribute)
 
 In addition to standard ARIA attributes, the Blazor 3D Circular Chart component exposes the following accessibility-aware properties, which let you customize how the chart and legend are announced by assistive technologies:
 
-* `AccessibilityDescription` on `<SfCircularChart3D>` - Provides an accessible description for the chart container, injected into the container's `aria-label` and SVG `<desc>` tag to enhance screen reader support.
+* `AccessibilityDescription` on `<SfCircularChart3D>` - Provides an accessible description for the chart container, injected into the container's `aria-label` attribute (falling back to `Title` or `"3D circular chart"` when empty).
+* `TabIndex` on `<SfCircularChart3D>` - Specifies the keyboard navigation tab index for the chart container element (default is `0`).
 * `AccessibilityDescription` on `<CircularChart3DLegendSettings>` - Provides an accessible description for the legend container announced by screen readers.
-* `TabIndex` on `<CircularChart3DLegendSettings>` - Specifies the keyboard navigation tab index for the legend container.
+* `TabIndex` on `<CircularChart3DLegendSettings>` - Specifies the keyboard navigation tab index for the legend container (default is `0`).
 * `SelectionPattern` and `HighlightPattern` - Applies tactile SVG fill patterns (`Dots`, `DiagonalForward`, `Crosshatch`, etc.) to selected and hovered slices to ensure non-color distinction.
 
 ```cshtml
@@ -157,7 +157,7 @@ Each slice polygon in the 3D Circular Chart is keyboard focusable (`tabindex="0"
 Beyond ARIA attributes and keyboard navigation, the Blazor 3D Circular Chart component provides the following accessibility-aware behaviors so the visualization is usable in real-world scenarios:
 
 * **WCAG 2.2 AA target** - The component targets the WCAG 2.2 AA criteria used to evaluate charts, including color contrast, non-color state indicators, and focus visibility.
-* **Semantic roles** - The root SVG container carries `role="region"` and an accessible name matching `Title` or `AccessibilityDescription` so screen readers identify the chart landmark properly.
+* **Semantic roles** - The chart container element (`<div>`) carries `role="region"` and an accessible name (`aria-label`) matching `AccessibilityDescription` or `Title` so screen readers identify the chart landmark properly.
 * **Keyboard-focusable slices** - Each 3D slice polygon is keyboard focusable, allowing keyboard users to systematically explore each slice in sequence.
 * **Accessible slice names** - Every slice polygon exposes a descriptive `aria-label` containing its category name, numeric value, and percentage share.
 * **Keyboard-accessible legend** - Legend items are focusable and can be toggled using <kbd>Enter</kbd> or <kbd>Space</kbd> with full angular re-flow of remaining active slices.

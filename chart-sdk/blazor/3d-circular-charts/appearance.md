@@ -180,13 +180,15 @@ Use the `Width` and `Height` properties of `SfCircularChart3D` to set the size o
 
 ```
 
+![Blazor 3D Circular Chart - Chart size](images/appearance/blazor-3d-circular-chart-chart-size.webp)
+
 ## Chart element attributes
 
 Use the following properties of `SfCircularChart3D` to configure the chart container element:
 
 * `ID`: Sets the `id` attribute of the chart container. When it is not set, the chart uses a generated id made of `circularchart3d-` followed by eight characters.
 * `CustomClass`: Adds a CSS class to the chart container. The default value is an empty string.
-* `TabIndex`: Sets the `tabindex` attribute of the chart container. The default value is `0`.
+* `TabIndex`: Sets the tab order of the chart container for keyboard navigation. The default value is 0.
 
 ```cshtml
 
@@ -220,6 +222,8 @@ Use the following properties of `SfCircularChart3D` to configure the chart conta
 }
 
 ```
+
+![Blazor 3D Circular Chart - Chart element attributes](images/appearance/blazor-3d-circular-chart-chart-element-attributes.webp)
 
 ## Background color
 
@@ -586,6 +590,8 @@ Use the `CircularChart3DAnimation` child component of `CircularChart3DSeries` to
 }
 
 ```
+
+![Blazor 3D Circular Chart - Series animation settings](images/appearance/blazor-3d-circular-chart-series-animation-settings.gif)
 
 ## Title and subtitle
 

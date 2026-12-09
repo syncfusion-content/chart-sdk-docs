@@ -138,6 +138,8 @@ To place the legend at a specific location, set `Position` to `LegendPosition.Cu
 
 ```
 
+![Blazor 3D Circular Chart - Custom legend position](images/legend/blazor-3d-circular-chart-custom-legend-position.webp)
+
 ### Legend alignment
 
 The `Alignment` property aligns the legend relative to the chart by using the `Alignment` enum. The available values are:
@@ -417,7 +419,7 @@ Use the `LegendImageUrl` property of `CircularChart3DSeries` to specify the URL 
         </CircularChart3DSeries>
     </CircularChart3DSeriesCollection>
 
-    <CircularChart3DLegendSettings Visible="true"></CircularChart3DLegendSettings>
+        <CircularChart3DLegendSettings Visible="true" ShapeWidth="22" ShapeHeight="22" ShapePadding="10" />
 </SfCircularChart3D>
 
 @code {
@@ -439,6 +441,8 @@ Use the `LegendImageUrl` property of `CircularChart3DSeries` to specify the URL 
 }
 
 ```
+
+![Blazor 3D Circular Chart - Legend image](images/legend/blazor-3d-circular-chart-legend-image.webp)
 
 ### Shape size
 
@@ -594,7 +598,6 @@ The `Reverse` property reverses the order of the legend items, and the `IsInvers
     public List<Statistics> StatisticsDetails = new List<Statistics>
     {
         new Statistics { Browser = "Chrome", Users = 37 },
-        new Statistics { Browser = "UC Browser", Users = 17 },
         new Statistics { Browser = "iPhone", Users = 19 },
         new Statistics { Browser = "Others", Users = 4 },
         new Statistics { Browser = "Opera", Users = 11 },
@@ -603,6 +606,8 @@ The `Reverse` property reverses the order of the legend items, and the `IsInvers
 }
 
 ```
+
+![Blazor 3D Circular Chart - Legend item order](images/legend/blazor-3d-circular-chart-legend-item-order.webp)
 
 ### Legend text style
 

@@ -56,6 +56,8 @@ An `IEnumerable<object>` object can be assigned to the `DataSource` property of 
 
 ```
 
+![Blazor 3D Circular Chart - List binding](images/working-with-data/blazor-3d-circular-chart-list-binding.webp)
+
 ### Chart-level data
 
 The `DataSource` property of `SfCircularChart3D` specifies chart-level data. Each `CircularChart3DSeries` can still supply its own `DataSource`.
@@ -97,6 +99,8 @@ Assign a `DataManager` to the `DataManager` property of `SfCircularChart3D` or `
 }
 
 ```
+
+![Blazor 3D Circular Chart - DataManager and Query binding](images/working-with-data/blazor-3d-circular-chart-data-manager-and-query-binding.webp)
 
 ## Refresh the chart
 
@@ -149,6 +153,8 @@ N> `RefreshAsync` re-reads and reprocesses the whole data source, so avoid calli
 }
 
 ```
+
+![Blazor 3D Circular Chart - Refresh the chart](images/working-with-data/blazor-3d-circular-chart-refresh-the-chart.webp)
 
 ## See also
 
