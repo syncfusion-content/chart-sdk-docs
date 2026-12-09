@@ -61,7 +61,7 @@ The following example creates a PDF417 barcode that encodes the specified value.
 {% endhighlight %}
 {% endtabs %}
 
-{% previewsample "page.domainurl/code-snippet/barcode/pdf417generator/pdf417-cs1" %}
+{% previewsample "https://help.syncfusion.com/code-snippet/chart-sdk/react/barcode-generator/pdf417generator/pdf417-cs1" %}
 
 For most applications:
 * `value` specifies the data to encode.
@@ -138,22 +138,19 @@ For most scenarios, use the default `Auto` mode. It automatically selects the mo
 
 If the selected compaction mode contains unsupported characters, the barcode is not generated and the `invalid` event is triggered.
 
-```typescript
-import * as React from 'react';
-import * as ReactDOM from 'react-dom';
-import { PDF417GeneratorComponent } from '@syncfusion/ej2-react-barcode-generator';
+{% tabs %}
+{% highlight js tabtitle="index.jsx" %}
+{% include code-snippet/chart-sdk/react/barcode-generator/pdf417generator/pdf417-cs2/app/index.jsx %}
+{% endhighlight %}
+{% highlight ts tabtitle="index.tsx" %}
+{% include code-snippet/chart-sdk/react/barcode-generator/pdf417generator/pdf417-cs2/app/index.tsx %}
+{% endhighlight %}
+{% highlight html tabtitle="index.html" %}
+{% include code-snippet/chart-sdk/react/barcode-generator/pdf417generator/pdf417-cs2/index.html %}
+{% endhighlight %}
+{% endtabs %}
 
-ReactDOM.render(
-  <PDF417GeneratorComponent
-    id="barcode"
-    width="300px"
-    height="120px"
-    value="Syncfusion"
-    compactionMode="Text"
-  />,
-  document.getElementById('element')
-);
-```
+{% previewsample "https://help.syncfusion.com/code-snippet/chart-sdk/react/barcode-generator/pdf417generator/pdf417-cs2" %}
 
 ### Error Correction Levels
 
@@ -173,22 +170,19 @@ PDF417 uses Reed-Solomon error correction. Higher levels add more error-correcti
 - `Level7` adds 256 codewords
 - `Level8` adds 512 codewords
 
-```typescript
-import * as React from 'react';
-import * as ReactDOM from 'react-dom';
-import { PDF417GeneratorComponent } from '@syncfusion/ej2-react-barcode-generator';
+{% tabs %}
+{% highlight js tabtitle="index.jsx" %}
+{% include code-snippet/chart-sdk/react/barcode-generator/pdf417generator/pdf417-cs3/app/index.jsx %}
+{% endhighlight %}
+{% highlight ts tabtitle="index.tsx" %}
+{% include code-snippet/chart-sdk/react/barcode-generator/pdf417generator/pdf417-cs3/app/index.tsx %}
+{% endhighlight %}
+{% highlight html tabtitle="index.html" %}
+{% include code-snippet/chart-sdk/react/barcode-generator/pdf417generator/pdf417-cs3/index.html %}
+{% endhighlight %}
+{% endtabs %}
 
-ReactDOM.render(
-  <PDF417GeneratorComponent
-    id="barcode"
-    width="300px"
-    height="120px"
-    value="Syncfusion"
-    errorCorrectionLevel="Level2"
-  />,
-  document.getElementById('element')
-);
-```
+{% previewsample "https://help.syncfusion.com/code-snippet/chart-sdk/react/barcode-generator/pdf417generator/pdf417-cs3" %}
 
 ### Row Height Ratio
 
@@ -200,22 +194,19 @@ The `rowHeightRatio` property controls the height of individual PDF417 rows.
 
 The minimum supported value is `3`, which follows the PDF417 specification.
 
-```typescript
-import * as React from 'react';
-import * as ReactDOM from 'react-dom';
-import { PDF417GeneratorComponent } from '@syncfusion/ej2-react-barcode-generator';
+{% tabs %}
+{% highlight js tabtitle="index.jsx" %}
+{% include code-snippet/chart-sdk/react/barcode-generator/pdf417generator/pdf417-cs4/app/index.jsx %}
+{% endhighlight %}
+{% highlight ts tabtitle="index.tsx" %}
+{% include code-snippet/chart-sdk/react/barcode-generator/pdf417generator/pdf417-cs4/app/index.tsx %}
+{% endhighlight %}
+{% highlight html tabtitle="index.html" %}
+{% include code-snippet/chart-sdk/react/barcode-generator/pdf417generator/pdf417-cs4/index.html %}
+{% endhighlight %}
+{% endtabs %}
 
-ReactDOM.render(
-  <PDF417GeneratorComponent
-    id="barcode"
-    width="300px"
-    height="120px"
-    value="Syncfusion"
-    rowHeightRatio={5}
-  />,
-  document.getElementById('element')
-);
-```
+{% previewsample "https://help.syncfusion.com/code-snippet/chart-sdk/react/barcode-generator/pdf417generator/pdf417-cs4" %}
 
 ### Compact PDF417
 
@@ -228,22 +219,19 @@ Enable compact mode through the `isCompact` property:
 | Better scanner compatibility | Saves horizontal space |
 | Recommended for most applications | Useful when label width is limited |
 
-```typescript
-import * as React from 'react';
-import * as ReactDOM from 'react-dom';
-import { PDF417GeneratorComponent } from '@syncfusion/ej2-react-barcode-generator';
+{% tabs %}
+{% highlight js tabtitle="index.jsx" %}
+{% include code-snippet/chart-sdk/react/barcode-generator/pdf417generator/pdf417-cs5/app/index.jsx %}
+{% endhighlight %}
+{% highlight ts tabtitle="index.tsx" %}
+{% include code-snippet/chart-sdk/react/barcode-generator/pdf417generator/pdf417-cs5/app/index.tsx %}
+{% endhighlight %}
+{% highlight html tabtitle="index.html" %}
+{% include code-snippet/chart-sdk/react/barcode-generator/pdf417generator/pdf417-cs5/index.html %}
+{% endhighlight %}
+{% endtabs %}
 
-ReactDOM.render(
-  <PDF417GeneratorComponent
-    id="barcode"
-    width="300px"
-    height="120px"
-    value="Syncfusion"
-    isCompact={true}
-  />,
-  document.getElementById('element')
-);
-```
+{% previewsample "https://help.syncfusion.com/code-snippet/chart-sdk/react/barcode-generator/pdf417generator/pdf417-cs5" %}
 
 ### Rows and Columns
 
@@ -256,23 +244,19 @@ You can specify fixed values when a particular barcode layout is required.
 | `rows` | 3 to 90 |
 | `columns` | 1 to 30 |
 
-```typescript
-import * as React from 'react';
-import * as ReactDOM from 'react-dom';
-import { PDF417GeneratorComponent } from '@syncfusion/ej2-react-barcode-generator';
+{% tabs %}
+{% highlight js tabtitle="index.jsx" %}
+{% include code-snippet/chart-sdk/react/barcode-generator/pdf417generator/pdf417-cs6/app/index.jsx %}
+{% endhighlight %}
+{% highlight ts tabtitle="index.tsx" %}
+{% include code-snippet/chart-sdk/react/barcode-generator/pdf417generator/pdf417-cs6/app/index.tsx %}
+{% endhighlight %}
+{% highlight html tabtitle="index.html" %}
+{% include code-snippet/chart-sdk/react/barcode-generator/pdf417generator/pdf417-cs6/index.html %}
+{% endhighlight %}
+{% endtabs %}
 
-ReactDOM.render(
-  <PDF417GeneratorComponent
-    id="barcode"
-    width="300px"
-    height="120px"
-    value="Syncfusion"
-    rows={20}
-    columns={5}
-  />,
-  document.getElementById('element')
-);
-```
+{% previewsample "https://help.syncfusion.com/code-snippet/chart-sdk/react/barcode-generator/pdf417generator/pdf417-cs6" %}
 
 ## Customizing PDF417 Dimensions
 
