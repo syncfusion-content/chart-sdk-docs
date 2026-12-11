@@ -9,7 +9,7 @@ new Vue({
     <div id="app">
         <div class="content-wrapper">
             <div class="barcodeStyle">
-                <ejs-barcodesgenerator
+                <ejs-barcodegenerator
                     id="barcode"
                     ref="barcodeControl"
                     :width="width"
@@ -18,7 +18,7 @@ new Vue({
                     :type="type"
                     :mode="mode"
                     :displayText="displayText"
-                ></ejs-barcodesgenerator>
+                ></ejs-barcodegenerator>
             </div>
             <div class="buttonStyle">
                 <button @click="updateValue">Update Value</button>

@@ -48,6 +48,17 @@ import { PDF417Generator } from '@syncfusion/ej2-barcode-generator';
 
 The following example creates a PDF417 barcode that encodes the specified value.
 
+{% tabs %}
+{% highlight js tabtitle="index.js" %}
+{% include code-snippet/chart-sdk/javascript/barcode-generator/Pdf417-cs1/index.js %}
+{% endhighlight %}
+{% highlight html tabtitle="index.html" %}
+{% include code-snippet/chart-sdk/javascript/barcode-generator/Pdf417-cs1/js/index.html %}
+{% endhighlight %}
+{% endtabs %}
+
+{% previewsample "https://help.syncfusion.com/code-snippet/chart-sdk/javascript/barcode-generator/Pdf417-cs1" %}
+
 ```html
 <script src="https://cdn.syncfusion.com/ej2/34.1.29/dist/ej2.min.js"></script>
 ```
@@ -109,6 +120,58 @@ var barcode = new ej.barcodegenerator.PDF417Generator({
 barcode.appendTo('#barcode');
 ```
 
+## Customizing PDF417 Dimensions
+
+The size of the PDF417 barcode is controlled by the `width` and `height` properties, as shown in the **Custom size** example above.
+
+### xDimension
+
+The `xDimension` property specifies the width, in pixels, of the smallest bar in the PDF417 barcode. It must be a finite number greater than `0`.
+
+The following properties control the PDF417 dimensions:
+
+- `xDimension`: Specifies the width of the smallest bar.
+- `rowHeightRatio`: Specifies the row height relative to `xDimension`. The row height is calculated as `xDimension * rowHeightRatio`.
+- `sizeMode`: Determines how `xDimension` is applied.
+
+The `sizeMode` property supports:
+
+- `Fit`: Uses the configured `xDimension` when the barcode fits within the available area. Otherwise, the value is reduced to fit.
+- `XDimension`: Preserves the configured `xDimension`. The barcode may exceed the configured `width` and `height`.
+
+XDimension-based sizing is applied only when both `xDimension` and `sizeMode` are configured. Otherwise, the barcode is rendered based on its `width` and `height`.
+
+#### Fit the PDF417 barcode using xDimension
+
+The following example sets `sizeMode` to `Fit`. The configured `xDimension` is kept when the symbol fits in the component; otherwise it is reduced to the largest whole-pixel size that fits.
+
+{% tabs %}
+{% highlight js tabtitle="index.js" %}
+{% include code-snippet/chart-sdk/javascript/barcode-generator/Pdf417-xdimension-fit-cs1/index.js %}
+{% endhighlight %}
+{% highlight html tabtitle="index.html" %}
+{% include code-snippet/chart-sdk/javascript/barcode-generator/Pdf417-xdimension-fit-cs1/index.html %}
+{% endhighlight %}
+{% endtabs %}
+
+{% previewsample "https://help.syncfusion.com/code-snippet/chart-sdk/javascript/barcode-generator/Pdf417-xdimension-fit-cs1" %}
+
+#### Preserve the PDF417 module width using xDimension
+
+The following example sets `sizeMode` to `XDimension`. The configured `xDimension` is always used, and the rendered area grows if the symbol is larger than the configured `width` and `height`.
+
+{% tabs %}
+{% highlight js tabtitle="index.js" %}
+{% include code-snippet/chart-sdk/javascript/barcode-generator/Pdf417-xdimension-cs1/index.js %}
+{% endhighlight %}
+{% highlight html tabtitle="index.html" %}
+{% include code-snippet/chart-sdk/javascript/barcode-generator/Pdf417-xdimension-cs1/index.html %}
+{% endhighlight %}
+{% endtabs %}
+
+{% previewsample "https://help.syncfusion.com/code-snippet/chart-sdk/javascript/barcode-generator/Pdf417-xdimension-cs1" %}
+
+## PDF417-specific samples
 ## PDF417 Configuration
 
 ### Compaction Modes
@@ -135,7 +198,7 @@ If the selected compaction mode contains unsupported characters, the barcode is 
 {% endhighlight %}
 {% endtabs %}
 
-{% previewsample "page.domainurl/code-snippet/barcode/Pdf417-cs1" %}
+{% previewsample "https://help.syncfusion.com/code-snippet/chart-sdk/javascript/barcode-generator/Pdf417-cs1" %}
 
 ### Error Correction Levels
 
@@ -164,7 +227,7 @@ PDF417 uses Reed-Solomon error correction. Higher levels add more error-correcti
 {% endhighlight %}
 {% endtabs %}
 
-{% previewsample "page.domainurl/code-snippet/barcode/Pdf417-cs2" %}
+{% previewsample "https://help.syncfusion.com/code-snippet/chart-sdk/javascript/barcode-generator/Pdf417-cs2" %}
 
 ### Row Height Ratio
 
@@ -185,7 +248,7 @@ The minimum supported value is `3`, which follows the PDF417 specification.
 {% endhighlight %}
 {% endtabs %}
 
-{% previewsample "page.domainurl/code-snippet/barcode/Pdf417-cs3" %}
+{% previewsample "https://help.syncfusion.com/code-snippet/chart-sdk/javascript/barcode-generator/Pdf417-cs3" %}
 
 ### Compact PDF417
 
@@ -207,7 +270,7 @@ Enable compact mode through the `isCompact` property:
 {% endhighlight %}
 {% endtabs %}
 
-{% previewsample "page.domainurl/code-snippet/barcode/Pdf417-cs4" %}
+{% previewsample "https://help.syncfusion.com/code-snippet/chart-sdk/javascript/barcode-generator/Pdf417-cs4" %}
 
 ### Rows and Columns
 
@@ -229,7 +292,7 @@ You can specify fixed values when a particular barcode layout is required.
 {% endhighlight %}
 {% endtabs %}
 
-{% previewsample "page.domainurl/code-snippet/barcode/Pdf417-cs5" %}
+{% previewsample "https://help.syncfusion.com/code-snippet/chart-sdk/javascript/barcode-generator/Pdf417-cs5" %}
 
 ## Barcode Customization
 

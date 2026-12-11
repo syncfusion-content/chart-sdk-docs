@@ -46,7 +46,7 @@ A page or printed media with barcode often appears colorful in the background an
         
 {% previewsample "https://help.syncfusion.com/code-snippet/chart-sdk/react/barcode-generator/datamatrix/customize-cs1" %}
 
-## Customizing the Barcode dimension
+## Customizing Data Matrix Dimensions
 
 The dimension of the barcode can be changed using the height and width property of the barcode generator.
 
@@ -64,11 +64,60 @@ The dimension of the barcode can be changed using the height and width property 
         
 {% previewsample "https://help.syncfusion.com/code-snippet/chart-sdk/react/barcode-generator/datamatrix/dimension-cs1" %}
 
+### xDimension
+
+The `xDimension` property controls the width and height, in pixels, of each square module in the Data Matrix barcode. It must be a finite number greater than `0`.
+
+Use `sizeMode` to control how the module size is applied:
+
+- `Fit`: Retains the configured `xDimension` when the Data Matrix fits within the available area. Otherwise, the module size is reduced to fit.
+- `XDimension`: Always uses the configured `xDimension`. The Data Matrix may exceed its configured `width` and `height`.
+
+For rectangular Data Matrix symbols, `Fit` mode sizes the barcode according to the available area without applying `xDimension`.
+
+Both `xDimension` and `sizeMode` must be configured to enable XDimension-based sizing.
+
+#### Fit the Data Matrix using xDimension
+
+The following example sets `sizeMode` to `Fit`. The configured `xDimension` is kept when the symbol fits in the component; otherwise it is reduced to the largest whole-pixel size that fits.
+
+{% tabs %}
+{% highlight js tabtitle="index.jsx" %}
+{% include code-snippet/chart-sdk/react/barcode-generator/datamatrix/xdimension-fit-cs1/app/index.jsx %}
+{% endhighlight %}
+{% highlight ts tabtitle="index.tsx" %}
+{% include code-snippet/chart-sdk/react/barcode-generator/datamatrix/xdimension-fit-cs1/app/index.tsx %}
+{% endhighlight %}
+{% highlight html tabtitle="index.html" %}
+{% include code-snippet/chart-sdk/react/barcode-generator/datamatrix/xdimension-fit-cs1/index.html %}
+{% endhighlight %}
+{% endtabs %}
+
+{% previewsample "https://help.syncfusion.com/code-snippet/chart-sdk/react/barcode-generator/datamatrix/xdimension-fit-cs1" %}
+
+#### Preserve the Data Matrix module size using xDimension
+
+The following example sets `sizeMode` to `XDimension`. The configured `xDimension` is always used, and the rendered area grows if the symbol is larger than the configured `width` and `height`.
+
+{% tabs %}
+{% highlight js tabtitle="index.jsx" %}
+{% include code-snippet/chart-sdk/react/barcode-generator/datamatrix/xdimension-cs1/app/index.jsx %}
+{% endhighlight %}
+{% highlight ts tabtitle="index.tsx" %}
+{% include code-snippet/chart-sdk/react/barcode-generator/datamatrix/xdimension-cs1/app/index.tsx %}
+{% endhighlight %}
+{% highlight html tabtitle="index.html" %}
+{% include code-snippet/chart-sdk/react/barcode-generator/datamatrix/xdimension-cs1/index.html %}
+{% endhighlight %}
+{% endtabs %}
+
+{% previewsample "https://help.syncfusion.com/code-snippet/chart-sdk/react/barcode-generator/datamatrix/xdimension-cs1" %}
+
 ## GS1 Data Matrix
 
 GS1 Data Matrix is a standardized Data Matrix barcode format that uses GS1 Application Identifiers (AIs) to encode structured business information such as product identifiers, batch numbers, expiration dates, and serial numbers.
 
-The [`enableGS1`](https://ej2.syncfusion.com/react/documentation/api/barcode/barcodeGenerator#enablegs1) property enables GS1-compliant Data Matrix barcode generation.
+The [`enableGS1`](https://ej2.syncfusion.com/react/documentation/api/qrcode-generator/index-default#enablegs1) property enables GS1-compliant Data Matrix barcode generation.
 
 **Allowed Input Characters:** GS1 Data Matrix supports numeric, alphanumeric, and supported special characters. Data is encoded using GS1 Application Identifiers (AIs), enabling structured business information such as product identifiers, batch numbers, expiration dates, and serial numbers to be stored within a compact barcode.
 
@@ -78,7 +127,7 @@ The following example demonstrates how to generate a GS1 Data Matrix barcode:
 {% highlight js tabtitle="index.jsx" %}
 {% include code-snippet/chart-sdk/react/barcode-generator/datamatrix/gs1datamatrix-cs1/app/index.jsx %}
 {% endhighlight %}
-{% highlight tsx tabtitle="index.tsx" %}
+{% highlight ts tabtitle="index.tsx" %}
 {% include code-snippet/chart-sdk/react/barcode-generator/datamatrix/gs1datamatrix-cs1/app/index.tsx %}
 {% endhighlight %}
 {% highlight html tabtitle="index.html" %}
@@ -107,7 +156,7 @@ The following example demonstrates how to handle validation errors:
 {% highlight js tabtitle="index.jsx" %}
 {% include code-snippet/chart-sdk/react/barcode-generator/datamatrix/gs1datamatrixvalidation-cs1/app/index.jsx %}
 {% endhighlight %}
-{% highlight tsx tabtitle="index.tsx" %}
+{% highlight ts tabtitle="index.tsx" %}
 {% include code-snippet/chart-sdk/react/barcode-generator/datamatrix/gs1datamatrixvalidation-cs1/app/index.tsx %}
 {% endhighlight %}
 {% highlight html tabtitle="index.html" %}
