@@ -67,6 +67,48 @@ In the following example, simulated one-minute OHLC data is generated locally an
 {% endhighlight %}
 {% endtabs %}
 
+## Data Grouping
+
+Data grouping combines dense time-series points into larger time intervals (such as 5 minutes, 30 minutes, or 1 hour) so the chart stays readable and responsive. Set the grouping options in the [`dataGrouping`](https://help.syncfusion.com/cr/aspnetmvc-js2/Syncfusion.EJ2.Charts.StockChartDataGroupingSettings.html) settings of the series. The sample sets them in the `Load` event, because the grouping settings are applied on the client.
+
+Configure the grouping behavior using the following properties in `dataGrouping`:
+
+**Enabled**
+Turns data grouping on or off for the series. When it is off, the chart draws every raw point, and the other grouping controls have no effect. Turn it off to compare the raw data with the grouped result.
+
+**Forced**
+Groups the data even when all visible points already fit in the plot area. By default, the chart groups only when the points would crowd the chart. Use it with 12 points to see grouping without needing a larger data set.
+
+**Group All**
+Groups the complete series first, then crops the grouped result to the visible range. By default, the chart crops first and then groups, so the groups can change as the visible range changes. With Group All on, the groups stay the same while the visible range changes.
+
+**Group Pixel Width**
+Sets the target width, in pixels, of each grouped point. Smaller values allow more groups on screen, so the time unit becomes shorter. Larger values give fewer, wider groups, so the time unit becomes longer.
+
+**Approximation**
+Sets how the values in one group combine into one point. Average gives the mean, Open gives the first value, Close gives the last value, High and Low give the extremes, and Sum adds the values. Choose Average for a smooth trend and High or Low to keep the price extremes.
+
+**Units**
+Sets the time interval used for each group, such as 5 minutes, 15 minutes, 30 minutes, or 1 hour. The chart picks a unit from this list so each group fits the Group Pixel Width target. The sample lists all four units for every Data Count, so a 1-hour unit with 12 points can look sparse.
+
+**Anchor**
+Sets where each grouped point sits inside its time interval: Start, Middle, or End. Start places the point at the beginning of its interval, which matches the time of the first raw point in the group. End places it at the end, and Middle places it at the center.
+
+**First Anchor**
+Sets the anchor for the first grouped point of the whole data set only. Inherit uses the Anchor value. First Point places the first grouped point exactly on the first raw point. Use it when the first point must line up with the start of the data.
+
+**Last Anchor**
+Sets the anchor for the last grouped point of the whole data set only. Inherit uses the Anchor value. Last Point places the last grouped point exactly on the last raw point. Use it when the last point must line up with the end of the data.
+
+{% tabs %}
+{% highlight razor tabtitle="CSHTML" %}
+{% include code-snippet/chart-sdk/asp-net-mvc/stock-chart/axis/working-data/data-grouping/razor %}
+{% endhighlight %}
+{% highlight c# tabtitle="Data-grouping.cs" %}
+{% include code-snippet/chart-sdk/asp-net-mvc/stock-chart/axis/working-data/data-grouping/data-grouping.cs %}
+{% endhighlight %}
+{% endtabs %}
+
 ## See Also
 
 * [Series Types](./series-types)
