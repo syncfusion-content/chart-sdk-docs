@@ -132,7 +132,7 @@ Use the following guidelines when configuring the segments:
 
 ## Compaction Mode
 
-The [CompactionMode](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGenerator.SfPdf417Generator.html#Syncfusion_Blazor_BarcodeGenerator_SfPdf417Generator_CompactionMode) property determines how the input value is converted into PDF417 codewords. It accepts a value from the [`Pdf417CompactionMode`](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGenerator.Pdf417CompactionMode.html) enumeration. **Default:** [`Auto`](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGenerator.Pdf417CompactionMode.html#Syncfusion_Blazor_BarcodeGenerator_Pdf417CompactionMode_Auto).
+The [CompactionMode](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGenerator.SfPdf417Generator.html#Syncfusion_Blazor_BarcodeGenerator_SfPdf417Generator_CompactionMode) property determines how the input value is converted into PDF417 codewords. It accepts a value from the [`Pdf417CompactionMode`](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGenerator.Pdf417CompactionMode.html) enumeration. The default value is **[Auto](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGenerator.Pdf417CompactionMode.html#Syncfusion_Blazor_BarcodeGenerator_Pdf417CompactionMode_Auto)**.
 
 | Value | Description |
 |---|---|
@@ -164,7 +164,7 @@ Choose a compaction mode based on the data:
 
 ## Error Correction Level
 
-The [ErrorCorrectionLevel](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGenerator.SfPdf417Generator.html#Syncfusion_Blazor_BarcodeGenerator_SfPdf417Generator_ErrorCorrectionLevel) property sets the amount of error correction. It accepts values of the [`Pdf417ErrorCorrectionLevel`](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGenerator.Pdf417ErrorCorrectionLevel.html) enum. **Default:** `Auto`. A higher level adds more correction codewords, which lets the symbol survive more damage but makes it larger.
+The [ErrorCorrectionLevel](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGenerator.SfPdf417Generator.html#Syncfusion_Blazor_BarcodeGenerator_SfPdf417Generator_ErrorCorrectionLevel) property sets the amount of error correction. It accepts values of the [`Pdf417ErrorCorrectionLevel`](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGenerator.Pdf417ErrorCorrectionLevel.html) enum. The default value is **Auto**. A higher level adds more correction codewords, which lets the symbol survive more damage but makes it larger.
 
 | Value | Description |
 |---|---|
@@ -189,7 +189,7 @@ The property applies to Standard, Compact, and Macro PDF417. Micro PDF417 uses t
 
 ## Rows and Columns
 
-The [Rows](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGenerator.SfPdf417Generator.html#Syncfusion_Blazor_BarcodeGenerator_SfPdf417Generator_Rows) and [Columns](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGenerator.SfPdf417Generator.html#Syncfusion_Blazor_BarcodeGenerator_SfPdf417Generator_Columns) properties control the layout of the symbol. **Default:** `0` for both properties, which selects the size automatically.
+The [Rows](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGenerator.SfPdf417Generator.html#Syncfusion_Blazor_BarcodeGenerator_SfPdf417Generator_Rows) and [Columns](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGenerator.SfPdf417Generator.html#Syncfusion_Blazor_BarcodeGenerator_SfPdf417Generator_Columns) properties control the layout of the symbol. The default value of both is **0**, which selects the size automatically.
 
 | Property | Standard, Compact, and Macro PDF417 | Micro PDF417 |
 |---|---|---|
@@ -197,8 +197,6 @@ The [Rows](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGenera
 | `Columns` | `0` (automatic) or 1 to 30 data columns. | `0` (automatic) or 1 to 4. |
 
 A value other than `0` is a fixed requirement. The component never changes it. If the data does not fit in the fixed layout, or the combination is not valid, the [OnValidationFailed](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGenerator.SfPdf417Generator.html#Syncfusion_Blazor_BarcodeGenerator_SfPdf417Generator_OnValidationFailed) event is raised.
-
-Automatic sizing (`0`) is recommended unless a specific symbol layout is required. Most users should not set `Rows` and `Columns` manually.
 
 ```cshtml
 @using Syncfusion.Blazor.BarcodeGenerator
@@ -256,7 +254,7 @@ Validation can fail in the following cases:
 
 ### Color Customization
 
-The [ForeColor](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGenerator.SfPdf417Generator.html#Syncfusion_Blazor_BarcodeGenerator_SfPdf417Generator_ForeColor) property sets the color of the bars and the display text. **Default:** `black`. The [BackgroundColor](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGenerator.SfPdf417Generator.html#Syncfusion_Blazor_BarcodeGenerator_SfPdf417Generator_BackgroundColor) property sets the color of the background, the margin, and the quiet zone. **Default:** `white`.
+The [ForeColor](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGenerator.SfPdf417Generator.html#Syncfusion_Blazor_BarcodeGenerator_SfPdf417Generator_ForeColor) property sets the color of the bars and the display text. The default value is **black**. The [BackgroundColor](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGenerator.SfPdf417Generator.html#Syncfusion_Blazor_BarcodeGenerator_SfPdf417Generator_BackgroundColor) property sets the color of the background, the margin, and the quiet zone. The default value is **white**.
 
 ```cshtml
 @using Syncfusion.Blazor.BarcodeGenerator
@@ -267,7 +265,7 @@ The [ForeColor](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeG
 
 ### Dimension Customization
 
-The [Height](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGenerator.SfPdf417Generator.html#Syncfusion_Blazor_BarcodeGenerator_SfPdf417Generator_Height) and [Width](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGenerator.SfPdf417Generator.html#Syncfusion_Blazor_BarcodeGenerator_SfPdf417Generator_Width) properties set the size of the component. They accept string values with `px` and `%` units. **Default:** `100%`.
+The [Height](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGenerator.SfPdf417Generator.html#Syncfusion_Blazor_BarcodeGenerator_SfPdf417Generator_Height) and [Width](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGenerator.SfPdf417Generator.html#Syncfusion_Blazor_BarcodeGenerator_SfPdf417Generator_Width) properties set the size of the component. They accept string values with `px` and `%` units. The default value is **100%**.
 
 ```cshtml
 @using Syncfusion.Blazor.BarcodeGenerator
@@ -278,7 +276,7 @@ The [Height](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGene
 
 ### Module Width (XDimension)
 
-The [XDimension](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGenerator.SfPdf417Generator.html#Syncfusion_Blazor_BarcodeGenerator_SfPdf417Generator_XDimension) property sets the width of one barcode module, which is the narrowest bar, in CSS pixels. **Default:** `0`.
+The [XDimension](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGenerator.SfPdf417Generator.html#Syncfusion_Blazor_BarcodeGenerator_SfPdf417Generator_XDimension) property sets the width of one barcode module, which is the narrowest bar, in CSS pixels. The default value is **0**.
 
 - When the value is `0`, the symbol is in **fit mode**. The component scales the modules so that the symbol fills the available width and height, and it centers the symbol. The module width is uniform and the symbol is never clipped.
 - When the value is greater than `0`, the symbol is in **fixed mode**. It must be at least 1 pixel. The symbol is placed at the top-left corner of the margin area. If the symbol does not fit in the component, validation fails.
@@ -292,7 +290,7 @@ The [XDimension](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Barcode
 
 ### Row Height
 
-The [RowHeight](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGenerator.SfPdf417Generator.html#Syncfusion_Blazor_BarcodeGenerator_SfPdf417Generator_RowHeight) property sets the height of each row as a multiple of the module width. **Default:** `0`.
+The [RowHeight](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGenerator.SfPdf417Generator.html#Syncfusion_Blazor_BarcodeGenerator_SfPdf417Generator_RowHeight) property sets the height of each row as a multiple of the module width. The default value is **0**.
 
 ```cshtml
 @using Syncfusion.Blazor.BarcodeGenerator
@@ -303,7 +301,7 @@ The [RowHeight](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeG
 
 ### Quiet Zone
 
-The [QuietZone](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGenerator.SfPdf417Generator.html#Syncfusion_Blazor_BarcodeGenerator_SfPdf417Generator_QuietZone) property sets the empty area around the symbol, measured in modules. Barcode scanners rely on the quiet zone to detect the symbol boundary and decode the barcode correctly. It accepts values from 0 to 30. **Default:** `2`. If the configured value is less than the minimum required by the selected type, the component applies the required minimum.
+The [QuietZone](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGenerator.SfPdf417Generator.html#Syncfusion_Blazor_BarcodeGenerator_SfPdf417Generator_QuietZone) property sets the empty area around the symbol, measured in modules. Barcode scanners rely on the quiet zone to detect the symbol boundary and decode the barcode correctly. It accepts values from 0 to 30. The default value is **2**. If the configured value is less than the minimum required by the selected type, the component applies the required minimum.
 
 ```cshtml
 @using Syncfusion.Blazor.BarcodeGenerator
@@ -370,7 +368,7 @@ The [`FontFamily`](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Barco
 
 #### Text Alignment
 
-The [`Alignment`](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGenerator.Pdf417DisplayText.html#Syncfusion_Blazor_BarcodeGenerator_Pdf417DisplayText_Alignment) property sets the horizontal alignment of the text. It accepts `Left`, `Center`, or `Right`. **Default:** `Center`.
+The [`Alignment`](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGenerator.Pdf417DisplayText.html#Syncfusion_Blazor_BarcodeGenerator_Pdf417DisplayText_Alignment) property sets the horizontal alignment of the text. It accepts `Left`, `Center`, or `Right`. The default value is **Center**.
 
 ```cshtml
 @using Syncfusion.Blazor.BarcodeGenerator
@@ -383,7 +381,7 @@ The [`Alignment`](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Barcod
 
 #### Text Position
 
-The [`Position`](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGenerator.Pdf417DisplayText.html#Syncfusion_Blazor_BarcodeGenerator_Pdf417DisplayText_Position) property sets the position of the text relative to the barcode. It accepts `Top` or `Bottom`. **Default:** `Bottom`.
+The [`Position`](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGenerator.Pdf417DisplayText.html#Syncfusion_Blazor_BarcodeGenerator_Pdf417DisplayText_Position) property sets the position of the text relative to the barcode. It accepts `Top` or `Bottom`. The default value is **Bottom**.
 
 ```cshtml
 @using Syncfusion.Blazor.BarcodeGenerator
