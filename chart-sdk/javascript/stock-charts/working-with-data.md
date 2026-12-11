@@ -74,7 +74,7 @@ In the following example, simulated one-minute OHLC data is generated locally an
 
 Data grouping combines dense time-series points into larger time intervals (such as 5 minutes, 30 minutes, or 1 hour) so the chart stays readable and responsive. To use data grouping, inject the `DataGrouping` module into `StockChart` using `StockChart.Inject(DataGrouping)` and configure `dataGrouping` on the series.
 
-Configure the grouping behavior using the following properties on [`dataGrouping`](../api/stock-chart/stockSeriesModel):
+Configure the grouping behavior using the following properties on [`dataGrouping`](https://ej2.syncfusion.com/javascript/documentation/api/stock-chart/stockChartDataGroupingSettingsModel):
 
 **Enabled**
 Turns data grouping on or off for the series. When it is off, the chart draws every raw point, and the other grouping controls have no effect. Turn it off to compare the raw data with the grouped result.
