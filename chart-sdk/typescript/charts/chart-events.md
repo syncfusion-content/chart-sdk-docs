@@ -30,6 +30,7 @@ For a full list of supported TypeScript and Syncfusion package versions, see the
 | Selection and Drag | `dragComplete`, `selectionComplete` |
 | Mouse Events | `chartMouseDown`, `chartMouseMove`, `chartMouseUp`, `chartMouseLeave`, `chartMouseClick`, `chartDoubleClick` |
 | Life cycle and Layout | `load`, `loaded`, `beforeResize`, `resized`, `beforePrint`, `beforeExport`, `afterExport` |
+| WebGL Boost | `boostStateChanged`, `boostFallback` |
 
 
 ## Animation
@@ -617,6 +618,25 @@ Triggered after a chart export operation completes. Use this event to perform po
 {% endtabs %}
 
 {% previewsample "https://help.syncfusion.com/code-snippet/chart-sdk/typescript/charts/chart-events/afterExport" %}
+
+## WebGL Boost
+
+### boostStateChanged
+Triggered when a series enters or leaves WebGL Boost mode, or when its boost reason changes. The event arguments provide `series`, `isBoosted`, `reason`, `name`, and `chart`.
+
+### boostFallback
+Triggered when WebGL rendering is not possible (for example, `NoWebGL`, `ContextLost`, or `BufferAllocationFailed`) and the chart falls back to SVG rendering. The event arguments provide `reason`, `message`, `name`, and `chart`.
+
+{% tabs %}
+{% highlight ts tabtitle="index.ts" %}
+{% include code-snippet/chart-sdk/typescript/charts/chart-events/boostEvents/index.ts %}
+{% endhighlight %}
+{% highlight html tabtitle="index.html" %}
+{% include code-snippet/chart-sdk/typescript/charts/chart-events/boostEvents/index.html %}
+{% endhighlight %}
+{% endtabs %}
+
+{% previewsample "https://help.syncfusion.com/code-snippet/chart-sdk/typescript/charts/chart-events/boostEvents" %}
 
 ## Troubleshooting
 
