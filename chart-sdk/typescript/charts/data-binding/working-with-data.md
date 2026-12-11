@@ -256,7 +256,12 @@ The `xValueMode` property supports the following values:
 - **Gap:** Preserves the position of data points whose x-value is `null` or `undefined` but does not render those points. This leaves a gap between the preceding and following valid points.
 - **Show:** Displays data points whose x-value is `null` or `undefined` under a common category on the category axis.
 
-When `xValueMode` is set to `Show`, use the [xValueText](https://ej2.syncfusion.com/documentation/api/chart/emptyPointSettings#xvaluetext) property to define the category text displayed for null or undefined x-values. If multiple data points have null or undefined x-values, the chart places the points under the category specified by `xValueText` while retaining each point for rendering and interaction. The `xValueText` property does not apply when `xValueMode` is set to `Drop` or `Gap`.
+When `xValueMode` is set to `Show`, use the [xValueText](https://ej2.syncfusion.com/documentation/api/chart/emptyPointSettings#xvaluetext) property to define the category text displayed for null or undefined x-values. The `xValueText` property does not apply when `xValueMode` is set to `Drop` or `Gap`.
+
+The category axis places null or undefined x-values as follows:
+
+- **Multiple null or undefined x-values:** The chart combines them into one category slot. The slot takes its position from the order in which these points appear in the data source. Each point is still rendered and can be interacted with, so the points in the combined slot overlap.
+- **A real category with the same text as `xValueText`:** The chart does not merge them. The real category and the null x-value category appear as two separate slots, each at its own position in the data source.
 
 > **Note:** The `xValueMode` and `xValueText` properties handle null or undefined x-values. To customize null or undefined y-values, use the [emptyPointSettings](https://ej2.syncfusion.com/documentation/api/chart/seriesmodel#emptypointsettings) property.
 
