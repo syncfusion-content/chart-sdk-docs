@@ -1,0 +1,242 @@
+<template>
+  <div class="control-section">
+    <div id="controls">
+      <label>
+        Data Count:
+        <select v-model="dataCount">
+          <option :value="12">12 Points</option>
+          <option :value="720">720 Points</option>
+        </select>
+      </label>
+      <label><input type="checkbox" v-model="enabled" /> Enabled</label>
+      <label><input type="checkbox" v-model="forced" /> Forced</label>
+      <label><input type="checkbox" v-model="groupAll" /> Group All</label>
+      <label>
+        Group Pixel Width:
+        <select v-model="groupPixelWidth">
+          <option :value="5">5 px</option>
+          <option :value="20">20 px</option>
+          <option :value="50">50 px</option>
+          <option :value="80">80 px</option>
+          <option :value="120">120 px</option>
+        </select>
+      </label>
+      <label>
+        Approximation:
+        <select v-model="approximation">
+          <option value="Average">Average</option>
+          <option value="Open">Open</option>
+          <option value="High">High</option>
+          <option value="Low">Low</option>
+          <option value="Close">Close</option>
+          <option value="Sum">Sum</option>
+        </select>
+      </label>
+      <label>
+        Units:
+        <select v-model="unitValue">
+          <option value="fiveMinutes">5 Minutes</option>
+          <option value="fifteenMinutes">15 Minutes</option>
+          <option value="thirtyMinutes">30 Minutes</option>
+          <option value="oneHour">1 Hour</option>
+        </select>
+      </label>
+      <label>
+        Anchor:
+        <select v-model="anchor">
+          <option value="Start">Start</option>
+          <option value="Middle">Middle</option>
+          <option value="End">End</option>
+        </select>
+      </label>
+      <label>
+        First Anchor:
+        <select v-model="firstAnchor">
+          <option value="">Inherit</option>
+          <option value="Start">Start</option>
+          <option value="Middle">Middle</option>
+          <option value="End">End</option>
+          <option value="FirstPoint">First Point</option>
+        </select>
+      </label>
+      <label>
+        Last Anchor:
+        <select v-model="lastAnchor">
+          <option value="">Inherit</option>
+          <option value="Start">Start</option>
+          <option value="Middle">Middle</option>
+          <option value="End">End</option>
+          <option value="LastPoint">Last Point</option>
+        </select>
+      </label>
+    </div>
+
+    <ejs-stockchart
+      id="stockchartcontainer"
+      :key="chartKey"
+      :title="title"
+      :primaryXAxis="primaryXAxis"
+      :primaryYAxis="primaryYAxis"
+      :chartArea="chartArea"
+      :tooltip="tooltip"
+      :crosshair="crosshair"
+      :enableSelector="false"
+      :enablePeriodSelector="false">
+      <e-stockchart-series-collection>
+        <e-stockchart-series
+          :dataSource="seriesData"
+          xName="x"
+          yName="close"
+          type="Line"
+          name="Price"
+          :width="2"
+          :marker="marker"
+          :dataGrouping="dataGrouping">
+        </e-stockchart-series>
+      </e-stockchart-series-collection>
+    </ejs-stockchart>
+  </div>
+</template>
+
+<script setup>
+import { computed, provide, ref } from "vue";
+import {
+  StockChartComponent as EjsStockchart,
+  StockChartSeriesCollectionDirective as EStockchartSeriesCollection,
+  StockChartSeriesDirective as EStockchartSeries,
+  DateTime,
+  LineSeries,
+  Tooltip,
+  Crosshair,
+  DataGrouping
+} from "@syncfusion/ej2-vue-charts";
+
+/**
+ * Creates one-minute points from 10:00 on 2024-01-01.
+ * @param {number} pointCount Number of points to create.
+ * @returns {{x: Date, close: number}[]} The generated points.
+ */
+function generateData(pointCount) {
+  const data = [];
+  const startDate = new Date(2024, 0, 1, 10, 0, 0).getTime();
+
+  for (let i = 0; i < pointCount; i++) {
+    const trend = i * 0.02;
+    const wave = Math.sin(i / 3) * 8;
+    const shortWave = Math.cos(i / 2) * 4;
+    let spike = 0;
+
+    if (i % 11 === 0) {
+      spike = 12;
+    } else if (i % 7 === 0) {
+      spike = -8;
+    }
+
+    data.push({
+      x: new Date(startDate + i * 60 * 1000),
+      close: Number((100 + trend + wave + shortWave + spike).toFixed(2))
+    });
+  }
+
+  return data;
+}
+
+const unitMap = {
+  fiveMinutes: [{ intervalType: "Minutes", intervals: [5] }],
+  fifteenMinutes: [{ intervalType: "Minutes", intervals: [15] }],
+  thirtyMinutes: [{ intervalType: "Minutes", intervals: [30] }],
+  oneHour: [{ intervalType: "Hours", intervals: [1] }]
+};
+
+const dataCount = ref(720);
+const enabled = ref(true);
+const forced = ref(true);
+const groupAll = ref(false);
+const groupPixelWidth = ref(80);
+const approximation = ref("Average");
+const unitValue = ref("thirtyMinutes");
+const anchor = ref("Start");
+const firstAnchor = ref("");
+const lastAnchor = ref("");
+
+const primaryXAxis = {
+  valueType: "DateTime",
+  majorGridLines: { width: 0 }
+};
+const primaryYAxis = {
+  lineStyle: { width: 0 },
+  majorTickLines: { width: 0 }
+};
+const chartArea = {
+  border: { width: 0 }
+};
+const tooltip = {
+  enable: true,
+  shared: false,
+  format: "${point.x} : <b>${point.y}</b>"
+};
+const crosshair = {
+  enable: true,
+  lineType: "Both"
+};
+const marker = {
+  visible: true,
+  width: 8,
+  height: 8
+};
+
+const seriesData = computed(() => generateData(dataCount.value));
+
+const title = computed(() => "Data Grouping - " + dataCount.value + " Raw Points");
+
+const dataGrouping = computed(() => ({
+  enabled: enabled.value,
+  forced: forced.value,
+  groupAll: groupAll.value,
+  groupPixelWidth: groupPixelWidth.value,
+  approximation: approximation.value,
+  units: unitMap[unitValue.value],
+  anchor: anchor.value,
+  firstAnchor: firstAnchor.value || null,
+  lastAnchor: lastAnchor.value || null
+}));
+
+// Changing any control remounts the chart with the new settings.
+const chartKey = computed(() => [
+  dataCount.value,
+  enabled.value,
+  forced.value,
+  groupAll.value,
+  groupPixelWidth.value,
+  approximation.value,
+  unitValue.value,
+  anchor.value,
+  firstAnchor.value,
+  lastAnchor.value
+].join("|"));
+
+provide("stockChart", [DateTime, LineSeries, Tooltip, Crosshair, DataGrouping]);
+</script>
+
+<style>
+#controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  border-bottom: 1px solid #d5d5d5;
+}
+
+#controls label {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+}
+
+#stockchartcontainer {
+  display: block;
+  height: 400px;
+}
+</style>
