@@ -10,26 +10,15 @@ var chart = new ej.charts.Chart({
     primaryXAxis: {
         valueType: 'Category'
     },
-    series:[{
+    series: [{
         dataSource: chartData,
         xName: 'month',
         yName: 'sales',
+        name: 'Sales',
         type: 'Column',
         emptyPointSettings: {
             xValueMode: 'Show',
-            xValueText:'Sep'
-        }
-    },
-    {
-        dataSource: chartData,
-        xName: 'month',
-        yName: 'sales',
-        type: 'Line',
-        marker: { visible: true},
-        emptyPointSettings: {
-            xValueMode: 'Show',
-            xValueText:'Sep'
+            xValueText: 'Unknown'
         }
     }]
 }, '#element');
-

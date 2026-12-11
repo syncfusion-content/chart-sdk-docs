@@ -1,10 +1,4 @@
-import { ChartModule } from '@syncfusion/ej2-angular-charts'
-import { DateFormatOptions } from '@syncfusion/ej2-base'
-import { CategoryService, DateTimeService, ScrollBarService, ColumnSeriesService, LineSeriesService,
-    ChartAnnotationService, RangeColumnSeriesService, StackingColumnSeriesService,LegendService, TooltipService
- } from '@syncfusion/ej2-angular-charts'
-
-
+import { ChartModule, CategoryService, ColumnSeriesService } from '@syncfusion/ej2-angular-charts'
 import { Component, OnInit } from '@angular/core';
 
 @Component({
@@ -12,23 +6,20 @@ imports: [
          ChartModule
     ],
 
-providers: [ CategoryService, DateTimeService, ScrollBarService, LineSeriesService, ColumnSeriesService,
-        ChartAnnotationService, RangeColumnSeriesService, StackingColumnSeriesService, LegendService, TooltipService,],
+providers: [ CategoryService, ColumnSeriesService ],
 standalone: true,
     selector: 'app-container',
     template: `<ejs-chart id="chart-container" [primaryXAxis]='primaryXAxis'>
         <e-series-collection>
-            <e-series [dataSource]='chartData' type='Column' xName='month' yName='sales' name='Sales' [emptyPointSettings]='emptySeries1'></e-series>
+            <e-series [dataSource]='chartData' type='Column' xName='month' yName='sales' name='Sales' [emptyPointSettings]='emptyPointSettings'></e-series>
         </e-series-collection>
     </ejs-chart>`
 })
 export class AppComponent implements OnInit {
     public primaryXAxis?: Object;
     public chartData?: Object[];
-    public marker?: Object;
-    public emptySeries1?: Object;
-    public emptySeries2?: Object;
-        ngOnInit(): void {
+    public emptyPointSettings?: Object;
+    ngOnInit(): void {
         this.chartData = [
             { month: 'Jan', sales: 35 }, { month: 'Feb', sales: 28 },
             { month: 'Mar', sales: 38 }, { month: 'Apr', sales: 32 },
@@ -39,14 +30,10 @@ export class AppComponent implements OnInit {
         ];
         this.primaryXAxis = {
             valueType: 'Category'
-        }
-        this.marker = {
-            visible : true
-        }
-        this.emptySeries1 = {
+        };
+        this.emptyPointSettings = {
             xValueMode: 'Show',
-            xValueText:'Sep'
-        }
+            xValueText: 'Unknown'
+        };
     }
-
 }

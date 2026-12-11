@@ -10,7 +10,7 @@
 </template>
 <script setup>
 import { provide } from "vue";
-import { ChartComponent as EjsChart, ColumnSeries, SeriesCollectionDirective as ESeriesCollection, SeriesDirective as ESeries, LineSeries, Category } from "@syncfusion/ej2-vue-charts";
+import { ChartComponent as EjsChart, ColumnSeries, SeriesCollectionDirective as ESeriesCollection, SeriesDirective as ESeries, Category } from "@syncfusion/ej2-vue-charts";
 
 const seriesData = [
   { month: 'Jan', sales: 35 }, { month: 'Feb', sales: 28 },
@@ -25,11 +25,11 @@ const primaryXAxis = {
 };
 const emptyPointSettings = {
   xValueMode: 'Show',
-  xValueText:'Sep'
+  xValueText: 'Unknown'
 };
-const title = "Olympic Medals";
+const title = "Monthly Sales";
 
-provide('chart', [ColumnSeries, LineSeries, Category]);
+provide('chart', [ColumnSeries, Category]);
 
 </script>
 <style>

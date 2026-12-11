@@ -9,7 +9,7 @@
   </div>
 </template>
 <script>
-import { ChartComponent, SeriesCollectionDirective, SeriesDirective, ColumnSeries, LineSeries, Category } from "@syncfusion/ej2-vue-charts";
+import { ChartComponent, SeriesCollectionDirective, SeriesDirective, ColumnSeries, Category } from "@syncfusion/ej2-vue-charts";
 
 export default {
   name: "App",
@@ -33,13 +33,13 @@ export default {
       },
       emptyPointSettings: {
         xValueMode: 'Show',
-        xValueText:'Sep'
+        xValueText: 'Unknown'
       },
-      title: "Olympic Medals"
+      title: "Monthly Sales"
     };
   },
   provide: {
-    chart: [ColumnSeries, LineSeries, Category]
+    chart: [ColumnSeries, Category]
   }
 };
 </script>

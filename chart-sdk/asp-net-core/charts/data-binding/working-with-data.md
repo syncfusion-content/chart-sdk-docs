@@ -144,7 +144,7 @@ Data points that use `null` or `undefined` as their value are considered empty p
 
 ### Handling null or undefined x-values
 
-Use the [xValueMode](../api/chart/emptypointsettings#xvaluemode) property to control how the chart handles data points whose x-value is `null` or `undefined`.
+Use the [xValueMode](https://help.syncfusion.com/cr/aspnetcore-js2/Syncfusion.EJ2.Charts.ChartEmptyPointSettings.html#Syncfusion_EJ2_Charts_ChartEmptyPointSettings_XValueMode) property to control how the chart handles data points whose x-value is `null` or `undefined`.
 
 The `xValueMode` property supports the following values:
 
@@ -152,9 +152,9 @@ The `xValueMode` property supports the following values:
 - **Gap:** Preserves the position of data points whose x-value is `null` or `undefined` but does not render those points. This leaves a gap between the preceding and following valid points.
 - **Show:** Displays data points whose x-value is `null` or `undefined` under a common category on the category axis.
 
-When `xValueMode` is set to `Show`, use the [xValueText](../api/chart/emptypointsettings#xvaluetext) property to define the category text displayed for null or undefined x-values. If multiple data points have null or undefined x-values, the chart places the points under the category specified by `xValueText` while retaining each point for rendering and interaction. The `xValueText` property does not apply when `xValueMode` is set to `Drop` or `Gap`.
+When `xValueMode` is set to `Show`, use the [xValueText](https://help.syncfusion.com/cr/aspnetcore-js2/Syncfusion.EJ2.Charts.ChartEmptyPointSettings.html#Syncfusion_EJ2_Charts_ChartEmptyPointSettings_XValueText) property to define the category text displayed for null or undefined x-values. If multiple data points have null or undefined x-values, the chart places the points under the category specified by `xValueText` while retaining each point for rendering and interaction. The `xValueText` property does not apply when `xValueMode` is set to `Drop` or `Gap`.
 
-> **Note:** The `xValueMode` and `xValueText` properties handle null or undefined x-values. To customize null or undefined y-values, use the [emptyPointSettings](../api/chart/series#emptypointsettings) property.
+> **Note:** The `xValueMode` and `xValueText` properties handle null or undefined x-values. To customize null or undefined y-values, use the [emptyPointSettings](https://help.syncfusion.com/cr/aspnetcore-js2/Syncfusion.EJ2.Charts.ChartSeries.html#Syncfusion_EJ2_Charts_ChartSeries_EmptyPointSettings) property.
 
 {% tabs %}
 {% highlight cshtml tabtitle="CSHTML" %}

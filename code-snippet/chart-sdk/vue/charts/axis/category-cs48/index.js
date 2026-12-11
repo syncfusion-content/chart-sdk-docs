@@ -1,6 +1,6 @@
 
 import Vue from "vue";
-import { ChartPlugin, ColumnSeries, LineSeries, Category } from "@syncfusion/ej2-vue-charts";
+import { ChartPlugin, ColumnSeries, Category } from "@syncfusion/ej2-vue-charts";
 
 Vue.use(ChartPlugin);
 
@@ -32,13 +32,13 @@ new Vue({
       },
       emptyPointSettings: {
         xValueMode: 'Show',
-        xValueText:'Sep'
+        xValueText: 'Unknown'
       },
-      title: "Olympic Medals"
+      title: "Monthly Sales"
     };
   },
   provide: {
-    chart: [ColumnSeries, LineSeries, Category]
+    chart: [ColumnSeries, Category]
   }
 
 });

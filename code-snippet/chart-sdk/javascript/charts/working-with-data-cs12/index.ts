@@ -1,5 +1,5 @@
-import { Chart, ColumnSeries, LineSeries Category } from '@syncfusion/ej2-charts';
-Chart.Inject(ColumnSeries, LineSeries, Category);
+import { Chart, ColumnSeries, Category } from '@syncfusion/ej2-charts';
+Chart.Inject(ColumnSeries, Category);
 let chartData: Object[] = [
       { month: 'Jan', sales: 35 }, { month: 'Feb', sales: 28 },
       { month: 'Mar', sales: 38 }, { month: 'Apr', sales: 32 },
@@ -12,25 +12,15 @@ let chart: Chart = new Chart({
     primaryXAxis: {
         valueType: 'Category'
     },
-    series:[{
+    series: [{
         dataSource: chartData,
         xName: 'month',
         yName: 'sales',
+        name: 'Sales',
         type: 'Column',
         emptyPointSettings: {
             xValueMode: 'Show',
-            xValueText:'Sep'
-        }
-    },
-    {
-        dataSource: chartData,
-        xName: 'month',
-        yName: 'sales',
-        type: 'Line',
-        marker: { visible: true},
-        emptyPointSettings: {
-            xValueMode: 'Show',
-            xValueText:'Sep'
+            xValueText: 'Unknown'
         }
     }]
 }, '#element');
