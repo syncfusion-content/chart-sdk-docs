@@ -88,7 +88,12 @@ N> Line breaks can be provided to texts in the `HoverTextFormat` property using 
 
 ## Format center label values
 
-The `Format` property formats the total value displayed in the center label. It supports .NET numeric formats such as `C0` and `N2`, or a pattern containing the `{value}` placeholder.
+The `Format` property formats the total value displayed in the center label. `Format` is either a .NET numeric format such as `C0` or `N2`, or a pattern in which each `{value}` is replaced by the formatted total and the rest is literal text (`<br>` adds a line break). When `Format` is set, it replaces `Text` in the default state. It is skipped when no data point is visible, and `Text` is shown instead.
+
+| Format | Total | Center label output (en-US) |
+|---|---|---|
+| `C2` | `1250.5` | `$1,250.50` |
+| `Total Sales<br>{value}` | `1250.5` | `Total Sales` and `1,250.5` on two lines |
 
 The `HoverFormat` property applies a .NET numeric format to the active data point's Y value. It formats the `${point.y}` token in [HoverTextFormat](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.AccumulationChartCenterLabel.html#Syncfusion_Blazor_Charts_AccumulationChartCenterLabel_HoverTextFormat) or displays the formatted value directly when `HoverTextFormat` is not specified.
 
@@ -103,7 +108,7 @@ The `HoverFormat` property applies a .NET numeric format to the active data poin
         <AccumulationChartSeries DataSource="@SalesData" XName="Quarter" YName="Sales" InnerRadius="65%">
         </AccumulationChartSeries>
     </AccumulationChartSeriesCollection>
-    <AccumulationChartCenterLabel Format="Total Sales<br>C0" HoverTextFormat="${point.x}<br>${point.y}" HoverFormat="C2">
+    <AccumulationChartCenterLabel Format="Total Sales<br>{value}" HoverTextFormat="${point.x}<br>${point.y}" HoverFormat="C2">
     </AccumulationChartCenterLabel>
     <AccumulationChartLegendSettings Visible="false">
     </AccumulationChartLegendSettings>
@@ -175,7 +180,7 @@ N> Refer to the [Blazor Charts](https://www.syncfusion.com/blazor-components/bla
 
 The center label supports custom Razor content using the `Template` and `HoverTemplate` properties. The `Template` property displays custom content in the default state, while the `HoverTemplate` property displays custom content when a data point is active.
 
-The template context is of type [AccumulationChartDataPointInfo](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.AccumulationChartDataPointInfo.html). In the default template, the `Y` property contains the total value of the visible data points. In the hover template, the context contains information about the active data point.
+The template context is of type [AccumulationChartDataPointInfo](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.AccumulationChartDataPointInfo.html). In the default template, the `Y` property, of type `object`, contains the total value of the visible data points. Convert it, for example with `Convert.ToDouble`, before doing arithmetic or formatting. In the hover template, the context contains information about the active data point.
 
 ```cshtml
 

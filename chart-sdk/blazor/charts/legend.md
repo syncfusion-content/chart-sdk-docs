@@ -778,6 +778,8 @@ To use, add a `LegendItemTemplate` inside any [ChartSeries](https://help.syncfus
 
 Assign the same non-empty string to the `LegendGroup` property of each related [ChartSeries](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartSeries.html) to combine them into one legend item. Users can then toggle, select, or highlight the related series together. The series data and the way each series renders do not change.
 
+N> To select or highlight grouped series together, set the `SelectionMode` and `HighlightMode` properties of the chart, as the following sample does. Check both properties on this page before you use `LegendGroup`. For more details, see [Selection](./selection).
+
 ```cshtml
 
 @using Syncfusion.Blazor.Charts
