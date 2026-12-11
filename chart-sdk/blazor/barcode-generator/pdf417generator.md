@@ -416,7 +416,7 @@ The `Margin` property sets the space around the text. It accepts a [`Pdf417TextM
 
 ## Export
 
-The `SfPdf417Generator` component supports the same export methods as the other barcode generators. Use the [`Export`](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGenerator.SfPdf417Generator.html#Syncfusion_Blazor_BarcodeGenerator_SfPdf417Generator_Export_System_String_Syncfusion_Blazor_BarcodeGenerator_BarcodeExportType_) method to save the barcode as an image file, and the [`ExportAsBase64Image`](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGenerator.SfPdf417Generator.html#Syncfusion_Blazor_BarcodeGenerator_SfPdf417Generator_ExportAsBase64Image) method to get the image as a Base64 string. The supported types are `PNG` and `JPG`. For more details, see [Export](https://blazor.syncfusion.com/documentation/barcode-generator/export).
+The `SfPdf417Generator` component supports the same export methods as the other barcode generators. Use the [`Export`](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGenerator.SfPdf417Generator.html#Syncfusion_Blazor_BarcodeGenerator_SfPdf417Generator_Export_System_String_Syncfusion_Blazor_BarcodeGenerator_BarcodeExportType_) method to save the barcode as an image file, and the [`ExportAsBase64Image`](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGenerator.SfPdf417Generator.html#Syncfusion_Blazor_BarcodeGenerator_SfPdf417Generator_ExportAsBase64Image) method to get the image as a Base64 string. The supported types are `PNG` and `JPG`. For more details, see [Export](/chart-sdk/blazor/barcode-generator/export).
 
 ```cshtml
 @using Syncfusion.Blazor.BarcodeGenerator
