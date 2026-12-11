@@ -91,7 +91,7 @@ In the following example, simulated one-minute OHLC data is generated locally an
 
 ## Data Grouping
 
-Data grouping combines dense time-series points into larger time intervals (such as 5 minutes, 30 minutes, or 1 hour) so the chart stays readable and responsive. To use data grouping, provide the `DataGroupingService` in the `providers` array of the component and configure [`dataGrouping`](https://ej2.syncfusion.com/angular/documentation/api/stock-chart/seriesDirective) on the series.
+Data grouping combines dense time-series points into larger time intervals (such as 5 minutes, 30 minutes, or 1 hour) so the chart stays readable and responsive. To use data grouping, provide the `DataGroupingService` in the `providers` array of the component and configure [`dataGrouping`](https://ej2.syncfusion.com/angular/documentation/api/stock-chart/stockChartDataGroupingSettingsModel) on the series.
 
 Configure the grouping behavior using the following properties on `dataGrouping`:
 
