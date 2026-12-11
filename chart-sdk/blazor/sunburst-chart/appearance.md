@@ -11,15 +11,15 @@ appliesto: UI Component Suite, Chart SDK
 
 # Blazor Sunburst Chart Appearance
 
-The appearance of the `Blazor Sunburst Chart` determines how segments, rings, and the surrounding chart area are rendered on the page. You can adjust the visual style using built-in themes, a custom color palette, a background color, an outer border, layout margins, and the angular geometry of the Sunburst rings. Together these properties let the chart blend in with any application theme and adapt to small or large data sets. As an interactive Sunburst Chart, customizing appearance helps create an intuitive hierarchical data visualization that makes multi-level pie chart segments distinct and visually appealing.
+The appearance of the [Blazor Sunburst Chart](https://www.syncfusion.com/blazor-components/blazor-sunburst-chart) determines how segments, rings, and the surrounding chart area are rendered on the page. You can adjust the visual style using built-in themes, a custom color palette, a background color, an outer border, layout margins, and the angular geometry of the Sunburst rings. Together these properties let the chart blend in with any application theme and adapt to small or large data sets. As an interactive Sunburst Chart, customizing appearance helps create an intuitive hierarchical data visualization that makes multi-level pie chart segments distinct and visually appealing.
 
-The appearance of the Blazor Sunburst Chart is configured through properties on `SfSunburstChart` and through the `SunburstChartBorder` and `SunburstChartMargin` child components.
+The appearance of the Blazor Sunburst Chart is configured through properties on [SfSunburstChart](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html) and through the [SunburstChartBorder](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstChartBorder.html) and [SunburstChartMargin](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstChartMargin.html) child components.
 
-N> **Default values:** `Theme` is `Material`, `Background` is `null` and uses the background resolved from the active theme, `SunburstChartBorder.Color` is `transparent`, `SunburstChartBorder.Width` is `0`, the default margins are `10` on each side of `SunburstChartMargin`, `Radius` is `1`, `InnerRadius` is `0.2`, `StartAngle` is `0`, and `EndAngle` is `360`.
+N> **Default values:** [Theme](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_Theme) is `Material`, [Background](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_Background) is `null` and uses the background resolved from the active theme, [SunburstChartBorder.Color](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstChartBorder.html#Syncfusion_Blazor_Charts_SunburstChartBorder_Color) is `transparent`, [SunburstChartBorder.Width](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstChartBorder.html#Syncfusion_Blazor_Charts_SunburstChartBorder_Width) is `0`, the default margins are `10` on each side of SunburstChartMargin, [Radius](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_Radius) is `1`, [InnerRadius](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_InnerRadius) is `0.2`, [StartAngle](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_StartAngle) is `0`, and [EndAngle](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_EndAngle) is `360`.
 
 ## Built-in themes
 
-The Sunburst Chart ships with built-in themes that control the overall look and feel of the chart, including segment colors, fonts, backgrounds, and supporting elements such as tooltips and legends. Set `Theme` on `SfSunburstChart` to one of the available Syncfusion themes to match the visual style of your application.
+The Sunburst Chart ships with built-in themes that control the overall look and feel of the chart, including segment colors, fonts, backgrounds, and supporting elements such as tooltips and legends. Set [Theme](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_Theme) on [SfSunburstChart](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html) to one of the available Syncfusion themes to match the visual style of your application.
 
 ```cshtml
 
@@ -72,7 +72,7 @@ The Sunburst Chart ships with built-in themes that control the overall look and 
 
 ## Custom color palette
 
-The Sunburst Chart applies colors from the active theme by default. Pass an array of color values to the `Palette` property of `SfSunburstChart` to define a custom palette. Colors are applied sequentially to the root-level segments. Child segments inherit the color of their root-level segment.
+The Sunburst Chart applies colors from the active theme by default. Pass an array of color values to the [Palette](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_Palette) property of [SfSunburstChart](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html) to define a custom palette. Colors are applied sequentially to the root-level segments. Child segments inherit the color of their root-level segment.
 
 ```cshtml
 
@@ -134,7 +134,7 @@ The Sunburst Chart applies colors from the active theme by default. Pass an arra
 
 ## Background color
 
-Use the `Background` property of `SfSunburstChart` to set the background color of the chart area. Any valid CSS color value is accepted, including named colors, hexadecimal values, RGB values, and RGBA values. The default value is `null`, which uses the background resolved from the active theme. Set `Background` to `transparent` to display the background of the parent container.
+Use the [Background](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_Background) property of [SfSunburstChart](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html) to set the background color of the chart area. Any valid CSS color value is accepted, including named colors, hexadecimal values, RGB values, and RGBA values. The default value is `null`, which uses the background resolved from the active theme. Set Background to `transparent` to display the background of the parent container.
 
 ```cshtml
 
@@ -186,7 +186,7 @@ Use the `Background` property of `SfSunburstChart` to set the background color o
 
 ## Chart border
 
-Add a visible border around the chart area using the `SunburstChartBorder` child component. Set the `Color` and `Width` of the border; the border is rendered only when `Width` is greater than `0`.
+Add a visible border around the chart area using the [SunburstChartBorder](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstChartBorder.html) child component. Set the [Color](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstChartBorder.html#Syncfusion_Blazor_Charts_SunburstChartBorder_Color) and [Width](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstChartBorder.html#Syncfusion_Blazor_Charts_SunburstChartBorder_Width) of the border; the border is rendered only when Width is greater than `0`.
 
 ```cshtml
 
@@ -239,7 +239,7 @@ Add a visible border around the chart area using the `SunburstChartBorder` child
 
 ## Chart margin
 
-Use the `SunburstChartMargin` child component to control the spacing between the Sunburst Chart and the edges of its container. Margins are specified independently for the left, right, top, and bottom sides, in pixels. The default value is `10` on each side.
+Use the [SunburstChartMargin](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstChartMargin.html) child component to control the spacing between the Sunburst Chart and the edges of its container. Margins are specified independently for the left, right, top, and bottom sides, in pixels. The default value is `10` on each side.
 
 ```cshtml
 
@@ -292,12 +292,12 @@ Use the `SunburstChartMargin` child component to control the spacing between the
 
 ## Radius and inner radius
 
-The `Radius` and `InnerRadius` properties control the geometry of the Sunburst rings:
+The [Radius](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_Radius) and [InnerRadius](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_InnerRadius) properties control the geometry of the Sunburst rings:
 
-* `Radius` defines the ratio of the outer ring to the available rendering area. Acceptable values are between `0` and `1`. The default value is `1`. Smaller values leave more empty space around the chart; larger values fill more of the available area.
-* `InnerRadius` defines the ratio of the inner ring to the overall `Radius`. The default value is `0.2`. A value of `0` renders the chart without a center hole; values greater than `0` create a donut-like appearance.
+* Radius defines the ratio of the outer ring to the available rendering area. Acceptable values are between `0` and `1`. The default value is `1`. Smaller values leave more empty space around the chart; larger values fill more of the available area.
+* InnerRadius defines the ratio of the inner ring to the overall Radius. The default value is `0.2`. A value of `0` renders the chart without a center hole; values greater than `0` create a donut-like appearance.
 
-Together, `Radius` and `InnerRadius` control the size of the rings and the size of the hollow center of the chart.
+Together, Radius and InnerRadius control the size of the rings and the size of the hollow center of the chart.
 
 ```cshtml
 
@@ -384,12 +384,12 @@ Together, `Radius` and `InnerRadius` control the size of the rings and the size 
 
 ## Start angle and end angle
 
-The `StartAngle` and `EndAngle` properties control the angular span of the Sunburst Chart. Use them together to render either a full chart or a partial chart that occupies only a portion of the available circular area.
+The [StartAngle](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_StartAngle) and [EndAngle](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_EndAngle) properties control the angular span of the Sunburst Chart. Use them together to render either a full chart or a partial chart that occupies only a portion of the available circular area.
 
-* `StartAngle` specifies the angle, in degrees, at which the first segment begins. The default value is `0`, which corresponds to the 12 o'clock position.
-* `EndAngle` specifies the angle, in degrees, at which the rendering ends. The default value is `360`, which renders a full circle.
+* StartAngle specifies the angle, in degrees, at which the first segment begins. The default value is `0`, which corresponds to the 12 o'clock position.
+* EndAngle specifies the angle, in degrees, at which the rendering ends. The default value is `360`, which renders a full circle.
 
-Setting `EndAngle` to less than `360` rotates the segments so the chart occupies a partial circle.
+Setting EndAngle to less than `360` rotates the segments so the chart occupies a partial circle.
 
 ```cshtml
 
@@ -476,11 +476,11 @@ Setting `EndAngle` to less than `360` rotates the segments so the chart occupies
 
 ## Animation
 
-Use `EnableAnimation` to enable or disable the initial rendering animation. The default value is `true`. Use `AnimationType` to select the animation effect. Supported values are `SunburstAnimationType.Rotation` and `SunburstAnimationType.FadeIn`; the default value is `SunburstAnimationType.Rotation`.
+Use [EnableAnimation](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_EnableAnimation) to enable or disable the initial rendering animation. The default value is `true`. Use [AnimationType](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_AnimationType) to select the animation effect. Supported values are `SunburstAnimationType.Rotation` and `SunburstAnimationType.FadeIn`; the default value is SunburstAnimationType.Rotation.
 
 ## Title and subtitle
 
-The Blazor Sunburst Chart exposes a chart heading through the `Title` property and an optional secondary line through the `Subtitle` property on `SfSunburstChart`. These strings default to empty, so the chart renders without a heading unless one is supplied. Use title text to identify the data being shown and subtitle text to add a reporting period, source, or other context.
+The Blazor Sunburst Chart exposes a chart heading through the [Title](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_Title) property and an optional secondary line through the [Subtitle](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_Subtitle) property on [SfSunburstChart](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html). These strings default to empty, so the chart renders without a heading unless one is supplied. Use title text to identify the data being shown and subtitle text to add a reporting period, source, or other context.
 
 ```cshtml
 
@@ -519,37 +519,37 @@ The Blazor Sunburst Chart exposes a chart heading through the `Title` property a
 
 ## Customize the title and subtitle
 
-Use `SunburstTitleSettings` and `SunburstSubtitleSettings` to customize how the heading and subheading appear. `SunburstTitleSettings` exposes font-level styling along with a `Position` value that chooses which side of the chart the heading renders on. `SunburstSubtitleSettings` exposes the same font-level styling and also provides a nullable `Position` property using the `SunburstTitlePosition` enum.
+Use [SunburstTitleSettings](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstTitleSettings.html) and [SunburstSubtitleSettings](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstSubtitleSettings.html) to customize how the heading and subheading appear. SunburstTitleSettings exposes font-level styling along with a [Position](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstTitleSettings.html#Syncfusion_Blazor_Charts_SunburstTitleSettings_Position) value that chooses which side of the chart the heading renders on. SunburstSubtitleSettings exposes the same font-level styling and also provides a nullable Position property using the [SunburstTitlePosition](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstSubtitleSettings.html#Syncfusion_Blazor_Charts_SunburstSubtitleSettings_Position) enum.
 
 ### SunburstTitleSettings properties
 
 Configure the main title appearance:
 
-In the `SunburstTitleSettings`:
-* `AccessibilityDescription`: Adds a text description that screen readers announce along with the title.
-* `AccessibilityRole`: Sets the ARIA role for the title element (for example, `heading`).
-* `Focusable`: When `true`, the title can receive keyboard focus.
-* `Size`: Specifies the font size of the title text (for example `"22px"`). When unset, the value falls back to the active Syncfusion theme.
-* `Color`: Specifies the font color of the title text. Any valid CSS color value is accepted. When unset, the value falls back to the active theme.
-* `FontFamily`: Specifies the font family of the title text. Multiple families can be supplied as a comma-separated list. When unset, the value falls back to the active theme.
-* `FontWeight`: Specifies the font weight of the title text. Valid values include `Normal`, `Bold`, `Bolder`, `Lighter`, and numeric values such as `400`, `500`, and `700`. When unset, the value falls back to the active theme.
-* `FontStyle`: Specifies the font style of the title text. Valid values include `Normal`, `Italic`, and `Oblique`. When unset, the value falls back to the active theme.
-* `Position`: Specifies the position of the title in the Sunburst chart. Use the nullable `SunburstTitlePosition` enum (`Top`, `Bottom`, `Left`, or `Right`). The parameter default is `null`, which uses the chart's default top placement. When the position is changed, the subtitle is repositioned along with the title so they continue to render together.
+In the [SunburstTitleSettings](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstTitleSettings.html):
+* [AccessibilityDescription](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstTitleSettings.html#Syncfusion_Blazor_Charts_SunburstTitleSettings_AccessibilityDescription): Adds a text description that screen readers announce along with the title.
+* [AccessibilityRole](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstTitleSettings.html#Syncfusion_Blazor_Charts_SunburstTitleSettings_AccessibilityRole): Sets the ARIA role for the title element (for example, `heading`).
+* [Focusable](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstTitleSettings.html#Syncfusion_Blazor_Charts_SunburstTitleSettings_Focusable): When `true`, the title can receive keyboard focus.
+* [Size](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstTitleSettings.html#Syncfusion_Blazor_Charts_SunburstTitleSettings_Size): Specifies the font size of the title text (for example `"22px"`). When unset, the value falls back to the active Syncfusion theme.
+* [Color](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstTitleSettings.html#Syncfusion_Blazor_Charts_SunburstTitleSettings_Color): Specifies the font color of the title text. Any valid CSS color value is accepted. When unset, the value falls back to the active theme.
+* [FontFamily](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstTitleSettings.html#Syncfusion_Blazor_Charts_SunburstTitleSettings_FontFamily): Specifies the font family of the title text. Multiple families can be supplied as a comma-separated list. When unset, the value falls back to the active theme.
+* [FontWeight](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstTitleSettings.html#Syncfusion_Blazor_Charts_SunburstTitleSettings_FontWeight): Specifies the font weight of the title text. Valid values include `Normal`, `Bold`, `Bolder`, `Lighter`, and numeric values such as `400`, `500`, and `700`. When unset, the value falls back to the active theme.
+* [FontStyle](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstTitleSettings.html#Syncfusion_Blazor_Charts_SunburstTitleSettings_FontStyle): Specifies the font style of the title text. Valid values include `Normal`, `Italic`, and `Oblique`. When unset, the value falls back to the active theme.
+* [Position](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstTitleSettings.html#Syncfusion_Blazor_Charts_SunburstTitleSettings_Position): Specifies the position of the title in the Sunburst chart. Use the nullable [SunburstTitlePosition](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstTitlePosition.html) enum (`Top`, `Bottom`, `Left`, or `Right`). The parameter default is `null`, which uses the chart's default top placement. When the position is changed, the subtitle is repositioned along with the title so they continue to render together.
 
 ### SunburstSubtitleSettings properties
 
 Configure the subtitle appearance:
 
-In the `SunburstSubtitleSettings`:
-* `AccessibilityDescription`: Adds a text description that screen readers announce along with the subtitle.
-* `AccessibilityRole`: Sets the ARIA role for the subtitle element (for example, `heading`).
-* `Focusable`: When `true`, the subtitle can receive keyboard focus. The default value is `true`.
-* `Position`: Specifies the position of the subtitle in the Sunburst chart using the nullable `SunburstTitlePosition` enum (`Top`, `Bottom`, `Left`, or `Right`). When unset, the subtitle uses the chart's default placement.
-* `Size`: Specifies the font size of the subtitle text (for example `"14px"`). When unset, the value falls back to the active Syncfusion theme.
-* `Color`: Specifies the font color of the subtitle text. Any valid CSS color value is accepted. When unset, the value falls back to the active theme.
-* `FontFamily`: Specifies the font family of the subtitle text. Multiple families can be supplied as a comma-separated list. When unset, the value falls back to the active theme.
-* `FontWeight`: Specifies the font weight of the subtitle text. Valid values include `Normal`, `Bold`, `Bolder`, `Lighter`, and numeric values such as `400`, `500`, and `700`. When unset, the value falls back to the active theme.
-* `FontStyle`: Specifies the font style of the subtitle text. Valid values include `Normal`, `Italic`, and `Oblique`. When unset, the value falls back to the active theme.
+In the [SunburstSubtitleSettings](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstSubtitleSettings.html):
+* [AccessibilityDescription](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstSubtitleSettings.html#Syncfusion_Blazor_Charts_SunburstSubtitleSettings_AccessibilityDescription): Adds a text description that screen readers announce along with the subtitle.
+* [AccessibilityRole](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstSubtitleSettings.html#Syncfusion_Blazor_Charts_SunburstSubtitleSettings_AccessibilityRole): Sets the ARIA role for the subtitle element (for example, `heading`).
+* [Focusable](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstSubtitleSettings.html#Syncfusion_Blazor_Charts_SunburstSubtitleSettings_Focusable): When `true`, the subtitle can receive keyboard focus. The default value is `true`.
+* [Position](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstSubtitleSettings.html#Syncfusion_Blazor_Charts_SunburstSubtitleSettings_Position): Specifies the position of the subtitle in the Sunburst chart using the nullable [SunburstTitlePosition](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstTitlePosition.html) enum (`Top`, `Bottom`, `Left`, or `Right`). When unset, the subtitle uses the chart's default placement.
+* [Size](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstSubtitleSettings.html#Syncfusion_Blazor_Charts_SunburstSubtitleSettings_Size): Specifies the font size of the subtitle text (for example `"14px"`). When unset, the value falls back to the active Syncfusion theme.
+* [Color](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstSubtitleSettings.html#Syncfusion_Blazor_Charts_SunburstSubtitleSettings_Color): Specifies the font color of the subtitle text. Any valid CSS color value is accepted. When unset, the value falls back to the active theme.
+* [FontFamily](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstSubtitleSettings.html#Syncfusion_Blazor_Charts_SunburstSubtitleSettings_FontFamily): Specifies the font family of the subtitle text. Multiple families can be supplied as a comma-separated list. When unset, the value falls back to the active theme.
+* [FontWeight](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstSubtitleSettings.html#Syncfusion_Blazor_Charts_SunburstSubtitleSettings_FontWeight): Specifies the font weight of the subtitle text. Valid values include `Normal`, `Bold`, `Bolder`, `Lighter`, and numeric values such as `400`, `500`, and `700`. When unset, the value falls back to the active theme.
+* [FontStyle](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstSubtitleSettings.html#Syncfusion_Blazor_Charts_SunburstSubtitleSettings_FontStyle): Specifies the font style of the subtitle text. Valid values include `Normal`, `Italic`, and `Oblique`. When unset, the value falls back to the active theme.
 
 ```cshtml
 
@@ -599,19 +599,19 @@ In the `SunburstSubtitleSettings`:
 
 ## Accessibility of the title and subtitle
 
-Both `SunburstTitleSettings` and `SunburstSubtitleSettings` accept accessibility-oriented properties so the heading can be properly exposed to assistive technologies.
+Both [SunburstTitleSettings](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstTitleSettings.html) and [SunburstSubtitleSettings](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstSubtitleSettings.html) accept accessibility-oriented properties so the heading can be properly exposed to assistive technologies.
 
 ### Accessibility properties
 
-In the `SunburstTitleSettings`:
-* `AccessibilityDescription`: Adds a text description that screen readers announce along with the title.
-* `AccessibilityRole`: Sets the ARIA role for the title element (for example, `heading`).
-* `Focusable`: When `true`, the title can receive keyboard focus.
+In the [SunburstTitleSettings](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstTitleSettings.html):
+* [AccessibilityDescription](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstTitleSettings.html#Syncfusion_Blazor_Charts_SunburstTitleSettings_AccessibilityDescription): Adds a text description that screen readers announce along with the title.
+* [AccessibilityRole](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstTitleSettings.html#Syncfusion_Blazor_Charts_SunburstTitleSettings_AccessibilityRole): Sets the ARIA role for the title element (for example, `heading`).
+* [Focusable](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstTitleSettings.html#Syncfusion_Blazor_Charts_SunburstTitleSettings_Focusable): When `true`, the title can receive keyboard focus.
 
-In the `SunburstSubtitleSettings`:
-* `AccessibilityDescription`: Adds a text description that screen readers announce along with the subtitle.
-* `AccessibilityRole`: Sets the ARIA role for the subtitle element (for example, `heading`).
-* `Focusable`: When `true`, the subtitle can receive keyboard focus. The default value is `true`.
+In the [SunburstSubtitleSettings](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstSubtitleSettings.html):
+* [AccessibilityDescription](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstSubtitleSettings.html#Syncfusion_Blazor_Charts_SunburstSubtitleSettings_AccessibilityDescription): Adds a text description that screen readers announce along with the subtitle.
+* [AccessibilityRole](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstSubtitleSettings.html#Syncfusion_Blazor_Charts_SunburstSubtitleSettings_AccessibilityRole): Sets the ARIA role for the subtitle element (for example, `heading`).
+* Focusable: When `true`, the subtitle can receive keyboard focus. The default value is `true`.
 
 ```cshtml
 

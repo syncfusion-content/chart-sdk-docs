@@ -13,7 +13,7 @@ appliesto: UI Component Suite, Chart SDK
 
 # Getting Started with Blazor Sunburst Chart in Web App
 
-This section briefly explains how to include the `Blazor Sunburst Chart` component in your Blazor Web App using [Visual Studio](https://visualstudio.microsoft.com/vs/), [Visual Studio Code](https://code.visualstudio.com/), and the [.NET CLI](https://learn.microsoft.com/en-us/dotnet/core/tools/).
+This section briefly explains how to include the [Blazor Sunburst Chart](https://www.syncfusion.com/blazor-components/blazor-sunburst-chart) component in your Blazor Web App using [Visual Studio](https://visualstudio.microsoft.com/vs/), [Visual Studio Code](https://code.visualstudio.com/), and the [.NET CLI](https://learn.microsoft.com/en-us/dotnet/core/tools/).
 
 > **Ready to streamline your Blazor development?** <br/>Discover the full potential of Blazor components with AI Coding Assistants. Effortlessly integrate, configure, and enhance your projects with intelligent, context-aware code suggestions, streamlined setups, and real-time insights—all seamlessly integrated into your preferred AI-powered IDEs like VS Code, Cursor, Code Studio and more. [Explore AI Coding Assistants](https://blazor.syncfusion.com/documentation/ai-coding-assistant/overview)
 
@@ -110,7 +110,7 @@ N> Configure the appropriate [Interactive render mode](https://learn.microsoft.c
 
 ### Install the required Blazor package
 
-Install the [Syncfusion.Blazor.Charts](https://www.nuget.org/packages/Syncfusion.Blazor.Charts/) NuGet package. This package delivers every Syncfusion Blazor chart component, including the `Blazor Sunburst Chart`. All Syncfusion Blazor packages are available on [nuget.org](https://www.nuget.org/packages?q=syncfusion.blazor). See the [NuGet packages](https://blazor.syncfusion.com/documentation/nuget-packages) topic for details. If using the `WebAssembly` or `Auto` render modes in the Blazor Web App, install this package in the `.Client` project.
+Install the [Syncfusion.Blazor.Charts](https://www.nuget.org/packages/Syncfusion.Blazor.Charts/) NuGet package. This package delivers every Syncfusion Blazor chart component, including the [Blazor Sunburst Chart](https://www.syncfusion.com/blazor-components/blazor-sunburst-chart). All Syncfusion Blazor packages are available on [nuget.org](https://www.nuget.org/packages?q=syncfusion.blazor). See the [NuGet packages](https://blazor.syncfusion.com/documentation/nuget-packages) topic for details. If using the `WebAssembly` or `Auto` render modes in the Blazor Web App, install this package in the `.Client` project.
 
 {% tabcontents %}
 
@@ -186,7 +186,7 @@ Include the required [script references](https://blazor.syncfusion.com/documenta
 
 ### Add Blazor Sunburst Chart component
 
-Open a Razor file located in the **~/Pages/*.razor** (for example, **Home.razor**) and add the `Blazor Sunburst Chart` component inside the `.Client` project razor file.
+Open a Razor file located in the **~/Pages/*.razor** (for example, **Home.razor**) and add the [Blazor Sunburst Chart](https://www.syncfusion.com/blazor-components/blazor-sunburst-chart) component inside the `.Client` project razor file.
 
 N> If the interactivity location is set to `Per page/component` in the Web App, define a render mode at the top of the razor file. (For example, `InteractiveServer`, `InteractiveWebAssembly` or `InteractiveAuto`). If the **Interactivity** is set to `Global` with `Auto` or `WebAssembly`, the render mode is automatically configured in the `App.razor` file by default.
 
@@ -234,7 +234,7 @@ N> If the interactivity location is set to `Per page/component` in the Web App, 
 
 {% tabcontent Visual Studio %}
 
-Press <kbd>Ctrl</kbd>+<kbd>F5</kbd> (Windows) or <kbd>⌘</kbd>+<kbd>F5</kbd> (macOS) to launch the application. The `Blazor Sunburst Chart` component will render in your default web browser.
+Press <kbd>Ctrl</kbd>+<kbd>F5</kbd> (Windows) or <kbd>⌘</kbd>+<kbd>F5</kbd> (macOS) to launch the application. The [Blazor Sunburst Chart](https://www.syncfusion.com/blazor-components/blazor-sunburst-chart) component will render in your default web browser.
 
 {% endtabcontent %}
 
@@ -260,15 +260,15 @@ dotnet run
 
 ## Populate Sunburst Chart with data
 
-The `Blazor Sunburst Chart` renders hierarchical data as concentric rings. As shown in the previous example, the hierarchy is described through a single flat `IEnumerable<TItem>` collection, and the chart derives the levels from how each row's `ParentId` maps to another row's `Id`. Each root row (`ParentId` is `null`) becomes the innermost ring, and each level of children becomes the next outer ring.
+The [Blazor Sunburst Chart](https://www.syncfusion.com/blazor-components/blazor-sunburst-chart) renders hierarchical data as concentric rings. As shown in the previous example, the hierarchy is described through a single flat `IEnumerable<TItem>` collection, and the chart derives the levels from how each row's `ParentId` maps to another row's `Id`. Each root row (`ParentId` is `null`) becomes the innermost ring, and each level of children becomes the next outer ring.
 
 Key mappings to configure:
 
-* `DataSource` is the `IEnumerable<NodeDetails>` collection that supplies the nodes.
-* `IdMemberPath` specifies the field that contains the unique identifier for each node (`NodeDetails.Id`). The default value is `string.Empty`. The property is marked `[EditorRequired]`. Every node must have a unique, non-null, and non-empty identifier. Missing or duplicate identifiers invalidate the hierarchy, and the chart does not generate identifiers automatically.
-* `ParentIdMemberPath` specifies the field that contains the parent identifier for each node (`NodeDetails.ParentId`). The default value is `string.Empty`. The property is marked `[EditorRequired]`. A null, empty, or whitespace parent identifier creates a top-level node. Unresolved parent identifiers, self-references, and cyclic references invalidate the hierarchy.
-* `LabelMemberPath` specifies the field that contains the display label for each node (`NodeDetails.Name`). The default value is `string.Empty`. The property is marked `[EditorRequired]`. A null, empty, or whitespace label uses the localized unknown text as the display label.
-* `ValueMemberPath` specifies the numeric field that determines the segment sweep (`NodeDetails.Value`). The default value is `string.Empty`. The property is marked `[EditorRequired]`.
+* [DataSource](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_DataSource) is the IEnumerable<NodeDetails> collection that supplies the nodes.
+* [IdMemberPath](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_IdMemberPath) specifies the field that contains the unique identifier for each node (`NodeDetails.Id`). The default value is `string.Empty`. The property is marked `[EditorRequired]`. Every node must have a unique, non-null, and non-empty identifier. Missing or duplicate identifiers invalidate the hierarchy, and the chart does not generate identifiers automatically.
+* [ParentIdMemberPath](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_ParentIdMemberPath) specifies the field that contains the parent identifier for each node (`NodeDetails.ParentId`). The default value is `string.Empty`. The property is marked `[EditorRequired]`. A null, empty, or whitespace parent identifier creates a top-level node. Unresolved parent identifiers, self-references, and cyclic references invalidate the hierarchy.
+* [LabelMemberPath](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_LabelMemberPath) specifies the field that contains the display label for each node (`NodeDetails.Name`). The default value is `string.Empty`. The property is marked `[EditorRequired]`. A null, empty, or whitespace label uses the localized unknown text as the display label.
+* [ValueMemberPath](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_ValueMemberPath) specifies the numeric field that determines the segment sweep (`NodeDetails.Value`). The default value is `string.Empty`. The property is marked `[EditorRequired]`.
 
 Leaf nodes contain the numeric `Value` that drives rendering. Ancestor nodes with a value less than or equal to `0` use the aggregated value of their descendants.
 
