@@ -70,7 +70,7 @@ In the following example, simulated one-minute OHLC data is generated locally an
 
 ## Data Grouping
 
-Data grouping combines dense time-series points into larger time intervals (such as 5 minutes, 30 minutes, or 1 hour) so the chart stays readable and responsive. Set the grouping options in the `dataGrouping` settings of the series. The sample sets them in the `load` event, because the grouping settings are applied on the client.
+Data grouping combines dense time-series points into larger time intervals (such as 5 minutes, 30 minutes, or 1 hour) so the chart stays readable and responsive. Set the grouping options in the [`dataGrouping`](https://help.syncfusion.com/cr/aspnetcore-js2/Syncfusion.EJ2.Charts.StockChartDataGroupingSettings.html) settings of the series. The sample sets them in the `load` event, because the grouping settings are applied on the client.
 
 Configure the grouping behavior using the following properties in `dataGrouping`:
 
