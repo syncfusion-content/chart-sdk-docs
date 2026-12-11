@@ -58,7 +58,7 @@ The following example creates a PDF417 barcode that encodes the specified value.
 {% endhighlight %}
 {% endtabs %}
 
-{% previewsample "page.domainurl/samples/barcode/barcodegenerator/pdf417-cs1" %}
+{% previewsample "https://help.syncfusion.com/samples/chart-sdk/angular/barcode-generator/pdf417Generator/pdf417-cs1" %}
 
 For most applications:
 * `value` specifies the data to encode.
@@ -205,7 +205,7 @@ If the selected compaction mode contains unsupported characters, the barcode is 
 {% endhighlight %}
 {% endtabs %}
 
-{% previewsample "page.domainurl/samples/barcode/barcodegenerator/compactionmode-cs1" %}
+{% previewsample "https://help.syncfusion.com/samples/chart-sdk/angular/barcode-generator/pdf417Generator/compactionmode-cs1" %}
 
 ### Error Correction Levels
 
@@ -234,7 +234,7 @@ PDF417 uses Reed-Solomon error correction. Higher levels add more error-correcti
 {% endhighlight %}
 {% endtabs %}
 
-{% previewsample "page.domainurl/samples/barcode/barcodegenerator/errorcorrectionlevel-cs1" %}
+{% previewsample "https://help.syncfusion.com/samples/chart-sdk/angular/barcode-generator/pdf417Generator/errorcorrectionlevel-cs1" %}
 
 ### Row Height Ratio
 
@@ -255,7 +255,7 @@ The minimum supported value is `3`, which follows the PDF417 specification.
 {% endhighlight %}
 {% endtabs %}
 
-{% previewsample "page.domainurl/samples/barcode/barcodegenerator/rowheightratio-cs1" %}
+{% previewsample "https://help.syncfusion.com/samples/chart-sdk/angular/barcode-generator/pdf417Generator/rowheightratio-cs1" %}
 
 ### Compact PDF417
 
@@ -277,7 +277,7 @@ Enable compact mode through the `isCompact` property:
 {% endhighlight %}
 {% endtabs %}
 
-{% previewsample "page.domainurl/samples/barcode/barcodegenerator/iscompact-cs1" %}
+{% previewsample "https://help.syncfusion.com/samples/chart-sdk/angular/barcode-generator/pdf417Generator/iscompact-cs1" %}
 
 ### Rows and Columns
 
@@ -299,7 +299,7 @@ You can specify fixed values when a particular barcode layout is required.
 {% endhighlight %}
 {% endtabs %}
 
-{% previewsample "page.domainurl/samples/barcode/barcodegenerator/rows-columns-cs1" %}
+{% previewsample "https://help.syncfusion.com/samples/chart-sdk/angular/barcode-generator/pdf417Generator/rows-columns-cs1" %}
 
 ## Barcode Customization
 
