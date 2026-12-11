@@ -774,6 +774,68 @@ To use, add a `LegendItemTemplate` inside any [ChartSeries](https://help.syncfus
 ```
 ![Legend Template in Blazor Column Chart](images/legend/blazor-column-chart-legend-template.webp)
 
+## Linked series legend
+
+Assign the same non-empty string to the `LegendGroup` property of each related [ChartSeries](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartSeries.html) to combine them into one legend item. Users can then toggle, select, or highlight the related series together. The series data and the way each series renders do not change.
+
+N> To select or highlight grouped series together, set the `SelectionMode` and `HighlightMode` properties of the chart, as the following sample does. Check both properties on this page before you use `LegendGroup`. For more details, see [Selection](./selection).
+
+```cshtml
+
+@using Syncfusion.Blazor.Charts
+@using Syncfusion.Blazor
+
+<SfChart Title="Regional Electrified Vehicle Sales"
+         SelectionMode="SelectionMode.Series"
+         HighlightMode="HighlightMode.Series" Theme="Theme.Bootstrap5">
+    <ChartPrimaryXAxis ValueType="Syncfusion.Blazor.Charts.ValueType.Category"  />
+    <ChartPrimaryYAxis Title="Units Sold (Thousands)" />
+
+    <ChartLegendSettings Visible="true" ToggleVisibility="true" EnableHighlight="true" />
+
+    <ChartSeriesCollection>
+        <ChartSeries DataSource="@VehicleSales" Name="Battery EV (H1)" XName="Region" YName="BevH1"
+                     Type="ChartSeriesType.StackingColumn" StackingGroup="H1" Fill="#0284C7" LegendGroup="Battery EV" />
+        <ChartSeries DataSource="@VehicleSales" Name="Plug-in Hybrid (H1)" XName="Region" YName="PhevH1"
+                     Type="ChartSeriesType.StackingColumn" StackingGroup="H1" Fill="#059669" LegendGroup="Plug-in Hybrid" />
+        <ChartSeries DataSource="@VehicleSales" Name="Standard Hybrid (H1)" XName="Region" YName="HevH1"
+                     Type="ChartSeriesType.StackingColumn" StackingGroup="H1" Fill="#D97706" LegendGroup="Standard Hybrid" />
+
+        <ChartSeries DataSource="@VehicleSales" Name="Battery EV (H2)" XName="Region" YName="BevH2"
+                     Type="ChartSeriesType.StackingColumn" StackingGroup="H2" Fill="#38BDF8" LegendGroup="Battery EV" />
+        <ChartSeries DataSource="@VehicleSales" Name="Plug-in Hybrid (H2)" XName="Region" YName="PhevH2"
+                     Type="ChartSeriesType.StackingColumn" StackingGroup="H2" Fill="#34D399" LegendGroup="Plug-in Hybrid" />
+        <ChartSeries DataSource="@VehicleSales" Name="Standard Hybrid (H2)" XName="Region" YName="HevH2"
+                     Type="ChartSeriesType.StackingColumn" StackingGroup="H2" Fill="#FBBF24" LegendGroup="Standard Hybrid" />
+    </ChartSeriesCollection>
+</SfChart>
+
+@code {
+    public class RegionalSales
+    {
+        public string Region { get; set; } = string.Empty;
+        public double BevH1 { get; set; }
+        public double PhevH1 { get; set; }
+        public double HevH1 { get; set; }
+        public double BevH2 { get; set; }
+        public double PhevH2 { get; set; }
+        public double HevH2 { get; set; }
+    }
+
+    public List<RegionalSales> VehicleSales { get; set; } = new()
+    {
+        new() { Region = "North America", BevH1 = 42, PhevH1 = 18, HevH1 = 35, BevH2 = 54, PhevH2 = 22, HevH2 = 41 },
+        new() { Region = "Europe",        BevH1 = 58, PhevH1 = 29, HevH1 = 31, BevH2 = 67, PhevH2 = 34, HevH2 = 36 },
+        new() { Region = "Asia Pacific",  BevH1 = 64, PhevH1 = 26, HevH1 = 28, BevH2 = 79, PhevH2 = 31, HevH2 = 33 }
+    };
+}
+
+```
+
+![Linked Series Legend in Blazor Stacked Column Chart](images/legend/blazor-stacked-column-chart-linked-series-legend.gif)
+
+N> Trendline and technical indicator series are excluded from `LegendGroup` grouping and retain their independent legend behavior.
+
 N> Refer to the [Blazor Charts](https://www.syncfusion.com/blazor-components/blazor-charts) feature tour page for its groundbreaking feature representations and also explore the [Blazor Chart Example](https://blazor.syncfusion.com/demos/chart/line?theme=fluent2) to know various Blazor Chart types and how to represent time-dependent data, showing trends at equal intervals.
 
 ## See also
