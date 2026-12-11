@@ -46,7 +46,7 @@ When no data is available to render in the stock chart, the `noDataTemplate` pro
 
 ## Live Stock Chart
 
-The Stock Chart can be updated in real time by pushing new and modified OHLC (open, high, low, close, volume) values into an existing candle series without re-rendering the entire chart. This is achieved with the help of the [`addPoint`](https://ej2.syncfusion.com/vue/documentation/api/stock-chart/stockseriesmodel#addpoint) and [`setData`](https://ej2.syncfusion.com/vue/documentation/api/stock-chart/stockChartDataGroupingSettingsModel) methods exposed on a [`StockSeries`](https://ej2.syncfusion.com/vue/documentation/api/stock-chart/stockseriesmodel) instance.
+The Stock Chart can be updated in real time by pushing new and modified OHLC (open, high, low, close, volume) values into an existing candle series without re-rendering the entire chart. This is achieved with the help of the [`addPoint`](https://ej2.syncfusion.com/vue/documentation/api/stock-chart/stockseriesmodel#addpoint) and [`setData`](https://ej2.syncfusion.com/vue/documentation/api/stock-chart/stockseriesmodel#setdata) methods exposed on a [`StockSeries`](https://ej2.syncfusion.com/vue/documentation/api/stock-chart/stockseriesmodel) instance.
 
 * `setData(point, animationDuration)` – replaces the current forming candle with the supplied point. Use this when you want to update the price of the candle that is currently being built.
 * `addPoint(point, animationDuration)` – appends a brand-new candle to the end of the series. Use this when a new time bucket starts (for example, every new minute on a one-minute candle).
