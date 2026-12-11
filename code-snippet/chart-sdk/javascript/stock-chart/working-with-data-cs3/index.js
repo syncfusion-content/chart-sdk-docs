@@ -1,10 +1,3 @@
-ej.charts.StockChart.Inject(
-    ej.charts.DateTime,
-    ej.charts.LineSeries,
-    ej.charts.Tooltip,
-    ej.charts.Crosshair,
-    ej.charts.DataGrouping
-);
 
 var stockChart = null;
 
