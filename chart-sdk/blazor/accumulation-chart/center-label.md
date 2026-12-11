@@ -88,12 +88,12 @@ N> Line breaks can be provided to texts in the `HoverTextFormat` property using 
 
 ## Format center label values
 
-The `Format` property formats the total value displayed in the center label. It supports .NET numeric formats such as `C0` and `N2`, or a pattern containing the `{value}` placeholder. The placeholder is replaced with the total, and `<br>` adds a line break.
+The `Format` property formats the total value displayed in the center label. It supports .NET numeric formats such as `C0` and `N2`. Set the label caption separately with the `Text` property.
 
-| Format | Total | Center label output (en-US) |
-|---|---|---|
-| `C2` | `1250.5` | `$1,250.50` |
-| `Total Sales<br>{value}` | `1250.5` | `Total Sales` and `1250.5` on two lines |
+| Text | Format | Total | Center label output (en-US) |
+|---|---|---|---|
+| `Total Sales` | `C0` | `1250.5` | `Total Sales` with `$1,251` |
+| `Total Sales` | `C2` | `1250.5` | `Total Sales` with `$1,250.50` |
 
 The `HoverFormat` property applies a .NET numeric format to the active data point's Y value. It formats the `${point.y}` token in [HoverTextFormat](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.AccumulationChartCenterLabel.html#Syncfusion_Blazor_Charts_AccumulationChartCenterLabel_HoverTextFormat) or displays the formatted value directly when `HoverTextFormat` is not specified.
 
@@ -108,7 +108,7 @@ The `HoverFormat` property applies a .NET numeric format to the active data poin
         <AccumulationChartSeries DataSource="@SalesData" XName="Quarter" YName="Sales" InnerRadius="65%">
         </AccumulationChartSeries>
     </AccumulationChartSeriesCollection>
-    <AccumulationChartCenterLabel Format="Total Sales<br>{value}" HoverTextFormat="${point.x}<br>${point.y}" HoverFormat="C2">
+    <AccumulationChartCenterLabel Text="Total Sales" Format="C0" HoverTextFormat="${point.x}<br>${point.y}" HoverFormat="C2">
     </AccumulationChartCenterLabel>
     <AccumulationChartLegendSettings Visible="false">
     </AccumulationChartLegendSettings>
