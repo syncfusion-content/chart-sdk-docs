@@ -785,7 +785,7 @@ Assign the same non-empty string to the `LegendGroup` property of each related [
 
 <SfChart Title="Regional Electrified Vehicle Sales"
          SelectionMode="SelectionMode.Series"
-         HighlightMode="HighlightMode.Series" Theme="Syncfusion.Blazor.Theme.Bootstrap5">
+         HighlightMode="HighlightMode.Series" Theme="Theme.Bootstrap5">
     <ChartPrimaryXAxis ValueType="Syncfusion.Blazor.Charts.ValueType.Category"  />
     <ChartPrimaryYAxis Title="Units Sold (Thousands)" />
 
