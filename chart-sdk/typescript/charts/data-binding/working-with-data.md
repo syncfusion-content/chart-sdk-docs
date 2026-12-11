@@ -273,6 +273,8 @@ When `xValueMode` is set to `Show`, use the [xValueText](../api/chart/emptypoint
 
 ## Handling no Data
 
+Use the Chart `noDataTemplate` property to display explanatory content when no renderable records are available. The template can be a supported string, selector, or function according to the installed Chart version. Encode or sanitize untrusted values before rendering HTML. Empty points represent missing values inside a dataset; a no-data template represents an empty dataset or loading state. After data arrives, assign the data to the series and call `chart.refresh()` to replace the template with the visualization.
+
 ```javascript
 chart.series[0].dataSource = loadedData;
 chart.refresh();
