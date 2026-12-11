@@ -1,0 +1,16 @@
+@(Html.EJS().Chart("container")
+    .Series(sr =>
+    {
+        sr.Type(Syncfusion.EJ2.Charts.ChartSeriesType.Column)
+            .Name("Sales")
+            .XName("month")
+            .YName("sales")
+            .EmptyPointSettings(emp =>
+                emp.XValueMode(Syncfusion.EJ2.Charts.EmptyXValueMode.Show)
+                    .XValueText("Unknown"))
+            .DataSource(ViewBag.dataSource).Add();
+    })
+    .PrimaryXAxis(xaxis => xaxis.ValueType(Syncfusion.EJ2.Charts.ValueType.Category))
+    .Tooltip(tp => tp.Enable(true))
+    .Render()
+)

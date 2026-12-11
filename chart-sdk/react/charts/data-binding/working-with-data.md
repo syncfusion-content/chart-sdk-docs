@@ -270,6 +270,42 @@ Assign a specific color to empty points by setting the [`fill`](https://ej2.sync
 
 {% previewsample "https://help.syncfusion.com/code-snippet/chart-sdk/react/charts/preview-sample/series/column-cs13" %}
 
+### Handling null or undefined x-values
+
+Use the [xValueMode](https://ej2.syncfusion.com/react/documentation/api/chart/emptyPointSettings#xvaluemode) property to control how the chart handles data points whose x-value is `null` or `undefined`.
+
+The `xValueMode` property supports the following values:
+
+- **Drop:** Excludes data points whose x-value is `null` or `undefined`. The remaining valid points are rendered continuously, as though the dropped points do not exist.
+- **Gap:** Preserves the position of data points whose x-value is `null` or `undefined` but does not render those points. This leaves a gap between the preceding and following valid points.
+- **Show:** Displays data points whose x-value is `null` or `undefined` under a common category on the category axis.
+
+When `xValueMode` is set to `Show`, use the [xValueText](https://ej2.syncfusion.com/react/documentation/api/chart/emptyPointSettings#xvaluetext) property to define the category text displayed for null or undefined x-values. The `xValueText` property does not apply when `xValueMode` is set to `Drop` or `Gap`.
+
+The category axis places null or undefined x-values as follows:
+
+- **Multiple null or undefined x-values:** The chart combines them into one category slot. The slot takes its position from the order in which these points appear in the data source. Each point is still rendered and can be interacted with, so the points in the combined slot overlap.
+- **A real category with the same text as `xValueText`:** The chart does not merge them. The real category and the null x-value category appear as two separate slots, each at its own position in the data source.
+
+> **Note:** The `xValueMode` and `xValueText` properties handle null or undefined x-values. To customize null or undefined y-values, use the [emptyPointSettings](https://ej2.syncfusion.com/react/documentation/api/chart/seriesmodel#emptypointsettings) property.
+
+{% tabs %}
+{% highlight js tabtitle="index.jsx" %}
+{% include code-snippet/chart-sdk/react/charts/code-path/series/column-cs21/app/index.jsx %}
+{% endhighlight %}
+{% highlight ts tabtitle="index.tsx" %}
+{% include code-snippet/chart-sdk/react/charts/code-path/series/column-cs21/app/index.tsx %}
+{% endhighlight %}
+{% highlight js tabtitle="datasource.jsx" %}
+{% include code-snippet/chart-sdk/react/charts/code-path/series/column-cs21/app/datasource.jsx %}
+{% endhighlight %}
+{% highlight ts tabtitle="datasource.tsx" %}
+{% include code-snippet/chart-sdk/react/charts/code-path/series/column-cs21/app/datasource.tsx %}
+{% endhighlight %}
+{% endtabs %}
+
+{% previewsample "https://help.syncfusion.com/code-snippet/chart-sdk/react/charts/preview-sample/series/column-cs21" %}
+
 ## Handling no data
 
 When the chart has no data available to render, use the [`noDataTemplate`](https://ej2.syncfusion.com/react/documentation/api/chart/chartModel#nodatatemplate) property to display a custom layout within the chart area. This template can include messages, images, icons, or interactive elements (such as a load button) to guide the user. The template maintains design consistency and improves user experience when data is unavailable. When data becomes available, the chart automatically replaces the template with the visualization.

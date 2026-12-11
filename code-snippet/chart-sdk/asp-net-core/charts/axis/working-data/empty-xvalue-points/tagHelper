@@ -1,0 +1,11 @@
+<ejs-chart id="container">
+    <e-chart-primaryxaxis valueType="Category"></e-chart-primaryxaxis>
+    <e-chart-tooltipsettings enable="true"></e-chart-tooltipsettings>
+    <e-series-collection>
+        <e-series dataSource="ViewBag.dataSource" name="Sales" xName="month" yName="sales"
+            type="@Syncfusion.EJ2.Charts.ChartSeriesType.Column">
+            <e-series-emptypointsettings xValueMode="@Syncfusion.EJ2.Charts.EmptyXValueMode.Show"
+                xValueText="Unknown"></e-series-emptypointsettings>
+        </e-series>
+    </e-series-collection>
+</ejs-chart>
