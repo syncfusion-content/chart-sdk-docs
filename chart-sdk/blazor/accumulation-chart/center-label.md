@@ -93,42 +93,41 @@ The `Format` property formats the total value displayed in the center label. It 
 The `HoverFormat` property applies a .NET numeric format to the active data point's Y value. It formats the `${point.y}` token in [HoverTextFormat](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.AccumulationChartCenterLabel.html#Syncfusion_Blazor_Charts_AccumulationChartCenterLabel_HoverTextFormat) or displays the formatted value directly when `HoverTextFormat` is not specified.
 
 ```cshtml
+
 @using Syncfusion.Blazor.Charts
-<SfAccumulationChart Title="Quarterly Sales">
+@using Syncfusion.Blazor
+
+<SfAccumulationChart Title="Quarterly Sales" Theme="Theme.Bootstrap5">
+    <AccumulationChartTitleStyle TextAlignment="Alignment.Center"></AccumulationChartTitleStyle>
     <AccumulationChartSeriesCollection>
-        <AccumulationChartSeries DataSource="@SalesData"
-                                 XName="Quarter"
-                                 YName="Sales"
-                                 InnerRadius="65%">
+        <AccumulationChartSeries DataSource="@SalesData" XName="Quarter" YName="Sales" InnerRadius="65%">
         </AccumulationChartSeries>
     </AccumulationChartSeriesCollection>
-
-    <AccumulationChartCenterLabel
-        Format="Total Sales<br>{value}"
-        HoverTextFormat="${point.x}<br>${point.y}"
-        HoverFormat="C2">
+    <AccumulationChartCenterLabel Format="Total Sales<br>C0" HoverTextFormat="${point.x}<br>${point.y}" HoverFormat="C2">
     </AccumulationChartCenterLabel>
+    <AccumulationChartLegendSettings Visible="false">
+    </AccumulationChartLegendSettings>
 </SfAccumulationChart>
 
 @code {
     public List<SalesInfo> SalesData { get; set; } = new()
-    {
-        new SalesInfo { Quarter = "Q1", Sales = 1250.5 },
-        new SalesInfo { Quarter = "Q2", Sales = 1800.75 },
-        new SalesInfo { Quarter = "Q3", Sales = 1450.25 },
-        new SalesInfo { Quarter = "Q4", Sales = 2100.5 }
-    };
+{
+    new SalesInfo { Quarter = "First Quarter", Sales = 1250.5 },
+    new SalesInfo { Quarter = "Second Quarter", Sales = 1800.75 },
+    new SalesInfo { Quarter = "Third Quarter", Sales = 1450.25 },
+    new SalesInfo { Quarter = "Fourth Quarter", Sales = 2100.5 }
+};
 
     public class SalesInfo
     {
         public string Quarter { get; set; } = string.Empty;
-
         public double Sales { get; set; }
     }
 }
+
 ```
 
-![Blazor Accumulation Chart with formatted center label](./images/center-label/blazor-accumulation-chart-formatted-center-label.webp)
+![Blazor Accumulation Chart with formatted center label](./images/center-label/blazor-accumulation-chart-formatted-center-label.gif)
 
 ## Customization
 
@@ -179,74 +178,38 @@ The center label supports custom Razor content using the `Template` and `HoverTe
 The template context is of type [AccumulationChartDataPointInfo](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.AccumulationChartDataPointInfo.html). In the default template, the `Y` property contains the total value of the visible data points. In the hover template, the context contains information about the active data point.
 
 ```cshtml
-@using Syncfusion.Blazor.Charts
 
-<SfAccumulationChart Title="Mobile Browser Statistics">
+@using Syncfusion.Blazor.Charts
+@using Syncfusion.Blazor
+
+<SfAccumulationChart Title="Mobile Browser Statistics" Theme="Theme.Bootstrap5">
     <AccumulationChartSeriesCollection>
-        <AccumulationChartSeries DataSource="@StatisticsDetails"
-                                 XName="Browser"
-                                 YName="Users"
-                                 PointColorMapping="Color"
-                                 InnerRadius="65%">
+        <AccumulationChartSeries DataSource="@StatisticsDetails" XName="Browser" YName="Users" PointColorMapping="Color" InnerRadius="65%">
         </AccumulationChartSeries>
     </AccumulationChartSeriesCollection>
-
-    <AccumulationChartLegendSettings Visible="false">
-    </AccumulationChartLegendSettings>
-
+    <AccumulationChartLegendSettings Visible="false"></AccumulationChartLegendSettings>
     <AccumulationChartCenterLabel>
         <Template>
             @{
                 var pointInfo = context as AccumulationChartDataPointInfo;
-                var total = pointInfo?.Y is null
-                    ? 0
-                    : Convert.ToDouble(pointInfo.Y);
+                var total = pointInfo?.Y is null ? 0 : Convert.ToDouble(pointInfo.Y);
             }
-
-            <div style="display:flex;
-                flex-direction:column;
-                align-items:center;
-                justify-content:center;
-                line-height:1.2;">
-                <span style="font-size:13px; color:#666;">
-                    Total users
-                </span>
-
-                <span style="font-size:24px; font-weight:700; color:#4f46e5;">
-                    @total million
-                </span>
-
-                <span style="font-size:11px; color:#777;">
-                    All browsers
-                </span>
+            <div style="display:flex; flex-direction:column; align-items:center; justify-content:center; line-height:1.2;">
+                <span style="font-size:13px; color:#666;">Total users</span>
+                <span style="font-size:24px; font-weight:700; color:#4f46e5;">@total million</span>
+                <span style="font-size:11px; color:#777;">All browsers</span>
             </div>
         </Template>
-
         <HoverTemplate>
             @{
                 var hoverInfo = context as AccumulationChartDataPointInfo;
                 var browser = hoverInfo?.X?.ToString() ?? string.Empty;
-                var users = hoverInfo?.Y is null
-                    ? 0
-                    : Convert.ToDouble(hoverInfo.Y);
+                var users = hoverInfo?.Y is null ? 0 : Convert.ToDouble(hoverInfo.Y);
             }
-
-            <div style="display:flex;
-                flex-direction:column;
-                align-items:center;
-                justify-content:center;
-                line-height:1.2;">
-                <span style="font-size:14px; font-weight:700; color:#4f46e5;">
-                    @browser
-                </span>
-
-                <span style="font-size:22px; font-weight:800;">
-                    @users million
-                </span>
-
-                <span style="font-size:11px; color:#777;">
-                    Browser users
-                </span>
+            <div style="display:flex; flex-direction:column; align-items:center; justify-content:center; line-height:1.2;">
+                <span style="font-size:14px; font-weight:700; color:#4f46e5;">@browser</span>
+                <span style="font-size:22px; font-weight:800;">@users million</span>
+                <span style="font-size:11px; color:#777;">Browser users</span>
             </div>
         </HoverTemplate>
     </AccumulationChartCenterLabel>
@@ -256,52 +219,21 @@ The template context is of type [AccumulationChartDataPointInfo](https://help.sy
     public class Statistics
     {
         public string Browser { get; set; } = string.Empty;
-
         public double Users { get; set; }
-
         public string Color { get; set; } = string.Empty;
     }
 
     public List<Statistics> StatisticsDetails { get; set; } = new()
     {
-        new Statistics
-        {
-            Browser = "Chrome",
-            Users = 37,
-            Color = "#a16ee5"
-        },
-        new Statistics
-        {
-            Browser = "UC Browser",
-            Users = 17,
-            Color = "#f7ce69"
-        },
-        new Statistics
-        {
-            Browser = "iPhone",
-            Users = 19,
-            Color = "#55a5c2"
-        },
-        new Statistics
-        {
-            Browser = "Others",
-            Users = 4,
-            Color = "#7ddf1e"
-        },
-        new Statistics
-        {
-            Browser = "Opera",
-            Users = 11,
-            Color = "#ff6ea6"
-        },
-        new Statistics
-        {
-            Browser = "Android",
-            Users = 12,
-            Color = "#7953ac"
-        }
+        new Statistics { Browser = "Chrome", Users = 37, Color = "#a16ee5" },
+        new Statistics { Browser = "UC Browser", Users = 17, Color = "#f7ce69" },
+        new Statistics { Browser = "iPhone", Users = 19, Color = "#55a5c2" },
+        new Statistics { Browser = "Others", Users = 4, Color = "#7ddf1e" },
+        new Statistics { Browser = "Opera", Users = 11, Color = "#ff6ea6" },
+        new Statistics { Browser = "Android", Users = 12, Color = "#7953ac" }
     };
 }
+
 ```
 
 ![Blazor Accumulation Chart with center label template](./images/center-label/blazor-accumulation-chart-center-label-template.gif)

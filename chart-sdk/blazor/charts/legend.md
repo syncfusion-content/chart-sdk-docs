@@ -778,21 +778,15 @@ To use, add a `LegendItemTemplate` inside any [ChartSeries](https://help.syncfus
 
 Assign the same non-empty string to the `LegendGroup` property of each related [ChartSeries](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartSeries.html) to combine them into one legend item. Users can then toggle, select, or highlight the related series together. The series data and the way each series renders do not change.
 
-* **Grouping and label**: Series with the same `LegendGroup` value share one legend item labeled with that value. Leading and trailing spaces are ignored, and the comparison is case-sensitive, so `Sales` and `sales` are different groups. Series with an empty, null, or whitespace `LegendGroup` keep their own legend item, labeled with the series [Name](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartSeries.html#Syncfusion_Blazor_Charts_ChartSeries_Name).
-* **Visibility toggle**: When [ToggleVisibility](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartLegendSettings.html#Syncfusion_Blazor_Charts_ChartLegendSettings_ToggleVisibility) is **true**, clicking the shared legend item shows or hides all series in the group together. If any series in the group is visible, the click hides all of them. If all are hidden, the click shows all of them.
-* **Selection and highlight**: In [SelectionMode](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfChart.html#Syncfusion_Blazor_Charts_SfChart_SelectionMode) `Series` or [HighlightMode](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfChart.html#Syncfusion_Blazor_Charts_SfChart_HighlightMode), interacting with the shared legend item or with any series in the group selects or highlights every series in the group. Unrelated series and legend items fade.
-* **Legend appearance**: The first series of the group, in declaration order, supplies the legend shape and style. If any series in the group defines a `LegendItemTemplate`, the first series with a template supplies the legend item.
-* **Legend click event**: The [OnLegendClick](./events#onlegendclick) event is raised once per legend item, for the first series of the group. Use the `IsLegendGrouped`, `LegendGroup`, and `LegendSeriesIndexes` properties of the event arguments to identify the group.
-
-N> Trendline and technical indicator series are excluded from `LegendGroup` grouping and retain their independent legend behavior.
-
 ```cshtml
+
 @using Syncfusion.Blazor.Charts
+@using Syncfusion.Blazor
 
 <SfChart Title="Regional Electrified Vehicle Sales"
          SelectionMode="SelectionMode.Series"
-         HighlightMode="HighlightMode.Series">
-    <ChartPrimaryXAxis ValueType="Syncfusion.Blazor.Charts.ValueType.Category" />
+         HighlightMode="HighlightMode.Series" Theme="Syncfusion.Blazor.Theme.Bootstrap5">
+    <ChartPrimaryXAxis ValueType="Syncfusion.Blazor.Charts.ValueType.Category"  />
     <ChartPrimaryYAxis Title="Units Sold (Thousands)" />
 
     <ChartLegendSettings Visible="true" ToggleVisibility="true" EnableHighlight="true" />
@@ -833,9 +827,12 @@ N> Trendline and technical indicator series are excluded from `LegendGroup` grou
         new() { Region = "Asia Pacific",  BevH1 = 64, PhevH1 = 26, HevH1 = 28, BevH2 = 79, PhevH2 = 31, HevH2 = 33 }
     };
 }
+
 ```
 
-![Linked Series Legend in Blazor Stacked Column Chart](images/legend/blazor-stacked-column-chart-linked-series-legend.webp)
+![Linked Series Legend in Blazor Stacked Column Chart](images/legend/blazor-stacked-column-chart-linked-series-legend.gif)
+
+N> Trendline and technical indicator series are excluded from `LegendGroup` grouping and retain their independent legend behavior.
 
 N> Refer to the [Blazor Charts](https://www.syncfusion.com/blazor-components/blazor-charts) feature tour page for its groundbreaking feature representations and also explore the [Blazor Chart Example](https://blazor.syncfusion.com/demos/chart/line?theme=fluent2) to know various Blazor Chart types and how to represent time-dependent data, showing trends at equal intervals.
 
