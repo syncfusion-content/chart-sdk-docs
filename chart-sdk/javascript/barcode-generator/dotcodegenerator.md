@@ -65,7 +65,7 @@ Set the `width` and `height` properties to control the barcode generator's rende
 
 ## Specifying the number of columns
 
-By default, the generator automatically determines the symbol dimensions. Set `columns` to an integer from `5` to `200` to specify the number of columns. The number of rows is calculated to fit the data, and the sum of the row and column counts is odd as required by the DotCode symbol layout.
+By default, the generator automatically determines the symbol dimensions. Set `columns` to an integer from **5** to **200** to specify the number of columns. The generator chooses the number of rows to fit the data. DotCode requires the total number of rows and columns to be an odd number.
 
 {% tabs %}
 {% highlight js tabtitle="index.js" %}
@@ -78,7 +78,7 @@ By default, the generator automatically determines the symbol dimensions. Set `c
 
 {% previewsample "https://help.syncfusion.com/code-snippet/chart-sdk/javascript/barcode-generator/dotcode-cs4" %}
 
-Set `columns` to `0` to use automatic sizing. If the selected columns cannot accommodate the value, or the data exceeds the symbol capacity, the `invalid` event is triggered.
+Set **columns** to **0** to use automatic sizing. If the selected columns cannot accommodate the value, or the data exceeds the symbol capacity, the `invalid` event is triggered.
 
 ## GS1 DotCode
 
