@@ -1,7 +1,7 @@
 ---
 layout: post
 title: DotCode Generator in JavaScript Barcode control | Syncfusion®
-description: Learn how to generate and customize DotCode barcodes in the Syncfusion® JavaScript Barcode control.
+description: Learn here all about DotCode Generator in Syncfusion® JavaScript Barcode control of Syncfusion Essential® JS 2 and more.
 platform: chart-sdk
 control: Dotcodegenerator
 documentation: ug
