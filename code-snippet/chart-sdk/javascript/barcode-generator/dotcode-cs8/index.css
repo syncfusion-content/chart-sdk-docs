@@ -1,0 +1,14 @@
+#container {
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+#element {
+    display: block;
+}
+
+#error {
+    color: #b91c1c;
+    text-align: center;
+}
