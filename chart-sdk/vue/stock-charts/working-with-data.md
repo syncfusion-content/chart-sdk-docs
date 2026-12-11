@@ -46,7 +46,7 @@ When no data is available to render in the stock chart, the `noDataTemplate` pro
 
 ## Live Stock Chart
 
-The Stock Chart can be updated in real time by pushing new and modified OHLC (open, high, low, close, volume) values into an existing candle series without re-rendering the entire chart. This is achieved with the help of the [`addPoint`](https://ej2.syncfusion.com/vue/documentation/api/stock-chart/stockseriesmodel#addpoint) and [`setData`](https://ej2.syncfusion.com/vue/documentation/api/stock-chart/stockseriesmodel#setdata) methods exposed on a [`StockSeries`](https://ej2.syncfusion.com/vue/documentation/api/stock-chart/stockseriesmodel) instance.
+The Stock Chart can be updated in real time by pushing new and modified OHLC (open, high, low, close, volume) values into an existing candle series without re-rendering the entire chart. This is achieved with the help of the [`addPoint`](https://ej2.syncfusion.com/vue/documentation/api/stock-chart/stockseriesmodel#addpoint) and [`setData`](https://ej2.syncfusion.com/vue/documentation/api/stock-chart/stockChartDataGroupingSettingsModel) methods exposed on a [`StockSeries`](https://ej2.syncfusion.com/vue/documentation/api/stock-chart/stockseriesmodel) instance.
 
 * `setData(point, animationDuration)` – replaces the current forming candle with the supplied point. Use this when you want to update the price of the candle that is currently being built.
 * `addPoint(point, animationDuration)` – appends a brand-new candle to the end of the series. Use this when a new time bucket starts (for example, every new minute on a one-minute candle).
@@ -74,7 +74,7 @@ In the following example, simulated one-minute OHLC data is generated locally an
 
 Data grouping combines dense time-series points into larger time intervals (such as 5 minutes, 30 minutes, or 1 hour) so the chart stays readable and responsive. To use data grouping, provide the `DataGrouping` module to the `stockChart` injection key and configure `dataGrouping` on the series.
 
-Configure the grouping behavior using the following properties on [`dataGrouping`](https://ej2.syncfusion.com/vue/documentation/api/stock-chart/stockSeriesModel):
+Configure the grouping behavior using the following properties on [`dataGrouping`](https://ej2.syncfusion.com/vue/documentation/api/stock-chart/stockChartDataGroupingSettingsModel):
 
 **Enabled**
 Turns data grouping on or off for the series. When it is off, the chart draws every raw point, and the other grouping controls have no effect. Turn it off to compare the raw data with the grouped result.
