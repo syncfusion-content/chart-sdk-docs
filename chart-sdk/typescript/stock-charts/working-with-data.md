@@ -70,6 +70,32 @@ In the following example, simulated one-minute OHLC data is generated locally an
 
 {% previewsample "https://help.syncfusion.com/code-snippet/chart-sdk/typescript/stock-chart/getting-started-cs42" %}
 
+## Data Grouping
+
+Data grouping combines dense time-series points into larger time intervals (such as 5 minutes, 30 minutes, or 1 hour) so the chart stays readable and responsive. To use data grouping, inject the `DataGrouping` module into `StockChart` and configure `dataGrouping` on the series.
+
+Configure the grouping behavior using the following properties on [`dataGrouping`](../api/stock-chart/stockChartDataGroupingSettingsModel):
+
+* `enabled` – turns data grouping on or off for the series (default: `false`).
+* `forced` – groups data even when all visible points already fit in the plot area (default: `false`).
+* `groupAll` – groups the entire data set first and then crops the result to the visible range (default: `false`).
+* `groupPixelWidth` – sets the target pixel width for each grouped point.
+* `approximation` – specifies how points in a group are combined (`Average`, `Open`, `High`, `Low`, `Close`, or `Sum`).
+* `units` – defines the allowed time units and multiples (for example, `intervalType: 'Minutes'` with `intervals: [30]`).
+* `anchor` – sets the X-position of grouped points within their interval (`Start`, `Middle`, or `End`).
+* `firstAnchor` / `lastAnchor` – overrides `anchor` for the first and last grouped points of the data set (also supports `FirstPoint` and `LastPoint`).
+
+{% tabs %}
+{% highlight ts tabtitle="index.ts" %}
+{% include code-snippet/chart-sdk/typescript/stock-chart/working-with-data-cs3/index.ts %}
+{% endhighlight %}
+{% highlight html tabtitle="index.html" %}
+{% include code-snippet/chart-sdk/typescript/stock-chart/working-with-data-cs3/index.html %}
+{% endhighlight %}
+{% endtabs %}
+
+{% previewsample "https://help.syncfusion.com/code-snippet/chart-sdk/typescript/stock-chart/working-with-data-cs3" %}
+
 ## See Also
 
 * [Series Types](./series-types)

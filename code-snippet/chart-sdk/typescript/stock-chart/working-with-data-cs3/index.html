@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>EJ2 Stock Chart - Data Grouping</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Typescript UI Controls" />
+    <meta name="author" content="Syncfusion" />
+    <link href="./index.css" rel="stylesheet" />
+    <link href="https://unpkg.com/@syncfusion/ej2-bootstrap5.3-theme@35.1.43/styles/stock-chart/index.css" rel="stylesheet" />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/systemjs/0.19.38/system.js"></script>
+    <script src="./systemjs.config.js"></script>
+</head>
+
+<body>
+    <div id='loader'>Loading....</div>
+    <div id='container'>
+        <div id="controls">
+            <label>
+                Data Count:
+                <select id="dataCount">
+                    <option value="12">12 Points</option>
+                    <option value="720" selected>720 Points</option>
+                </select>
+            </label>
+            <label><input type="checkbox" id="dgEnabled" checked /> Enabled</label>
+            <label><input type="checkbox" id="dgForced" checked /> Forced</label>
+            <label><input type="checkbox" id="dgGroupAll" /> Group All</label>
+            <label>
+                Group Pixel Width:
+                <select id="dgPixelWidth">
+                    <option value="5">5 px</option>
+                    <option value="20">20 px</option>
+                    <option value="50">50 px</option>
+                    <option value="80" selected>80 px</option>
+                    <option value="120">120 px</option>
+                </select>
+            </label>
+            <label>
+                Approximation:
+                <select id="dgApproximation">
+                    <option value="Average" selected>Average</option>
+                    <option value="Open">Open</option>
+                    <option value="High">High</option>
+                    <option value="Low">Low</option>
+                    <option value="Close">Close</option>
+                    <option value="Sum">Sum</option>
+                </select>
+            </label>
+            <label>
+                Units:
+                <select id="dgUnits">
+                    <option value="fiveMinutes">5 Minutes</option>
+                    <option value="fifteenMinutes">15 Minutes</option>
+                    <option value="thirtyMinutes" selected>30 Minutes</option>
+                    <option value="oneHour">1 Hour</option>
+                </select>
+            </label>
+            <label>
+                Anchor:
+                <select id="dgAnchor">
+                    <option value="Start" selected>Start</option>
+                    <option value="Middle">Middle</option>
+                    <option value="End">End</option>
+                </select>
+            </label>
+            <label>
+                First Anchor:
+                <select id="dgFirstAnchor">
+                    <option value="" selected>Inherit</option>
+                    <option value="Start">Start</option>
+                    <option value="Middle">Middle</option>
+                    <option value="End">End</option>
+                    <option value="FirstPoint">First Point</option>
+                </select>
+            </label>
+            <label>
+                Last Anchor:
+                <select id="dgLastAnchor">
+                    <option value="" selected>Inherit</option>
+                    <option value="Start">Start</option>
+                    <option value="Middle">Middle</option>
+                    <option value="End">End</option>
+                    <option value="LastPoint">Last Point</option>
+                </select>
+            </label>
+        </div>
+        <div id='element'></div>
+    </div>
+</body>
+
+</html>
