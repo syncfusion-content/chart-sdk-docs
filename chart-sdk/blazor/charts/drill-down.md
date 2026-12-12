@@ -1,129 +1,157 @@
 ---
 layout: post
-title: Blazor Charts Drill Down Examples | Syncfusion®
-description: Learn how to enable and customize drill-down navigation in Syncfusion Blazor Charts using ChartDrillSettings, ChartSeriesDescriptor, and ChartBreadcrumbSettings.
+title: Blazor Charts Drill Down | Syncfusion®
+description: Learn how to enable drill-down navigation and customize breadcrumbs in Syncfusion Blazor Charts using ChartDrillSettings, ChartBreadcrumbSettings, and ChartSeriesDescriptor.
 platform: chart-sdk
 control: Charts
 documentation: ug
+keywords: Blazor Charts drill, Blazor Charts drill-down, ChartDrillSettings, ChartBreadcrumbSettings, ChartSeriesDescriptor, DrillDownField, breadcrumbs
 appliesto: UI Component Suite, Chart SDK
 ---
 
-<!-- markdownlint-disable MD036 -->
-
 # Blazor Charts Drill Down
 
-Drill down lets users click a data point on `SfChart` to replace the current series with a deeper view of that point's data. Each drillable data item exposes a `ChartSeriesDescriptor` through the property named in `ChartSeries.DrillDownField`. The chart manages the navigation trail and renders a breadcrumb so users can return to any previous level.
+The drill-down feature allows users to click a data point on `SfChart` and replace the current series with a deeper view of that point's data. Each drillable data item exposes a `ChartSeriesDescriptor` through the property named in `ChartSeries.DrillDownField`. The chart manages the navigation trail and renders a breadcrumb so users can return to any previous level.
 
-When `ChartDrillSettings.Enable` is `true`, clicking a drillable point replaces the series with the descriptor's `DataSource`, `Type`, `XName`, and `YName`, refreshes the chart once, and adds the level to the trail. Data items without a descriptor or with a `null` `DataSource` act as leaf points and do not drill. Legend clicks and axis-label clicks never trigger a drill.
+The drill-down functionality of the Blazor Chart can be enabled and customized using the `ChartDrillSettings` child component.
 
-N> While drill down is enabled, `SelectionMode` is treated as `None` so point clicks trigger drill navigation instead of selection. Toggling `ChartDrillSettings.Enable` preserves the current trail.
+N> **Default behavior:** Drill-down is disabled by default because the default value of `Enable` is `false`. When `ChartDrillSettings.Enable` is `true`, `ChartBreadcrumbSettings.Visible` is `true` by default, and breadcrumbs are displayed only when the chart is currently drilled into a level. While drill-down is enabled, `SelectionMode` is treated as `None` so point clicks trigger drill navigation instead of selection. Toggling `ChartDrillSettings.Enable` preserves the current trail.
 
-## Enable drill down
+## Enable drill-down
 
-To enable drill down, add `ChartDrillSettings` inside `SfChart` with `Enable` set to `true`, and set `DrillDownField` on `ChartSeries` to the property on your data model that returns a `ChartSeriesDescriptor`.
+Set the `Enable` property of `ChartDrillSettings` to `true` to enable drill-down navigation, and set `DrillDownField` on `ChartSeries` to the property on your data item that returns a `ChartSeriesDescriptor`.
+
+Users drill down by clicking a data point whose `ChartSeriesDescriptor` has a non-null `DataSource`. Clicking a breadcrumb item drills up to that level, and clicking the root crumb returns to the root data source. Legend clicks and axis-label clicks never trigger a drill. From the keyboard, pressing `Enter` on a drillable point drills down, and pressing `Enter` or `Space` on a focused breadcrumb crumb drills up to that level.
 
 ```cshtml
-
 @using Syncfusion.Blazor.Charts
 
-<SfChart @ref="chart"
-         Title="Top Populated Continents of 2025"
-         SubTitle="A Look at Population Rankings and Trends in 2025"
+<SfChart Title="Top Populated Continents of 2025"
          Width="100%"
-         Height="520px"
-         Palettes="@Palettes"
-         EnableAnimation="true"
-         UseGroupingSeparator="true"
-         Theme="Syncfusion.Blazor.Theme.Bootstrap5">
-    <ChartEvents OnDrillDownStarting="OnDrillDownStarting"
-                 OnDrillDownCompleted="OnDrillDownCompleted"
-                 OnDrillUpStarting="OnDrillUpStarting"
-                 OnDrillUpCompleted="OnDrillUpCompleted" />
-    <ChartPrimaryXAxis ValueType="Syncfusion.Blazor.Charts.ValueType.Category"
-                       Interval="1"
-                       LabelIntersectAction="Syncfusion.Blazor.Charts.LabelIntersectAction.Rotate45" />
+         Height="520px">
+    <ChartPrimaryXAxis ValueType="Syncfusion.Blazor.Charts.ValueType.Category" />
     <ChartPrimaryYAxis Title="Population" />
-    <ChartDrillSettings Enable="true">
-        <ChartBreadcrumbSettings Visible="true"
-                                 RootText="Go to Population Overview"
-                                 Separator="&#8250;"
-                                 SeparatorPadding="14"
-                                 SeparatorColor="#f59e0b"
-                                 HorizontalAlignment="BreadcrumbHorizontalAlignment.Center">
-            <ChartBreadcrumbTextStyle Size="15px"
-                                      FontWeight="700"
-                                      Color="#4f46e5"
-                                      FontStyle="Normal"
-                                      FontFamily="Roboto" />
-        </ChartBreadcrumbSettings>
-    </ChartDrillSettings>
-    <ChartTooltipSettings Enable="true"
-                          Header="<b>Population - 2025</b>"
-                          Format="${point.x}: <b>${point.y}</b>" />
-    <ChartLegendSettings Visible="true" Position="LegendPosition.Bottom" />
+    <ChartDrillSettings Enable="true" />
     <ChartSeriesCollection>
         <ChartSeries DataSource="@DataSource"
                      XName="Location"
                      YName="Population"
                      DrillDownField="Details"
                      Name="Population"
-                     Type="ChartSeriesType.Column"
-                     ColumnWidth="0.6"
-                     Opacity="0.95">
-            <ChartMarker>
-                <ChartDataLabel Visible="true" Position="LabelPosition.Outer" />
-            </ChartMarker>
-        </ChartSeries>
+                     Type="ChartSeriesType.Column" />
     </ChartSeriesCollection>
 </SfChart>
 
-<button class="btn btn-primary" @onclick="Reset">Reset Drill Down</button>
-
 @code {
-    private SfChart chart = null!;
-    private readonly string[] Palettes = { "#6366f1", "#06b6d4", "#f59e0b", "#10b981", "#ec4899" };
-
-    private Task Reset() => chart.ResetDrillDownLevelAsync();
+    public class PopulationData
+    {
+        public string Location { get; set; } = string.Empty;
+        public double Population { get; set; }
+        public ChartSeriesDescriptor? Details { get; set; }
+    }
 
     private static ChartSeriesDescriptor Countries(string region, params PopulationData[] data) => new()
     {
         Name = $"Top Populated Countries of {region} - 2025",
         Type = ChartSeriesType.Column,
-        YName = nameof(PopulationData.Population),
         XName = nameof(PopulationData.Location),
+        YName = nameof(PopulationData.Population),
         DataSource = data
     };
 
     public List<PopulationData> DataSource { get; set; } = new()
     {
-        new PopulationData { Location = "Asia", Population = 4849336830, Details = Countries("Asia",
-            new PopulationData { Location = "China", Population = 1416096094 },
-            new PopulationData { Location = "India", Population = 1463865525 },
-            new PopulationData { Location = "Indonesia", Population = 285721236 },
-            new PopulationData { Location = "Pakistan", Population = 240485658 },
-            new PopulationData { Location = "Bangladesh", Population = 173674000 },
-            new PopulationData { Location = "Japan", Population = 125214000 }) },
-        new PopulationData { Location = "Africa", Population = 1567367367, Details = Countries("Africa",
-            new PopulationData { Location = "Nigeria", Population = 223804632 },
-            new PopulationData { Location = "Ethiopia", Population = 126527060 },
-            new PopulationData { Location = "Egypt", Population = 113733760 },
-            new PopulationData { Location = "Tanzania", Population = 68260196 },
-            new PopulationData { Location = "South Africa", Population = 60041463 }) },
-        new PopulationData { Location = "Europe", Population = 744010306, Details = Countries("Europe",
-            new PopulationData { Location = "Russia", Population = 143400000 },
-            new PopulationData { Location = "Germany", Population = 84171726 },
-            new PopulationData { Location = "United Kingdom", Population = 67508979 },
-            new PopulationData { Location = "France", Population = 65488764 },
-            new PopulationData { Location = "Italy", Population = 59037422 }) },
-        new PopulationData { Location = "North America", Population = 1058663026, Details = Countries("North America",
-            new PopulationData { Location = "United States", Population = 339996563 },
-            new PopulationData { Location = "Mexico", Population = 127504125 },
-            new PopulationData { Location = "Canada", Population = 39047872 }) },
-        new PopulationData { Location = "Oceania", Population = 46867762, Details = Countries("Oceania",
-            new PopulationData { Location = "Australia", Population = 26784599 },
-            new PopulationData { Location = "Papua New Guinea", Population = 9594300 },
-            new PopulationData { Location = "New Zealand", Population = 5122600 }) }
+        new PopulationData
+        {
+            Location = "Asia",
+            Population = 4849336830,
+            Details = Countries("Asia",
+                new PopulationData { Location = "China", Population = 1416096094 },
+                new PopulationData { Location = "India", Population = 1463865525 },
+                new PopulationData { Location = "Indonesia", Population = 285721236 },
+                new PopulationData { Location = "Pakistan", Population = 240485658 },
+                new PopulationData { Location = "Bangladesh", Population = 173674000 },
+                new PopulationData { Location = "Japan", Population = 125214000 })
+        },
+        new PopulationData
+        {
+            Location = "Africa",
+            Population = 1567367367,
+            Details = Countries("Africa",
+                new PopulationData { Location = "Nigeria", Population = 223804632 },
+                new PopulationData { Location = "Ethiopia", Population = 126527060 },
+                new PopulationData { Location = "Egypt", Population = 113733760 },
+                new PopulationData { Location = "Tanzania", Population = 68260196 },
+                new PopulationData { Location = "South Africa", Population = 60041463 })
+        },
+        new PopulationData
+        {
+            Location = "Europe",
+            Population = 744010306,
+            Details = Countries("Europe",
+                new PopulationData { Location = "Russia", Population = 143400000 },
+                new PopulationData { Location = "Germany", Population = 84171726 },
+                new PopulationData { Location = "United Kingdom", Population = 67508979 },
+                new PopulationData { Location = "France", Population = 65488764 },
+                new PopulationData { Location = "Italy", Population = 59037422 })
+        },
+        new PopulationData
+        {
+            Location = "North America",
+            Population = 1058663026,
+            Details = Countries("North America",
+                new PopulationData { Location = "United States", Population = 339996563 },
+                new PopulationData { Location = "Mexico", Population = 127504125 },
+                new PopulationData { Location = "Canada", Population = 39047872 })
+        },
+        new PopulationData
+        {
+            Location = "Oceania",
+            Population = 46867762,
+            Details = Countries("Oceania",
+                new PopulationData { Location = "Australia", Population = 26784599 },
+                new PopulationData { Location = "Papua New Guinea", Population = 9594300 },
+                new PopulationData { Location = "New Zealand", Population = 5122600 })
+        }
     };
+}
+```
+
+N> Drill-down is available only for data points whose `DrillDownField` returns a `ChartSeriesDescriptor` with a non-null `DataSource`. Clicking a leaf point does not change the current drill level. To build multi-level drill paths, set `DrillDownField` on `ChartSeriesDescriptor` to the property on its child items that holds the next `ChartSeriesDescriptor`.
+
+## Show breadcrumbs
+
+Breadcrumbs display the current drill path when the chart is drilled into a level. Each breadcrumb item represents a level in the trail and can be clicked to navigate back to that level.
+
+Set the `Visible` property of `ChartBreadcrumbSettings` to `true` to display breadcrumbs. The default value of this property is `true`. When `Visible` is `false`, the breadcrumb is hidden, but the drill trail is still maintained so `DrillUpAsync` and `ResetDrillDownLevelAsync` continue to work.
+
+```cshtml
+@using Syncfusion.Blazor.Charts
+
+<SfChart @ref="chart"
+         Title="Top Populated Continents of 2025"
+         Width="100%"
+         Height="520px">
+    <ChartPrimaryXAxis ValueType="Syncfusion.Blazor.Charts.ValueType.Category" />
+    <ChartPrimaryYAxis Title="Population" />
+    <ChartDrillSettings Enable="true">
+        <ChartBreadcrumbSettings Visible="true" />
+    </ChartDrillSettings>
+    <ChartSeriesCollection>
+        <ChartSeries DataSource="@DataSource"
+                     XName="Location"
+                     YName="Population"
+                     DrillDownField="Details"
+                     Name="Population"
+                     Type="ChartSeriesType.Column" />
+    </ChartSeriesCollection>
+</SfChart>
+
+<button class="btn btn-primary" @onclick="() => chart!.DrillUpAsync()">Up</button>
+<button class="btn btn-secondary" @onclick="() => chart!.ResetDrillDownLevelAsync()">Reset</button>
+
+@code {
+    private SfChart? chart;
 
     public class PopulationData
     {
@@ -132,49 +160,161 @@ To enable drill down, add `ChartDrillSettings` inside `SfChart` with `Enable` se
         public ChartSeriesDescriptor? Details { get; set; }
     }
 
-    private void OnDrillDownStarting(ChartDrillStartingEventArgs args) { }
-    private void OnDrillDownCompleted(ChartDrillEventArgs args) { }
-    private void OnDrillUpStarting(ChartDrillStartingEventArgs args) { }
-    private void OnDrillUpCompleted(ChartDrillEventArgs args) { }
-}
+    private static ChartSeriesDescriptor Countries(string region, params PopulationData[] data) => new()
+    {
+        Name = $"Top Populated Countries of {region} - 2025",
+        Type = ChartSeriesType.Column,
+        XName = nameof(PopulationData.Location),
+        YName = nameof(PopulationData.Population),
+        DataSource = data
+    };
 
+    public List<PopulationData> DataSource { get; set; } = new()
+    {
+        new PopulationData
+        {
+            Location = "Asia",
+            Population = 4849336830,
+            Details = Countries("Asia",
+                new PopulationData { Location = "China", Population = 1416096094 },
+                new PopulationData { Location = "India", Population = 1463865525 },
+                new PopulationData { Location = "Indonesia", Population = 285721236 })
+        },
+        new PopulationData
+        {
+            Location = "Europe",
+            Population = 744010306,
+            Details = Countries("Europe",
+                new PopulationData { Location = "Russia", Population = 143400000 },
+                new PopulationData { Location = "Germany", Population = 84171726 },
+                new PopulationData { Location = "United Kingdom", Population = 67508979 })
+        }
+    };
+}
 ```
 
-## Multi-level drill down
+N> Breadcrumbs are displayed only after the chart is drilled into a level. Use `SfChart.DrillUpAsync(int? level = null)` to move up one level or jump to a specific zero-based level, and `SfChart.ResetDrillDownLevelAsync()` to return to the root data source.
 
-To support more than two levels, set `DrillDownField` on each `ChartSeriesDescriptor` to the property on its child items that holds the next `ChartSeriesDescriptor`. Each level can specify its own `Type`, `XName`, `YName`, and `Name`.
+## Customization
 
-## Breadcrumb customization
+The appearance, position, and accessibility of breadcrumb navigation can be customized using `ChartDrillSettings`, `ChartBreadcrumbSettings`, and `ChartBreadcrumbTextStyle`.
 
-`ChartBreadcrumbSettings` controls the appearance, layout, and accessibility of the breadcrumb rendered when the drill trail is non-empty.
+### ChartDrillSettings properties
 
-* `Visible` - Shows or hides the breadcrumb. Default is `true`. When `false`, the drill trail is still maintained for programmatic navigation.
-* `RootText` - Sets the root crumb label. Default is `"Home"`.
-* `Separator` - Sets the text between crumbs. Default is `"/"`.
-* `SeparatorPadding` - Sets the spacing in pixels on each side of the separator. Default is `5`.
-* `SeparatorColor` - Sets the CSS color of the separator.
-* `Format` - Formats each crumb label using the `${value}` token.
-* `HorizontalAlignment` - Aligns the breadcrumb horizontally (`Left`, `Center`, or `Right`). Default is `Left`.
-* `VerticalAlignment` - Aligns the breadcrumb vertically (`Top` or `Bottom`). Default is `Top`.
-* `CollapseMode` - Controls overflow behavior (`Auto`, `Wrap`, or `None`). Default is `Auto`, which collapses middle crumbs into an ellipsis while keeping the root and active level visible.
-* `Focusable` - Controls whether interactive crumbs participate in tab navigation. Default is `true`.
-* `AccessibilityDescription` - Sets the `aria-label` value for crumbs.
-* `AccessibilityRole` - Sets the ARIA role for crumbs. Default is `"button"`.
+Configure drill-down behavior using `ChartDrillSettings`:
 
-Use `ChartBreadcrumbTextStyle` inside `ChartBreadcrumbSettings` to configure `Size`, `FontFamily`, `FontWeight`, `FontStyle`, and `Color`.
+* `Enable`: Enables or disables drill-down navigation. The default value is `false`.
 
-## Programmatic navigation
+### ChartBreadcrumbSettings properties
 
-`SfChart` exposes two methods for navigating the drill trail from application code:
+Customize the appearance, layout, and accessibility of breadcrumbs using `ChartBreadcrumbSettings`:
 
-* `DrillUpAsync(int? level = null)` - Moves up one level when `level` is `null`, or jumps directly to the specified zero-based `level`.
-* `ResetDrillDownLevelAsync()` - Returns the chart to the root data source.
+* `Visible`: Specifies whether the built-in breadcrumb is rendered while the chart is drilled into a level. The default value is `true`.
+* `HorizontalAlignment`: Specifies the horizontal alignment of the breadcrumb. The supported values are `Left`, `Center`, and `Right`. The default value is `Left`.
+* `VerticalAlignment`: Specifies the vertical alignment of the breadcrumb. The supported values are `Top` and `Bottom`. The default value is `Top`.
+* `RootText`: Specifies the label of the root crumb. The default value is `Home`.
+* `Separator`: Specifies the separator displayed between breadcrumb items. The default value is `/`.
+* `SeparatorPadding`: Specifies the spacing in pixels on each side of the separator. The default value is `5`.
+* `SeparatorColor`: Specifies the CSS color of the breadcrumb separator. When unset, the active theme provides the fallback value.
+* `Format`: Specifies the format used to compose each crumb label. Use `${value}` to insert the level label.
+* `CollapseMode`: Specifies how the breadcrumb behaves when it overflows the chart width. The supported values are `Auto` (collapses middle crumbs into an ellipsis), `Wrap` (wraps onto additional lines), and `None` (single line). The default value is `Auto`.
+* `AccessibilityDescription`: Specifies the `aria-label` value for each breadcrumb item. The default value is `string.Empty`.
+* `AccessibilityRole`: Specifies the ARIA role applied to each breadcrumb item. The default value is `button`.
+* `Focusable`: Specifies whether breadcrumb items can receive keyboard focus. The default value is `true`.
 
-## Drill events
+Use `ChartBreadcrumbTextStyle` inside `ChartBreadcrumbSettings` to customize crumb typography:
 
-`ChartEvents` provides four callbacks for tracking and canceling drill navigation:
+* `Size`: Specifies the CSS font size of the breadcrumb text. When unset, the active theme provides the fallback value.
+* `FontFamily`: Specifies the CSS font family of the breadcrumb text. When unset, the active theme provides the fallback value.
+* `FontWeight`: Specifies the CSS font weight of the breadcrumb text. When unset, the active theme provides the fallback value.
+* `FontStyle`: Specifies the CSS font style of the breadcrumb text. When unset, the active theme provides the fallback value.
+* `Color`: Specifies the CSS color of the breadcrumb text. When unset, the active theme provides the fallback value.
 
-* `OnDrillDownStarting` - Raised before a drill down commits. Receives `ChartDrillStartingEventArgs`; set `Cancel` to `true` to remain at the current level.
-* `OnDrillDownCompleted` - Raised after a drill down refreshes the chart. Receives `ChartDrillEventArgs`.
-* `OnDrillUpStarting` - Raised before a drill up commits (from a breadcrumb click, `DrillUpAsync`, or `ResetDrillDownLevelAsync`). Receives `ChartDrillStartingEventArgs`; set `Cancel` to `true` to cancel.
-* `OnDrillUpCompleted` - Raised after a drill up refreshes the chart. Receives `ChartDrillEventArgs`.
+The following example positions the breadcrumbs at the top center of the chart and customizes their text and separator appearance.
+
+```cshtml
+@using Syncfusion.Blazor.Charts
+
+<SfChart Title="Top Populated Continents of 2025"
+         Width="100%"
+         Height="520px">
+    <ChartPrimaryXAxis ValueType="Syncfusion.Blazor.Charts.ValueType.Category" />
+    <ChartPrimaryYAxis Title="Population" />
+    <ChartDrillSettings Enable="true">
+        <ChartBreadcrumbSettings Visible="true"
+                                 RootText="Go to Population Overview"
+                                 Separator="&#8250;"
+                                 SeparatorPadding="14"
+                                 SeparatorColor="#f59e0b"
+                                 HorizontalAlignment="BreadcrumbHorizontalAlignment.Center"
+                                 VerticalAlignment="BreadcrumbVerticalAlignment.Top"
+                                 CollapseMode="BreadcrumbCollapseMode.Auto"
+                                 AccessibilityDescription="Drill-down navigation"
+                                 AccessibilityRole="button"
+                                 Focusable="true">
+            <ChartBreadcrumbTextStyle Size="15px"
+                                      FontWeight="700"
+                                      Color="#4f46e5"
+                                      FontStyle="Normal"
+                                      FontFamily="Roboto" />
+        </ChartBreadcrumbSettings>
+    </ChartDrillSettings>
+    <ChartSeriesCollection>
+        <ChartSeries DataSource="@DataSource"
+                     XName="Location"
+                     YName="Population"
+                     DrillDownField="Details"
+                     Name="Population"
+                     Type="ChartSeriesType.Column" />
+    </ChartSeriesCollection>
+</SfChart>
+
+@code {
+    public class PopulationData
+    {
+        public string Location { get; set; } = string.Empty;
+        public double Population { get; set; }
+        public ChartSeriesDescriptor? Details { get; set; }
+    }
+
+    private static ChartSeriesDescriptor Countries(string region, params PopulationData[] data) => new()
+    {
+        Name = $"Top Populated Countries of {region} - 2025",
+        Type = ChartSeriesType.Column,
+        XName = nameof(PopulationData.Location),
+        YName = nameof(PopulationData.Population),
+        DataSource = data
+    };
+
+    public List<PopulationData> DataSource { get; set; } = new()
+    {
+        new PopulationData
+        {
+            Location = "Asia",
+            Population = 4849336830,
+            Details = Countries("Asia",
+                new PopulationData { Location = "China", Population = 1416096094 },
+                new PopulationData { Location = "India", Population = 1463865525 },
+                new PopulationData { Location = "Indonesia", Population = 285721236 })
+        },
+        new PopulationData
+        {
+            Location = "Europe",
+            Population = 744010306,
+            Details = Countries("Europe",
+                new PopulationData { Location = "Russia", Population = 143400000 },
+                new PopulationData { Location = "Germany", Population = 84171726 },
+                new PopulationData { Location = "United Kingdom", Population = 67508979 })
+        }
+    };
+}
+```
+
+N> Use the `OnDrillDownStarting` and `OnDrillUpStarting` events to execute custom logic or cancel a drill operation before navigation. Use the `OnDrillDownCompleted` and `OnDrillUpCompleted` events to respond after the drill operation is completed. For more information, refer to the [Events](./events) page.
+
+## See also
+
+* [Events](./events)
+* [Selection](./selection)
+* [Tooltip](./tooltip)
+* [Chart Appearance](./chart-appearance)

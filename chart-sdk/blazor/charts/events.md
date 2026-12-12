@@ -1548,4 +1548,281 @@ The following properties are available in the [SharedTooltipRenderEventArgs](htt
 
 ```
 
+## OnDrillDownStarting
+
+The `OnDrillDownStarting` event triggers before a drill-down navigation commits. Use it to inspect the target point or cancel the drill-down by setting `Cancel` to `true`.
+
+### Arguments
+
+The following fields are available in `ChartDrillStartingEventArgs` (inherits `ChartDrillEventArgs`).
+
+* `Cancel` – Set to `true` to cancel the drill-down and stay at the current level.
+* `EventName` – Specifies the name of the drill event (`OnDrillDownStarting`).
+* `FromLevel` – Specifies the zero-based level index before the drill.
+* `ToLevel` – Specifies the zero-based level index after the drill.
+* `SeriesIndex` – Specifies the zero-based index of the series containing the clicked point.
+* `PointIndex` – Specifies the zero-based index of the clicked point within its series.
+* `PointX` – Specifies the X value of the clicked point.
+* `PointY` – Specifies the Y value of the clicked point.
+* `Path` – Specifies the trail labels joined by `/`.
+* `Label` – Specifies the breadcrumb label of the level.
+* `Descriptor` – Specifies the `ChartSeriesDescriptor` for the entered level.
+
+```cshtml
+
+@using Syncfusion.Blazor.Charts
+
+<SfChart Title="Top Populated Continents of 2025">
+    <ChartEvents OnDrillDownStarting="OnDrillDownStarting" />
+    <ChartPrimaryXAxis ValueType="Syncfusion.Blazor.Charts.ValueType.Category" />
+    <ChartDrillSettings Enable="true" />
+    <ChartSeriesCollection>
+        <ChartSeries DataSource="@DataSource" XName="Location" YName="Population" DrillDownField="Details" Type="ChartSeriesType.Column" />
+    </ChartSeriesCollection>
+</SfChart>
+
+@code {
+    public class PopulationData
+    {
+        public string Location { get; set; } = string.Empty;
+        public double Population { get; set; }
+        public ChartSeriesDescriptor? Details { get; set; }
+    }
+
+    public List<PopulationData> DataSource { get; set; } = new()
+    {
+        new PopulationData
+        {
+            Location = "Asia",
+            Population = 4849336830,
+            Details = new ChartSeriesDescriptor
+            {
+                Type = ChartSeriesType.Column,
+                XName = "Location",
+                YName = "Population",
+                DataSource = new List<PopulationData>
+                {
+                    new PopulationData { Location = "China", Population = 1416096094 },
+                    new PopulationData { Location = "India", Population = 1463865525 }
+                }
+            }
+        }
+    };
+
+    private void OnDrillDownStarting(ChartDrillStartingEventArgs args)
+    {
+        if (args.PointIndex == 0)
+        {
+            args.Cancel = true;
+        }
+    }
+}
+
+```
+
+## OnDrillDownCompleted
+
+The `OnDrillDownCompleted` event triggers after a drill-down has replaced the series data and refreshed the chart. It is not raised if `OnDrillDownStarting` cancels the drill.
+
+### Arguments
+
+The following fields are available in `ChartDrillEventArgs`.
+
+* `EventName` – Specifies the name of the drill event (`OnDrillDownCompleted`).
+* `FromLevel` – Specifies the zero-based level index before the drill.
+* `ToLevel` – Specifies the zero-based level index after the drill.
+* `SeriesIndex` – Specifies the zero-based index of the series containing the clicked point.
+* `PointIndex` – Specifies the zero-based index of the clicked point within its series.
+* `PointX` – Specifies the X value of the clicked point.
+* `PointY` – Specifies the Y value of the clicked point.
+* `Path` – Specifies the trail labels joined by `/`.
+* `Label` – Specifies the breadcrumb label of the active level.
+* `Descriptor` – Specifies the `ChartSeriesDescriptor` for the entered level.
+
+```cshtml
+
+@using Syncfusion.Blazor.Charts
+
+<SfChart Title="Top Populated Continents of 2025">
+    <ChartEvents OnDrillDownCompleted="OnDrillDownCompleted" />
+    <ChartPrimaryXAxis ValueType="Syncfusion.Blazor.Charts.ValueType.Category" />
+    <ChartDrillSettings Enable="true" />
+    <ChartSeriesCollection>
+        <ChartSeries DataSource="@DataSource" XName="Location" YName="Population" DrillDownField="Details" Type="ChartSeriesType.Column" />
+    </ChartSeriesCollection>
+</SfChart>
+
+@code {
+    public class PopulationData
+    {
+        public string Location { get; set; } = string.Empty;
+        public double Population { get; set; }
+        public ChartSeriesDescriptor? Details { get; set; }
+    }
+
+    public List<PopulationData> DataSource { get; set; } = new()
+    {
+        new PopulationData
+        {
+            Location = "Asia",
+            Population = 4849336830,
+            Details = new ChartSeriesDescriptor
+            {
+                Type = ChartSeriesType.Column,
+                XName = "Location",
+                YName = "Population",
+                DataSource = new List<PopulationData>
+                {
+                    new PopulationData { Location = "China", Population = 1416096094 },
+                    new PopulationData { Location = "India", Population = 1463865525 }
+                }
+            }
+        }
+    };
+
+    private void OnDrillDownCompleted(ChartDrillEventArgs args)
+    {
+        // Here, you can customize your code.
+    }
+}
+
+```
+
+## OnDrillUpStarting
+
+The `OnDrillUpStarting` event triggers before a drill-up commits from a breadcrumb click, `DrillUpAsync`, or `ResetDrillDownLevelAsync`. Set `Cancel` to `true` in `ChartDrillStartingEventArgs` to stay at the current level.
+
+### Arguments
+
+The following fields are available in `ChartDrillStartingEventArgs` (inherits `ChartDrillEventArgs`).
+
+* `Cancel` – Set to `true` to cancel the drill-up and stay at the current level.
+* `EventName` – Specifies the name of the drill event (`OnDrillUpStarting`).
+* `FromLevel` – Specifies the zero-based level index before the drill-up.
+* `ToLevel` – Specifies the zero-based level index after the drill-up.
+* `SeriesIndex` – `null` on drill-up.
+* `PointIndex` – `null` on drill-up.
+* `PointX` – `null` on drill-up.
+* `PointY` – `null` on drill-up.
+* `Path` – Specifies the trail labels joined by `/`.
+* `Label` – Specifies the breadcrumb label of the level.
+* `Descriptor` – Specifies the `ChartSeriesDescriptor` of the level being exited, or `null` when no descriptor exists.
+
+```cshtml
+
+@using Syncfusion.Blazor.Charts
+
+<SfChart Title="Top Populated Continents of 2025">
+    <ChartEvents OnDrillUpStarting="OnDrillUpStarting" />
+    <ChartPrimaryXAxis ValueType="Syncfusion.Blazor.Charts.ValueType.Category" />
+    <ChartDrillSettings Enable="true" />
+    <ChartSeriesCollection>
+        <ChartSeries DataSource="@DataSource" XName="Location" YName="Population" DrillDownField="Details" Type="ChartSeriesType.Column" />
+    </ChartSeriesCollection>
+</SfChart>
+
+@code {
+    public class PopulationData
+    {
+        public string Location { get; set; } = string.Empty;
+        public double Population { get; set; }
+        public ChartSeriesDescriptor? Details { get; set; }
+    }
+
+    public List<PopulationData> DataSource { get; set; } = new()
+    {
+        new PopulationData
+        {
+            Location = "Asia",
+            Population = 4849336830,
+            Details = new ChartSeriesDescriptor
+            {
+                Type = ChartSeriesType.Column,
+                XName = "Location",
+                YName = "Population",
+                DataSource = new List<PopulationData>
+                {
+                    new PopulationData { Location = "China", Population = 1416096094 },
+                    new PopulationData { Location = "India", Population = 1463865525 }
+                }
+            }
+        }
+    };
+
+    private void OnDrillUpStarting(ChartDrillStartingEventArgs args)
+    {
+        // Set args.Cancel = true to prevent drill-up.
+    }
+}
+
+```
+
+## OnDrillUpCompleted
+
+The `OnDrillUpCompleted` event triggers after a drill-up has restored the previous series data and refreshed the chart. It is not raised if `OnDrillUpStarting` cancels the drill-up.
+
+### Arguments
+
+The following fields are available in `ChartDrillEventArgs`.
+
+* `EventName` – Specifies the name of the drill event (`OnDrillUpCompleted`).
+* `FromLevel` – Specifies the zero-based level index before the drill-up.
+* `ToLevel` – Specifies the zero-based level index after the drill-up.
+* `SeriesIndex` – `null` on drill-up.
+* `PointIndex` – `null` on drill-up.
+* `PointX` – `null` on drill-up.
+* `PointY` – `null` on drill-up.
+* `Path` – Specifies the trail labels joined by `/`.
+* `Label` – Specifies the breadcrumb label of the active level.
+* `Descriptor` – Specifies the `ChartSeriesDescriptor` of the level being exited, or `null` when no descriptor exists.
+
+```cshtml
+
+@using Syncfusion.Blazor.Charts
+
+<SfChart Title="Top Populated Continents of 2025">
+    <ChartEvents OnDrillUpCompleted="OnDrillUpCompleted" />
+    <ChartPrimaryXAxis ValueType="Syncfusion.Blazor.Charts.ValueType.Category" />
+    <ChartDrillSettings Enable="true" />
+    <ChartSeriesCollection>
+        <ChartSeries DataSource="@DataSource" XName="Location" YName="Population" DrillDownField="Details" Type="ChartSeriesType.Column" />
+    </ChartSeriesCollection>
+</SfChart>
+
+@code {
+    public class PopulationData
+    {
+        public string Location { get; set; } = string.Empty;
+        public double Population { get; set; }
+        public ChartSeriesDescriptor? Details { get; set; }
+    }
+
+    public List<PopulationData> DataSource { get; set; } = new()
+    {
+        new PopulationData
+        {
+            Location = "Asia",
+            Population = 4849336830,
+            Details = new ChartSeriesDescriptor
+            {
+                Type = ChartSeriesType.Column,
+                XName = "Location",
+                YName = "Population",
+                DataSource = new List<PopulationData>
+                {
+                    new PopulationData { Location = "China", Population = 1416096094 },
+                    new PopulationData { Location = "India", Population = 1463865525 }
+                }
+            }
+        }
+    };
+
+    private void OnDrillUpCompleted(ChartDrillEventArgs args)
+    {
+        // Here, you can customize your code.
+    }
+}
+
+```
+
 N> Refer to the [Blazor Charts](https://www.syncfusion.com/blazor-components/blazor-charts) feature tour page for its groundbreaking feature representations and also explore the [Blazor Chart Example](https://blazor.syncfusion.com/demos/chart/line?theme=fluent2) to know various Blazor Chart types and how to represent time-dependent data, showing trends at equal intervals.
