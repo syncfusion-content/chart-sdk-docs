@@ -9,7 +9,7 @@ keywords: Blazor Charts drill, Blazor Charts drill-down, ChartDrillSettings, Cha
 appliesto: UI Component Suite, Chart SDK
 ---
 
-# Blazor Charts drill-down
+# Blazor Charts Drill Down
 
 The drill-down feature allows users to click a data point on `SfChart` and replace the current series with a deeper view of that point's data. Each drillable data item exposes a `ChartSeriesDescriptor` through the property named in `ChartSeries.DrillDownField`. The chart manages the navigation trail and renders a breadcrumb so users can return to any previous level.
 
