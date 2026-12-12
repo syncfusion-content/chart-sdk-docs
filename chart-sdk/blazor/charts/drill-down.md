@@ -1,7 +1,7 @@
 ---
 layout: post
-title: Blazor Charts Drill Down | Syncfusion®
-description: Learn how to enable drill-down navigation and customize breadcrumbs in Syncfusion Blazor Charts using ChartDrillSettings, ChartBreadcrumbSettings, and ChartSeriesDescriptor.
+title: Drill Down in Blazor Charts | Navigate Data Levels with Breadcrumbs | Syncfusion®
+description: Learn how to enable drill-down navigation and customize breadcrumbs in Blazor Charts using ChartDrillSettings, ChartBreadcrumbSettings, and ChartSeriesDescriptor.
 platform: chart-sdk
 control: Charts
 documentation: ug
@@ -9,13 +9,13 @@ keywords: Blazor Charts drill, Blazor Charts drill-down, ChartDrillSettings, Cha
 appliesto: UI Component Suite, Chart SDK
 ---
 
-# Blazor Charts Drill Down
+# Blazor Charts drill-down
 
 The drill-down feature allows users to click a data point on `SfChart` and replace the current series with a deeper view of that point's data. Each drillable data item exposes a `ChartSeriesDescriptor` through the property named in `ChartSeries.DrillDownField`. The chart manages the navigation trail and renders a breadcrumb so users can return to any previous level.
 
 The drill-down functionality of the Blazor Chart can be enabled and customized using the `ChartDrillSettings` child component.
 
-N> **Default behavior:** Drill-down is disabled by default because the default value of `Enable` is `false`. When `ChartDrillSettings.Enable` is `true`, `ChartBreadcrumbSettings.Visible` is `true` by default, and breadcrumbs are displayed only when the chart is currently drilled into a level. While drill-down is enabled, `SelectionMode` is treated as `None` so point clicks trigger drill navigation instead of selection.
+N> **Default behavior:** Drill-down is disabled by default because the default value of `Enable` is `false`. When `ChartDrillSettings.Enable` is `true`, `ChartBreadcrumbSettings.Visible` is `true` by default, and breadcrumbs are displayed only when the chart is currently drilled into a level. Drill-down applies only to data points whose `DrillDownField` returns a `ChartSeriesDescriptor` with a non-null `DataSource`. Clicking a leaf point does not change the current drill level. While drill-down is enabled, `SelectionMode` is treated as `None` so point clicks trigger drill navigation instead of selection.
 
 ## Enable drill-down
 
@@ -65,11 +65,8 @@ The following properties are used to configure the drill-down series:
         DataSource = data
     };
 
-
-
     public List<DrillDownSalesData> SalesData { get; set; } = new()
     {
-
         new DrillDownSalesData
         {
             Region = "Asia",
@@ -97,22 +94,22 @@ The following properties are used to configure the drill-down series:
                 new DrillDownSalesData { Region = "Canada", Sales = 100 },
                 new DrillDownSalesData { Region = "Mexico", Sales = 50 })
         },
-                    new DrillDownSalesData
-            {
-                Region = "South America",
-                Sales = 300,
-                Details = GetCountrySales(
-                    new DrillDownSalesData { Region = "Brazil", Sales = 150 },
-                    new DrillDownSalesData { Region = "Argentina", Sales = 90 },
-                    new DrillDownSalesData { Region = "Chile", Sales = 60 })
-            }
+        new DrillDownSalesData
+        {
+            Region = "South America",
+            Sales = 300,
+            Details = GetCountrySales(
+                new DrillDownSalesData { Region = "Brazil", Sales = 150 },
+                new DrillDownSalesData { Region = "Argentina", Sales = 90 },
+                new DrillDownSalesData { Region = "Chile", Sales = 60 })
+        }
     };
 }
 ```
 
 ![Blazor Chart with Drill Down](images/drill-down/blazor-chart-enable-drill-down.gif)
 
-N> Drill-down is available only for data points whose `DrillDownField` returns a `ChartSeriesDescriptor` with a non-null `DataSource`. Clicking a leaf point does not change the current drill level. To build multi-level drill paths, set `DrillDownField` on `ChartSeriesDescriptor` to the property on its child items that holds the next `ChartSeriesDescriptor`.
+N> To build multi-level drill paths, set `DrillDownField` on `ChartSeriesDescriptor` to the property on its child items that holds the next `ChartSeriesDescriptor`.
 
 ## Show breadcrumbs
 
@@ -126,8 +123,9 @@ Set the `Visible` property of `ChartBreadcrumbSettings` to `true` to display bre
 <SfChart Title="Product Sales Analysis" Theme="Syncfusion.Blazor.Theme.Bootstrap5">
     <ChartPrimaryXAxis ValueType="Syncfusion.Blazor.Charts.ValueType.Category" />
     <ChartPrimaryYAxis Title="Sales (in Thousands)" />
-    <ChartDrillSettings Enable="true" />
-    <ChartBreadcrumbSettings Visible="true" RootText="Products" Separator=" > " />
+    <ChartDrillSettings Enable="true">
+        <ChartBreadcrumbSettings RootText="Products" Separator="&#8250;" />
+    </ChartDrillSettings>
     <ChartSeriesCollection>
         <ChartSeries DataSource="@ProductSales" XName="Category" YName="Sales" DrillDownField="Details" Name="Sales" Type="ChartSeriesType.Bar" />
     </ChartSeriesCollection>
@@ -428,10 +426,11 @@ The Blazor Chart supports programmatic navigation between drill-down levels usin
 * `DrillUpAsync`: Navigates to the previous drill-down level.
 * `ResetDrillDownLevelAsync`: Resets the chart to its initial drill-down level.
 
-N> Pass an optional zero-based `level` parameter to `DrillUpAsync(int? level)` to jump to a specific level: call `DrillUpAsync()` to navigate up one level, `DrillUpAsync(0)` to return directly to the root level, or `DrillUpAsync(1)` to return to the first drill-down level when navigating from a deeper level.
+N> `DrillUpAsync(int? level)` accepts an optional zero-based `level` parameter. Call `DrillUpAsync()` to navigate up one level. Call `DrillUpAsync(0)` to return to the root level. Call `DrillUpAsync(1)` to return to the first drill-down level from a deeper level. If the chart is already at level 1, `DrillUpAsync(1)` leaves it at that level.
 
-The following example demonstrates how to use Syncfusion Blazor Buttons to navigate between drill-down levels programmatically. Click a chart data point to drill down, use the Drill Up button to return to the previous level, or click Reset to return to the initial chart view.
+The following example uses Blazor Button components to navigate between drill-down levels programmatically. Click a chart data point to drill down. Click the **Drill Up** button to return to the previous level. Click the **Reset** button to return to the initial chart view.
 
+N> This example requires the [Syncfusion.Blazor.Buttons](https://www.nuget.org/packages/Syncfusion.Blazor.Buttons) NuGet package to be installed in the application.
 
 ```cshtml
 @using Syncfusion.Blazor.Charts
@@ -540,5 +539,5 @@ N> Use the `OnDrillDownStarting` and `OnDrillUpStarting` events to execute custo
 
 * [Events](./events)
 * [Selection](./selection)
-* [Tooltip](./tooltip)
+* [Tooltip](./tool-tip)
 * [Chart Appearance](./chart-appearance)
