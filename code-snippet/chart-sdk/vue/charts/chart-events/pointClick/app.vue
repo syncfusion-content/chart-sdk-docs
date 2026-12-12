@@ -53,13 +53,17 @@ export default {
   },
   methods: {
     pointClickHandler: function (args) {
-        console.log('Point click event was triggered', {
-            x: args.point?.x,
-            y: args.point?.y,
-            seriesIndex: args.seriesIndex,
-            pointIndex: args.pointIndex
-        });
-      }
+      var point = args && args.point
+        ? args.point
+        : null;
+
+      console.log("Point click event was triggered", {
+        x: point ? point.x : null,
+        y: point ? point.y : null,
+        seriesIndex: args ? args.seriesIndex : null,
+        pointIndex: args ? args.pointIndex : null
+      });
+    }
   }
 };
 </script>

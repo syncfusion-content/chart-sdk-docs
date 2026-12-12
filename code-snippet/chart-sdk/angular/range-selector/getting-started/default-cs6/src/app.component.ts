@@ -6,7 +6,7 @@ import { datasrc } from './datasource';
     imports: [ChartModule, RangeNavigatorModule],
     providers: [AreaSeriesService, DateTimeService],
     standalone: true,
-    selector: 'app-root',
+    selector: 'app-container',
     template: `<ejs-rangenavigator id="rn-container" valueType='DateTime' [value]='value'>
         <e-rangenavigator-series-collection>
             <e-rangenavigator-series [dataSource]='chartData' type='Area' xName='x' yName='y' width=2>

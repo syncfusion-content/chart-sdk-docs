@@ -1,5 +1,5 @@
 import { ChartModule } from '@syncfusion/ej2-angular-charts';
-import { IPointRenderEventArgs } from '@syncfusion/ej2-charts';
+import { IPointRenderEventArgs, Series  } from '@syncfusion/ej2-charts';
 import { CategoryService, StackingColumnSeriesService } from '@syncfusion/ej2-angular-charts';
 
 
@@ -36,16 +36,16 @@ export class AppComponent implements OnInit {
         this.title = 'Mobile Game Market by Country';
     }
     public pointRender(args: IPointRenderEventArgs) {
-        if (args.point.index === 0 && args.point.series.index === 3) {
+        if (args.point.index === 0 && (args.point.series as Series).index === 3) {
             args.cornerRadius = { topLeft: 10, bottomLeft: 0, topRight: 10, bottomRight: 0 };
         }
-        if (args.point.index === 3 && args.point.series.index === 3) {
+        if (args.point.index === 3 && (args.point.series as Series).index === 3) {
             args.cornerRadius = { topLeft: 10, bottomLeft: 0, topRight: 10, bottomRight: 0 };
         }
-        if (args.point.index === 4 && args.point.series.index === 3) {
+        if (args.point.index === 4 && (args.point.series as Series).index === 3) {
             args.cornerRadius = { topLeft: 10, bottomLeft: 0, topRight: 10, bottomRight: 0 };
         }
-        if (args.point.index === 6 && args.point.series.index === 3) {
+        if (args.point.index === 6 && (args.point.series as Series).index === 3) {
             args.cornerRadius = { topLeft: 10, bottomLeft: 0, topRight: 10, bottomRight: 0 };
         }
     }

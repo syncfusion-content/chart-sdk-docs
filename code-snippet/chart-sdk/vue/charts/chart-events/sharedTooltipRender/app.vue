@@ -55,13 +55,17 @@ export default {
   },
   methods: {
     sharedTooltipRenderHandler: function (args) {
-        args.headerText = 'Shared Tooltip';
-        if (args.text && args.text.length) {
-            args.text = args.text.map((line) => {
-                return line.replace(':', ' value:') + '%';
-            });
-        }
+      args.headerText = "Shared Tooltip";
+
+      if (
+        args.text &&
+        args.text.length
+      ) {
+        args.text = args.text.map(function (line) {
+          return line.replace(":", " value:") + "%";
+        });
       }
+    }
   }
 };
 </script>

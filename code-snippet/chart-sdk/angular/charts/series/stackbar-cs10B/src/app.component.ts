@@ -1,5 +1,5 @@
 import { ChartModule } from '@syncfusion/ej2-angular-charts';
-import { IPointRenderEventArgs } from '@syncfusion/ej2-charts';
+import { IPointRenderEventArgs, Series } from '@syncfusion/ej2-charts';
 import { StackingBarSeriesService, CategoryService } from '@syncfusion/ej2-angular-charts';
 import { Component, OnInit } from '@angular/core';
 import { stackedData } from './datasource';
@@ -32,16 +32,16 @@ export class AppComponent implements OnInit {
         this.title = 'Sales by year';
     }
     public pointRender(args: IPointRenderEventArgs) {
-        if (args.point.index === 1 && args.point.series.index === 1) {
+        if (args.point.index === 1 && (args.point.series as Series).index === 1) {
             args.cornerRadius = { topLeft: 0, bottomLeft: 0, topRight: 10, bottomRight: 10 };
         }
-        if (args.point.index === 4 && args.point.series.index === 1) {
+        if (args.point.index === 4 && (args.point.series as Series).index === 1) {
             args.cornerRadius = { topLeft: 0, bottomLeft: 0, topRight: 10, bottomRight: 10 };
         }
-        if (args.point.index === 6 && args.point.series.index === 1) {
+        if (args.point.index === 6 && (args.point.series as Series).index === 1) {
             args.cornerRadius = { topLeft: 0, bottomLeft: 0, topRight: 10, bottomRight: 10 };
         }
-        if (args.point.index === 8 && args.point.series.index === 1) {
+        if (args.point.index === 8 && (args.point.series as Series).index === 1) {
             args.cornerRadius = { topLeft: 0, bottomLeft: 0, topRight: 10, bottomRight: 10 };
         }
     }

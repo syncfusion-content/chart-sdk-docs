@@ -57,12 +57,16 @@ export default {
   },
   methods: {
     legendClickHandler: function (args) {
-        console.log('legendClick:', {
-            legendText: args.legendText,
-            seriesIndex: args.series?.index,
-            isVisible: args.series?.visible
-        });
-      }
+      var series = args && args.series
+        ? args.series
+        : null;
+
+      console.log("legendClick:", {
+        legendText: args ? args.legendText : null,
+        seriesIndex: series ? series.index : null,
+        isVisible: series ? series.visible : null
+      });
+    }
   }
 };
 </script>
