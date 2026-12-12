@@ -43,6 +43,23 @@ Bind an array of data objects to a series using the [`dataSource`](https://ej2.s
 
 Local `dataSource` values can be arrays of objects or other local structures supported by the series. Financial series require `open`, `high`, `low`, and `close` mappings, while Bubble series also require a `size` mapping.
 
+## Column data source
+
+`dataSource` also accepts a column data source: a plain object where each property is an array or typed array (such as `{ x: Float64Array, y: Float64Array }`). This avoids creating per-row objects for large datasets and pairs directly with WebGL Boost.
+
+Use `xName`, `yName`, `high`, `low`, `open`, `close`, and `size` on the series to map the column names. `Float64Array` is recommended; `Float32Array`, `Int32Array`, `Uint32Array`, and `number[]` are also accepted. Use `NaN` to mark an empty point.
+
+{% tabs %}
+{% highlight ts tabtitle="index.ts" %}
+{% include code-snippet/chart-sdk/typescript/charts/working-with-data-column-cs1/index.ts %}
+{% endhighlight %}
+{% highlight html tabtitle="index.html" %}
+{% include code-snippet/chart-sdk/typescript/charts/working-with-data-column-cs1/index.html %}
+{% endhighlight %}
+{% endtabs %}
+
+{% previewsample "https://help.syncfusion.com/code-snippet/chart-sdk/typescript/charts/working-with-data-column-cs1" %}
+
 ## Remote data
 
 Bind remote data from a web service by using the `DataManager` class. The `ej.data.DataManager` class retrieves data from REST and OData endpoints. Configure the service URL and an adaptor that matches the endpoint protocol and response format. Assign the `DataManager` instance to the [`dataSource`](https://ej2.syncfusion.com/documentation/api/chart/seriesmodel#datasource) property in the series, and map the response fields to [`xName`](https://ej2.syncfusion.com/documentation/api/chart/seriesmodel#xname) and [`yName`](https://ej2.syncfusion.com/documentation/api/chart/seriesmodel#yname). Use the optional [`query`](https://ej2.syncfusion.com/documentation/api/chart/seriesmodel#query) property with an `ej.data.Query` instance to request filtering, sorting, or paging supported by the server.

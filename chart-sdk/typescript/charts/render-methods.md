@@ -15,8 +15,9 @@ The Chart supports the following rendering methods:
 
 - SVG
 - Canvas
+- WebGL Boost
 
-SVG is the default rendering method. Use Canvas when the application needs to plot a large number of data points or perform high-frequency live updates.
+SVG is the default rendering method. Use Canvas when the application needs to plot a large number of data points or perform high-frequency live updates. Use WebGL Boost to render large Cartesian series on the GPU while keeping axes, grid lines, legends, titles, and tooltips in SVG.
 
 ## SVG
 
@@ -68,16 +69,57 @@ var chart = new ej.charts.Chart({
 
 > **Note:** Canvas rendering can improve performance for large datasets and frequent updates, but it can limit features that depend on individual SVG elements.
 
-## SVG and Canvas comparison
+## WebGL Boost
 
-| Feature | SVG | Canvas |
-|---|---|---|
-| Default rendering method | Yes | No |
-| Series animation | Supported | Not supported |
-| Large dataset performance | Moderate | High |
-| High-frequency updates | Moderate | High |
-| Print and export quality | High | Moderate for very large canvases |
-| Accessibility | Full | Limited |
+WebGL Boost renders large Cartesian chart series on the GPU on a single WebGL canvas placed above the SVG layer. Axes, grid lines, legends, titles, tooltips, and labels remain in SVG.
+
+To enable WebGL Boost, inject the `Boost` module with `Chart.Inject(Boost)` and set `boostSettings.enable` to `true`.
+
+{% tabs %}
+{% highlight ts tabtitle="index.ts" %}
+{% include code-snippet/chart-sdk/typescript/charts/render-methods-cs1/index.ts %}
+{% endhighlight %}
+{% highlight html tabtitle="index.html" %}
+{% include code-snippet/chart-sdk/typescript/charts/render-methods-cs1/index.html %}
+{% endhighlight %}
+{% endtabs %}
+
+{% previewsample "https://help.syncfusion.com/code-snippet/chart-sdk/typescript/charts/render-methods-cs1" %}
+
+### BoostSettings properties
+
+Configure WebGL Boost on the chart using `boostSettings`:
+
+| Property | Type | Default | Description |
+|---|---|---|---|
+| `enable` | `boolean` | `false` | Enables or disables WebGL Boost for the chart. |
+| `seriesThreshold` | `number` | `50` | Number of boostable series at which all of them render with WebGL regardless of point count. |
+| `useGPUTranslation` | `boolean` | `true` | Converts values to pixels in the vertex shader for Line and Scatter series on linear axes without empty points or markers. |
+| `chunkSize` | `number` | `3000` | Number of points indexed per frame while building the hover index. |
+| `pixelRatio` | `number` | `null` | Device pixel ratio for the WebGL canvas. `null` uses `window.devicePixelRatio`. |
+
+### Series boostThreshold
+
+Set `boostThreshold` (default `5000`) on a series to control the point count at which that series switches to WebGL. Set `boostThreshold` to `0` to disable WebGL Boost for that series.
+
+### Limitations
+
+- `enableCanvas: true`, Stock Chart, Polar/Radar, Pie/Accumulation, 3D, Sparkline, and Range Navigator charts are not boosted.
+- Supported X-axis types are `Double` and `DateTime` (`Category`, `DateTimeCategory`, and `Logarithmic` stay on SVG).
+- Y-axis `valueType` must be `Double`.
+- Series with `pointColorMapping`, `marker.dataLabel.visible: true`, `errorBarColorMapping`, or `showNormalDistribution: true` (Histogram) stay on SVG.
+- If WebGL context creation fails or is lost, the chart falls back to SVG and raises `boostFallback`.
+
+## SVG, Canvas, and WebGL Boost comparison
+
+| Feature | SVG | Canvas | WebGL Boost |
+|---|---|---|---|
+| Default rendering method | Yes | No | No |
+| Series animation | Supported | Not supported | Not supported |
+| Large dataset performance | Moderate | High | Very high (GPU) |
+| High-frequency updates | Moderate | High | High |
+| Print and export quality | High | Moderate for very large canvases | High (SVG + WebGL snapshot) |
+| Accessibility | Full | Limited | Full for SVG elements |
 
 ## See also
 
