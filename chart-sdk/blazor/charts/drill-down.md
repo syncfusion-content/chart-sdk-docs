@@ -1,7 +1,7 @@
 ---
 layout: post
-title: Drill Down in Blazor Charts | Navigate Data Levels with Breadcrumbs | Syncfusion®
-description: Learn how to enable drill-down navigation and customize breadcrumbs in Blazor Charts using ChartDrillSettings, ChartBreadcrumbSettings, and ChartSeriesDescriptor.
+title: Drill Down in Blazor Charts | Syncfusion®
+description: Learn how to enable drill-down navigation and customize breadcrumbs in Blazor Charts using ChartDrillSettings and ChartBreadcrumbSettings.
 platform: chart-sdk
 control: Charts
 documentation: ug
@@ -11,7 +11,7 @@ appliesto: UI Component Suite, Chart SDK
 
 # Blazor Charts Drill Down
 
-The drill-down feature allows users to click a data point on `SfChart` and replace the current series with a deeper view of that point's data. Each drillable data item exposes a `ChartSeriesDescriptor` through the property named in `ChartSeries.DrillDownField`. The chart manages the navigation trail and renders a breadcrumb so users can return to any previous level.
+The drill-down feature allows users to click a data point on `SfChart` and replace the current series with a deeper view of that point's data. Each data item that supports drill-down exposes a `ChartSeriesDescriptor` through the property named in `ChartSeries.DrillDownField`. The chart manages the navigation trail and renders a breadcrumb so users can return to any previous level.
 
 The drill-down functionality of the Blazor Chart can be enabled and customized using the `ChartDrillSettings` child component.
 
@@ -21,7 +21,7 @@ N> **Default behavior:** Drill-down is disabled by default because the default v
 
 Set the `Enable` property of `ChartDrillSettings` to `true` to enable drill-down navigation, and set `DrillDownField` on `ChartSeries` to the property on your data item that returns a `ChartSeriesDescriptor`.
 
-Users drill down by clicking a data point whose `ChartSeriesDescriptor` has a non-null `DataSource`. Clicking a breadcrumb item drills up to that level, and clicking the root crumb returns to the root data source. Legend clicks and axis-label clicks never trigger a drill. From the keyboard, pressing `Enter` on a drillable point drills down, and pressing `Enter` or `Space` on a focused breadcrumb crumb drills up to that level.
+Users drill down by clicking a data point whose `ChartSeriesDescriptor` has a non-null `DataSource`. Clicking a breadcrumb item drills up to that level, and clicking the root crumb returns to the root data source. Legend clicks and axis-label clicks never trigger a drill. From the keyboard, pressing `Enter` on a point that supports drill-down drills down, and pressing `Enter` or `Space` on a focused breadcrumb crumb drills up to that level.
 
 ### ChartSeriesDescriptor properties
 
