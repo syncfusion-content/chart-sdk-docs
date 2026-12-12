@@ -26,96 +26,78 @@ Users drill down by clicking a data point whose `ChartSeriesDescriptor` has a no
 ```cshtml
 @using Syncfusion.Blazor.Charts
 
-<SfChart Title="Top Populated Continents of 2025"
-         Width="100%"
-         Height="520px">
+<SfChart Title="Sales by Region" Theme="Syncfusion.Blazor.Theme.Bootstrap5">
     <ChartPrimaryXAxis ValueType="Syncfusion.Blazor.Charts.ValueType.Category" />
-    <ChartPrimaryYAxis Title="Population" />
+    <ChartPrimaryYAxis Title="Sales (in Millions)" />
     <ChartDrillSettings Enable="true" />
     <ChartSeriesCollection>
-        <ChartSeries DataSource="@DataSource"
-                     XName="Location"
-                     YName="Population"
-                     DrillDownField="Details"
-                     Name="Population"
-                     Type="ChartSeriesType.Column" />
+        <ChartSeries DataSource="@SalesData" XName="Region" YName="Sales" DrillDownField="Details" Type="ChartSeriesType.Column" Name="Sales" />
     </ChartSeriesCollection>
 </SfChart>
 
 @code {
-    public class PopulationData
+    public class DrillDownSalesData
     {
-        public string Location { get; set; } = string.Empty;
-        public double Population { get; set; }
+        public string Region { get; set; } = string.Empty;
+        public double Sales { get; set; }
         public ChartSeriesDescriptor? Details { get; set; }
     }
 
-    private static ChartSeriesDescriptor Countries(string region, params PopulationData[] data) => new()
+    private static ChartSeriesDescriptor GetCountrySales(params DrillDownSalesData[] data) => new()
     {
-        Name = $"Top Populated Countries of {region} - 2025",
+        Name = "Country Sales",
         Type = ChartSeriesType.Column,
-        XName = nameof(PopulationData.Location),
-        YName = nameof(PopulationData.Population),
+        XName = nameof(DrillDownSalesData.Region),
+        YName = nameof(DrillDownSalesData.Sales),
         DataSource = data
     };
 
-    public List<PopulationData> DataSource { get; set; } = new()
+
+
+    public List<DrillDownSalesData> SalesData { get; set; } = new()
     {
-        new PopulationData
+
+        new DrillDownSalesData
         {
-            Location = "Asia",
-            Population = 4849336830,
-            Details = Countries("Asia",
-                new PopulationData { Location = "China", Population = 1416096094 },
-                new PopulationData { Location = "India", Population = 1463865525 },
-                new PopulationData { Location = "Indonesia", Population = 285721236 },
-                new PopulationData { Location = "Pakistan", Population = 240485658 },
-                new PopulationData { Location = "Bangladesh", Population = 173674000 },
-                new PopulationData { Location = "Japan", Population = 125214000 })
+            Region = "Asia",
+            Sales = 450,
+            Details = GetCountrySales(
+                new DrillDownSalesData { Region = "India", Sales = 180 },
+                new DrillDownSalesData { Region = "China", Sales = 150 },
+                new DrillDownSalesData { Region = "Japan", Sales = 120 })
         },
-        new PopulationData
+        new DrillDownSalesData
         {
-            Location = "Africa",
-            Population = 1567367367,
-            Details = Countries("Africa",
-                new PopulationData { Location = "Nigeria", Population = 223804632 },
-                new PopulationData { Location = "Ethiopia", Population = 126527060 },
-                new PopulationData { Location = "Egypt", Population = 113733760 },
-                new PopulationData { Location = "Tanzania", Population = 68260196 },
-                new PopulationData { Location = "South Africa", Population = 60041463 })
+            Region = "Europe",
+            Sales = 350,
+            Details = GetCountrySales(
+                new DrillDownSalesData { Region = "Germany", Sales = 140 },
+                new DrillDownSalesData { Region = "France", Sales = 110 },
+                new DrillDownSalesData { Region = "Italy", Sales = 100 })
         },
-        new PopulationData
+        new DrillDownSalesData
         {
-            Location = "Europe",
-            Population = 744010306,
-            Details = Countries("Europe",
-                new PopulationData { Location = "Russia", Population = 143400000 },
-                new PopulationData { Location = "Germany", Population = 84171726 },
-                new PopulationData { Location = "United Kingdom", Population = 67508979 },
-                new PopulationData { Location = "France", Population = 65488764 },
-                new PopulationData { Location = "Italy", Population = 59037422 })
+            Region = "North America",
+            Sales = 400,
+            Details = GetCountrySales(
+                new DrillDownSalesData { Region = "USA", Sales = 250 },
+                new DrillDownSalesData { Region = "Canada", Sales = 100 },
+                new DrillDownSalesData { Region = "Mexico", Sales = 50 })
         },
-        new PopulationData
-        {
-            Location = "North America",
-            Population = 1058663026,
-            Details = Countries("North America",
-                new PopulationData { Location = "United States", Population = 339996563 },
-                new PopulationData { Location = "Mexico", Population = 127504125 },
-                new PopulationData { Location = "Canada", Population = 39047872 })
-        },
-        new PopulationData
-        {
-            Location = "Oceania",
-            Population = 46867762,
-            Details = Countries("Oceania",
-                new PopulationData { Location = "Australia", Population = 26784599 },
-                new PopulationData { Location = "Papua New Guinea", Population = 9594300 },
-                new PopulationData { Location = "New Zealand", Population = 5122600 })
-        }
+                    new DrillDownSalesData
+            {
+                Region = "South America",
+                Sales = 300,
+                Details = GetCountrySales(
+                    new DrillDownSalesData { Region = "Brazil", Sales = 150 },
+                    new DrillDownSalesData { Region = "Argentina", Sales = 90 },
+                    new DrillDownSalesData { Region = "Chile", Sales = 60 })
+            }
     };
 }
 ```
+
+![Blazor Chart with Drill Down](images/drill-down/blazor-chart-enable-drill-down.gif)
 
 N> Drill-down is available only for data points whose `DrillDownField` returns a `ChartSeriesDescriptor` with a non-null `DataSource`. Clicking a leaf point does not change the current drill level. To build multi-level drill paths, set `DrillDownField` on `ChartSeriesDescriptor` to the property on its child items that holds the next `ChartSeriesDescriptor`.
 
@@ -128,72 +110,163 @@ Set the `Visible` property of `ChartBreadcrumbSettings` to `true` to display bre
 ```cshtml
 @using Syncfusion.Blazor.Charts
 
-<SfChart @ref="chart"
-         Title="Top Populated Continents of 2025"
-         Width="100%"
-         Height="520px">
+<SfChart Title="Product Sales Analysis" Theme="Syncfusion.Blazor.Theme.Bootstrap5">
     <ChartPrimaryXAxis ValueType="Syncfusion.Blazor.Charts.ValueType.Category" />
-    <ChartPrimaryYAxis Title="Population" />
-    <ChartDrillSettings Enable="true">
-        <ChartBreadcrumbSettings Visible="true" />
-    </ChartDrillSettings>
+    <ChartPrimaryYAxis Title="Sales (in Thousands)" />
+    <ChartDrillSettings Enable="true" />
+    <ChartBreadcrumbSettings Visible="true" RootText="Products" Separator=" > " />
     <ChartSeriesCollection>
-        <ChartSeries DataSource="@DataSource"
-                     XName="Location"
-                     YName="Population"
-                     DrillDownField="Details"
-                     Name="Population"
-                     Type="ChartSeriesType.Column" />
+        <ChartSeries DataSource="@ProductSales" XName="Category" YName="Sales" DrillDownField="Details" Name="Sales" Type="ChartSeriesType.Bar" />
     </ChartSeriesCollection>
 </SfChart>
 
-<button class="btn btn-primary" @onclick="() => chart!.DrillUpAsync()">Up</button>
-<button class="btn btn-secondary" @onclick="() => chart!.ResetDrillDownLevelAsync()">Reset</button>
-
 @code {
-    private SfChart? chart;
-
-    public class PopulationData
+    public class ProductDrillData
     {
-        public string Location { get; set; } = string.Empty;
-        public double Population { get; set; }
+        public string Category { get; set; } = string.Empty;
+        public double Sales { get; set; }
         public ChartSeriesDescriptor? Details { get; set; }
     }
 
-    private static ChartSeriesDescriptor Countries(string region, params PopulationData[] data) => new()
+    private static ChartSeriesDescriptor CreateSeries(string name, params ProductDrillData[] data) => new()
     {
-        Name = $"Top Populated Countries of {region} - 2025",
-        Type = ChartSeriesType.Column,
-        XName = nameof(PopulationData.Location),
-        YName = nameof(PopulationData.Population),
+        Name = name,
+        Type = ChartSeriesType.Bar,
+        XName = nameof(ProductDrillData.Category),
+        YName = nameof(ProductDrillData.Sales),
+        DrillDownField = nameof(ProductDrillData.Details),
         DataSource = data
     };
 
-    public List<PopulationData> DataSource { get; set; } = new()
+    public List<ProductDrillData> ProductSales { get; set; } = new()
     {
-        new PopulationData
+        new ProductDrillData
         {
-            Location = "Asia",
-            Population = 4849336830,
-            Details = Countries("Asia",
-                new PopulationData { Location = "China", Population = 1416096094 },
-                new PopulationData { Location = "India", Population = 1463865525 },
-                new PopulationData { Location = "Indonesia", Population = 285721236 })
+            Category = "Electronics",
+            Sales = 450,
+            Details = CreateSeries("Electronics",
+                new ProductDrillData
+                {
+                    Category = "Laptop",
+                    Sales = 200,
+                    Details = CreateSeries("Laptop Models",
+                        new ProductDrillData { Category = "Gaming Laptop", Sales = 90 },
+                        new ProductDrillData { Category = "Business Laptop", Sales = 65 },
+                        new ProductDrillData { Category = "Student Laptop", Sales = 45 })
+                },
+                new ProductDrillData
+                {
+                    Category = "Mobile",
+                    Sales = 150,
+                    Details = CreateSeries("Mobile Models",
+                        new ProductDrillData { Category = "Flagship", Sales = 70 },
+                        new ProductDrillData { Category = "Mid-Range", Sales = 50 },
+                        new ProductDrillData { Category = "Budget", Sales = 30 })
+                },
+                new ProductDrillData
+                {
+                    Category = "Tablet",
+                    Sales = 100,
+                    Details = CreateSeries("Tablet Models",
+                        new ProductDrillData { Category = "Premium", Sales = 60 },
+                        new ProductDrillData { Category = "Standard", Sales = 40 })
+                })
         },
-        new PopulationData
+        new ProductDrillData
         {
-            Location = "Europe",
-            Population = 744010306,
-            Details = Countries("Europe",
-                new PopulationData { Location = "Russia", Population = 143400000 },
-                new PopulationData { Location = "Germany", Population = 84171726 },
-                new PopulationData { Location = "United Kingdom", Population = 67508979 })
+            Category = "Furniture",
+            Sales = 350,
+            Details = CreateSeries("Furniture",
+                new ProductDrillData
+                {
+                    Category = "Sofa",
+                    Sales = 150,
+                    Details = CreateSeries("Sofa Models",
+                        new ProductDrillData { Category = "Leather", Sales = 90 },
+                        new ProductDrillData { Category = "Fabric", Sales = 60 })
+                },
+                new ProductDrillData
+                {
+                    Category = "Table",
+                    Sales = 120,
+                    Details = CreateSeries("Table Models",
+                        new ProductDrillData { Category = "Dining", Sales = 70 },
+                        new ProductDrillData { Category = "Coffee", Sales = 50 })
+                },
+                new ProductDrillData
+                {
+                    Category = "Chair",
+                    Sales = 80,
+                    Details = CreateSeries("Chair Models",
+                        new ProductDrillData { Category = "Office", Sales = 50 },
+                        new ProductDrillData { Category = "Dining", Sales = 30 })
+                })
+        },
+        new ProductDrillData
+        {
+            Category = "Clothing",
+            Sales = 300,
+            Details = CreateSeries("Clothing",
+                new ProductDrillData
+                {
+                    Category = "Men",
+                    Sales = 130,
+                    Details = CreateSeries("Men's Clothing",
+                        new ProductDrillData { Category = "Shirts", Sales = 70 },
+                        new ProductDrillData { Category = "Jeans", Sales = 60 })
+                },
+                new ProductDrillData
+                {
+                    Category = "Women",
+                    Sales = 120,
+                    Details = CreateSeries("Women's Clothing",
+                        new ProductDrillData { Category = "Dresses", Sales = 70 },
+                        new ProductDrillData { Category = "Tops", Sales = 50 })
+                },
+                new ProductDrillData
+                {
+                    Category = "Kids",
+                    Sales = 50,
+                    Details = CreateSeries("Kids' Clothing",
+                        new ProductDrillData { Category = "Casual", Sales = 30 },
+                        new ProductDrillData { Category = "Formal", Sales = 20 })
+                })
+        },
+        new ProductDrillData
+        {
+            Category = "Appliances",
+            Sales = 250,
+            Details = CreateSeries("Appliances",
+                new ProductDrillData
+                {
+                    Category = "Refrigerator",
+                    Sales = 110,
+                    Details = CreateSeries("Refrigerator Models",
+                        new ProductDrillData { Category = "Double Door", Sales = 70 },
+                        new ProductDrillData { Category = "Single Door", Sales = 40 })
+                },
+                new ProductDrillData
+                {
+                    Category = "Washing Machine",
+                    Sales = 90,
+                    Details = CreateSeries("Washing Machine Models",
+                        new ProductDrillData { Category = "Front Load", Sales = 55 },
+                        new ProductDrillData { Category = "Top Load", Sales = 35 })
+                },
+                new ProductDrillData
+                {
+                    Category = "Microwave",
+                    Sales = 50,
+                    Details = CreateSeries("Microwave Models",
+                        new ProductDrillData { Category = "Convection", Sales = 30 },
+                        new ProductDrillData { Category = "Solo", Sales = 20 })
+                })
         }
     };
 }
 ```
 
-N> Breadcrumbs are displayed only after the chart is drilled into a level. Use `SfChart.DrillUpAsync(int? level = null)` to move up one level or jump to a specific zero-based level, and `SfChart.ResetDrillDownLevelAsync()` to return to the root data source.
+![Blazor Chart with Breadcrumbs](images/drill-down/blazor-chart-breadcrumbs.gif)
 
 ## Customization
 
@@ -235,80 +308,216 @@ The following example positions the breadcrumbs at the top center of the chart a
 ```cshtml
 @using Syncfusion.Blazor.Charts
 
-<SfChart Title="Top Populated Continents of 2025"
-         Width="100%"
-         Height="520px">
+<SfChart Title="Population by Continent" Theme="Syncfusion.Blazor.Theme.Bootstrap5" Width="100%" Height="450px">
     <ChartPrimaryXAxis ValueType="Syncfusion.Blazor.Charts.ValueType.Category" />
-    <ChartPrimaryYAxis Title="Population" />
+    <ChartPrimaryYAxis Title="Population (in Millions)" />
     <ChartDrillSettings Enable="true">
-        <ChartBreadcrumbSettings Visible="true"
-                                 RootText="Go to Population Overview"
-                                 Separator="&#8250;"
-                                 SeparatorPadding="14"
-                                 SeparatorColor="#f59e0b"
-                                 HorizontalAlignment="BreadcrumbHorizontalAlignment.Center"
-                                 VerticalAlignment="BreadcrumbVerticalAlignment.Top"
-                                 CollapseMode="BreadcrumbCollapseMode.Auto"
-                                 AccessibilityDescription="Drill-down navigation"
-                                 AccessibilityRole="button"
-                                 Focusable="true">
-            <ChartBreadcrumbTextStyle Size="15px"
-                                      FontWeight="700"
-                                      Color="#4f46e5"
-                                      FontStyle="Normal"
-                                      FontFamily="Roboto" />
+        <ChartBreadcrumbSettings Visible="true" RootText="Population" Separator="&#8250;" SeparatorPadding="12" SeparatorColor="#2563EB" HorizontalAlignment="BreadcrumbHorizontalAlignment.Center" VerticalAlignment="BreadcrumbVerticalAlignment.Top" CollapseMode="BreadcrumbCollapseMode.Auto">
+            <ChartBreadcrumbTextStyle Size="14px" FontWeight="600" Color="#2563EB" FontStyle="Normal" />
         </ChartBreadcrumbSettings>
     </ChartDrillSettings>
+    <ChartLegendSettings Visible="false" />
+    <ChartEvents OnPointRender="PointRender" />
     <ChartSeriesCollection>
-        <ChartSeries DataSource="@DataSource"
-                     XName="Location"
-                     YName="Population"
-                     DrillDownField="Details"
-                     Name="Population"
-                     Type="ChartSeriesType.Column" />
+        <ChartSeries DataSource="@DataSource" XName="Location" YName="Population" DrillDownField="Details" Name="Population" Type="ChartSeriesType.Column">
+            <ChartCornerRadius TopLeft="5" TopRight="5" />
+        </ChartSeries>
     </ChartSeriesCollection>
 </SfChart>
 
 @code {
-    public class PopulationData
+    private readonly string[] ColumnColors = { "#5B8FF9", "#5AD8A6", "#9270CA", "#F6BD16" };
+
+    public void PointRender(PointRenderEventArgs args)
+    {
+        args.Fill = ColumnColors[args.Point.Index % ColumnColors.Length];
+    }
+
+    public class CustomPopulationData
     {
         public string Location { get; set; } = string.Empty;
         public double Population { get; set; }
         public ChartSeriesDescriptor? Details { get; set; }
     }
 
-    private static ChartSeriesDescriptor Countries(string region, params PopulationData[] data) => new()
+    private static ChartSeriesDescriptor Countries(string region, params CustomPopulationData[] data) => new()
     {
-        Name = $"Top Populated Countries of {region} - 2025",
+        Name = region,
         Type = ChartSeriesType.Column,
-        XName = nameof(PopulationData.Location),
-        YName = nameof(PopulationData.Population),
+        XName = nameof(CustomPopulationData.Location),
+        YName = nameof(CustomPopulationData.Population),
+        DrillDownField = nameof(CustomPopulationData.Details),
         DataSource = data
     };
 
-    public List<PopulationData> DataSource { get; set; } = new()
+    public List<CustomPopulationData> DataSource { get; set; } = new()
     {
-        new PopulationData
+        new CustomPopulationData
         {
             Location = "Asia",
-            Population = 4849336830,
+            Population = 4835,
             Details = Countries("Asia",
-                new PopulationData { Location = "China", Population = 1416096094 },
-                new PopulationData { Location = "India", Population = 1463865525 },
-                new PopulationData { Location = "Indonesia", Population = 285721236 })
+                new CustomPopulationData
+                {
+                    Location = "India",
+                    Population = 1464,
+                    Details = Countries("India",
+                        new CustomPopulationData { Location = "Uttar Pradesh", Population = 241 },
+                        new CustomPopulationData { Location = "Bihar", Population = 131 },
+                        new CustomPopulationData { Location = "Maharashtra", Population = 127 },
+                        new CustomPopulationData { Location = "West Bengal", Population = 100 })
+                },
+                new CustomPopulationData { Location = "China", Population = 1416 },
+                new CustomPopulationData { Location = "Indonesia", Population = 286 },
+                new CustomPopulationData { Location = "Japan", Population = 123 })
         },
-        new PopulationData
+        new CustomPopulationData
+        {
+            Location = "Africa",
+            Population = 1550,
+            Details = Countries("Africa",
+                new CustomPopulationData { Location = "Nigeria", Population = 238 },
+                new CustomPopulationData { Location = "Ethiopia", Population = 135 },
+                new CustomPopulationData { Location = "Egypt", Population = 118 },
+                new CustomPopulationData { Location = "South Africa", Population = 65 })
+        },
+        new CustomPopulationData
         {
             Location = "Europe",
-            Population = 744010306,
+            Population = 744,
             Details = Countries("Europe",
-                new PopulationData { Location = "Russia", Population = 143400000 },
-                new PopulationData { Location = "Germany", Population = 84171726 },
-                new PopulationData { Location = "United Kingdom", Population = 67508979 })
+                new CustomPopulationData { Location = "Russia", Population = 144 },
+                new CustomPopulationData { Location = "Germany", Population = 84 },
+                new CustomPopulationData { Location = "United Kingdom", Population = 70 },
+                new CustomPopulationData { Location = "France", Population = 67 })
+        },
+        new CustomPopulationData
+        {
+            Location = "North America",
+            Population = 617,
+            Details = Countries("North America",
+                new CustomPopulationData { Location = "United States", Population = 347 },
+                new CustomPopulationData { Location = "Mexico", Population = 132 },
+                new CustomPopulationData { Location = "Canada", Population = 40 },
+                new CustomPopulationData { Location = "Guatemala", Population = 19 })
         }
     };
 }
 ```
+
+![Blazor Chart with Breadcrumb Customization](images/drill-down/blazor-chart-breadcrumb-customization.gif)
+
+
+## Programmatic drill-down navigation
+
+The Blazor Chart supports programmatic navigation between drill-down levels using the `DrillUpAsync` and `ResetDrillDownLevelAsync` methods.
+
+* `DrillUpAsync`: Navigates to the previous drill-down level.
+* `ResetDrillDownLevelAsync`: Resets the chart to its initial drill-down level.
+
+The following example demonstrates how to use Syncfusion Blazor Buttons to navigate between drill-down levels programmatically. Click a chart data point to drill down, use the Drill Up button to return to the previous level, or click Reset to return to the initial chart view.
+
+
+```cshtml
+@using Syncfusion.Blazor.Charts
+@using Syncfusion.Blazor.Buttons
+
+<SfChart @ref="chart" Title="Sales by Region" Theme="Syncfusion.Blazor.Theme.Bootstrap5" Width="100%" Height="450px">
+    <ChartPrimaryXAxis ValueType="Syncfusion.Blazor.Charts.ValueType.Category" />
+    <ChartPrimaryYAxis Title="Sales (in Thousands)" />
+    <ChartDrillSettings Enable="true" />
+    <ChartLegendSettings Visible="false" />
+    <ChartEvents OnPointRender="PointRender" />
+    <ChartSeriesCollection>
+        <ChartSeries DataSource="@SalesData" XName="Region" YName="Sales" DrillDownField="Details" Name="Sales" Type="ChartSeriesType.Column">
+            <ChartCornerRadius TopLeft="5" TopRight="5" />
+        </ChartSeries>
+    </ChartSeriesCollection>
+</SfChart>
+
+<div style="display: flex; gap: 10px; margin-top: 15px;">
+    <SfButton CssClass="e-primary" @onclick="async () => await chart!.DrillUpAsync()">Drill Up</SfButton>
+    <SfButton CssClass="e-outline" @onclick="async () => await chart!.ResetDrillDownLevelAsync()">Reset</SfButton>
+</div>
+
+@code {
+    private SfChart? chart;
+
+    private readonly string[] ColumnColors = { "#5B8FF9", "#5AD8A6", "#9270CA", "#F6BD16" };
+
+    public void PointRender(PointRenderEventArgs args)
+    {
+        args.Fill = ColumnColors[args.Point.Index % ColumnColors.Length];
+    }
+
+    public class NavigationSalesData
+    {
+        public string Region { get; set; } = string.Empty;
+        public double Sales { get; set; }
+        public ChartSeriesDescriptor? Details { get; set; }
+    }
+
+    private static ChartSeriesDescriptor CreateSeries(string name, params NavigationSalesData[] data) => new()
+    {
+        Name = name,
+        Type = ChartSeriesType.Column,
+        XName = nameof(NavigationSalesData.Region),
+        YName = nameof(NavigationSalesData.Sales),
+        DrillDownField = nameof(NavigationSalesData.Details),
+        DataSource = data
+    };
+
+    public List<NavigationSalesData> SalesData { get; set; } = new()
+    {
+        new NavigationSalesData
+        {
+            Region = "Asia",
+            Sales = 450,
+            Details = CreateSeries("Asia",
+                new NavigationSalesData
+                {
+                    Region = "India",
+                    Sales = 180,
+                    Details = CreateSeries("India",
+                        new NavigationSalesData { Region = "Chennai", Sales = 70 },
+                        new NavigationSalesData { Region = "Mumbai", Sales = 60 },
+                        new NavigationSalesData { Region = "Delhi", Sales = 50 })
+                },
+                new NavigationSalesData { Region = "China", Sales = 150 },
+                new NavigationSalesData { Region = "Japan", Sales = 120 })
+        },
+        new NavigationSalesData
+        {
+            Region = "Europe",
+            Sales = 350,
+            Details = CreateSeries("Europe",
+                new NavigationSalesData { Region = "Germany", Sales = 140 },
+                new NavigationSalesData { Region = "France", Sales = 110 },
+                new NavigationSalesData { Region = "Italy", Sales = 100 })
+        },
+        new NavigationSalesData
+        {
+            Region = "North America",
+            Sales = 400,
+            Details = CreateSeries("North America",
+                new NavigationSalesData { Region = "USA", Sales = 250 },
+                new NavigationSalesData { Region = "Canada", Sales = 100 },
+                new NavigationSalesData { Region = "Mexico", Sales = 50 })
+        },
+        new NavigationSalesData
+        {
+            Region = "South America",
+            Sales = 300,
+            Details = CreateSeries("South America",
+                new NavigationSalesData { Region = "Brazil", Sales = 150 },
+                new NavigationSalesData { Region = "Argentina", Sales = 90 },
+                new NavigationSalesData { Region = "Chile", Sales = 60 })
+        }
+    };
+}
+```
+
+![Blazor Chart with Programmatic Drill-Down Navigation](images/drill-down/blazor-chart-programmatic-drill-down.gif)
 
 N> Use the `OnDrillDownStarting` and `OnDrillUpStarting` events to execute custom logic or cancel a drill operation before navigation. Use the `OnDrillDownCompleted` and `OnDrillUpCompleted` events to respond after the drill operation is completed. For more information, refer to the [Events](./events) page.
 
