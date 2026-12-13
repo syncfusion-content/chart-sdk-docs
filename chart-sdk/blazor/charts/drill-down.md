@@ -416,7 +416,7 @@ The following example positions the breadcrumbs at the top center of the chart a
 }
 ```
 
-![Blazor Chart with Breadcrumb Customization](images/drill-down/blazor-chart-breadcrumb-customization.gif)
+![Blazor Chart with Breadcrumb Customization](images/drill-down/blazor-chart-breadcrumb-customization.webp)
 
 
 ## Programmatic drill-down navigation
