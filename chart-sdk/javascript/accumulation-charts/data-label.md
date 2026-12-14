@@ -57,6 +57,197 @@ Data labels will be arranged smartly without overlapping with each other. You ca
 
 {% previewsample "https://help.syncfusion.com/code-snippet/chart-sdk/javascript/accumulation-chart/chart-types-cs7" %}
 
+The `enableSmartLabels` property is `true` by default. When it is enabled, the chart does the following for each label:
+
+* An `Inside` label that overlaps the previous label moves outside the slice and gets a connector line. This does not happen when `enableRotation` is `true`.
+* An `Outside` label that overlaps the previous label, or whose connector line crosses it, moves along the pie edge until the overlap is gone.
+* An `Outside` label that still overlaps another label, the chart title or another connector line after it moves is hidden.
+* When `maxWidth` is not set and `textOverflow` is `Ellipsis`, a label that goes past the chart area is hidden.
+
+When `enableSmartLabels` is `false`, labels stay at their calculated positions and can overlap.
+
+The width, overflow, wrap and connector settings in the following sections work together with smart labels.
+
+### Maximum width
+
+The [`maxWidth`](../api/accumulation-chart/accumulationDataLabelSettings#maxwidth) property sets the largest width, in pixels, that a data label can use. A label that is wider than `maxWidth` is trimmed or wrapped, based on the `textWrap` and `textOverflow` properties.
+
+The default value of `maxWidth` is `null`. When `maxWidth` is not set, the chart calculates the width for each label:
+
+* For an `Outside` label, the width is the space between the label position and the left or right edge of the chart area, less 20 pixels of padding.
+* For an `Inside` label, the width is the thickness of the slice ring (the pie radius minus the inner radius), less 20 pixels. For a pie, the ring thickness is the full radius.
+
+`maxWidth` works with the other text properties as follows:
+
+| `textWrap` | `textOverflow` | Result when the label is wider than `maxWidth` |
+| --- | --- | --- |
+| `Normal` | `Ellipsis` | The label stays on one line and ends with an ellipsis ("..."). |
+| `Normal` | `Clip` | The label stays on one line, and the characters that do not fit are removed. No ellipsis is added. |
+| `Wrap` | `Ellipsis` or `Clip` | The label breaks into several lines at spaces. Each line is at most `maxWidth` wide. |
+| `AnyWhere` | `Ellipsis` or `Clip` | The label breaks into several lines at any character. Each line is at most `maxWidth` wide. |
+
+When `maxWidth` is set, the chart uses that width for both `Inside` and `Outside` labels, instead of the calculated width. A label narrower than `maxWidth` is not changed. When the legend is visible and smart labels are enabled, a label limited by `maxWidth` that overlaps the legend is trimmed or wrapped again to fit beside it, and is hidden if it still overlaps.
+
+In the following example, the outside labels are limited to 100 pixels, and `textWrap` is set to `Wrap`, so long category names show as two lines.
+
+{% tabs %}
+{% highlight js tabtitle="index.js" %}
+{% include code-snippet/chart-sdk/javascript/accumulation-chart/chart-types-cs501/index.js %}
+{% endhighlight %}
+{% highlight html tabtitle="index.html" %}
+{% include code-snippet/chart-sdk/javascript/accumulation-chart/chart-types-cs501/index.html %}
+{% endhighlight %}
+{% endtabs %}
+
+{% previewsample "https://help.syncfusion.com/code-snippet/chart-sdk/javascript/accumulation-chart/chart-types-cs501" %}
+
+### Text overflow
+
+The [`textOverflow`](../api/accumulation-chart/accumulationDataLabelSettings#textoverflow) property sets what happens to the part of a label that does not fit in its width. It accepts the following values:
+
+* `Ellipsis` (default): the label is shortened and ends with "...".
+* `Clip`: the characters that do not fit are removed, and no ellipsis is added.
+
+The difference between the two values is that `Ellipsis` keeps room for the "..." and shows the reader that text was removed, while `Clip` shows as many characters as fit in the width.
+
+`textOverflow` depends on the other text properties:
+
+* With `textWrap` set to `Normal`, `textOverflow` decides how the single line is shortened. For `Clip` to shorten a label before it is placed, set `maxWidth`. Without `maxWidth`, a `Clip` label is shown in full and is cut only where it reaches the chart area or the legend.
+* With `textWrap` set to `Wrap`, a single word that is longer than the line width is shortened with "..." when `textOverflow` is `Ellipsis`. When `textOverflow` is `Clip`, the word is kept whole on its own line.
+* With `textWrap` set to `AnyWhere`, every line already fits the width, so `textOverflow` has no visible effect.
+* For a pie or doughnut with `Inside` labels, `textWrap` set to `Normal` and `textOverflow` set to `Clip`, the labels are also clipped at the outer edge of the series.
+
+In the following example, `textOverflow` is set to `Clip` and `maxWidth` is set to 90 pixels. The long labels are cut at 90 pixels without an ellipsis.
+
+{% tabs %}
+{% highlight js tabtitle="index.js" %}
+{% include code-snippet/chart-sdk/javascript/accumulation-chart/chart-types-cs502/index.js %}
+{% endhighlight %}
+{% highlight html tabtitle="index.html" %}
+{% include code-snippet/chart-sdk/javascript/accumulation-chart/chart-types-cs502/index.html %}
+{% endhighlight %}
+{% endtabs %}
+
+{% previewsample "https://help.syncfusion.com/code-snippet/chart-sdk/javascript/accumulation-chart/chart-types-cs502" %}
+
+### Text trimming
+
+Text trimming shortens a label that is wider than its available width. Trimming applies when `textWrap` is `Normal`, which is the default, so a label always stays on one line.
+
+The chart trims a label in these cases:
+
+* The label is wider than `maxWidth`.
+* `maxWidth` is not set, and the label is wider than the calculated width described in [Maximum width](#maximum-width).
+* `maxWidth` is not set, and the label reaches the left or right edge of the chart area or overlaps the legend.
+
+With `Ellipsis`, the chart removes characters from the end of the label until the text and "..." fit in the width. When `enableRtl` is `true`, the "..." is placed at the start of the label. When you move the pointer over a label that ends with "...", a tooltip shows the full text.
+
+With `Clip`, the chart removes characters from the end of the label until the remaining text fits. No space is kept for an ellipsis, so more characters are shown, and no tooltip is shown.
+
+Note the following limitations:
+
+* A label that is trimmed down to only "..." or to an empty string is hidden.
+* When smart labels are enabled, an `Outside` label with `textWrap` set to `Normal` can be moved up or down to a position with more room before it is trimmed.
+* Text that contains the `<br>` tag is split into lines at each `<br>`, and is not trimmed or wrapped.
+* Data label templates are not trimmed.
+
+In the following example, the doughnut labels are placed `Inside` and `maxWidth` is not set. Each label is trimmed with an ellipsis to fit the width of the ring. Move the pointer over a label to see its full text.
+
+{% tabs %}
+{% highlight js tabtitle="index.js" %}
+{% include code-snippet/chart-sdk/javascript/accumulation-chart/chart-types-cs503/index.js %}
+{% endhighlight %}
+{% highlight html tabtitle="index.html" %}
+{% include code-snippet/chart-sdk/javascript/accumulation-chart/chart-types-cs503/index.html %}
+{% endhighlight %}
+{% endtabs %}
+
+{% previewsample "https://help.syncfusion.com/code-snippet/chart-sdk/javascript/accumulation-chart/chart-types-cs503" %}
+
+### Text wrapping
+
+The [`textWrap`](../api/accumulation-chart/accumulationDataLabelSettings#textwrap) property sets whether a long label breaks into several lines. It accepts the following values:
+
+* `Normal` (default): the label stays on one line. A long label is trimmed, as described in [Text trimming](#text-trimming).
+* `Wrap`: the label breaks into lines at spaces. Words are added to a line until the next word does not fit, and that word starts a new line. A single word that is longer than the width gets its own line, and is shortened with "..." unless `textOverflow` is `Clip`.
+* `AnyWhere`: the label breaks at any character when the line is full. Spaces are not used as preferred break points, so a word can be split across two lines. Long single words, such as product codes or URLs, fit the width this way.
+
+The line width is `maxWidth` when it is set. When `maxWidth` is not set, the chart uses the calculated width described in [Maximum width](#maximum-width). For an `Outside` label without `maxWidth`, the lines are calculated again when smart labels move the label to a new position.
+
+Each line of a wrapped label is drawn as a separate line of text. The height of the label is the sum of the line heights, and the label background and border cover all the lines.
+
+In the following example, `textWrap` is set to `AnyWhere` and `maxWidth` is set to 70 pixels. Long words such as "Telecommunications" break in the middle so that every line fits in 70 pixels. To break only at spaces, set `textWrap` to `Wrap`.
+
+{% tabs %}
+{% highlight js tabtitle="index.js" %}
+{% include code-snippet/chart-sdk/javascript/accumulation-chart/chart-types-cs504/index.js %}
+{% endhighlight %}
+{% highlight html tabtitle="index.html" %}
+{% include code-snippet/chart-sdk/javascript/accumulation-chart/chart-types-cs504/index.html %}
+{% endhighlight %}
+{% endtabs %}
+
+{% previewsample "https://help.syncfusion.com/code-snippet/chart-sdk/javascript/accumulation-chart/chart-types-cs504" %}
+
+You can also break a label at fixed points by adding the `<br>` tag to the label text. In the following example, the labels are placed `Inside` with `maxWidth` and `textWrap` set, and each label text contains a `<br>` tag, so every label is split into two lines at the tag.
+
+{% tabs %}
+{% highlight js tabtitle="index.js" %}
+{% include code-snippet/chart-sdk/javascript/accumulation-chart/chart-types-cs13/index.js %}
+{% endhighlight %}
+{% highlight html tabtitle="index.html" %}
+{% include code-snippet/chart-sdk/javascript/accumulation-chart/chart-types-cs13/index.html %}
+{% endhighlight %}
+{% endtabs %}
+
+{% previewsample "https://help.syncfusion.com/code-snippet/chart-sdk/javascript/accumulation-chart/chart-types-cs13" %}
+
+### Connector line
+
+A connector line joins a slice to its data label. The chart draws a connector line only for a label that is outside the slice. This is the case when `position` is `Outside`, and when smart labels move an `Inside` label outside because it overlaps another label. `Inside` labels have no connector line.
+
+Use the `connectorStyle` property to customize the connector line. It has the following properties:
+
+| Property | Default | Description |
+| --- | --- | --- |
+| `type` | `Line` | The shape of the line. `Line` draws a straight line. `Curve` draws a curved line. |
+| `color` | `null` | The line color. When it is not set, the line uses the color of its slice. |
+| `width` | `1` | The line thickness in pixels. |
+| `length` | `null` | The distance between the slice edge and the label, in pixels (`'30px'`) or as a percentage of the pie radius (`'10%'`). When it is not set, a pie or doughnut uses `'4%'`. |
+| `dashArray` | `''` | The dash pattern of the line, such as `'4,2'`. An empty value draws a solid line. |
+
+Smart labels change how connector lines are drawn:
+
+* When smart labels are enabled, the line starts at the edge of the slice. When they are disabled, the line starts inside the slice by the line width.
+* When a label is moved to avoid an overlap, the line bends so that it ends with a short horizontal part next to the label.
+* A label is hidden when its connector line would cross another label or pass through the series.
+
+In the following example, the labels are placed `Outside` with a dashed, gray, straight connector line that is 1.5 pixels wide and 30 pixels long. The small slices at the top show how smart labels move labels and bend their connector lines.
+
+{% tabs %}
+{% highlight js tabtitle="index.js" %}
+{% include code-snippet/chart-sdk/javascript/accumulation-chart/chart-types-cs505/index.js %}
+{% endhighlight %}
+{% highlight html tabtitle="index.html" %}
+{% include code-snippet/chart-sdk/javascript/accumulation-chart/chart-types-cs505/index.html %}
+{% endhighlight %}
+{% endtabs %}
+
+{% previewsample "https://help.syncfusion.com/code-snippet/chart-sdk/javascript/accumulation-chart/chart-types-cs505" %}
+
+The following example uses a curved connector line (`type` set to `Curve`) with a custom color, width, length and dash pattern.
+
+{% tabs %}
+{% highlight js tabtitle="index.js" %}
+{% include code-snippet/chart-sdk/javascript/accumulation-chart/chart-types-cs9/index.js %}
+{% endhighlight %}
+{% highlight html tabtitle="index.html" %}
+{% include code-snippet/chart-sdk/javascript/accumulation-chart/chart-types-cs9/index.html %}
+{% endhighlight %}
+{% endtabs %}
+
+{% previewsample "https://help.syncfusion.com/code-snippet/chart-sdk/javascript/accumulation-chart/chart-types-cs9" %}
+
 ## Data Label Template
 
 Label content can be formatted by using the template option. Inside the template, you can add the placeholder text `${point.x}` and `${point.y}` to display corresponding data points x & y value. Using [`template`](../api/accumulation-chart/accumulationDataLabelSettingsModel)property, you can set data label template in chart.
@@ -71,21 +262,6 @@ Label content can be formatted by using the template option. Inside the template
 {% endtabs %}
 
 {% previewsample "https://help.syncfusion.com/code-snippet/chart-sdk/javascript/accumulation-chart/chart-types-cs8" %}
-
-## Connector Line
-
-Connector line will be visible when the data label is placed `outside` the chart. The connector line can be customized using the `type`, `color`, `width`, `length` and `dashArray` properties
-
-{% tabs %}
-{% highlight js tabtitle="index.js" %}
-{% include code-snippet/chart-sdk/javascript/accumulation-chart/chart-types-cs9/index.js %}
-{% endhighlight %}
-{% highlight html tabtitle="index.html" %}
-{% include code-snippet/chart-sdk/javascript/accumulation-chart/chart-types-cs9/index.html %}
-{% endhighlight %}
-{% endtabs %}
-
-{% previewsample "https://help.syncfusion.com/code-snippet/chart-sdk/javascript/accumulation-chart/chart-types-cs9" %}
 
 ## Text Mapping
 
@@ -188,21 +364,6 @@ Individual text can be customized using the `textRender` event.
 {% endtabs %}
 
 {% previewsample "https://help.syncfusion.com/code-snippet/chart-sdk/javascript/accumulation-chart/chart-types-cs12" %}
-
-## Text wrap
-
-When the data label text exceeds the container, the text can be wrapped by using [`textWrap`](../api/accumulation-chart/accumulationDataLabelSettings#textwrap) property. End user can also wrap the data label text based on [`maxWidth`](../api/accumulation-chart/accumulationDataLabelSettings#maxwidth) property.
-
-{% tabs %}
-{% highlight js tabtitle="index.js" %}
-{% include code-snippet/chart-sdk/javascript/accumulation-chart/chart-types-cs13/index.js %}
-{% endhighlight %}
-{% highlight html tabtitle="index.html" %}
-{% include code-snippet/chart-sdk/javascript/accumulation-chart/chart-types-cs13/index.html %}
-{% endhighlight %}
-{% endtabs %}
-
-{% previewsample "https://help.syncfusion.com/code-snippet/chart-sdk/javascript/accumulation-chart/chart-types-cs13" %}
 
 ## Show percentages in data labels of pie chart
 
