@@ -395,9 +395,7 @@ N> By default, `ShowNearestTooltip` property in [ChartSeries](https://help.syncf
 
 ## Highlight nearest series in shared tooltip
 
-Set the `HighlightNearestSeries` property to **true** to highlight the tooltip indicator of the series closest to the pointer, while the tooltip still lists every series at that X-axis value. The default value is **false**.
-
-This option works only when the [Shared](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartTooltipSettings.html#Syncfusion_Blazor_Charts_ChartTooltipSettings_Shared) property is **true**.
+When the [Shared](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartTooltipSettings.html#Syncfusion_Blazor_Charts_ChartTooltipSettings_Shared) property is **true**, set the `HighlightNearestSeries` property to **true** to highlight the tooltip indicator of the series closest to the pointer. The tooltip still lists every series at that X-axis value. The default value is **false**.
 
 N> In the [SharedTooltipRender](./events#sharedtooltiprender) event, the `IsNearestSeries` property of each `PointInfo` item in `Data` indicates which point belongs to the nearest series.
 

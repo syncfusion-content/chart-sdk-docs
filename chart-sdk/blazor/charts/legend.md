@@ -776,9 +776,9 @@ To use, add a `LegendItemTemplate` inside any [ChartSeries](https://help.syncfus
 
 ## Linked series legend
 
-Assign the same non-empty string to the `LegendGroup` property of each related [ChartSeries](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartSeries.html) to combine them into one legend item. Users can then toggle, select, or highlight the related series together. The series data and the way each series renders do not change.
+Assign a grouping name for the legend to the `LegendGroup` property of each related [ChartSeries](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartSeries.html) to combine them into one legend item. Users can then toggle, select, or highlight the related series together. The series data and the way each series renders do not change.
 
-N> Set `SelectionMode` and `HighlightMode` on `SfChart` to select or highlight all series in a group together. For details, see [Selection](./selection).
+N> To select or highlight all series in a group together, set `SelectionMode` and `HighlightMode` to **Series** on `SfChart`. To highlight the grouped series when the pointer hovers over the legend item, also set `EnableHighlight` to **true** in `ChartLegendSettings`. For details, see [Selection](./selection).
 
 ```cshtml
 
