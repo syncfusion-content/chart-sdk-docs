@@ -1665,8 +1665,8 @@ The following fields are available in `ChartDrillEventArgs`.
 * `PointX` – Specifies the X value of the clicked point.
 * `PointY` – Specifies the Y value of the clicked point.
 * `Path` – Specifies the trail labels joined by `/`.
-* `Label` – Specifies the breadcrumb label of the active level.
-* `Descriptor` – Specifies the `ChartSeriesDescriptor` for the entered level.
+* `Label` – Specifies the breadcrumb label of the level that was entered, which is now active.
+* `Descriptor` – Specifies the `ChartSeriesDescriptor` for the level being entered.
 
 ```cshtml
 
@@ -1737,7 +1737,7 @@ The following fields are available in `ChartDrillStartingEventArgs` (inherits `C
 * `PointIndex` – `null` on drill-up.
 * `PointX` – `null` on drill-up.
 * `PointY` – `null` on drill-up.
-* `Path` – Specifies the trail labels joined by `/`.
+* `Path` – Specifies the trail labels joined by `/`, up to the level being exited.
 * `Label` – Specifies the breadcrumb label of the level being exited.
 * `Descriptor` – Specifies the `ChartSeriesDescriptor` of the level being exited, or `null` when no descriptor exists.
 
@@ -1810,9 +1810,11 @@ The following fields are available in `ChartDrillEventArgs`.
 * `PointIndex` – `null` on drill-up.
 * `PointX` – `null` on drill-up.
 * `PointY` – `null` on drill-up.
-* `Path` – Specifies the trail labels joined by `/`.
-* `Label` – Specifies the breadcrumb label of the active level.
+* `Path` – Specifies the trail labels joined by `/` after the drill-up, which is the path of the destination level. The value is empty at the root.
+* `Label` – Specifies the breadcrumb label of the destination level, which is now active. The value is empty at the root.
 * `Descriptor` – Specifies the `ChartSeriesDescriptor` of the level being exited, or `null` when no descriptor exists.
+
+N> In `OnDrillUpCompleted`, `Path` and `Label` describe the destination level, while `Descriptor` describes the level that was exited.
 
 ```cshtml
 
