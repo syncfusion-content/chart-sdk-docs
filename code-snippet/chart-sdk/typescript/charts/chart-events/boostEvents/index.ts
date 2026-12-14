@@ -4,7 +4,7 @@ Chart.Inject(LineSeries, Boost);
 
 let data: { x: number; y: number }[] = [];
 for (let i = 0; i < 100000; i++) {
-    data.push({ x: i, y: Math.sin(i * 0.01) * 50 + 50 });
+    data.push({ x: i, y: Math.random() * 100 });
 }
 
 let startTime: number = performance.now();

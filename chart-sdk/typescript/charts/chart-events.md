@@ -622,10 +622,23 @@ Triggered after a chart export operation completes. Use this event to perform po
 ## WebGL Boost
 
 ### boostStateChanged
-Triggered when a series enters or leaves WebGL Boost mode, or when its boost reason changes. The event arguments provide `series`, `isBoosted`, `reason`, `name`, and `chart`. To know more about the arguments of this event, refer [`here`](https://ej2.syncfusion.com/documentation/api/chart/ibooststatechangedeventargs).
+Triggered when a series enters or leaves WebGL Boost mode, or when its boost reason changes. To know more about the arguments of this event, refer [`here`](https://ej2.syncfusion.com/documentation/api/chart/ibooststatechangedeventargs).
+
+| Property | Type | Description |
+|---|---|---|
+| `name` | `string` | Defines the name of the event. |
+| `series` | `Series` | The series that changed state. |
+| `isBoosted` | `boolean` | Whether the series is drawn with WebGL. |
+| `reason` | `BoostReason` | Reason of the state (`'Threshold'`, `'SeriesThreshold'`, `'BelowThreshold'`, `'UnsupportedFeature'`, `'NoWebGL'`, `'ContextLost'`, `'Disabled'`, or `'GPUMemory'`). |
 
 ### boostFallback
-Triggered when WebGL rendering is not possible (for example, `NoWebGL`, `ContextLost`, or `BufferAllocationFailed`) and the chart falls back to SVG rendering. The event arguments provide `reason`, `message`, `name`, and `chart`. To know more about the arguments of this event, refer [`here`](https://ej2.syncfusion.com/documentation/api/chart/iboostfallbackeventargs).
+Triggered when WebGL rendering is not possible and the chart falls back to SVG rendering. To know more about the arguments of this event, refer [`here`](https://ej2.syncfusion.com/documentation/api/chart/iboostfallbackeventargs).
+
+| Property | Type | Description |
+|---|---|---|
+| `name` | `string` | Defines the name of the event. |
+| `reason` | `'NoWebGL' \| 'ContextLost'` | Reason of the fallback. |
+| `message` | `string` | Description of the fallback. |
 
 {% tabs %}
 {% highlight ts tabtitle="index.ts" %}

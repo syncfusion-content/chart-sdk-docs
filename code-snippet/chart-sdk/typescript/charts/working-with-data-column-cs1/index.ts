@@ -8,7 +8,7 @@ let y: Float64Array = new Float64Array(count);
 
 for (let i = 0; i < count; i++) {
     x[i] = i;
-    y[i] = Math.sin(i * 0.01) * 50 + 50;
+    y[i] = Math.random() * 100;
 }
 
 let startTime: number = performance.now();
