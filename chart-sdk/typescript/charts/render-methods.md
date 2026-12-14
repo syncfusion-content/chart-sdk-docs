@@ -71,9 +71,9 @@ var chart = new ej.charts.Chart({
 
 ## WebGL Boost
 
-WebGL Boost renders large Cartesian chart series on the GPU on a single WebGL canvas placed above the SVG layer. Axes, grid lines, legends, titles, tooltips, and labels remain in SVG.
+WebGL Boost improves the rendering performance of large Cartesian chart datasets by using GPU-based rendering. Supported chart series are rendered on a WebGL canvas layered above the SVG elements, while axes, grid lines, legends, titles, tooltips, and data labels remain in SVG.
 
-To enable WebGL Boost, inject the `Boost` module with `Chart.Inject(Boost)` and set `boostSettings.enable` to `true`.
+To enable WebGL Boost, inject the `Boost` module using `Chart.Inject(Boost)` and set [`boostSettings.enable`](https://ej2.syncfusion.com/documentation/api/chart/boostsettingsmodel#enable) to `true`.
 
 {% tabs %}
 {% highlight ts tabtitle="index.ts" %}
@@ -86,21 +86,21 @@ To enable WebGL Boost, inject the `Boost` module with `Chart.Inject(Boost)` and 
 
 {% previewsample "https://help.syncfusion.com/code-snippet/chart-sdk/typescript/charts/render-methods-cs1" %}
 
-### BoostSettings properties
+### WebGL Boost Settings
 
-Configure WebGL Boost on the chart using `boostSettings`:
+The [`boostSettings`](https://ej2.syncfusion.com/documentation/api/chart/chartmodel#boostsettings) property allows you to configure WebGL Boost rendering behavior in the Chart component.
 
 | Property | Type | Default | Description |
 |---|---|---|---|
-| `enable` | `boolean` | `false` | Enables or disables WebGL Boost for the chart. |
-| `seriesThreshold` | `number` | `50` | Number of boostable series at which all of them render with WebGL regardless of point count. |
-| `useGPUTranslation` | `boolean` | `true` | Converts values to pixels in the vertex shader for Line and Scatter series on linear axes without empty points or markers. |
-| `chunkSize` | `number` | `3000` | Number of points indexed per frame while building the hover index. |
-| `pixelRatio` | `number` | `null` | Device pixel ratio for the WebGL canvas. `null` uses `window.devicePixelRatio`. |
+| [`enable`](https://ej2.syncfusion.com/documentation/api/chart/boostsettingsmodel#enable) | `boolean` | `false` | Enables or disables WebGL Boost rendering. |
+| [`seriesThreshold`](https://ej2.syncfusion.com/documentation/api/chart/boostsettingsmodel#seriesthreshold) | `number` | `50` | Specifies the minimum number of boostable series required to enable WebGL rendering for all boostable series, regardless of their point count. |
+| [`useGPUTranslation`](https://ej2.syncfusion.com/documentation/api/chart/boostsettingsmodel#usegputranslation) | `boolean` | `true` | Enables GPU-based coordinate translation for Line and Scatter series on linear axes without empty points or markers. |
+| [`chunkSize`](https://ej2.syncfusion.com/documentation/api/chart/boostsettingsmodel#chunksize) | `number` | `3000` | Specifies the number of data points processed per frame when building the hover index. |
+| [`pixelRatio`](https://ej2.syncfusion.com/documentation/api/chart/boostsettingsmodel#pixelratio) | `number` | `null` | Specifies the device pixel ratio for the WebGL canvas. When set to `null`, `window.devicePixelRatio` is used. |
 
 ### Series boostThreshold
 
-Set `boostThreshold` (default `5000`) on a series to control the point count at which that series switches to WebGL. Set `boostThreshold` to `0` to disable WebGL Boost for that series.
+Set [`boostThreshold`](https://ej2.syncfusion.com/documentation/api/chart/seriesmodel#boostthreshold) (default `5000`) on a series to control the point count at which that series switches to WebGL rendering. Set `boostThreshold` to `0` to disable WebGL Boost for that series.
 
 ### Limitations
 

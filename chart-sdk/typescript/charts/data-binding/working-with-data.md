@@ -43,11 +43,23 @@ Bind an array of data objects to a series using the [`dataSource`](https://ej2.s
 
 Local `dataSource` values can be arrays of objects or other local structures supported by the series. Financial series require `open`, `high`, `low`, and `close` mappings, while Bubble series also require a `size` mapping.
 
-## Column data source
+## Column Data Source
 
-`dataSource` also accepts a column data source: a plain object where each property is an array or typed array (such as `{ x: Float64Array, y: Float64Array }`). This avoids creating per-row objects for large datasets and pairs directly with WebGL Boost.
+The Chart component supports column-based data sources through the [`dataSource`](https://ej2.syncfusion.com/documentation/api/chart/seriesmodel#datasource) property. A column data source is a plain object in which each property contains an array or typed array, such as `{ x: Float64Array, y: Float64Array }`. Column-based data sources work with both SVG and WebGL rendering.
 
-Use `xName`, `yName`, `high`, `low`, `open`, `close`, and `size` on the series to map the column names. `Float64Array` is recommended; `Float32Array`, `Int32Array`, `Uint32Array`, and `number[]` are also accepted. Use `NaN` to mark an empty point.
+This approach eliminates the need to create individual objects for each data point, reducing memory overhead and improving performance when rendering large datasets, particularly with WebGL Boost.
+
+Use the [`xName`](https://ej2.syncfusion.com/documentation/api/chart/seriesmodel#xname), [`yName`](https://ej2.syncfusion.com/documentation/api/chart/seriesmodel#yname), [`high`](https://ej2.syncfusion.com/documentation/api/chart/seriesmodel#high), [`low`](https://ej2.syncfusion.com/documentation/api/chart/seriesmodel#low), [`open`](https://ej2.syncfusion.com/documentation/api/chart/seriesmodel#open), [`close`](https://ej2.syncfusion.com/documentation/api/chart/seriesmodel#close), and [`size`](https://ej2.syncfusion.com/documentation/api/chart/seriesmodel#size) series properties to map the corresponding data columns.
+
+The following data types are supported:
+
+- `Float64Array` (recommended)
+- `Float32Array`
+- `Int32Array`
+- `Uint32Array`
+- `number[]`
+
+Use `NaN` to represent empty data points.
 
 {% tabs %}
 {% highlight ts tabtitle="index.ts" %}
