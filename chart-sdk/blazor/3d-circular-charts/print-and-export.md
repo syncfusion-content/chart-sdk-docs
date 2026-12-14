@@ -20,46 +20,36 @@ N> **Default values:** The `fileName` parameter of `ExportAsync` is `CircularCha
 The `PrintAsync` method opens the browser print dialog for the rendered chart. Create a reference to the chart with `@ref` and call the method from an event handler such as a button click. The `PrintCompleted` event is raised after printing completes.
 
 ```cshtml
-
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
 @using Syncfusion.Blazor.Buttons
-
-<SfCircularChart3D @ref="Chart" Title="Mobile Browser Statistics">
+<SfCircularChart3D @ref="Chart" Depth="60" Tilt="-35" RotationAngle="20">
     <CircularChart3DSeriesCollection>
-        <CircularChart3DSeries DataSource="@StatisticsDetails" XName="Browser" YName="Users" Name="Browser">
+        <CircularChart3DSeries DataSource="@CommuteData" XName="Mode" YName="Share" Name="Commute">
         </CircularChart3DSeries>
     </CircularChart3DSeriesCollection>
-    <CircularChart3DLegendSettings Visible="true"></CircularChart3DLegendSettings>
 </SfCircularChart3D>
-
 <SfButton Content="Print" IsPrimary="true" CssClass="e-flat" @onclick="PrintChart"></SfButton>
-
 @code {
     private SfCircularChart3D Chart;
-
     private async Task PrintChart()
     {
         await Chart.PrintAsync();
     }
-
-    public class Statistics
+    public class CommuteMode
     {
-        public string Browser { get; set; }
-        public double Users { get; set; }
+        public string Mode { get; set; }
+        public double Share { get; set; }
     }
-
-    public List<Statistics> StatisticsDetails = new List<Statistics>
+    public List<CommuteMode> CommuteData = new List<CommuteMode>
     {
-        new Statistics { Browser = "Chrome", Users = 37 },
-        new Statistics { Browser = "UC Browser", Users = 17 },
-        new Statistics { Browser = "iPhone", Users = 19 },
-        new Statistics { Browser = "Others", Users = 4 },
-        new Statistics { Browser = "Opera", Users = 11 },
-        new Statistics { Browser = "Android", Users = 12 },
+        new CommuteMode { Mode = "Car", Share = 45 },
+        new CommuteMode { Mode = "Bus", Share = 20 },
+        new CommuteMode { Mode = "Train", Share = 15 },
+        new CommuteMode { Mode = "Bicycle", Share = 12 },
+        new CommuteMode { Mode = "Walk", Share = 8 },
     };
 }
-
 ```
 
 ![Blazor 3D Circular Chart - Print](images/print-and-export/blazor-3d-circular-chart-print.webp)
@@ -87,46 +77,36 @@ N> The PDF and Excel exports require the `Syncfusion.PdfExport` and `Syncfusion.
 Pass `ExportType.PNG`, `ExportType.JPEG`, or `ExportType.SVG` to export the chart as an image.
 
 ```cshtml
-
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
 @using Syncfusion.Blazor.Buttons
-
-<SfCircularChart3D @ref="Chart" Title="Mobile Browser Statistics">
+<SfCircularChart3D @ref="Chart" Depth="60" Tilt="-40" RotationAngle="35">
     <CircularChart3DSeriesCollection>
-        <CircularChart3DSeries DataSource="@StatisticsDetails" XName="Browser" YName="Users" Name="Browser">
+        <CircularChart3DSeries DataSource="@CommuteData" XName="Mode" YName="Share" Name="Commute">
         </CircularChart3DSeries>
     </CircularChart3DSeriesCollection>
-    <CircularChart3DLegendSettings Visible="true"></CircularChart3DLegendSettings>
 </SfCircularChart3D>
-
 <SfButton Content="Export as PNG" IsPrimary="true" CssClass="e-flat" @onclick="ExportChart"></SfButton>
-
 @code {
     private SfCircularChart3D Chart;
-
     private async Task ExportChart()
     {
-        await Chart.ExportAsync(ExportType.PNG, "BrowserStatistics");
+        await Chart.ExportAsync(ExportType.PNG, "CommuteChart");
     }
-
-    public class Statistics
+    public class CommuteMode
     {
-        public string Browser { get; set; }
-        public double Users { get; set; }
+        public string Mode { get; set; }
+        public double Share { get; set; }
     }
-
-    public List<Statistics> StatisticsDetails = new List<Statistics>
+    public List<CommuteMode> CommuteData = new List<CommuteMode>
     {
-        new Statistics { Browser = "Chrome", Users = 37 },
-        new Statistics { Browser = "UC Browser", Users = 17 },
-        new Statistics { Browser = "iPhone", Users = 19 },
-        new Statistics { Browser = "Others", Users = 4 },
-        new Statistics { Browser = "Opera", Users = 11 },
-        new Statistics { Browser = "Android", Users = 12 },
+        new CommuteMode { Mode = "Car", Share = 45 },
+        new CommuteMode { Mode = "Bus", Share = 20 },
+        new CommuteMode { Mode = "Train", Share = 15 },
+        new CommuteMode { Mode = "Bicycle", Share = 12 },
+        new CommuteMode { Mode = "Walk", Share = 8 },
     };
 }
-
 ```
 
 ![Blazor 3D Circular Chart - Image formats](images/print-and-export/blazor-3d-circular-chart-image-formats.webp)
@@ -136,47 +116,37 @@ Pass `ExportType.PNG`, `ExportType.JPEG`, or `ExportType.SVG` to export the char
 Pass `ExportType.PDF` to export the chart to a PDF document. Use the `orientation` parameter to set the page orientation to `PdfPageOrientation.Landscape` or `PdfPageOrientation.Portrait`.
 
 ```cshtml
-
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
 @using Syncfusion.Blazor.Buttons
 @using Syncfusion.PdfExport
-
-<SfCircularChart3D @ref="Chart" Title="Mobile Browser Statistics">
+<SfCircularChart3D @ref="Chart" Depth="50" Tilt="-30" RotationAngle="50">
     <CircularChart3DSeriesCollection>
-        <CircularChart3DSeries DataSource="@StatisticsDetails" XName="Browser" YName="Users" Name="Browser">
+        <CircularChart3DSeries DataSource="@CommuteData" XName="Mode" YName="Share" Name="Commute">
         </CircularChart3DSeries>
     </CircularChart3DSeriesCollection>
-    <CircularChart3DLegendSettings Visible="true"></CircularChart3DLegendSettings>
 </SfCircularChart3D>
-
 <SfButton Content="Export as PDF" IsPrimary="true" CssClass="e-flat" @onclick="ExportChart"></SfButton>
-
 @code {
     private SfCircularChart3D Chart;
-
     private async Task ExportChart()
     {
-        await Chart.ExportAsync(ExportType.PDF, "BrowserStatistics", PdfPageOrientation.Landscape);
+        await Chart.ExportAsync(ExportType.PDF, "CommuteChart", PdfPageOrientation.Landscape);
     }
-
-    public class Statistics
+    public class CommuteMode
     {
-        public string Browser { get; set; }
-        public double Users { get; set; }
+        public string Mode { get; set; }
+        public double Share { get; set; }
     }
-
-    public List<Statistics> StatisticsDetails = new List<Statistics>
+    public List<CommuteMode> CommuteData = new List<CommuteMode>
     {
-        new Statistics { Browser = "Chrome", Users = 37 },
-        new Statistics { Browser = "UC Browser", Users = 17 },
-        new Statistics { Browser = "iPhone", Users = 19 },
-        new Statistics { Browser = "Others", Users = 4 },
-        new Statistics { Browser = "Opera", Users = 11 },
-        new Statistics { Browser = "Android", Users = 12 },
+        new CommuteMode { Mode = "Car", Share = 45 },
+        new CommuteMode { Mode = "Bus", Share = 20 },
+        new CommuteMode { Mode = "Train", Share = 15 },
+        new CommuteMode { Mode = "Bicycle", Share = 12 },
+        new CommuteMode { Mode = "Walk", Share = 8 },
     };
 }
-
 ```
 
 ![Blazor 3D Circular Chart - PDF](images/print-and-export/blazor-3d-circular-chart-pdf.webp)
@@ -186,102 +156,81 @@ Pass `ExportType.PDF` to export the chart to a PDF document. Use the `orientatio
 Pass `ExportType.XLSX` or `ExportType.CSV` to export the data of the chart as a worksheet or a comma-separated file instead of an image.
 
 ```cshtml
-
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
 @using Syncfusion.Blazor.Buttons
 @using Syncfusion.ExcelExport
-
-<SfCircularChart3D @ref="Chart" Title="Mobile Browser Statistics">
+<SfCircularChart3D @ref="Chart" Depth="70" Tilt="-35" RotationAngle="15">
     <CircularChart3DSeriesCollection>
-        <CircularChart3DSeries DataSource="@StatisticsDetails" XName="Browser" YName="Users" Name="Browser">
+        <CircularChart3DSeries DataSource="@CommuteData" XName="Mode" YName="Share" Name="Commute">
         </CircularChart3DSeries>
     </CircularChart3DSeriesCollection>
-    <CircularChart3DLegendSettings Visible="true"></CircularChart3DLegendSettings>
 </SfCircularChart3D>
-
 <SfButton Content="Export as XLSX" IsPrimary="true" CssClass="e-flat" @onclick="ExportChart"></SfButton>
-
 @code {
     private SfCircularChart3D Chart;
-
     private async Task ExportChart()
     {
-        await Chart.ExportAsync(ExportType.XLSX, "BrowserStatistics");
+        await Chart.ExportAsync(ExportType.XLSX, "CommuteChart");
     }
-
-    public class Statistics
+    public class CommuteMode
     {
-        public string Browser { get; set; }
-        public double Users { get; set; }
+        public string Mode { get; set; }
+        public double Share { get; set; }
     }
-
-    public List<Statistics> StatisticsDetails = new List<Statistics>
+    public List<CommuteMode> CommuteData = new List<CommuteMode>
     {
-        new Statistics { Browser = "Chrome", Users = 37 },
-        new Statistics { Browser = "UC Browser", Users = 17 },
-        new Statistics { Browser = "iPhone", Users = 19 },
-        new Statistics { Browser = "Others", Users = 4 },
-        new Statistics { Browser = "Opera", Users = 11 },
-        new Statistics { Browser = "Android", Users = 12 },
+        new CommuteMode { Mode = "Car", Share = 45 },
+        new CommuteMode { Mode = "Bus", Share = 20 },
+        new CommuteMode { Mode = "Train", Share = 15 },
+        new CommuteMode { Mode = "Bicycle", Share = 12 },
+        new CommuteMode { Mode = "Walk", Share = 8 },
     };
 }
-
 ```
 
 ![Blazor 3D Circular Chart - Excel and CSV](images/print-and-export/blazor-3d-circular-chart-excel-and-csv.webp)
 
 ### Allow download and Base64 output
 
-By default, the exported file is downloaded by the browser. Set `allowDownload` to `false` to skip the download prompt, and set `isBase64` to `true` to receive the content as a Base64 string. Handle the `ExportCompleted` event to read the result, which is available in the `DataUrl` and `Base64` properties of `CircularChart3DExportEventArgs`.
+By default, the exported file is downloaded by the browser. Set `allowDownload` to `false` to skip the download prompt, and set `isBase64` to `true` to receive the content as a Base64 string. Handle the `ExportCompleted` event to read the result, which is available in the `DataUrl` and `Base64` properties of `CircularChart3DExportedEventArgs`.
 
 ```cshtml
-
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
 @using Syncfusion.Blazor.Buttons
-
-<SfCircularChart3D @ref="Chart" ExportCompleted="@OnExportCompleted" Title="Mobile Browser Statistics">
+<SfCircularChart3D @ref="Chart" ExportCompleted="@OnExportCompleted" Depth="60" Tilt="-30" RotationAngle="40">
     <CircularChart3DSeriesCollection>
-        <CircularChart3DSeries DataSource="@StatisticsDetails" XName="Browser" YName="Users" Name="Browser">
+        <CircularChart3DSeries DataSource="@CommuteData" XName="Mode" YName="Share" Name="Commute">
         </CircularChart3DSeries>
     </CircularChart3DSeriesCollection>
-    <CircularChart3DLegendSettings Visible="true"></CircularChart3DLegendSettings>
 </SfCircularChart3D>
-
 <SfButton Content="Export" IsPrimary="true" CssClass="e-flat" @onclick="ExportChart"></SfButton>
-
 @code {
     private SfCircularChart3D Chart;
-
     private async Task ExportChart()
     {
-        await Chart.ExportAsync(ExportType.PNG, "BrowserStatistics", null, false, true);
+        await Chart.ExportAsync(ExportType.PNG, "CommuteChart", null, false, true);
     }
-
-    private void OnExportCompleted(CircularChart3DExportEventArgs args)
+    private void OnExportCompleted(CircularChart3DExportedEventArgs args)
     {
         // args.Base64 holds the Base64 string of the exported chart.
         // args.DataUrl holds the data URL when isBase64 is false.
     }
-
-    public class Statistics
+    public class CommuteMode
     {
-        public string Browser { get; set; }
-        public double Users { get; set; }
+        public string Mode { get; set; }
+        public double Share { get; set; }
     }
-
-    public List<Statistics> StatisticsDetails = new List<Statistics>
+    public List<CommuteMode> CommuteData = new List<CommuteMode>
     {
-        new Statistics { Browser = "Chrome", Users = 37 },
-        new Statistics { Browser = "UC Browser", Users = 17 },
-        new Statistics { Browser = "iPhone", Users = 19 },
-        new Statistics { Browser = "Others", Users = 4 },
-        new Statistics { Browser = "Opera", Users = 11 },
-        new Statistics { Browser = "Android", Users = 12 },
+        new CommuteMode { Mode = "Car", Share = 45 },
+        new CommuteMode { Mode = "Bus", Share = 20 },
+        new CommuteMode { Mode = "Train", Share = 15 },
+        new CommuteMode { Mode = "Bicycle", Share = 12 },
+        new CommuteMode { Mode = "Walk", Share = 8 },
     };
 }
-
 ```
 
 ![Blazor 3D Circular Chart - Base64 export without download](images/print-and-export/blazor-3d-circular-chart-allow-download-and-base64-output.webp)

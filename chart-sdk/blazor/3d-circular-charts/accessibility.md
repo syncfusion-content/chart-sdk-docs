@@ -70,36 +70,30 @@ In addition to standard ARIA attributes, the Blazor 3D Circular Chart component 
 * `SelectionPattern` and `HighlightPattern` - Applies tactile SVG fill patterns (`Dots`, `DiagonalForward`, `Crosshatch`, etc.) to selected and hovered slices to ensure non-color distinction.
 
 ```cshtml
-
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
-
-<SfCircularChart3D Title="Mobile Browser Statistics" AccessibilityDescription="3D circular chart illustrating mobile browser market shares for fiscal year 2026.">
+<SfCircularChart3D Depth="60" Tilt="-35" RotationAngle="20" AccessibilityDescription="3D pie chart showing the number of employees in each department.">
     <CircularChart3DSeriesCollection>
-        <CircularChart3DSeries DataSource="@StatisticsDetails" XName="Browser" YName="Users" Name="Browser">
+        <CircularChart3DSeries DataSource="@StaffData" XName="Department" YName="Employees" Name="Employees">
         </CircularChart3DSeries>
     </CircularChart3DSeriesCollection>
-    <CircularChart3DLegendSettings Visible="true" AccessibilityDescription="Interactive legend: select items to toggle corresponding 3D pie slices." />
+    <CircularChart3DLegendSettings Visible="true" AccessibilityDescription="Interactive legend: select items to toggle the corresponding departments." />
 </SfCircularChart3D>
-
 @code {
-    public class Statistics
+    public class DepartmentStaff
     {
-        public string Browser { get; set; }
-        public double Users { get; set; }
+        public string Department { get; set; }
+        public double Employees { get; set; }
     }
-
-    public List<Statistics> StatisticsDetails = new List<Statistics>
+    public List<DepartmentStaff> StaffData = new List<DepartmentStaff>
     {
-        new Statistics { Browser = "Chrome", Users = 37 },
-        new Statistics { Browser = "UC Browser", Users = 17 },
-        new Statistics { Browser = "iPhone", Users = 19 },
-        new Statistics { Browser = "Others", Users = 4 },
-        new Statistics { Browser = "Opera", Users = 11 },
-        new Statistics { Browser = "Android", Users = 12 },
+        new DepartmentStaff { Department = "Engineering", Employees = 120 },
+        new DepartmentStaff { Department = "Sales", Employees = 80 },
+        new DepartmentStaff { Department = "Support", Employees = 60 },
+        new DepartmentStaff { Department = "Marketing", Employees = 40 },
+        new DepartmentStaff { Department = "HR", Employees = 20 },
     };
 }
-
 ```
 
 ![Blazor 3D Circular Chart - WAI-ARIA attributes](images/accessibility/blazor-3d-circular-chart-wai-aria-attributes.webp)
@@ -118,36 +112,30 @@ Each slice polygon in the 3D Circular Chart is keyboard focusable (`tabindex="0"
 | <kbd>Enter</kbd> / <kbd>Space</kbd> (legend) | <kbd>Enter</kbd> / <kbd>Space</kbd> (legend) | Toggles the visibility of the slice represented by the focused legend item when `ToggleVisibility` is enabled. |
 
 ```cshtml
-
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
-
-<SfCircularChart3D Title="Mobile Browser Statistics" EnableSelection="true">
+<SfCircularChart3D Depth="60" Tilt="-40" RotationAngle="40" EnableSelection="true">
     <CircularChart3DSeriesCollection>
-        <CircularChart3DSeries DataSource="@StatisticsDetails" XName="Browser" YName="Users" Name="Browser">
+        <CircularChart3DSeries DataSource="@StaffData" XName="Department" YName="Employees" Name="Employees">
         </CircularChart3DSeries>
     </CircularChart3DSeriesCollection>
     <CircularChart3DLegendSettings Visible="true" TabIndex="0" ToggleVisibility="true" />
 </SfCircularChart3D>
-
 @code {
-    public class Statistics
+    public class DepartmentStaff
     {
-        public string Browser { get; set; }
-        public double Users { get; set; }
+        public string Department { get; set; }
+        public double Employees { get; set; }
     }
-
-    public List<Statistics> StatisticsDetails = new List<Statistics>
+    public List<DepartmentStaff> StaffData = new List<DepartmentStaff>
     {
-        new Statistics { Browser = "Chrome", Users = 37 },
-        new Statistics { Browser = "UC Browser", Users = 17 },
-        new Statistics { Browser = "iPhone", Users = 19 },
-        new Statistics { Browser = "Others", Users = 4 },
-        new Statistics { Browser = "Opera", Users = 11 },
-        new Statistics { Browser = "Android", Users = 12 },
+        new DepartmentStaff { Department = "Engineering", Employees = 120 },
+        new DepartmentStaff { Department = "Sales", Employees = 80 },
+        new DepartmentStaff { Department = "Support", Employees = 60 },
+        new DepartmentStaff { Department = "Marketing", Employees = 40 },
+        new DepartmentStaff { Department = "HR", Employees = 20 },
     };
 }
-
 ```
 
 ![Blazor 3D Circular Chart - Keyboard navigation](images/accessibility/blazor-3d-circular-chart-keyboard-navigation.webp)

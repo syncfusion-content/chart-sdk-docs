@@ -22,37 +22,31 @@ N> **Default values:** `Depth` is `50`, `Tilt` is `0`, `RotationAngle` is `0`, `
 The 3D Circular Chart ships with built-in themes that control the overall look and feel of the chart, including slice colors, fonts, backgrounds, and supporting elements such as tooltips and legends. Set `Theme` on `SfCircularChart3D` to one of the available Syncfusion themes, such as `Bootstrap5`, `Tailwind`, `Fluent2`, `Material3`, or `HighContrast`, to match the visual style of your application. The default value is `Bootstrap5`.
 
 ```cshtml
-
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
-
-<SfCircularChart3D Title="Mobile Browser Statistics" Theme="Theme.Fluent2">
+<SfCircularChart3D Depth="50" Tilt="-30" RotationAngle="20" Theme="Theme.Material3">
     <CircularChart3DSeriesCollection>
-        <CircularChart3DSeries DataSource="@StatisticsDetails" XName="Browser" YName="Users" Name="Browser">
+        <CircularChart3DSeries DataSource="@PowerSources" XName="Source" YName="Share" Name="Generation">
         </CircularChart3DSeries>
     </CircularChart3DSeriesCollection>
-
     <CircularChart3DLegendSettings Visible="true"></CircularChart3DLegendSettings>
 </SfCircularChart3D>
-
 @code {
-    public class Statistics
+    public class PowerSource
     {
-        public string Browser { get; set; }
-        public double Users { get; set; }
+        public string Source { get; set; }
+        public double Share { get; set; }
     }
-
-    public List<Statistics> StatisticsDetails = new List<Statistics>
+    public List<PowerSource> PowerSources = new List<PowerSource>
     {
-        new Statistics { Browser = "Chrome", Users = 37 },
-        new Statistics { Browser = "UC Browser", Users = 17 },
-        new Statistics { Browser = "iPhone", Users = 19 },
-        new Statistics { Browser = "Others", Users = 4 },
-        new Statistics { Browser = "Opera", Users = 11 },
-        new Statistics { Browser = "Android", Users = 12 },
+        new PowerSource { Source = "Natural Gas", Share = 38 },
+        new PowerSource { Source = "Nuclear", Share = 19 },
+        new PowerSource { Source = "Coal", Share = 16 },
+        new PowerSource { Source = "Wind", Share = 10 },
+        new PowerSource { Source = "Hydro", Share = 6 },
+        new PowerSource { Source = "Solar", Share = 11 },
     };
 }
-
 ```
 
 ![Blazor 3D Circular Chart - Built-in themes](images/appearance/blazor-3d-circular-chart-built-in-themes.webp)
@@ -66,38 +60,31 @@ The 3D Circular Chart applies colors from the active theme by default. Pass an a
 Set the `Palettes` property of `SfCircularChart3D` to apply the palette to all the series in the chart.
 
 ```cshtml
-
 @using Syncfusion.Blazor.Chart3D
-
-<SfCircularChart3D Title="Mobile Browser Statistics" Palettes="@Palettes">
+<SfCircularChart3D Depth="60" Tilt="-35" RotationAngle="30" Palettes="@Palettes">
     <CircularChart3DSeriesCollection>
-        <CircularChart3DSeries DataSource="@StatisticsDetails" XName="Browser" YName="Users" Name="Browser">
+        <CircularChart3DSeries DataSource="@PowerSources" XName="Source" YName="Share" Name="Generation">
         </CircularChart3DSeries>
     </CircularChart3DSeriesCollection>
-
     <CircularChart3DLegendSettings Visible="true"></CircularChart3DLegendSettings>
 </SfCircularChart3D>
-
 @code {
     private string[] Palettes = new string[] { "#61EFCD", "#CDDE1F", "#FEC200", "#CA765A", "#2485FA", "#F57D7D" };
-
-    public class Statistics
+    public class PowerSource
     {
-        public string Browser { get; set; }
-        public double Users { get; set; }
+        public string Source { get; set; }
+        public double Share { get; set; }
     }
-
-    public List<Statistics> StatisticsDetails = new List<Statistics>
+    public List<PowerSource> PowerSources = new List<PowerSource>
     {
-        new Statistics { Browser = "Chrome", Users = 37 },
-        new Statistics { Browser = "UC Browser", Users = 17 },
-        new Statistics { Browser = "iPhone", Users = 19 },
-        new Statistics { Browser = "Others", Users = 4 },
-        new Statistics { Browser = "Opera", Users = 11 },
-        new Statistics { Browser = "Android", Users = 12 },
+        new PowerSource { Source = "Natural Gas", Share = 38 },
+        new PowerSource { Source = "Nuclear", Share = 19 },
+        new PowerSource { Source = "Coal", Share = 16 },
+        new PowerSource { Source = "Wind", Share = 10 },
+        new PowerSource { Source = "Hydro", Share = 6 },
+        new PowerSource { Source = "Solar", Share = 11 },
     };
 }
-
 ```
 
 ![Blazor 3D Circular Chart - Chart-level palette](images/appearance/blazor-3d-circular-chart-chart-level-palette.webp)
@@ -107,38 +94,31 @@ Set the `Palettes` property of `SfCircularChart3D` to apply the palette to all t
 Set the `Palettes` property of `CircularChart3DSeries` to apply the palette to a specific series.
 
 ```cshtml
-
 @using Syncfusion.Blazor.Chart3D
-
-<SfCircularChart3D Title="Mobile Browser Statistics">
+<SfCircularChart3D Depth="60" Tilt="-40" RotationAngle="60">
     <CircularChart3DSeriesCollection>
-        <CircularChart3DSeries DataSource="@StatisticsDetails" XName="Browser" YName="Users" Name="Browser" Palettes="@Palettes">
+        <CircularChart3DSeries DataSource="@PowerSources" XName="Source" YName="Share" Name="Generation" Palettes="@Palettes">
         </CircularChart3DSeries>
     </CircularChart3DSeriesCollection>
-
     <CircularChart3DLegendSettings Visible="true"></CircularChart3DLegendSettings>
 </SfCircularChart3D>
-
 @code {
     private string[] Palettes = new string[] { "#498fff", "#ffa060", "#ff68b6", "#81e2a1", "#9c6bff", "#f2c94c" };
-
-    public class Statistics
+    public class PowerSource
     {
-        public string Browser { get; set; }
-        public double Users { get; set; }
+        public string Source { get; set; }
+        public double Share { get; set; }
     }
-
-    public List<Statistics> StatisticsDetails = new List<Statistics>
+    public List<PowerSource> PowerSources = new List<PowerSource>
     {
-        new Statistics { Browser = "Chrome", Users = 37 },
-        new Statistics { Browser = "UC Browser", Users = 17 },
-        new Statistics { Browser = "iPhone", Users = 19 },
-        new Statistics { Browser = "Others", Users = 4 },
-        new Statistics { Browser = "Opera", Users = 11 },
-        new Statistics { Browser = "Android", Users = 12 },
+        new PowerSource { Source = "Natural Gas", Share = 38 },
+        new PowerSource { Source = "Nuclear", Share = 19 },
+        new PowerSource { Source = "Coal", Share = 16 },
+        new PowerSource { Source = "Wind", Share = 10 },
+        new PowerSource { Source = "Hydro", Share = 6 },
+        new PowerSource { Source = "Solar", Share = 11 },
     };
 }
-
 ```
 
 ![Blazor 3D Circular Chart - Series-level palette](images/appearance/blazor-3d-circular-chart-series-level-palette.webp)
@@ -148,36 +128,29 @@ Set the `Palettes` property of `CircularChart3DSeries` to apply the palette to a
 Use the `Width` and `Height` properties of `SfCircularChart3D` to set the size of the chart in pixels (for example, `"600px"`) or as a percentage of the parent element (for example, `"100%"`). The default value of both properties is `100%`. A percentage height needs a parent element with a definite height; otherwise, a height of `450` pixels is used. Changing either value at runtime re-measures and re-renders the chart.
 
 ```cshtml
-
 @using Syncfusion.Blazor.Chart3D
-
-<SfCircularChart3D Title="Mobile Browser Statistics" Width="600px" Height="400px">
+<SfCircularChart3D Depth="50" Tilt="-30" RotationAngle="0" Width="600px" Height="400px">
     <CircularChart3DSeriesCollection>
-        <CircularChart3DSeries DataSource="@StatisticsDetails" XName="Browser" YName="Users" Name="Browser">
+        <CircularChart3DSeries DataSource="@PowerSources" XName="Source" YName="Share" Name="Generation">
         </CircularChart3DSeries>
     </CircularChart3DSeriesCollection>
-
-    <CircularChart3DLegendSettings Visible="true"></CircularChart3DLegendSettings>
 </SfCircularChart3D>
-
 @code {
-    public class Statistics
+    public class PowerSource
     {
-        public string Browser { get; set; }
-        public double Users { get; set; }
+        public string Source { get; set; }
+        public double Share { get; set; }
     }
-
-    public List<Statistics> StatisticsDetails = new List<Statistics>
+    public List<PowerSource> PowerSources = new List<PowerSource>
     {
-        new Statistics { Browser = "Chrome", Users = 37 },
-        new Statistics { Browser = "UC Browser", Users = 17 },
-        new Statistics { Browser = "iPhone", Users = 19 },
-        new Statistics { Browser = "Others", Users = 4 },
-        new Statistics { Browser = "Opera", Users = 11 },
-        new Statistics { Browser = "Android", Users = 12 },
+        new PowerSource { Source = "Natural Gas", Share = 38 },
+        new PowerSource { Source = "Nuclear", Share = 19 },
+        new PowerSource { Source = "Coal", Share = 16 },
+        new PowerSource { Source = "Wind", Share = 10 },
+        new PowerSource { Source = "Hydro", Share = 6 },
+        new PowerSource { Source = "Solar", Share = 11 },
     };
 }
-
 ```
 
 ![Blazor 3D Circular Chart - Chart size](images/appearance/blazor-3d-circular-chart-chart-size.webp)
@@ -191,36 +164,29 @@ Use the following properties of `SfCircularChart3D` to configure the chart conta
 * `TabIndex`: Sets the tab order of the chart container for keyboard navigation. The default value is 0.
 
 ```cshtml
-
 @using Syncfusion.Blazor.Chart3D
-
-<SfCircularChart3D ID="browserChart" Title="Mobile Browser Statistics" CustomClass="browser-chart" TabIndex="0">
+<SfCircularChart3D ID="powerChart" Depth="40" Tilt="-25" RotationAngle="15" CustomClass="power-chart" TabIndex="0">
     <CircularChart3DSeriesCollection>
-        <CircularChart3DSeries DataSource="@StatisticsDetails" XName="Browser" YName="Users" Name="Browser">
+        <CircularChart3DSeries DataSource="@PowerSources" XName="Source" YName="Share" Name="Generation">
         </CircularChart3DSeries>
     </CircularChart3DSeriesCollection>
-
-    <CircularChart3DLegendSettings Visible="true"></CircularChart3DLegendSettings>
 </SfCircularChart3D>
-
 @code {
-    public class Statistics
+    public class PowerSource
     {
-        public string Browser { get; set; }
-        public double Users { get; set; }
+        public string Source { get; set; }
+        public double Share { get; set; }
     }
-
-    public List<Statistics> StatisticsDetails = new List<Statistics>
+    public List<PowerSource> PowerSources = new List<PowerSource>
     {
-        new Statistics { Browser = "Chrome", Users = 37 },
-        new Statistics { Browser = "UC Browser", Users = 17 },
-        new Statistics { Browser = "iPhone", Users = 19 },
-        new Statistics { Browser = "Others", Users = 4 },
-        new Statistics { Browser = "Opera", Users = 11 },
-        new Statistics { Browser = "Android", Users = 12 },
+        new PowerSource { Source = "Natural Gas", Share = 38 },
+        new PowerSource { Source = "Nuclear", Share = 19 },
+        new PowerSource { Source = "Coal", Share = 16 },
+        new PowerSource { Source = "Wind", Share = 10 },
+        new PowerSource { Source = "Hydro", Share = 6 },
+        new PowerSource { Source = "Solar", Share = 11 },
     };
 }
-
 ```
 
 ![Blazor 3D Circular Chart - Chart element attributes](images/appearance/blazor-3d-circular-chart-chart-element-attributes.webp)
@@ -230,36 +196,29 @@ Use the following properties of `SfCircularChart3D` to configure the chart conta
 Use the `Background` property of `SfCircularChart3D` to set the background color of the chart area. Any valid CSS color value is accepted, including named colors, hexadecimal values, RGB values, and RGBA values. The default value is an empty string, which uses the background resolved from the active theme.
 
 ```cshtml
-
 @using Syncfusion.Blazor.Chart3D
-
-<SfCircularChart3D Title="Mobile Browser Statistics" Background="#e6f2ff">
+<SfCircularChart3D Depth="50" Tilt="-30" RotationAngle="25" Background="#e6f2ff">
     <CircularChart3DSeriesCollection>
-        <CircularChart3DSeries DataSource="@StatisticsDetails" XName="Browser" YName="Users" Name="Browser">
+        <CircularChart3DSeries DataSource="@PowerSources" XName="Source" YName="Share" Name="Generation">
         </CircularChart3DSeries>
     </CircularChart3DSeriesCollection>
-
-    <CircularChart3DLegendSettings Visible="true"></CircularChart3DLegendSettings>
 </SfCircularChart3D>
-
 @code {
-    public class Statistics
+    public class PowerSource
     {
-        public string Browser { get; set; }
-        public double Users { get; set; }
+        public string Source { get; set; }
+        public double Share { get; set; }
     }
-
-    public List<Statistics> StatisticsDetails = new List<Statistics>
+    public List<PowerSource> PowerSources = new List<PowerSource>
     {
-        new Statistics { Browser = "Chrome", Users = 37 },
-        new Statistics { Browser = "UC Browser", Users = 17 },
-        new Statistics { Browser = "iPhone", Users = 19 },
-        new Statistics { Browser = "Others", Users = 4 },
-        new Statistics { Browser = "Opera", Users = 11 },
-        new Statistics { Browser = "Android", Users = 12 },
+        new PowerSource { Source = "Natural Gas", Share = 38 },
+        new PowerSource { Source = "Nuclear", Share = 19 },
+        new PowerSource { Source = "Coal", Share = 16 },
+        new PowerSource { Source = "Wind", Share = 10 },
+        new PowerSource { Source = "Hydro", Share = 6 },
+        new PowerSource { Source = "Solar", Share = 11 },
     };
 }
-
 ```
 
 ![Blazor 3D Circular Chart - Background color](images/appearance/blazor-3d-circular-chart-background-color.webp)
@@ -269,36 +228,29 @@ Use the `Background` property of `SfCircularChart3D` to set the background color
 Use the `BackgroundImage` property of `SfCircularChart3D` to render an image behind the chart content by providing the image URL.
 
 ```cshtml
-
 @using Syncfusion.Blazor.Chart3D
-
-<SfCircularChart3D Title="Mobile Browser Statistics" BackgroundImage="images/background.png">
+<SfCircularChart3D Depth="60" Tilt="-35" RotationAngle="25" BackgroundImage="images/background.png">
     <CircularChart3DSeriesCollection>
-        <CircularChart3DSeries DataSource="@StatisticsDetails" XName="Browser" YName="Users" Name="Browser">
+        <CircularChart3DSeries DataSource="@PowerSources" XName="Source" YName="Share" Name="Generation">
         </CircularChart3DSeries>
     </CircularChart3DSeriesCollection>
-
-    <CircularChart3DLegendSettings Visible="true"></CircularChart3DLegendSettings>
 </SfCircularChart3D>
-
 @code {
-    public class Statistics
+    public class PowerSource
     {
-        public string Browser { get; set; }
-        public double Users { get; set; }
+        public string Source { get; set; }
+        public double Share { get; set; }
     }
-
-    public List<Statistics> StatisticsDetails = new List<Statistics>
+    public List<PowerSource> PowerSources = new List<PowerSource>
     {
-        new Statistics { Browser = "Chrome", Users = 37 },
-        new Statistics { Browser = "UC Browser", Users = 17 },
-        new Statistics { Browser = "iPhone", Users = 19 },
-        new Statistics { Browser = "Others", Users = 4 },
-        new Statistics { Browser = "Opera", Users = 11 },
-        new Statistics { Browser = "Android", Users = 12 },
+        new PowerSource { Source = "Natural Gas", Share = 38 },
+        new PowerSource { Source = "Nuclear", Share = 19 },
+        new PowerSource { Source = "Coal", Share = 16 },
+        new PowerSource { Source = "Wind", Share = 10 },
+        new PowerSource { Source = "Hydro", Share = 6 },
+        new PowerSource { Source = "Solar", Share = 11 },
     };
 }
-
 ```
 
 ![Blazor 3D Circular Chart - Background image](images/appearance/blazor-3d-circular-chart-background-image.webp)
@@ -308,37 +260,30 @@ Use the `BackgroundImage` property of `SfCircularChart3D` to render an image beh
 Add a visible border around the chart area using the `CircularChart3DBorder` child component. Set the `Color` and `Width` of the border; the border is rendered only when `Width` is greater than `0`. The default value of `Color` is an empty string, which renders a transparent border, and the default value of `Width` is `0`.
 
 ```cshtml
-
 @using Syncfusion.Blazor.Chart3D
-
-<SfCircularChart3D Title="Mobile Browser Statistics">
+<SfCircularChart3D Depth="60" Tilt="-40" RotationAngle="40">
     <CircularChart3DBorder Color="#498fff" Width="2"></CircularChart3DBorder>
     <CircularChart3DSeriesCollection>
-        <CircularChart3DSeries DataSource="@StatisticsDetails" XName="Browser" YName="Users" Name="Browser">
+        <CircularChart3DSeries DataSource="@PowerSources" XName="Source" YName="Share" Name="Generation">
         </CircularChart3DSeries>
     </CircularChart3DSeriesCollection>
-
-    <CircularChart3DLegendSettings Visible="true"></CircularChart3DLegendSettings>
 </SfCircularChart3D>
-
 @code {
-    public class Statistics
+    public class PowerSource
     {
-        public string Browser { get; set; }
-        public double Users { get; set; }
+        public string Source { get; set; }
+        public double Share { get; set; }
     }
-
-    public List<Statistics> StatisticsDetails = new List<Statistics>
+    public List<PowerSource> PowerSources = new List<PowerSource>
     {
-        new Statistics { Browser = "Chrome", Users = 37 },
-        new Statistics { Browser = "UC Browser", Users = 17 },
-        new Statistics { Browser = "iPhone", Users = 19 },
-        new Statistics { Browser = "Others", Users = 4 },
-        new Statistics { Browser = "Opera", Users = 11 },
-        new Statistics { Browser = "Android", Users = 12 },
+        new PowerSource { Source = "Natural Gas", Share = 38 },
+        new PowerSource { Source = "Nuclear", Share = 19 },
+        new PowerSource { Source = "Coal", Share = 16 },
+        new PowerSource { Source = "Wind", Share = 10 },
+        new PowerSource { Source = "Hydro", Share = 6 },
+        new PowerSource { Source = "Solar", Share = 11 },
     };
 }
-
 ```
 
 ![Blazor 3D Circular Chart - Chart border](images/appearance/blazor-3d-circular-chart-chart-border.webp)
@@ -348,37 +293,30 @@ Add a visible border around the chart area using the `CircularChart3DBorder` chi
 Use the `CircularChart3DMargin` child component to control the spacing between the 3D Circular Chart content and the edges of its container. Margins are specified independently for the `Left`, `Right`, `Top`, and `Bottom` sides, in pixels. The default value is `10` on each side.
 
 ```cshtml
-
 @using Syncfusion.Blazor.Chart3D
-
-<SfCircularChart3D Title="Mobile Browser Statistics">
+<SfCircularChart3D Depth="50" Tilt="-30" RotationAngle="35">
     <CircularChart3DMargin Left="30" Right="30" Top="20" Bottom="20"></CircularChart3DMargin>
     <CircularChart3DSeriesCollection>
-        <CircularChart3DSeries DataSource="@StatisticsDetails" XName="Browser" YName="Users" Name="Browser">
+        <CircularChart3DSeries DataSource="@PowerSources" XName="Source" YName="Share" Name="Generation">
         </CircularChart3DSeries>
     </CircularChart3DSeriesCollection>
-
-    <CircularChart3DLegendSettings Visible="true"></CircularChart3DLegendSettings>
 </SfCircularChart3D>
-
 @code {
-    public class Statistics
+    public class PowerSource
     {
-        public string Browser { get; set; }
-        public double Users { get; set; }
+        public string Source { get; set; }
+        public double Share { get; set; }
     }
-
-    public List<Statistics> StatisticsDetails = new List<Statistics>
+    public List<PowerSource> PowerSources = new List<PowerSource>
     {
-        new Statistics { Browser = "Chrome", Users = 37 },
-        new Statistics { Browser = "UC Browser", Users = 17 },
-        new Statistics { Browser = "iPhone", Users = 19 },
-        new Statistics { Browser = "Others", Users = 4 },
-        new Statistics { Browser = "Opera", Users = 11 },
-        new Statistics { Browser = "Android", Users = 12 },
+        new PowerSource { Source = "Natural Gas", Share = 38 },
+        new PowerSource { Source = "Nuclear", Share = 19 },
+        new PowerSource { Source = "Coal", Share = 16 },
+        new PowerSource { Source = "Wind", Share = 10 },
+        new PowerSource { Source = "Hydro", Share = 6 },
+        new PowerSource { Source = "Solar", Share = 11 },
     };
 }
-
 ```
 
 ![Blazor 3D Circular Chart - Chart margin](images/appearance/blazor-3d-circular-chart-chart-margin.webp)
@@ -392,36 +330,29 @@ The 3D view of the chart is controlled by the `Depth`, `Tilt`, and `RotationAngl
 * `RotationAngle`: Specifies the rotation angle in degrees about the central axis. The default value is `0`.
 
 ```cshtml
-
 @using Syncfusion.Blazor.Chart3D
-
-<SfCircularChart3D Title="Mobile Browser Statistics" Depth="50" Tilt="-30" RotationAngle="20">
+<SfCircularChart3D Depth="100" Tilt="-50" RotationAngle="40">
     <CircularChart3DSeriesCollection>
-        <CircularChart3DSeries DataSource="@StatisticsDetails" XName="Browser" YName="Users" Name="Browser">
+        <CircularChart3DSeries DataSource="@PowerSources" XName="Source" YName="Share" Name="Generation">
         </CircularChart3DSeries>
     </CircularChart3DSeriesCollection>
-
-    <CircularChart3DLegendSettings Visible="true"></CircularChart3DLegendSettings>
 </SfCircularChart3D>
-
 @code {
-    public class Statistics
+    public class PowerSource
     {
-        public string Browser { get; set; }
-        public double Users { get; set; }
+        public string Source { get; set; }
+        public double Share { get; set; }
     }
-
-    public List<Statistics> StatisticsDetails = new List<Statistics>
+    public List<PowerSource> PowerSources = new List<PowerSource>
     {
-        new Statistics { Browser = "Chrome", Users = 37 },
-        new Statistics { Browser = "UC Browser", Users = 17 },
-        new Statistics { Browser = "iPhone", Users = 19 },
-        new Statistics { Browser = "Others", Users = 4 },
-        new Statistics { Browser = "Opera", Users = 11 },
-        new Statistics { Browser = "Android", Users = 12 },
+        new PowerSource { Source = "Natural Gas", Share = 38 },
+        new PowerSource { Source = "Nuclear", Share = 19 },
+        new PowerSource { Source = "Coal", Share = 16 },
+        new PowerSource { Source = "Wind", Share = 10 },
+        new PowerSource { Source = "Hydro", Share = 6 },
+        new PowerSource { Source = "Solar", Share = 11 },
     };
 }
-
 ```
 
 ![Blazor 3D Circular Chart - Depth, tilt, and rotation angle](images/appearance/blazor-3d-circular-chart-depth-tilt-and-rotation-angle.webp)
@@ -431,36 +362,29 @@ The 3D view of the chart is controlled by the `Depth`, `Tilt`, and `RotationAngl
 The chart can be rotated and tilted at runtime by using mouse or touch interaction. Set the `EnableRotation` property of `SfCircularChart3D` to `true` to enable this. Dragging horizontally changes the rotation angle, and dragging vertically changes the tilt angle. The default value is `false`.
 
 ```cshtml
-
 @using Syncfusion.Blazor.Chart3D
-
-<SfCircularChart3D Title="Mobile Browser Statistics" EnableRotation="true">
+<SfCircularChart3D Depth="70" Tilt="-30" RotationAngle="0" EnableRotation="true">
     <CircularChart3DSeriesCollection>
-        <CircularChart3DSeries DataSource="@StatisticsDetails" XName="Browser" YName="Users" Name="Browser">
+        <CircularChart3DSeries DataSource="@PowerSources" XName="Source" YName="Share" Name="Generation">
         </CircularChart3DSeries>
     </CircularChart3DSeriesCollection>
-
-    <CircularChart3DLegendSettings Visible="true"></CircularChart3DLegendSettings>
 </SfCircularChart3D>
-
 @code {
-    public class Statistics
+    public class PowerSource
     {
-        public string Browser { get; set; }
-        public double Users { get; set; }
+        public string Source { get; set; }
+        public double Share { get; set; }
     }
-
-    public List<Statistics> StatisticsDetails = new List<Statistics>
+    public List<PowerSource> PowerSources = new List<PowerSource>
     {
-        new Statistics { Browser = "Chrome", Users = 37 },
-        new Statistics { Browser = "UC Browser", Users = 17 },
-        new Statistics { Browser = "iPhone", Users = 19 },
-        new Statistics { Browser = "Others", Users = 4 },
-        new Statistics { Browser = "Opera", Users = 11 },
-        new Statistics { Browser = "Android", Users = 12 },
+        new PowerSource { Source = "Natural Gas", Share = 38 },
+        new PowerSource { Source = "Nuclear", Share = 19 },
+        new PowerSource { Source = "Coal", Share = 16 },
+        new PowerSource { Source = "Wind", Share = 10 },
+        new PowerSource { Source = "Hydro", Share = 6 },
+        new PowerSource { Source = "Solar", Share = 11 },
     };
 }
-
 ```
 
 ![Blazor 3D Circular Chart - Interactive 3D rotation](images/appearance/blazor-3d-circular-chart-interactive-3d-rotation.gif)
@@ -475,37 +399,30 @@ Slices can be moved outward from the center to emphasize them. Configure this be
 * `ExplodeOffset`: Specifies the distance, in percentage or pixels, by which the exploded slices are moved. The default value is `30%`.
 
 ```cshtml
-
 @using Syncfusion.Blazor.Chart3D
-
-<SfCircularChart3D Title="Mobile Browser Statistics">
+<SfCircularChart3D Depth="60" Tilt="-35" RotationAngle="30">
     <CircularChart3DSeriesCollection>
-        <CircularChart3DSeries DataSource="@StatisticsDetails" XName="Browser" YName="Users" Name="Browser"
+        <CircularChart3DSeries DataSource="@PowerSources" XName="Source" YName="Share" Name="Generation"
                                Explode="true" ExplodeIndex="0" ExplodeOffset="20%">
         </CircularChart3DSeries>
     </CircularChart3DSeriesCollection>
-
-    <CircularChart3DLegendSettings Visible="true"></CircularChart3DLegendSettings>
 </SfCircularChart3D>
-
 @code {
-    public class Statistics
+    public class PowerSource
     {
-        public string Browser { get; set; }
-        public double Users { get; set; }
+        public string Source { get; set; }
+        public double Share { get; set; }
     }
-
-    public List<Statistics> StatisticsDetails = new List<Statistics>
+    public List<PowerSource> PowerSources = new List<PowerSource>
     {
-        new Statistics { Browser = "Chrome", Users = 37 },
-        new Statistics { Browser = "UC Browser", Users = 17 },
-        new Statistics { Browser = "iPhone", Users = 19 },
-        new Statistics { Browser = "Others", Users = 4 },
-        new Statistics { Browser = "Opera", Users = 11 },
-        new Statistics { Browser = "Android", Users = 12 },
+        new PowerSource { Source = "Natural Gas", Share = 38 },
+        new PowerSource { Source = "Nuclear", Share = 19 },
+        new PowerSource { Source = "Coal", Share = 16 },
+        new PowerSource { Source = "Wind", Share = 10 },
+        new PowerSource { Source = "Hydro", Share = 6 },
+        new PowerSource { Source = "Solar", Share = 11 },
     };
 }
-
 ```
 
 ![Blazor 3D Circular Chart - Slice explosion](images/appearance/blazor-3d-circular-chart-slice-explosion.webp)
@@ -515,36 +432,29 @@ Slices can be moved outward from the center to emphasize them. Configure this be
 Use the `EnableAnimation` property of `SfCircularChart3D` to enable or disable the initial sweep animation that plays when the chart renders for the first time. The default value is `true`. The animation is skipped automatically when the user's system prefers reduced motion.
 
 ```cshtml
-
 @using Syncfusion.Blazor.Chart3D
-
-<SfCircularChart3D Title="Mobile Browser Statistics" EnableAnimation="false">
+<SfCircularChart3D Depth="50" Tilt="-30" RotationAngle="20" EnableAnimation="false">
     <CircularChart3DSeriesCollection>
-        <CircularChart3DSeries DataSource="@StatisticsDetails" XName="Browser" YName="Users" Name="Browser">
+        <CircularChart3DSeries DataSource="@PowerSources" XName="Source" YName="Share" Name="Generation">
         </CircularChart3DSeries>
     </CircularChart3DSeriesCollection>
-
-    <CircularChart3DLegendSettings Visible="true"></CircularChart3DLegendSettings>
 </SfCircularChart3D>
-
 @code {
-    public class Statistics
+    public class PowerSource
     {
-        public string Browser { get; set; }
-        public double Users { get; set; }
+        public string Source { get; set; }
+        public double Share { get; set; }
     }
-
-    public List<Statistics> StatisticsDetails = new List<Statistics>
+    public List<PowerSource> PowerSources = new List<PowerSource>
     {
-        new Statistics { Browser = "Chrome", Users = 37 },
-        new Statistics { Browser = "UC Browser", Users = 17 },
-        new Statistics { Browser = "iPhone", Users = 19 },
-        new Statistics { Browser = "Others", Users = 4 },
-        new Statistics { Browser = "Opera", Users = 11 },
-        new Statistics { Browser = "Android", Users = 12 },
+        new PowerSource { Source = "Natural Gas", Share = 38 },
+        new PowerSource { Source = "Nuclear", Share = 19 },
+        new PowerSource { Source = "Coal", Share = 16 },
+        new PowerSource { Source = "Wind", Share = 10 },
+        new PowerSource { Source = "Hydro", Share = 6 },
+        new PowerSource { Source = "Solar", Share = 11 },
     };
 }
-
 ```
 
 ![Blazor 3D Circular Chart - Animation](images/appearance/blazor-3d-circular-chart-animation.webp)
@@ -558,37 +468,30 @@ Use the `CircularChart3DAnimation` child component of `CircularChart3DSeries` to
 * `Delay`: Specifies the delay, in milliseconds, before the animation starts. The default value is `0`.
 
 ```cshtml
-
 @using Syncfusion.Blazor.Chart3D
-
-<SfCircularChart3D Title="Mobile Browser Statistics">
+<SfCircularChart3D Depth="50" Tilt="-30" RotationAngle="20">
     <CircularChart3DSeriesCollection>
-        <CircularChart3DSeries DataSource="@StatisticsDetails" XName="Browser" YName="Users" Name="Browser">
+        <CircularChart3DSeries DataSource="@PowerSources" XName="Source" YName="Share" Name="Generation">
             <CircularChart3DAnimation Enable="true" Duration="2000" Delay="500"></CircularChart3DAnimation>
         </CircularChart3DSeries>
     </CircularChart3DSeriesCollection>
-
-    <CircularChart3DLegendSettings Visible="true"></CircularChart3DLegendSettings>
 </SfCircularChart3D>
-
 @code {
-    public class Statistics
+    public class PowerSource
     {
-        public string Browser { get; set; }
-        public double Users { get; set; }
+        public string Source { get; set; }
+        public double Share { get; set; }
     }
-
-    public List<Statistics> StatisticsDetails = new List<Statistics>
+    public List<PowerSource> PowerSources = new List<PowerSource>
     {
-        new Statistics { Browser = "Chrome", Users = 37 },
-        new Statistics { Browser = "UC Browser", Users = 17 },
-        new Statistics { Browser = "iPhone", Users = 19 },
-        new Statistics { Browser = "Others", Users = 4 },
-        new Statistics { Browser = "Opera", Users = 11 },
-        new Statistics { Browser = "Android", Users = 12 },
+        new PowerSource { Source = "Natural Gas", Share = 38 },
+        new PowerSource { Source = "Nuclear", Share = 19 },
+        new PowerSource { Source = "Coal", Share = 16 },
+        new PowerSource { Source = "Wind", Share = 10 },
+        new PowerSource { Source = "Hydro", Share = 6 },
+        new PowerSource { Source = "Solar", Share = 11 },
     };
 }
-
 ```
 
 ![Blazor 3D Circular Chart - Series animation settings](images/appearance/blazor-3d-circular-chart-series-animation-settings.gif)
@@ -598,36 +501,29 @@ Use the `CircularChart3DAnimation` child component of `CircularChart3DSeries` to
 The 3D Circular Chart exposes a chart heading through the `Title` property and an optional secondary line through the `SubTitle` property on `SfCircularChart3D`. These strings default to empty, so the chart renders without a heading unless one is supplied. Use title text to identify the data being shown and subtitle text to add a reporting period, source, or other context.
 
 ```cshtml
-
 @using Syncfusion.Blazor.Chart3D
-
-<SfCircularChart3D Title="Mobile Browser Statistics" SubTitle="Market share by users">
+<SfCircularChart3D Title="Electricity Generation by Source" SubTitle="Share of total generation (%)" Depth="60" Tilt="-35" RotationAngle="20">
     <CircularChart3DSeriesCollection>
-        <CircularChart3DSeries DataSource="@StatisticsDetails" XName="Browser" YName="Users" Name="Browser">
+        <CircularChart3DSeries DataSource="@PowerSources" XName="Source" YName="Share" Name="Generation">
         </CircularChart3DSeries>
     </CircularChart3DSeriesCollection>
-
-    <CircularChart3DLegendSettings Visible="true"></CircularChart3DLegendSettings>
 </SfCircularChart3D>
-
 @code {
-    public class Statistics
+    public class PowerSource
     {
-        public string Browser { get; set; }
-        public double Users { get; set; }
+        public string Source { get; set; }
+        public double Share { get; set; }
     }
-
-    public List<Statistics> StatisticsDetails = new List<Statistics>
+    public List<PowerSource> PowerSources = new List<PowerSource>
     {
-        new Statistics { Browser = "Chrome", Users = 37 },
-        new Statistics { Browser = "UC Browser", Users = 17 },
-        new Statistics { Browser = "iPhone", Users = 19 },
-        new Statistics { Browser = "Others", Users = 4 },
-        new Statistics { Browser = "Opera", Users = 11 },
-        new Statistics { Browser = "Android", Users = 12 },
+        new PowerSource { Source = "Natural Gas", Share = 38 },
+        new PowerSource { Source = "Nuclear", Share = 19 },
+        new PowerSource { Source = "Coal", Share = 16 },
+        new PowerSource { Source = "Wind", Share = 10 },
+        new PowerSource { Source = "Hydro", Share = 6 },
+        new PowerSource { Source = "Solar", Share = 11 },
     };
 }
-
 ```
 
 ![Blazor 3D Circular Chart - Title and subtitle](images/appearance/blazor-3d-circular-chart-title-and-subtitle.webp)
@@ -661,38 +557,31 @@ In the `CircularChart3DSubTitleStyle`:
 * `Opacity`: Specifies the opacity of the subtitle text. The default value is `1`.
 
 ```cshtml
-
 @using Syncfusion.Blazor.Chart3D
-
-<SfCircularChart3D Title="Mobile Browser Statistics" SubTitle="Market share by users">
+<SfCircularChart3D Title="Electricity Generation by Source" SubTitle="Share of total generation (%)" Depth="60" Tilt="-35" RotationAngle="20">
     <CircularChart3DTitleStyle Size="22px" Color="#2c3e50" FontFamily="Segoe UI" FontWeight="Bold" FontStyle="normal"></CircularChart3DTitleStyle>
     <CircularChart3DSubTitleStyle Size="14px" Color="#7f8c8d" FontFamily="Arial, sans-serif" FontWeight="600" FontStyle="normal"></CircularChart3DSubTitleStyle>
     <CircularChart3DSeriesCollection>
-        <CircularChart3DSeries DataSource="@StatisticsDetails" XName="Browser" YName="Users" Name="Browser">
+        <CircularChart3DSeries DataSource="@PowerSources" XName="Source" YName="Share" Name="Generation">
         </CircularChart3DSeries>
     </CircularChart3DSeriesCollection>
-
-    <CircularChart3DLegendSettings Visible="true"></CircularChart3DLegendSettings>
 </SfCircularChart3D>
-
 @code {
-    public class Statistics
+    public class PowerSource
     {
-        public string Browser { get; set; }
-        public double Users { get; set; }
+        public string Source { get; set; }
+        public double Share { get; set; }
     }
-
-    public List<Statistics> StatisticsDetails = new List<Statistics>
+    public List<PowerSource> PowerSources = new List<PowerSource>
     {
-        new Statistics { Browser = "Chrome", Users = 37 },
-        new Statistics { Browser = "UC Browser", Users = 17 },
-        new Statistics { Browser = "iPhone", Users = 19 },
-        new Statistics { Browser = "Others", Users = 4 },
-        new Statistics { Browser = "Opera", Users = 11 },
-        new Statistics { Browser = "Android", Users = 12 },
+        new PowerSource { Source = "Natural Gas", Share = 38 },
+        new PowerSource { Source = "Nuclear", Share = 19 },
+        new PowerSource { Source = "Coal", Share = 16 },
+        new PowerSource { Source = "Wind", Share = 10 },
+        new PowerSource { Source = "Hydro", Share = 6 },
+        new PowerSource { Source = "Solar", Share = 11 },
     };
 }
-
 ```
 
 ![Blazor 3D Circular Chart with custom title and subtitle styling](images/appearance/blazor-3d-circular-chart-title-subtitle-custom.webp)

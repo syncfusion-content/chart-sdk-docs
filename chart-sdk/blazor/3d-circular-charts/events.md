@@ -42,40 +42,34 @@ The `CircularChart3DLoadedEventArgs` provides the following properties:
 * `Name`: The name of the event.
 
 ```cshtml
-
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
-
-<SfCircularChart3D Title="Mobile Browser Statistics" Loaded="@OnLoaded">
+<SfCircularChart3D Depth="50" Tilt="-30" RotationAngle="20" Loaded="@OnLoaded">
     <CircularChart3DSeriesCollection>
-        <CircularChart3DSeries DataSource="@StatisticsDetails" XName="Browser" YName="Users" Name="Browser">
+        <CircularChart3DSeries DataSource="@OsShareData" XName="System" YName="Share" Name="Share">
         </CircularChart3DSeries>
     </CircularChart3DSeriesCollection>
 </SfCircularChart3D>
-
 @code {
     public void OnLoaded(CircularChart3DLoadedEventArgs args)
     {
         // The chart is rendered and ready to use.
     }
-
-    public class Statistics
+    public class OsShare
     {
-        public string Browser { get; set; }
-        public double Users { get; set; }
+        public string System { get; set; }
+        public double Share { get; set; }
     }
-
-    public List<Statistics> StatisticsDetails = new List<Statistics>
+    public List<OsShare> OsShareData = new List<OsShare>
     {
-        new Statistics { Browser = "Chrome", Users = 37 },
-        new Statistics { Browser = "UC Browser", Users = 17 },
-        new Statistics { Browser = "iPhone", Users = 19 },
-        new Statistics { Browser = "Others", Users = 4 },
-        new Statistics { Browser = "Opera", Users = 11 },
-        new Statistics { Browser = "Android", Users = 12 },
+        new OsShare { System = "Android", Share = 43 },
+        new OsShare { System = "iOS", Share = 28 },
+        new OsShare { System = "Windows", Share = 9 },
+        new OsShare { System = "Linux", Share = 4 },
+        new OsShare { System = "HarmonyOS", Share = 6 },
+        new OsShare { System = "Others", Share = 10 },
     };
 }
-
 ```
 
 ![Blazor 3D Circular Chart - Loaded](images/events/blazor-3d-circular-chart-created.webp)
@@ -91,40 +85,34 @@ The `CircularChart3DResizedEventArgs` provides the following properties:
 * `CurrentSize`: The size of the chart after the change.
 
 ```cshtml
-
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
-
-<SfCircularChart3D Title="Mobile Browser Statistics" SizeChanged="@OnSizeChanged">
+<SfCircularChart3D Depth="50" Tilt="-35" RotationAngle="40" SizeChanged="@OnSizeChanged">
     <CircularChart3DSeriesCollection>
-        <CircularChart3DSeries DataSource="@StatisticsDetails" XName="Browser" YName="Users" Name="Browser">
+        <CircularChart3DSeries DataSource="@OsShareData" XName="System" YName="Share" Name="Share">
         </CircularChart3DSeries>
     </CircularChart3DSeriesCollection>
 </SfCircularChart3D>
-
 @code {
     public void OnSizeChanged(CircularChart3DResizedEventArgs args)
     {
         // Compare args.PreviousSize and args.CurrentSize to adapt the layout.
     }
-
-    public class Statistics
+    public class OsShare
     {
-        public string Browser { get; set; }
-        public double Users { get; set; }
+        public string System { get; set; }
+        public double Share { get; set; }
     }
-
-    public List<Statistics> StatisticsDetails = new List<Statistics>
+    public List<OsShare> OsShareData = new List<OsShare>
     {
-        new Statistics { Browser = "Chrome", Users = 37 },
-        new Statistics { Browser = "UC Browser", Users = 17 },
-        new Statistics { Browser = "iPhone", Users = 19 },
-        new Statistics { Browser = "Others", Users = 4 },
-        new Statistics { Browser = "Opera", Users = 11 },
-        new Statistics { Browser = "Android", Users = 12 },
+        new OsShare { System = "Android", Share = 43 },
+        new OsShare { System = "iOS", Share = 28 },
+        new OsShare { System = "Windows", Share = 9 },
+        new OsShare { System = "Linux", Share = 4 },
+        new OsShare { System = "HarmonyOS", Share = 6 },
+        new OsShare { System = "Others", Share = 10 },
     };
 }
-
 ```
 
 ![Blazor 3D Circular Chart - SizeChanged](images/events/blazor-3d-circular-chart-sizechanged.webp)
@@ -149,41 +137,35 @@ The `CircularChart3DSeriesRenderEventArgs` provides the following properties:
 * `Cancel`: Set to `true` to render the series without any points.
 
 ```cshtml
-
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
-
-<SfCircularChart3D Title="Mobile Browser Statistics" SeriesRendering="@OnSeriesRendering">
+<SfCircularChart3D Depth="60" Tilt="-30" RotationAngle="10" SeriesRendering="@OnSeriesRendering">
     <CircularChart3DSeriesCollection>
-        <CircularChart3DSeries DataSource="@StatisticsDetails" XName="Browser" YName="Users" Name="Browser">
+        <CircularChart3DSeries DataSource="@OsShareData" XName="System" YName="Share" Name="Share">
         </CircularChart3DSeries>
     </CircularChart3DSeriesCollection>
 </SfCircularChart3D>
-
 @code {
     public void OnSeriesRendering(CircularChart3DSeriesRenderEventArgs args)
     {
         // args.Data is read-only. Set args.Cancel to true to render the series without points.
         args.Cancel = false;
     }
-
-    public class Statistics
+    public class OsShare
     {
-        public string Browser { get; set; }
-        public double Users { get; set; }
+        public string System { get; set; }
+        public double Share { get; set; }
     }
-
-    public List<Statistics> StatisticsDetails = new List<Statistics>
+    public List<OsShare> OsShareData = new List<OsShare>
     {
-        new Statistics { Browser = "Chrome", Users = 37 },
-        new Statistics { Browser = "UC Browser", Users = 17 },
-        new Statistics { Browser = "iPhone", Users = 19 },
-        new Statistics { Browser = "Others", Users = 4 },
-        new Statistics { Browser = "Opera", Users = 11 },
-        new Statistics { Browser = "Android", Users = 12 },
+        new OsShare { System = "Android", Share = 43 },
+        new OsShare { System = "iOS", Share = 28 },
+        new OsShare { System = "Windows", Share = 9 },
+        new OsShare { System = "Linux", Share = 4 },
+        new OsShare { System = "HarmonyOS", Share = 6 },
+        new OsShare { System = "Others", Share = 10 },
     };
 }
-
 ```
 
 ![Blazor 3D Circular Chart - SeriesRendering](images/events/blazor-3d-circular-chart-seriesrendering.webp)
@@ -203,17 +185,14 @@ The `CircularChart3DPointRenderEventArgs` provides the following properties:
 * `Cancel`: Set to `true` to cancel the rendering of the slice.
 
 ```cshtml
-
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
-
-<SfCircularChart3D Title="Mobile Browser Statistics" PointRendering="@OnPointRendering">
+<SfCircularChart3D Depth="60" Tilt="-40" RotationAngle="30" PointRendering="@OnPointRendering">
     <CircularChart3DSeriesCollection>
-        <CircularChart3DSeries DataSource="@StatisticsDetails" XName="Browser" YName="Users" Name="Browser">
+        <CircularChart3DSeries DataSource="@OsShareData" XName="System" YName="Share" Name="Share">
         </CircularChart3DSeries>
     </CircularChart3DSeriesCollection>
 </SfCircularChart3D>
-
 @code {
     public void OnPointRendering(CircularChart3DPointRenderEventArgs args)
     {
@@ -224,24 +203,21 @@ The `CircularChart3DPointRenderEventArgs` provides the following properties:
             args.BorderWidth = 2;
         }
     }
-
-    public class Statistics
+    public class OsShare
     {
-        public string Browser { get; set; }
-        public double Users { get; set; }
+        public string System { get; set; }
+        public double Share { get; set; }
     }
-
-    public List<Statistics> StatisticsDetails = new List<Statistics>
+    public List<OsShare> OsShareData = new List<OsShare>
     {
-        new Statistics { Browser = "Chrome", Users = 37 },
-        new Statistics { Browser = "UC Browser", Users = 17 },
-        new Statistics { Browser = "iPhone", Users = 19 },
-        new Statistics { Browser = "Others", Users = 4 },
-        new Statistics { Browser = "Opera", Users = 11 },
-        new Statistics { Browser = "Android", Users = 12 },
+        new OsShare { System = "Android", Share = 43 },
+        new OsShare { System = "iOS", Share = 28 },
+        new OsShare { System = "Windows", Share = 9 },
+        new OsShare { System = "Linux", Share = 4 },
+        new OsShare { System = "HarmonyOS", Share = 6 },
+        new OsShare { System = "Others", Share = 10 },
     };
 }
-
 ```
 
 ![Blazor 3D Circular Chart - PointRendering](images/events/blazor-3d-circular-chart-pointrendering.webp)
@@ -263,42 +239,36 @@ The `CircularChart3DDataLabelRenderEventArgs` provides the following properties:
 * `Cancel`: Set to `true` to cancel the rendering of the label.
 
 ```cshtml
-
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
-
-<SfCircularChart3D Title="Mobile Browser Statistics" DataLabelRendering="@OnDataLabelRendering">
+<SfCircularChart3D Depth="45" Tilt="-30" RotationAngle="50" DataLabelRendering="@OnDataLabelRendering">
     <CircularChart3DSeriesCollection>
-        <CircularChart3DSeries DataSource="@StatisticsDetails" XName="Browser" YName="Users" Name="Browser">
+        <CircularChart3DSeries DataSource="@OsShareData" XName="System" YName="Share" Name="Share">
             <CircularChart3DDataLabelSettings Visible="true"></CircularChart3DDataLabelSettings>
         </CircularChart3DSeries>
     </CircularChart3DSeriesCollection>
 </SfCircularChart3D>
-
 @code {
     public void OnDataLabelRendering(CircularChart3DDataLabelRenderEventArgs args)
     {
         args.Text = args.Point.X + " - " + args.Point.Y + "%";
         args.Color = "#ffffff";
     }
-
-    public class Statistics
+    public class OsShare
     {
-        public string Browser { get; set; }
-        public double Users { get; set; }
+        public string System { get; set; }
+        public double Share { get; set; }
     }
-
-    public List<Statistics> StatisticsDetails = new List<Statistics>
+    public List<OsShare> OsShareData = new List<OsShare>
     {
-        new Statistics { Browser = "Chrome", Users = 37 },
-        new Statistics { Browser = "UC Browser", Users = 17 },
-        new Statistics { Browser = "iPhone", Users = 19 },
-        new Statistics { Browser = "Others", Users = 4 },
-        new Statistics { Browser = "Opera", Users = 11 },
-        new Statistics { Browser = "Android", Users = 12 },
+        new OsShare { System = "Android", Share = 43 },
+        new OsShare { System = "iOS", Share = 28 },
+        new OsShare { System = "Windows", Share = 9 },
+        new OsShare { System = "Linux", Share = 4 },
+        new OsShare { System = "HarmonyOS", Share = 6 },
+        new OsShare { System = "Others", Share = 10 },
     };
 }
-
 ```
 
 ![Blazor 3D Circular Chart - DataLabelRendering](images/events/blazor-3d-circular-chart-datalabelrendering.webp)
@@ -320,42 +290,36 @@ The `CircularChart3DTooltipRenderEventArgs` provides the following properties:
 * `Cancel`: Set to `true` to prevent the tooltip from being shown.
 
 ```cshtml
-
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
-
-<SfCircularChart3D Title="Mobile Browser Statistics" TooltipRendering="@OnTooltipRendering">
+<SfCircularChart3D Depth="70" Tilt="-35" RotationAngle="15" TooltipRendering="@OnTooltipRendering">
     <CircularChart3DSeriesCollection>
-        <CircularChart3DSeries DataSource="@StatisticsDetails" XName="Browser" YName="Users" Name="Browser">
+        <CircularChart3DSeries DataSource="@OsShareData" XName="System" YName="Share" Name="Share">
         </CircularChart3DSeries>
     </CircularChart3DSeriesCollection>
     <CircularChart3DTooltipSettings Enable="true"></CircularChart3DTooltipSettings>
 </SfCircularChart3D>
-
 @code {
     public void OnTooltipRendering(CircularChart3DTooltipRenderEventArgs args)
     {
-        args.HeaderText = "Browser share";
+        args.HeaderText = "OS share";
         args.Text = args.Point.X + ": " + args.Point.Y + "%";
     }
-
-    public class Statistics
+    public class OsShare
     {
-        public string Browser { get; set; }
-        public double Users { get; set; }
+        public string System { get; set; }
+        public double Share { get; set; }
     }
-
-    public List<Statistics> StatisticsDetails = new List<Statistics>
+    public List<OsShare> OsShareData = new List<OsShare>
     {
-        new Statistics { Browser = "Chrome", Users = 37 },
-        new Statistics { Browser = "UC Browser", Users = 17 },
-        new Statistics { Browser = "iPhone", Users = 19 },
-        new Statistics { Browser = "Others", Users = 4 },
-        new Statistics { Browser = "Opera", Users = 11 },
-        new Statistics { Browser = "Android", Users = 12 },
+        new OsShare { System = "Android", Share = 43 },
+        new OsShare { System = "iOS", Share = 28 },
+        new OsShare { System = "Windows", Share = 9 },
+        new OsShare { System = "Linux", Share = 4 },
+        new OsShare { System = "HarmonyOS", Share = 6 },
+        new OsShare { System = "Others", Share = 10 },
     };
 }
-
 ```
 
 ![Blazor 3D Circular Chart - TooltipRendering](images/events/blazor-3d-circular-chart-tooltiprendering.webp)
@@ -374,18 +338,15 @@ The `CircularChart3DLegendRenderEventArgs` provides the following properties:
 * `Cancel`: Set to `true` to cancel the rendering of the legend item.
 
 ```cshtml
-
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
-
-<SfCircularChart3D Title="Mobile Browser Statistics" LegendItemRendering="@OnLegendItemRendering">
+<SfCircularChart3D Depth="55" Tilt="-40" RotationAngle="25" LegendItemRendering="@OnLegendItemRendering">
     <CircularChart3DSeriesCollection>
-        <CircularChart3DSeries DataSource="@StatisticsDetails" XName="Browser" YName="Users" Name="Browser">
+        <CircularChart3DSeries DataSource="@OsShareData" XName="System" YName="Share" Name="Share">
         </CircularChart3DSeries>
     </CircularChart3DSeriesCollection>
     <CircularChart3DLegendSettings Visible="true"></CircularChart3DLegendSettings>
 </SfCircularChart3D>
-
 @code {
     public void OnLegendItemRendering(CircularChart3DLegendRenderEventArgs args)
     {
@@ -398,24 +359,21 @@ The `CircularChart3DLegendRenderEventArgs` provides the following properties:
             args.Shape = LegendShape.Diamond;
         }
     }
-
-    public class Statistics
+    public class OsShare
     {
-        public string Browser { get; set; }
-        public double Users { get; set; }
+        public string System { get; set; }
+        public double Share { get; set; }
     }
-
-    public List<Statistics> StatisticsDetails = new List<Statistics>
+    public List<OsShare> OsShareData = new List<OsShare>
     {
-        new Statistics { Browser = "Chrome", Users = 37 },
-        new Statistics { Browser = "UC Browser", Users = 17 },
-        new Statistics { Browser = "iPhone", Users = 19 },
-        new Statistics { Browser = "Others", Users = 4 },
-        new Statistics { Browser = "Opera", Users = 11 },
-        new Statistics { Browser = "Android", Users = 12 },
+        new OsShare { System = "Android", Share = 43 },
+        new OsShare { System = "iOS", Share = 28 },
+        new OsShare { System = "Windows", Share = 9 },
+        new OsShare { System = "Linux", Share = 4 },
+        new OsShare { System = "HarmonyOS", Share = 6 },
+        new OsShare { System = "Others", Share = 10 },
     };
 }
-
 ```
 
 ![Blazor 3D Circular Chart - LegendItemRendering](images/events/blazor-3d-circular-chart-legenditemrendering.webp)
@@ -436,40 +394,34 @@ The `CircularChart3DPointClickEventArgs` provides the following properties:
 * `PageX and PageY`: The coordinates of the pointer relative to the page.
 
 ```cshtml
-
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
-
-<SfCircularChart3D Title="Mobile Browser Statistics" PointClick="@OnPointClick">
+<SfCircularChart3D Depth="50" Tilt="-30" RotationAngle="35" PointClick="@OnPointClick">
     <CircularChart3DSeriesCollection>
-        <CircularChart3DSeries DataSource="@StatisticsDetails" XName="Browser" YName="Users" Name="Browser">
+        <CircularChart3DSeries DataSource="@OsShareData" XName="System" YName="Share" Name="Share">
         </CircularChart3DSeries>
     </CircularChart3DSeriesCollection>
 </SfCircularChart3D>
-
 @code {
     public void OnPointClick(CircularChart3DPointClickEventArgs args)
     {
         // args.PointIndex identifies the clicked slice.
     }
-
-    public class Statistics
+    public class OsShare
     {
-        public string Browser { get; set; }
-        public double Users { get; set; }
+        public string System { get; set; }
+        public double Share { get; set; }
     }
-
-    public List<Statistics> StatisticsDetails = new List<Statistics>
+    public List<OsShare> OsShareData = new List<OsShare>
     {
-        new Statistics { Browser = "Chrome", Users = 37 },
-        new Statistics { Browser = "UC Browser", Users = 17 },
-        new Statistics { Browser = "iPhone", Users = 19 },
-        new Statistics { Browser = "Others", Users = 4 },
-        new Statistics { Browser = "Opera", Users = 11 },
-        new Statistics { Browser = "Android", Users = 12 },
+        new OsShare { System = "Android", Share = 43 },
+        new OsShare { System = "iOS", Share = 28 },
+        new OsShare { System = "Windows", Share = 9 },
+        new OsShare { System = "Linux", Share = 4 },
+        new OsShare { System = "HarmonyOS", Share = 6 },
+        new OsShare { System = "Others", Share = 10 },
     };
 }
-
 ```
 
 ![Blazor 3D Circular Chart - PointClick](images/events/blazor-3d-circular-chart-pointclick.webp)
@@ -490,41 +442,35 @@ The `CircularChart3DLegendClickEventArgs` provides the following properties:
 * `Cancel`: Set to `true` to cancel the default toggle of the slice.
 
 ```cshtml
-
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
-
-<SfCircularChart3D Title="Mobile Browser Statistics" LegendClick="@OnLegendClick">
+<SfCircularChart3D Depth="65" Tilt="-35" RotationAngle="0" LegendClick="@OnLegendClick">
     <CircularChart3DSeriesCollection>
-        <CircularChart3DSeries DataSource="@StatisticsDetails" XName="Browser" YName="Users" Name="Browser">
+        <CircularChart3DSeries DataSource="@OsShareData" XName="System" YName="Share" Name="Share">
         </CircularChart3DSeries>
     </CircularChart3DSeriesCollection>
     <CircularChart3DLegendSettings Visible="true"></CircularChart3DLegendSettings>
 </SfCircularChart3D>
-
 @code {
     public void OnLegendClick(CircularChart3DLegendClickEventArgs args)
     {
         // Set args.Cancel to true to keep the slice visible.
     }
-
-    public class Statistics
+    public class OsShare
     {
-        public string Browser { get; set; }
-        public double Users { get; set; }
+        public string System { get; set; }
+        public double Share { get; set; }
     }
-
-    public List<Statistics> StatisticsDetails = new List<Statistics>
+    public List<OsShare> OsShareData = new List<OsShare>
     {
-        new Statistics { Browser = "Chrome", Users = 37 },
-        new Statistics { Browser = "UC Browser", Users = 17 },
-        new Statistics { Browser = "iPhone", Users = 19 },
-        new Statistics { Browser = "Others", Users = 4 },
-        new Statistics { Browser = "Opera", Users = 11 },
-        new Statistics { Browser = "Android", Users = 12 },
+        new OsShare { System = "Android", Share = 43 },
+        new OsShare { System = "iOS", Share = 28 },
+        new OsShare { System = "Windows", Share = 9 },
+        new OsShare { System = "Linux", Share = 4 },
+        new OsShare { System = "HarmonyOS", Share = 6 },
+        new OsShare { System = "Others", Share = 10 },
     };
 }
-
 ```
 
 ![Blazor 3D Circular Chart - LegendClick](images/events/blazor-3d-circular-chart-legendclick.webp)
@@ -543,40 +489,34 @@ The `CircularChart3DSelectionChangedEventArgs` provides the following properties
     * `PointIndex`: The zero-based index of the point.
 
 ```cshtml
-
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
-
-<SfCircularChart3D Title="Mobile Browser Statistics" SelectionChanged="@OnSelectionChanged" EnableSelection="true">
+<SfCircularChart3D Depth="60" Tilt="-30" RotationAngle="45" SelectionChanged="@OnSelectionChanged" EnableSelection="true">
     <CircularChart3DSeriesCollection>
-        <CircularChart3DSeries DataSource="@StatisticsDetails" XName="Browser" YName="Users" Name="Browser">
+        <CircularChart3DSeries DataSource="@OsShareData" XName="System" YName="Share" Name="Share">
         </CircularChart3DSeries>
     </CircularChart3DSeriesCollection>
 </SfCircularChart3D>
-
 @code {
     public void OnSelectionChanged(CircularChart3DSelectionChangedEventArgs args)
     {
         // args.SelectedDataIndexes lists the selected slices.
     }
-
-    public class Statistics
+    public class OsShare
     {
-        public string Browser { get; set; }
-        public double Users { get; set; }
+        public string System { get; set; }
+        public double Share { get; set; }
     }
-
-    public List<Statistics> StatisticsDetails = new List<Statistics>
+    public List<OsShare> OsShareData = new List<OsShare>
     {
-        new Statistics { Browser = "Chrome", Users = 37 },
-        new Statistics { Browser = "UC Browser", Users = 17 },
-        new Statistics { Browser = "iPhone", Users = 19 },
-        new Statistics { Browser = "Others", Users = 4 },
-        new Statistics { Browser = "Opera", Users = 11 },
-        new Statistics { Browser = "Android", Users = 12 },
+        new OsShare { System = "Android", Share = 43 },
+        new OsShare { System = "iOS", Share = 28 },
+        new OsShare { System = "Windows", Share = 9 },
+        new OsShare { System = "Linux", Share = 4 },
+        new OsShare { System = "HarmonyOS", Share = 6 },
+        new OsShare { System = "Others", Share = 10 },
     };
 }
-
 ```
 
 ![Blazor 3D Circular Chart - SelectionChanged](images/events/blazor-3d-circular-chart-selectionchanged.webp)
@@ -590,45 +530,38 @@ The `MouseClick`, `MouseDown`, `MouseUp`, and `MouseMove` events are raised when
 * `Cancel`: Has no effect, because the event is raised after the pointer action.
 
 ```cshtml
-
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
-
-<SfCircularChart3D Title="Mobile Browser Statistics" MouseClick="@OnMouseClick" MouseMove="@OnMouseMove">
+<SfCircularChart3D Depth="50" Tilt="-40" RotationAngle="20" MouseClick="@OnMouseClick" MouseMove="@OnMouseMove">
     <CircularChart3DSeriesCollection>
-        <CircularChart3DSeries DataSource="@StatisticsDetails" XName="Browser" YName="Users" Name="Browser">
+        <CircularChart3DSeries DataSource="@OsShareData" XName="System" YName="Share" Name="Share">
         </CircularChart3DSeries>
     </CircularChart3DSeriesCollection>
 </SfCircularChart3D>
-
 @code {
     public void OnMouseClick(CircularChart3DMouseEventArgs args)
     {
         // args.Target, args.X, and args.Y describe the click.
     }
-
     public void OnMouseMove(CircularChart3DMouseEventArgs args)
     {
         // Runs while the pointer moves over the chart.
     }
-
-    public class Statistics
+    public class OsShare
     {
-        public string Browser { get; set; }
-        public double Users { get; set; }
+        public string System { get; set; }
+        public double Share { get; set; }
     }
-
-    public List<Statistics> StatisticsDetails = new List<Statistics>
+    public List<OsShare> OsShareData = new List<OsShare>
     {
-        new Statistics { Browser = "Chrome", Users = 37 },
-        new Statistics { Browser = "UC Browser", Users = 17 },
-        new Statistics { Browser = "iPhone", Users = 19 },
-        new Statistics { Browser = "Others", Users = 4 },
-        new Statistics { Browser = "Opera", Users = 11 },
-        new Statistics { Browser = "Android", Users = 12 },
+        new OsShare { System = "Android", Share = 43 },
+        new OsShare { System = "iOS", Share = 28 },
+        new OsShare { System = "Windows", Share = 9 },
+        new OsShare { System = "Linux", Share = 4 },
+        new OsShare { System = "HarmonyOS", Share = 6 },
+        new OsShare { System = "Others", Share = 10 },
     };
 }
-
 ```
 
 ![Blazor 3D Circular Chart - Mouse events](images/events/blazor-3d-circular-chart-mouse-events.webp)
@@ -638,50 +571,41 @@ The `MouseClick`, `MouseDown`, `MouseUp`, and `MouseMove` events are raised when
 The `ExportCompleted` event is raised after the chart is exported by the `ExportAsync` method. The `CircularChart3DExportedEventArgs` provides the `Type`, `FileName`, `DataUrl`, and `Base64` properties.
 
 ```cshtml
-
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
 @using Syncfusion.Blazor.Buttons
-
-<SfCircularChart3D @ref="Chart" Title="Mobile Browser Statistics" ExportCompleted="@OnExportCompleted">
+<SfCircularChart3D @ref="Chart" Depth="70" Tilt="-30" RotationAngle="30" ExportCompleted="@OnExportCompleted">
     <CircularChart3DSeriesCollection>
-        <CircularChart3DSeries DataSource="@StatisticsDetails" XName="Browser" YName="Users" Name="Browser">
+        <CircularChart3DSeries DataSource="@OsShareData" XName="System" YName="Share" Name="Share">
         </CircularChart3DSeries>
     </CircularChart3DSeriesCollection>
 </SfCircularChart3D>
-
 <SfButton Content="Export" IsPrimary="true" CssClass="e-flat" @onclick="ExportChart"></SfButton>
-
 @code {
     private SfCircularChart3D Chart;
-
     private async Task ExportChart()
     {
-        await Chart.ExportAsync(ExportType.PNG, "BrowserStatistics");
+        await Chart.ExportAsync(ExportType.PNG, "ShareChart");
     }
-
     public void OnExportCompleted(CircularChart3DExportedEventArgs args)
     {
         // args.FileName and args.Type describe the exported file.
     }
-
-    public class Statistics
+    public class OsShare
     {
-        public string Browser { get; set; }
-        public double Users { get; set; }
+        public string System { get; set; }
+        public double Share { get; set; }
     }
-
-    public List<Statistics> StatisticsDetails = new List<Statistics>
+    public List<OsShare> OsShareData = new List<OsShare>
     {
-        new Statistics { Browser = "Chrome", Users = 37 },
-        new Statistics { Browser = "UC Browser", Users = 17 },
-        new Statistics { Browser = "iPhone", Users = 19 },
-        new Statistics { Browser = "Others", Users = 4 },
-        new Statistics { Browser = "Opera", Users = 11 },
-        new Statistics { Browser = "Android", Users = 12 },
+        new OsShare { System = "Android", Share = 43 },
+        new OsShare { System = "iOS", Share = 28 },
+        new OsShare { System = "Windows", Share = 9 },
+        new OsShare { System = "Linux", Share = 4 },
+        new OsShare { System = "HarmonyOS", Share = 6 },
+        new OsShare { System = "Others", Share = 10 },
     };
 }
-
 ```
 
 ![Blazor 3D Circular Chart - ExportCompleted](images/events/blazor-3d-circular-chart-exportcompleted.webp)
@@ -691,50 +615,41 @@ The `ExportCompleted` event is raised after the chart is exported by the `Export
 The `PrintCompleted` event is raised after the chart is printed by the `PrintAsync` method. It has no arguments.
 
 ```cshtml
-
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
 @using Syncfusion.Blazor.Buttons
-
-<SfCircularChart3D @ref="Chart" Title="Mobile Browser Statistics" PrintCompleted="@OnPrintCompleted">
+<SfCircularChart3D @ref="Chart" Depth="55" Tilt="-35" RotationAngle="10" PrintCompleted="@OnPrintCompleted">
     <CircularChart3DSeriesCollection>
-        <CircularChart3DSeries DataSource="@StatisticsDetails" XName="Browser" YName="Users" Name="Browser">
+        <CircularChart3DSeries DataSource="@OsShareData" XName="System" YName="Share" Name="Share">
         </CircularChart3DSeries>
     </CircularChart3DSeriesCollection>
 </SfCircularChart3D>
-
 <SfButton Content="Print" IsPrimary="true" CssClass="e-flat" @onclick="PrintChart"></SfButton>
-
 @code {
     private SfCircularChart3D Chart;
-
     private async Task PrintChart()
     {
         await Chart.PrintAsync();
     }
-
     public void OnPrintCompleted()
     {
         // Runs after printing completes.
     }
-
-    public class Statistics
+    public class OsShare
     {
-        public string Browser { get; set; }
-        public double Users { get; set; }
+        public string System { get; set; }
+        public double Share { get; set; }
     }
-
-    public List<Statistics> StatisticsDetails = new List<Statistics>
+    public List<OsShare> OsShareData = new List<OsShare>
     {
-        new Statistics { Browser = "Chrome", Users = 37 },
-        new Statistics { Browser = "UC Browser", Users = 17 },
-        new Statistics { Browser = "iPhone", Users = 19 },
-        new Statistics { Browser = "Others", Users = 4 },
-        new Statistics { Browser = "Opera", Users = 11 },
-        new Statistics { Browser = "Android", Users = 12 },
+        new OsShare { System = "Android", Share = 43 },
+        new OsShare { System = "iOS", Share = 28 },
+        new OsShare { System = "Windows", Share = 9 },
+        new OsShare { System = "Linux", Share = 4 },
+        new OsShare { System = "HarmonyOS", Share = 6 },
+        new OsShare { System = "Others", Share = 10 },
     };
 }
-
 ```
 
 ![Blazor 3D Circular Chart - PrintCompleted](images/events/blazor-3d-circular-chart-printcompleted.webp)

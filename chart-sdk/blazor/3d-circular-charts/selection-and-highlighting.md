@@ -22,35 +22,29 @@ N> **Default values:** `EnableSelection` is `false`, `SelectionPattern` is `Sele
 Set the `EnableSelection` property of `SfCircularChart3D` to `true` to select a slice by clicking or tapping it. Clicking the selected slice again clears the selection.
 
 ```cshtml
-
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
-
-<SfCircularChart3D Title="Mobile Browser Statistics" EnableSelection="true">
+<SfCircularChart3D Depth="60" Tilt="-35" RotationAngle="20" EnableSelection="true">
     <CircularChart3DSeriesCollection>
-        <CircularChart3DSeries DataSource="@StatisticsDetails" XName="Browser" YName="Users" Name="Browser">
+        <CircularChart3DSeries DataSource="@SalesData" XName="Category" YName="Sales" Name="Sales">
         </CircularChart3DSeries>
     </CircularChart3DSeriesCollection>
 </SfCircularChart3D>
-
 @code {
-    public class Statistics
+    public class CategorySales
     {
-        public string Browser { get; set; }
-        public double Users { get; set; }
+        public string Category { get; set; }
+        public double Sales { get; set; }
     }
-
-    public List<Statistics> StatisticsDetails = new List<Statistics>
+    public List<CategorySales> SalesData = new List<CategorySales>
     {
-        new Statistics { Browser = "Chrome", Users = 37 },
-        new Statistics { Browser = "UC Browser", Users = 17 },
-        new Statistics { Browser = "iPhone", Users = 19 },
-        new Statistics { Browser = "Others", Users = 4 },
-        new Statistics { Browser = "Opera", Users = 11 },
-        new Statistics { Browser = "Android", Users = 12 },
+        new CategorySales { Category = "Electronics", Sales = 35 },
+        new CategorySales { Category = "Clothing", Sales = 25 },
+        new CategorySales { Category = "Groceries", Sales = 20 },
+        new CategorySales { Category = "Furniture", Sales = 12 },
+        new CategorySales { Category = "Toys", Sales = 8 },
     };
 }
-
 ```
 
 ![Blazor 3D Circular Chart - Point selection](images/selection-and-highlighting/blazor-3d-circular-chart-point-selection.webp)
@@ -60,35 +54,29 @@ Set the `EnableSelection` property of `SfCircularChart3D` to `true` to select a 
 Set the `AllowMultiSelection` property to `true` to select more than one slice. Each click toggles the selection state of the clicked slice and leaves the other selected slices unchanged.
 
 ```cshtml
-
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
-
-<SfCircularChart3D Title="Mobile Browser Statistics" EnableSelection="true" AllowMultiSelection="true">
+<SfCircularChart3D Depth="60" Tilt="-40" RotationAngle="40" EnableSelection="true" AllowMultiSelection="true">
     <CircularChart3DSeriesCollection>
-        <CircularChart3DSeries DataSource="@StatisticsDetails" XName="Browser" YName="Users" Name="Browser">
+        <CircularChart3DSeries DataSource="@SalesData" XName="Category" YName="Sales" Name="Sales">
         </CircularChart3DSeries>
     </CircularChart3DSeriesCollection>
 </SfCircularChart3D>
-
 @code {
-    public class Statistics
+    public class CategorySales
     {
-        public string Browser { get; set; }
-        public double Users { get; set; }
+        public string Category { get; set; }
+        public double Sales { get; set; }
     }
-
-    public List<Statistics> StatisticsDetails = new List<Statistics>
+    public List<CategorySales> SalesData = new List<CategorySales>
     {
-        new Statistics { Browser = "Chrome", Users = 37 },
-        new Statistics { Browser = "UC Browser", Users = 17 },
-        new Statistics { Browser = "iPhone", Users = 19 },
-        new Statistics { Browser = "Others", Users = 4 },
-        new Statistics { Browser = "Opera", Users = 11 },
-        new Statistics { Browser = "Android", Users = 12 },
+        new CategorySales { Category = "Electronics", Sales = 35 },
+        new CategorySales { Category = "Clothing", Sales = 25 },
+        new CategorySales { Category = "Groceries", Sales = 20 },
+        new CategorySales { Category = "Furniture", Sales = 12 },
+        new CategorySales { Category = "Toys", Sales = 8 },
     };
 }
-
 ```
 
 ![Blazor 3D Circular Chart - Multiple selection](images/selection-and-highlighting/blazor-3d-circular-chart-multiple-selection.webp)
@@ -98,38 +86,32 @@ Set the `AllowMultiSelection` property to `true` to select more than one slice. 
 Use the `CircularChart3DSelectedDataIndexes` component to select slices when the chart is rendered. Add a `CircularChart3DSelectedDataIndex` for each slice, and set its `Series` and `Point` properties to the zero-based indexes of the series and the point. The default value of both properties is `0`.
 
 ```cshtml
-
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
-
-<SfCircularChart3D Title="Mobile Browser Statistics" EnableSelection="true">
+<SfCircularChart3D Depth="70" Tilt="-30" RotationAngle="30" EnableSelection="true">
     <CircularChart3DSeriesCollection>
-        <CircularChart3DSeries DataSource="@StatisticsDetails" XName="Browser" YName="Users" Name="Browser">
+        <CircularChart3DSeries DataSource="@SalesData" XName="Category" YName="Sales" Name="Sales">
         </CircularChart3DSeries>
     </CircularChart3DSeriesCollection>
     <CircularChart3DSelectedDataIndexes>
         <CircularChart3DSelectedDataIndex Series="0" Point="0"></CircularChart3DSelectedDataIndex>
     </CircularChart3DSelectedDataIndexes>
 </SfCircularChart3D>
-
 @code {
-    public class Statistics
+    public class CategorySales
     {
-        public string Browser { get; set; }
-        public double Users { get; set; }
+        public string Category { get; set; }
+        public double Sales { get; set; }
     }
-
-    public List<Statistics> StatisticsDetails = new List<Statistics>
+    public List<CategorySales> SalesData = new List<CategorySales>
     {
-        new Statistics { Browser = "Chrome", Users = 37 },
-        new Statistics { Browser = "UC Browser", Users = 17 },
-        new Statistics { Browser = "iPhone", Users = 19 },
-        new Statistics { Browser = "Others", Users = 4 },
-        new Statistics { Browser = "Opera", Users = 11 },
-        new Statistics { Browser = "Android", Users = 12 },
+        new CategorySales { Category = "Electronics", Sales = 35 },
+        new CategorySales { Category = "Clothing", Sales = 25 },
+        new CategorySales { Category = "Groceries", Sales = 20 },
+        new CategorySales { Category = "Furniture", Sales = 12 },
+        new CategorySales { Category = "Toys", Sales = 8 },
     };
 }
-
 ```
 
 ![Blazor 3D Circular Chart - Initial selection](images/selection-and-highlighting/blazor-3d-circular-chart-initial-selection.webp)
@@ -160,35 +142,29 @@ The `SelectionPattern` property fills the selected slices with a tactile SVG pat
 * `Bubble` - Fills the slice with the bubble pattern.
 
 ```cshtml
-
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
-
-<SfCircularChart3D Title="Mobile Browser Statistics" EnableSelection="true" SelectionPattern="SelectionPattern.Dots">
+<SfCircularChart3D Depth="60" Tilt="-35" RotationAngle="60" EnableSelection="true" SelectionPattern="SelectionPattern.Dots">
     <CircularChart3DSeriesCollection>
-        <CircularChart3DSeries DataSource="@StatisticsDetails" XName="Browser" YName="Users" Name="Browser">
+        <CircularChart3DSeries DataSource="@SalesData" XName="Category" YName="Sales" Name="Sales">
         </CircularChart3DSeries>
     </CircularChart3DSeriesCollection>
 </SfCircularChart3D>
-
 @code {
-    public class Statistics
+    public class CategorySales
     {
-        public string Browser { get; set; }
-        public double Users { get; set; }
+        public string Category { get; set; }
+        public double Sales { get; set; }
     }
-
-    public List<Statistics> StatisticsDetails = new List<Statistics>
+    public List<CategorySales> SalesData = new List<CategorySales>
     {
-        new Statistics { Browser = "Chrome", Users = 37 },
-        new Statistics { Browser = "UC Browser", Users = 17 },
-        new Statistics { Browser = "iPhone", Users = 19 },
-        new Statistics { Browser = "Others", Users = 4 },
-        new Statistics { Browser = "Opera", Users = 11 },
-        new Statistics { Browser = "Android", Users = 12 },
+        new CategorySales { Category = "Electronics", Sales = 35 },
+        new CategorySales { Category = "Clothing", Sales = 25 },
+        new CategorySales { Category = "Groceries", Sales = 20 },
+        new CategorySales { Category = "Furniture", Sales = 12 },
+        new CategorySales { Category = "Toys", Sales = 8 },
     };
 }
-
 ```
 
 ![Blazor 3D Circular Chart - Selection pattern](images/selection-and-highlighting/blazor-3d-circular-chart-selection-pattern.webp)
@@ -200,35 +176,29 @@ Set the `EnableHighlight` property to `true` to emphasize the slice under the po
 ### Highlight color
 
 ```cshtml
-
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
-
-<SfCircularChart3D Title="Mobile Browser Statistics" EnableHighlight="true" HighlightColor="#ff6b6b">
+<SfCircularChart3D Depth="50" Tilt="-40" RotationAngle="20" EnableHighlight="true" HighlightColor="#ff6b6b">
     <CircularChart3DSeriesCollection>
-        <CircularChart3DSeries DataSource="@StatisticsDetails" XName="Browser" YName="Users" Name="Browser">
+        <CircularChart3DSeries DataSource="@SalesData" XName="Category" YName="Sales" Name="Sales">
         </CircularChart3DSeries>
     </CircularChart3DSeriesCollection>
 </SfCircularChart3D>
-
 @code {
-    public class Statistics
+    public class CategorySales
     {
-        public string Browser { get; set; }
-        public double Users { get; set; }
+        public string Category { get; set; }
+        public double Sales { get; set; }
     }
-
-    public List<Statistics> StatisticsDetails = new List<Statistics>
+    public List<CategorySales> SalesData = new List<CategorySales>
     {
-        new Statistics { Browser = "Chrome", Users = 37 },
-        new Statistics { Browser = "UC Browser", Users = 17 },
-        new Statistics { Browser = "iPhone", Users = 19 },
-        new Statistics { Browser = "Others", Users = 4 },
-        new Statistics { Browser = "Opera", Users = 11 },
-        new Statistics { Browser = "Android", Users = 12 },
+        new CategorySales { Category = "Electronics", Sales = 35 },
+        new CategorySales { Category = "Clothing", Sales = 25 },
+        new CategorySales { Category = "Groceries", Sales = 20 },
+        new CategorySales { Category = "Furniture", Sales = 12 },
+        new CategorySales { Category = "Toys", Sales = 8 },
     };
 }
-
 ```
 
 ![Blazor 3D Circular Chart - Highlight color](images/selection-and-highlighting/blazor-3d-circular-chart-highlight-color.webp)
@@ -236,35 +206,29 @@ Set the `EnableHighlight` property to `true` to emphasize the slice under the po
 ### Highlight pattern
 
 ```cshtml
-
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
-
-<SfCircularChart3D Title="Mobile Browser Statistics" EnableHighlight="true" HighlightPattern="SelectionPattern.Crosshatch">
+<SfCircularChart3D Depth="60" Tilt="-30" RotationAngle="45" EnableHighlight="true" HighlightPattern="SelectionPattern.Crosshatch">
     <CircularChart3DSeriesCollection>
-        <CircularChart3DSeries DataSource="@StatisticsDetails" XName="Browser" YName="Users" Name="Browser">
+        <CircularChart3DSeries DataSource="@SalesData" XName="Category" YName="Sales" Name="Sales">
         </CircularChart3DSeries>
     </CircularChart3DSeriesCollection>
 </SfCircularChart3D>
-
 @code {
-    public class Statistics
+    public class CategorySales
     {
-        public string Browser { get; set; }
-        public double Users { get; set; }
+        public string Category { get; set; }
+        public double Sales { get; set; }
     }
-
-    public List<Statistics> StatisticsDetails = new List<Statistics>
+    public List<CategorySales> SalesData = new List<CategorySales>
     {
-        new Statistics { Browser = "Chrome", Users = 37 },
-        new Statistics { Browser = "UC Browser", Users = 17 },
-        new Statistics { Browser = "iPhone", Users = 19 },
-        new Statistics { Browser = "Others", Users = 4 },
-        new Statistics { Browser = "Opera", Users = 11 },
-        new Statistics { Browser = "Android", Users = 12 },
+        new CategorySales { Category = "Electronics", Sales = 35 },
+        new CategorySales { Category = "Clothing", Sales = 25 },
+        new CategorySales { Category = "Groceries", Sales = 20 },
+        new CategorySales { Category = "Furniture", Sales = 12 },
+        new CategorySales { Category = "Toys", Sales = 8 },
     };
 }
-
 ```
 
 ![Blazor 3D Circular Chart - Highlight pattern](images/selection-and-highlighting/blazor-3d-circular-chart-highlight-pattern.webp)

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Blazor 3D Circular Chart Working with Data Examples | Syncfusion®
-description: Learn how to bind data to the Blazor 3D Circular Chart by using DataSource, DataManager, and Query, and how to refresh the chart by using RefreshAsync.
+description: Learn how to bind data to the Blazor 3D Circular Chart by using DataSource, SfDataManager, and Query, and how to refresh the chart by using RefreshAsync.
 platform: chart-sdk
 control: 3D Circular Chart
 documentation: ug
@@ -11,11 +11,11 @@ appliesto: UI Component Suite, Chart SDK
 
 # Blazor 3D Circular Chart Working with Data
 
-The Blazor 3D Circular Chart accepts data as a list of objects through the `DataSource` property, or from a `DataManager` and a `Query`. Each `CircularChart3DSeries` can supply its own data, and `SfCircularChart3D` can supply chart-level data.
+The Blazor 3D Circular Chart accepts data as a list of objects through the `DataSource` property, or from a remote service through [SfDataManager](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Data.SfDataManager.html) and a `Query`. Each `CircularChart3DSeries` can supply its own data, and `SfCircularChart3D` can supply chart-level data.
 
 It supports the following data binding methods:
 * List binding
-* DataManager and Query binding
+* Remote data
 
 N> **Default values:** `DataSource`, `Query`, and `DataManager` are `null`.
 
@@ -24,83 +24,135 @@ N> **Default values:** `DataSource`, `Query`, and `DataManager` are `null`.
 An `IEnumerable<object>` object can be assigned to the `DataSource` property of `CircularChart3DSeries`. The data fields should be mapped to the `XName` and `YName` properties of the series.
 
 ```cshtml
-
 @using Syncfusion.Blazor.Chart3D
-
-<SfCircularChart3D Title="Mobile Browser Statistics">
+<SfCircularChart3D Depth="60" Tilt="-35" RotationAngle="20">
     <CircularChart3DSeriesCollection>
-        <CircularChart3DSeries DataSource="@StatisticsDetails" XName="Browser" YName="Users" Name="Browser">
+        <CircularChart3DSeries DataSource="@LandUseData" XName="Type" YName="Area" Name="Area">
         </CircularChart3DSeries>
     </CircularChart3DSeriesCollection>
-
-    <CircularChart3DLegendSettings Visible="true"></CircularChart3DLegendSettings>
 </SfCircularChart3D>
-
 @code {
-    public class Statistics
+    public class LandUse
     {
-        public string Browser { get; set; }
-        public double Users { get; set; }
+        public string Type { get; set; }
+        public double Area { get; set; }
     }
-
-    public List<Statistics> StatisticsDetails = new List<Statistics>
+    public List<LandUse> LandUseData = new List<LandUse>
     {
-        new Statistics { Browser = "Chrome", Users = 37 },
-        new Statistics { Browser = "UC Browser", Users = 17 },
-        new Statistics { Browser = "iPhone", Users = 19 },
-        new Statistics { Browser = "Others", Users = 4 },
-        new Statistics { Browser = "Opera", Users = 11 },
-        new Statistics { Browser = "Android", Users = 12 },
+        new LandUse { Type = "Cropland", Area = 38 },
+        new LandUse { Type = "Pasture", Area = 26 },
+        new LandUse { Type = "Forest", Area = 20 },
+        new LandUse { Type = "Urban", Area = 8 },
+        new LandUse { Type = "Wetland", Area = 8 },
     };
 }
-
 ```
 
 ![Blazor 3D Circular Chart - List binding](images/working-with-data/blazor-3d-circular-chart-list-binding.webp)
 
-### Chart-level data
 
-The `DataSource` property of `SfCircularChart3D` specifies chart-level data. Each `CircularChart3DSeries` can still supply its own `DataSource`.
+### ExpandoObject binding
 
-## DataManager and Query binding
-
-Assign a `DataManager` to the `DataManager` property of `SfCircularChart3D` or `CircularChart3DSeries`, and use the `Query` property to filter, sort, or take data from it. The `Query` is applied only when it is paired with a `DataManager`.
+The Blazor 3D Circular Chart is a generic component that is strongly bound to a model type. When the model type is unknown at compile time, bind the data as a list of `ExpandoObject` by assigning it to the `DataSource` property.
 
 ```cshtml
+@using Syncfusion.Blazor.Chart3D
+@using System.Dynamic
+<SfCircularChart3D Depth="60" Tilt="-35" RotationAngle="20">
+    <CircularChart3DSeriesCollection>
+        <CircularChart3DSeries DataSource="@LandUseData" XName="Type" YName="Area" Name="Area">
+        </CircularChart3DSeries>
+    </CircularChart3DSeriesCollection>
+</SfCircularChart3D>
+@code {
+    public List<ExpandoObject> LandUseData { get; set; } = new List<ExpandoObject>();
+    protected override void OnInitialized()
+    {
+        string[] types = { "Cropland", "Pasture", "Forest", "Urban", "Wetland" };
+        double[] areas = { 38, 26, 20, 8, 8 };
+        for (int i = 0; i < types.Length; i++)
+        {
+            dynamic item = new ExpandoObject();
+            item.Type = types[i];
+            item.Area = areas[i];
+            LandUseData.Add(item);
+        }
+    }
+}
+```
 
+## Remote data
+
+The remote data can be bound to the Blazor 3D Circular Chart by using [SfDataManager](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Data.SfDataManager.html). The `SfDataManager` requires minimal information such as the web service URL and the adaptor to interact with the service endpoint. Add the `SfDataManager` component inside `SfCircularChart3D`, and map the fields of the data to the `XName` and `YName` properties of the series.
+
+N> Remote data is loaded when the chart is rendered. Use the `Query` property of the chart to limit the number of slices, because a circular chart is easier to read with a few points.
+
+```cshtml
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Data
 @using Syncfusion.Blazor.Chart3D
-
-<SfCircularChart3D Title="Mobile Browser Statistics" DataManager="@Manager" Query="@BrowserQuery">
+<SfCircularChart3D Depth="100" Tilt="-30" RotationAngle="20" Query="@ChartQuery">
+    <SfDataManager Url="https://blazor.syncfusion.com/services/production/api/chart" Adaptor="Adaptors.WebApiAdaptor"></SfDataManager>
     <CircularChart3DSeriesCollection>
-        <CircularChart3DSeries XName="Browser" YName="Users" Name="Browser">
-        </CircularChart3DSeries>
+        <CircularChart3DSeries XName="FoodName" YName="Price"></CircularChart3DSeries>
     </CircularChart3DSeriesCollection>
-
-    <CircularChart3DLegendSettings Visible="true"></CircularChart3DLegendSettings>
 </SfCircularChart3D>
-
 @code {
-    public DataManager Manager = new DataManager
+    public Query ChartQuery { get; set; }
+    protected override void OnInitialized()
     {
-        Json = new object[]
-        {
-            new { Browser = "Chrome", Users = 37 },
-            new { Browser = "UC Browser", Users = 17 },
-            new { Browser = "iPhone", Users = 19 },
-            new { Browser = "Others", Users = 4 },
-            new { Browser = "Opera", Users = 11 },
-            new { Browser = "Android", Users = 12 }
-        }
-    };
-
-    public Query BrowserQuery = new Query().Take(4);
+        ChartQuery = new Query().Take(5);
+    }
 }
-
 ```
 
-![Blazor 3D Circular Chart - DataManager and Query binding](images/working-with-data/blazor-3d-circular-chart-data-manager-and-query-binding.webp)
+### Binding with OData v4 services
+
+The `SfDataManager` can retrieve and consume OData v4 services. Refer to the [OData documentation](https://docs.oasis-open.org/odata/odata/v4.0/errata03/os/complete/part1-protocol/odata-v4.0-errata03-os-part1-protocol-complete.html#_Toc453752197) for more information on OData v4 services. To bind an OData v4 service, use the `ODataV4Adaptor`.
+
+```cshtml
+@using Syncfusion.Blazor
+@using Syncfusion.Blazor.Data
+@using Syncfusion.Blazor.Chart3D
+<SfCircularChart3D Depth="100" Tilt="-30" RotationAngle="20" Query="@ChartQuery">
+    <SfDataManager Url="https://services.odata.org/V4/Northwind/Northwind.svc/Orders" Adaptor="Adaptors.ODataV4Adaptor"></SfDataManager>
+    <CircularChart3DSeriesCollection>
+        <CircularChart3DSeries XName="OrderID" YName="Freight"></CircularChart3DSeries>
+    </CircularChart3DSeriesCollection>
+</SfCircularChart3D>
+@code {
+    public Query ChartQuery { get; set; }
+    protected override void OnInitialized()
+    {
+        ChartQuery = new Query().Take(5);
+    }
+}
+```
+
+### Sending additional parameters to the server
+
+To create a data request with custom parameters, add them to the `Query` object and assign it to the `Query` property of the chart. The `Query` is applied when the chart has an `SfDataManager` or a `DataManager`.
+
+The following sample takes the first five orders whose freight is greater than 300.
+
+```cshtml
+@using Syncfusion.Blazor
+@using Syncfusion.Blazor.Data
+@using Syncfusion.Blazor.Chart3D
+<SfCircularChart3D Depth="100" Tilt="-30" RotationAngle="20" Query="@ChartQuery">
+    <SfDataManager Url="https://services.odata.org/V4/Northwind/Northwind.svc/Orders" Adaptor="Adaptors.ODataV4Adaptor"></SfDataManager>
+    <CircularChart3DSeriesCollection>
+        <CircularChart3DSeries XName="OrderID" YName="Freight"></CircularChart3DSeries>
+    </CircularChart3DSeriesCollection>
+</SfCircularChart3D>
+@code {
+    public Query ChartQuery { get; set; }
+    protected override void OnInitialized()
+    {
+        ChartQuery = new Query().Take(5).Where("Freight", "greaterthan", 300, false);
+    }
+}
+```
 
 ## Refresh the chart
 
@@ -111,47 +163,36 @@ The `RefreshAsync` method re-measures the chart container, re-reads the data, re
 N> `RefreshAsync` re-reads and reprocesses the whole data source, so avoid calling it repeatedly for large data sources.
 
 ```cshtml
-
 @using Syncfusion.Blazor.Chart3D
 @using Syncfusion.Blazor.Buttons
-
 <SfButton Content="Update" IsPrimary="true" CssClass="e-flat" @onclick="UpdateChart"></SfButton>
-
-<SfCircularChart3D @ref="Chart" Title="Mobile Browser Statistics">
+<SfCircularChart3D @ref="Chart" Depth="50" Tilt="-30" RotationAngle="50">
     <CircularChart3DSeriesCollection>
-        <CircularChart3DSeries DataSource="@StatisticsDetails" XName="Browser" YName="Users" Name="Browser">
+        <CircularChart3DSeries DataSource="@LandUseData" XName="Type" YName="Area" Name="Area">
         </CircularChart3DSeries>
     </CircularChart3DSeriesCollection>
-
-    <CircularChart3DLegendSettings Visible="true"></CircularChart3DLegendSettings>
 </SfCircularChart3D>
-
 @code {
     private SfCircularChart3D Chart = null!;
-
-    public class Statistics
+    public class LandUse
     {
-        public string Browser { get; set; }
-        public double Users { get; set; }
+        public string Type { get; set; }
+        public double Area { get; set; }
     }
-
-    public List<Statistics> StatisticsDetails = new List<Statistics>
+    public List<LandUse> LandUseData = new List<LandUse>
     {
-        new Statistics { Browser = "Chrome", Users = 37 },
-        new Statistics { Browser = "UC Browser", Users = 17 },
-        new Statistics { Browser = "iPhone", Users = 19 },
-        new Statistics { Browser = "Others", Users = 4 },
-        new Statistics { Browser = "Opera", Users = 11 },
-        new Statistics { Browser = "Android", Users = 12 },
+        new LandUse { Type = "Cropland", Area = 38 },
+        new LandUse { Type = "Pasture", Area = 26 },
+        new LandUse { Type = "Forest", Area = 20 },
+        new LandUse { Type = "Urban", Area = 8 },
+        new LandUse { Type = "Wetland", Area = 8 },
     };
-
     private async Task UpdateChart()
     {
-        StatisticsDetails[0].Users = 45;
+        LandUseData[0].Area = 45;
         await Chart.RefreshAsync(false);
     }
 }
-
 ```
 
 ![Blazor 3D Circular Chart - Refresh the chart](images/working-with-data/blazor-3d-circular-chart-refresh-the-chart.webp)
