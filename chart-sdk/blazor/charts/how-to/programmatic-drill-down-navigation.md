@@ -79,7 +79,6 @@ N> This example requires the [Syncfusion.Blazor.Buttons](https://www.nuget.org/p
 
     private readonly string[] ColumnColors = { "#2563EB", "#06B6D4", "#F97316", "#8B5CF6" };
 
-
     public void PointRender(PointRenderEventArgs args)
     {
         args.Fill = ColumnColors[args.Point.Index % ColumnColors.Length];

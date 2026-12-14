@@ -106,7 +106,6 @@ Users drill down by clicking a data point whose `ChartSeriesDescriptor` has a no
 
 ![Blazor column chart displaying country-level sales breakdown after drilling down into a region](images/drill-down/blazor-column-chart-drill-down-result.webp)
 
-
 ### ChartSeriesDescriptor properties
 
 The following properties configure the drill-down series:
