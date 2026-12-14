@@ -72,7 +72,7 @@ In addition to standard ARIA attributes, the Blazor 3D Circular Chart component 
 ```cshtml
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
-<SfCircularChart3D Title="Employees by Department" Depth="60" Tilt="-35" RotationAngle="20" AccessibilityDescription="3D pie chart showing the number of employees in each department.">
+<SfCircularChart3D Depth="60" Tilt="-35" RotationAngle="20" AccessibilityDescription="3D pie chart showing the number of employees in each department.">
     <CircularChart3DSeriesCollection>
         <CircularChart3DSeries DataSource="@StaffData" XName="Department" YName="Employees" Name="Employees">
         </CircularChart3DSeries>
@@ -114,7 +114,7 @@ Each slice polygon in the 3D Circular Chart is keyboard focusable (`tabindex="0"
 ```cshtml
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
-<SfCircularChart3D Title="Employees by Department" Depth="60" Tilt="-40" RotationAngle="40" EnableSelection="true">
+<SfCircularChart3D Depth="60" Tilt="-40" RotationAngle="40" EnableSelection="true">
     <CircularChart3DSeriesCollection>
         <CircularChart3DSeries DataSource="@StaffData" XName="Department" YName="Employees" Name="Employees">
         </CircularChart3DSeries>

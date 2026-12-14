@@ -17,7 +17,7 @@ The 3D Pie Chart is used to represent numeric proportional data in divided slice
 
 ```cshtml
 @using Syncfusion.Blazor.Chart3D
-<SfCircularChart3D Title="Smartphone Market Share by Brand" Depth="60" Tilt="-35" RotationAngle="20">
+<SfCircularChart3D Depth="60" Tilt="-35" RotationAngle="20">
     <CircularChart3DSeriesCollection>
         <CircularChart3DSeries DataSource="@MarketShareData" XName="Brand" YName="Share" Name="Share">
         </CircularChart3DSeries>
@@ -49,7 +49,7 @@ The radius of the series is set to `80%` of its size (minimum of chart width and
 
 ```cshtml
 @using Syncfusion.Blazor.Chart3D
-<SfCircularChart3D Title="Smartphone Market Share at Full Radius" Depth="40" Tilt="-40" RotationAngle="45">
+<SfCircularChart3D Depth="40" Tilt="-40" RotationAngle="45">
     <CircularChart3DSeriesCollection>
         <CircularChart3DSeries DataSource="@MarketShareData" XName="Brand" YName="Share" Name="Share" Radius="100%">
         </CircularChart3DSeries>
@@ -81,7 +81,7 @@ You can assign different radii to each slice of the pie by fetching the radius f
 
 ```cshtml
 @using Syncfusion.Blazor.Chart3D
-<SfCircularChart3D Title="Smartphone Market Share with Varying Slice Radius" Depth="50" Tilt="-30" RotationAngle="10">
+<SfCircularChart3D Depth="50" Tilt="-30" RotationAngle="10">
     <CircularChart3DSeriesCollection>
         <CircularChart3DSeries DataSource="@MarketShareData" XName="Brand" YName="Share" Name="Share" Radius="Radius">
         </CircularChart3DSeries>
@@ -114,7 +114,7 @@ To render a 3D Doughnut Chart, set the `InnerRadius` property of the series to a
 
 ```cshtml
 @using Syncfusion.Blazor.Chart3D
-<SfCircularChart3D Title="Smartphone Market Share by Brand" Depth="70" Tilt="-40" RotationAngle="30">
+<SfCircularChart3D Depth="70" Tilt="-40" RotationAngle="30">
     <CircularChart3DSeriesCollection>
         <CircularChart3DSeries DataSource="@MarketShareData" XName="Brand" YName="Share" Name="Share" Radius="80%" InnerRadius="40%">
         </CircularChart3DSeries>
@@ -146,7 +146,7 @@ By default, the series is rendered as a full circle from `0` to `360` degrees. T
 
 ```cshtml
 @using Syncfusion.Blazor.Chart3D
-<SfCircularChart3D Title="Smartphone Market Share in a Semi-circle" Depth="60" Tilt="-45" RotationAngle="0">
+<SfCircularChart3D Depth="60" Tilt="-45" RotationAngle="0">
     <CircularChart3DSeriesCollection>
         <CircularChart3DSeries DataSource="@MarketShareData" XName="Brand" YName="Share" Name="Share" InnerRadius="40%" StartAngle="180" EndAngle="360">
         </CircularChart3DSeries>
@@ -178,7 +178,7 @@ The fill color of each slice can be mapped from the data source by using the `Po
 
 ```cshtml
 @using Syncfusion.Blazor.Chart3D
-<SfCircularChart3D Title="Smartphone Market Share with Brand Colors" Depth="50" Tilt="-30" RotationAngle="60">
+<SfCircularChart3D Depth="50" Tilt="-30" RotationAngle="60">
     <CircularChart3DSeriesCollection>
         <CircularChart3DSeries DataSource="@MarketShareData" XName="Brand" YName="Share" Name="Share" PointColorMapping="Fill">
         </CircularChart3DSeries>
@@ -215,7 +215,7 @@ Use the following properties of `CircularChart3DSeries` to control how the serie
 
 ```cshtml
 @using Syncfusion.Blazor.Chart3D
-<SfCircularChart3D Title="Smartphone Market Share with Reduced Opacity" Depth="80" Tilt="-40" RotationAngle="15">
+<SfCircularChart3D Depth="80" Tilt="-40" RotationAngle="15">
     <CircularChart3DSeriesCollection>
         <CircularChart3DSeries DataSource="@MarketShareData" XName="Brand" YName="Share" Name="Share" Opacity="0.7">
         </CircularChart3DSeries>

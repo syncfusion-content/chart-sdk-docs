@@ -24,7 +24,7 @@ Set the `Visible` property of `CircularChart3DDataLabelSettings` to `true` to di
 ```cshtml
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
-<SfCircularChart3D Title="Revenue by Region" Depth="60" Tilt="-30" RotationAngle="20">
+<SfCircularChart3D Depth="60" Tilt="-30" RotationAngle="20">
     <CircularChart3DSeriesCollection>
         <CircularChart3DSeries DataSource="@RevenueData" XName="Region" YName="Revenue" Name="Revenue">
             <CircularChart3DDataLabelSettings Visible="true"></CircularChart3DDataLabelSettings>
@@ -64,7 +64,7 @@ Set `Position` to `Outside` to place the labels around the chart. Outside labels
 ```cshtml
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
-<SfCircularChart3D Title="Revenue by Region" Depth="50" Tilt="-35" RotationAngle="35">
+<SfCircularChart3D Depth="50" Tilt="-35" RotationAngle="35">
     <CircularChart3DSeriesCollection>
         <CircularChart3DSeries DataSource="@RevenueData" XName="Region" YName="Revenue" Name="Revenue">
             <CircularChart3DDataLabelSettings Visible="true" Position="CircularChart3DLabelPosition.Outside"></CircularChart3DDataLabelSettings>
@@ -102,7 +102,7 @@ The `Name` property of `CircularChart3DDataLabelSettings` maps a property from t
 ```cshtml
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
-<SfCircularChart3D Title="Revenue by Region" Depth="50" Tilt="-30" RotationAngle="0">
+<SfCircularChart3D Depth="50" Tilt="-30" RotationAngle="0">
     <CircularChart3DSeriesCollection>
         <CircularChart3DSeries DataSource="@RevenueData" XName="Region" YName="Revenue" Name="Revenue">
             <CircularChart3DDataLabelSettings Visible="true" Name="Text" Position="CircularChart3DLabelPosition.Outside"></CircularChart3DDataLabelSettings>
@@ -145,7 +145,7 @@ The `Format` property customizes the label content by using the following tokens
 
 ```cshtml
 @using Syncfusion.Blazor.Chart3D
-<SfCircularChart3D Title="Revenue by Region" Depth="50" Tilt="-30" RotationAngle="15">
+<SfCircularChart3D Depth="50" Tilt="-30" RotationAngle="15">
     <CircularChart3DSeriesCollection>
         <CircularChart3DSeries DataSource="@RevenueData" XName="Region" YName="Revenue" Name="Revenue">
             <CircularChart3DDataLabelSettings Visible="true" Position="CircularChart3DLabelPosition.Outside" Format="${point.x} : ${point.y} (${point.percentage}%)"></CircularChart3DDataLabelSettings>
@@ -180,7 +180,7 @@ When the label text is longer than the available space, use the `MaxWidth` prope
 
 ```cshtml
 @using Syncfusion.Blazor.Chart3D
-<SfCircularChart3D Title="Revenue by Region" Depth="45" Tilt="-30" RotationAngle="10">
+<SfCircularChart3D Depth="45" Tilt="-30" RotationAngle="10">
     <CircularChart3DSeriesCollection>
         <CircularChart3DSeries DataSource="@RevenueData" XName="Region" YName="Revenue" Name="Revenue">
             <CircularChart3DDataLabelSettings Visible="true" Name="Text" Position="CircularChart3DLabelPosition.Outside" MaxWidth="80"></CircularChart3DDataLabelSettings>
@@ -219,7 +219,7 @@ When the slices are small or close to each other, the outside labels can overlap
 ```cshtml
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
-<SfCircularChart3D Title="Revenue by Region" Depth="45" Tilt="-35" RotationAngle="60" EnableSmartLabels="true">
+<SfCircularChart3D Depth="45" Tilt="-35" RotationAngle="60" EnableSmartLabels="true">
     <CircularChart3DSeriesCollection>
         <CircularChart3DSeries DataSource="@RevenueData" XName="Region" YName="Revenue" Name="Revenue">
             <CircularChart3DDataLabelSettings Visible="true" Name="Region" Position="CircularChart3DLabelPosition.Outside"></CircularChart3DDataLabelSettings>
@@ -260,7 +260,7 @@ The `CircularChart3DConnector` component customizes the lines that connect the o
 ```cshtml
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
-<SfCircularChart3D Title="Revenue by Region" Depth="50" Tilt="-40" RotationAngle="90" EnableSmartLabels="true">
+<SfCircularChart3D Depth="50" Tilt="-40" RotationAngle="90" EnableSmartLabels="true">
     <CircularChart3DSeriesCollection>
         <CircularChart3DSeries DataSource="@RevenueData" XName="Region" YName="Revenue" Name="Revenue">
             <CircularChart3DDataLabelSettings Visible="true" Name="Region" Position="CircularChart3DLabelPosition.Outside">
@@ -300,7 +300,7 @@ The `Fill` property of `CircularChart3DDataLabelSettings` sets the background co
 ```cshtml
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
-<SfCircularChart3D Title="Revenue by Region" Depth="50" Tilt="-30" RotationAngle="20">
+<SfCircularChart3D Depth="50" Tilt="-30" RotationAngle="20">
     <CircularChart3DSeriesCollection>
         <CircularChart3DSeries DataSource="@RevenueData" XName="Region" YName="Revenue" Name="Revenue">
             <CircularChart3DDataLabelSettings Visible="true" Name="Region" Fill="#f0f4ff" Position="CircularChart3DLabelPosition.Outside">
@@ -347,7 +347,7 @@ The `CircularChart3DDataLabelFont` component customizes the label text through t
 ```cshtml
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
-<SfCircularChart3D Title="Revenue by Region" Depth="80" Tilt="-30" RotationAngle="10">
+<SfCircularChart3D Depth="80" Tilt="-30" RotationAngle="10">
     <CircularChart3DSeriesCollection>
         <CircularChart3DSeries DataSource="@RevenueData" XName="Region" YName="Revenue" Name="Revenue">
             <CircularChart3DDataLabelSettings Visible="true" Name="Region" Position="CircularChart3DLabelPosition.Inside">
@@ -385,7 +385,7 @@ Set the `EnableRotation` property of `CircularChart3DDataLabelSettings` to `true
 ```cshtml
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
-<SfCircularChart3D Title="Revenue by Region" Depth="70" Tilt="-25" RotationAngle="0">
+<SfCircularChart3D Depth="70" Tilt="-25" RotationAngle="0">
     <CircularChart3DSeriesCollection>
         <CircularChart3DSeries DataSource="@RevenueData" XName="Region" YName="Revenue" Name="Revenue">
             <CircularChart3DDataLabelSettings Visible="true" Name="Region" EnableRotation="true" Angle="45" Position="CircularChart3DLabelPosition.Inside"></CircularChart3DDataLabelSettings>
@@ -421,7 +421,7 @@ The `Template` property of `CircularChart3DDataLabelSettings` replaces the defau
 ```cshtml
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
-<SfCircularChart3D Title="Revenue by Region" Depth="60" Tilt="-30" RotationAngle="25">
+<SfCircularChart3D Depth="60" Tilt="-30" RotationAngle="25">
     <CircularChart3DSeriesCollection>
         <CircularChart3DSeries DataSource="@RevenueData" XName="Region" YName="Revenue" Name="Revenue">
             <CircularChart3DDataLabelSettings Visible="true" Position="CircularChart3DLabelPosition.Outside">
@@ -462,7 +462,7 @@ Set the `EnableGroupingSeparator` property of `SfCircularChart3D` to `true` to f
 
 ```cshtml
 @using Syncfusion.Blazor.Chart3D
-<SfCircularChart3D Title="Revenue by Region" Depth="60" Tilt="-35" RotationAngle="15" EnableGroupingSeparator="true">
+<SfCircularChart3D Depth="60" Tilt="-35" RotationAngle="15" EnableGroupingSeparator="true">
     <CircularChart3DSeriesCollection>
         <CircularChart3DSeries DataSource="@RevenueData" XName="Region" YName="Revenue" Name="Revenue">
             <CircularChart3DDataLabelSettings Visible="true"></CircularChart3DDataLabelSettings>

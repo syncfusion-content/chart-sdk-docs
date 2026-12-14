@@ -17,7 +17,7 @@ Data points that contain **NaN** or **null** value are considered as empty point
 
 ```cshtml
 @using Syncfusion.Blazor.Chart3D
-<SfCircularChart3D Title="Quarterly Sales by Product Category" Depth="60" Tilt="-35" RotationAngle="20">
+<SfCircularChart3D Depth="60" Tilt="-35" RotationAngle="20">
     <CircularChart3DSeriesCollection>
         <CircularChart3DSeries DataSource="@SalesData" XName="Category" YName="Sales" Name="Sales">
             <CircularChart3DEmptyPointSettings Mode="@Mode"></CircularChart3DEmptyPointSettings>
@@ -59,7 +59,7 @@ The `Mode` property of the `CircularChart3DEmptyPointSettings` can be used to ha
 
 ```cshtml
 @using Syncfusion.Blazor.Chart3D
-<SfCircularChart3D Title="Quarterly Sales by Product Category" Depth="70" Tilt="-40" RotationAngle="40">
+<SfCircularChart3D Depth="70" Tilt="-40" RotationAngle="40">
     <CircularChart3DSeriesCollection>
         <CircularChart3DSeries DataSource="@SalesData" XName="Category" YName="Sales" Name="Sales">
             <CircularChart3DEmptyPointSettings Mode="EmptyPointMode.Zero"></CircularChart3DEmptyPointSettings>
@@ -91,7 +91,7 @@ The `Fill` property of the `CircularChart3DEmptyPointSettings` can be used to se
 
 ```cshtml
 @using Syncfusion.Blazor.Chart3D
-<SfCircularChart3D Title="Quarterly Sales by Product Category" Depth="50" Tilt="-30" RotationAngle="60">
+<SfCircularChart3D Depth="50" Tilt="-30" RotationAngle="60">
     <CircularChart3DSeriesCollection>
         <CircularChart3DSeries DataSource="@SalesData" XName="Category" YName="Sales" Name="Sales">
             <CircularChart3DEmptyPointSettings Mode="EmptyPointMode.Average" Fill="#c0faf4"></CircularChart3DEmptyPointSettings>

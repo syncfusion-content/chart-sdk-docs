@@ -24,7 +24,7 @@ Set the `Enable` property of `CircularChart3DTooltipSettings` to `true` to displ
 ```cshtml
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
-<SfCircularChart3D Title="Website Traffic Sources" Depth="60" Tilt="-35" RotationAngle="20">
+<SfCircularChart3D Depth="60" Tilt="-35" RotationAngle="20">
     <CircularChart3DSeriesCollection>
         <CircularChart3DSeries DataSource="@TrafficData" XName="Source" YName="Visits" Name="Traffic">
         </CircularChart3DSeries>
@@ -67,7 +67,7 @@ The `Format` property customizes the tooltip content by using the following toke
 ```cshtml
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
-<SfCircularChart3D Title="Website Traffic Sources" Depth="60" Tilt="-40" RotationAngle="35">
+<SfCircularChart3D Depth="60" Tilt="-40" RotationAngle="35">
     <CircularChart3DSeriesCollection>
         <CircularChart3DSeries DataSource="@TrafficData" XName="Source" YName="Visits" Name="Traffic">
         </CircularChart3DSeries>
@@ -100,7 +100,7 @@ The `TooltipMappingName` property of `CircularChart3DSeries` maps a property fro
 ```cshtml
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
-<SfCircularChart3D Title="Website Traffic Sources" Depth="50" Tilt="-30" RotationAngle="50">
+<SfCircularChart3D Depth="50" Tilt="-30" RotationAngle="50">
     <CircularChart3DSeriesCollection>
         <CircularChart3DSeries DataSource="@TrafficData" XName="Source" YName="Visits" Name="Traffic" TooltipMappingName="Description">
         </CircularChart3DSeries>
@@ -134,7 +134,7 @@ The `Header` property sets the header text of the tooltip. By default, the serie
 ```cshtml
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
-<SfCircularChart3D Title="Website Traffic Sources" Depth="70" Tilt="-35" RotationAngle="15">
+<SfCircularChart3D Depth="70" Tilt="-35" RotationAngle="15">
     <CircularChart3DSeriesCollection>
         <CircularChart3DSeries DataSource="@TrafficData" XName="Source" YName="Visits" Name="Traffic">
         </CircularChart3DSeries>
@@ -178,7 +178,7 @@ N> The `CircularChart3DTooltipBorder` component can also be used inside `Circula
 ```cshtml
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
-<SfCircularChart3D Title="Website Traffic Sources" Depth="60" Tilt="-30" RotationAngle="40">
+<SfCircularChart3D Depth="60" Tilt="-30" RotationAngle="40">
     <CircularChart3DSeriesCollection>
         <CircularChart3DSeries DataSource="@TrafficData" XName="Source" YName="Visits" Name="Traffic">
         </CircularChart3DSeries>
@@ -214,7 +214,7 @@ The tooltip moves smoothly between slices when `EnableAnimation` is `true`. The 
 ```cshtml
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
-<SfCircularChart3D Title="Website Traffic Sources" Depth="55" Tilt="-40" RotationAngle="25">
+<SfCircularChart3D Depth="55" Tilt="-40" RotationAngle="25">
     <CircularChart3DSeriesCollection>
         <CircularChart3DSeries DataSource="@TrafficData" XName="Source" YName="Visits" Name="Traffic">
         </CircularChart3DSeries>
@@ -246,7 +246,7 @@ The `CircularChart3DLocation` component is also accepted inside `CircularChart3D
 
 ```cshtml
 @using Syncfusion.Blazor.Chart3D
-<SfCircularChart3D Title="Website Traffic Sources" Depth="60" Tilt="-35" RotationAngle="0">
+<SfCircularChart3D Depth="60" Tilt="-35" RotationAngle="0">
     <CircularChart3DSeriesCollection>
         <CircularChart3DSeries DataSource="@TrafficData" XName="Source" YName="Visits" Name="Traffic">
         </CircularChart3DSeries>
@@ -281,7 +281,7 @@ The `Template` property of `CircularChart3DTooltipSettings` replaces the default
 ```cshtml
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
-<SfCircularChart3D Title="Website Traffic Sources" Depth="65" Tilt="-30" RotationAngle="30">
+<SfCircularChart3D Depth="65" Tilt="-30" RotationAngle="30">
     <CircularChart3DSeriesCollection>
         <CircularChart3DSeries DataSource="@TrafficData" XName="Source" YName="Visits" Name="Traffic">
         </CircularChart3DSeries>

@@ -24,7 +24,7 @@ Set the `EnableSelection` property of `SfCircularChart3D` to `true` to select a 
 ```cshtml
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
-<SfCircularChart3D Title="Annual Sales by Product Category" Depth="60" Tilt="-35" RotationAngle="20" EnableSelection="true">
+<SfCircularChart3D Depth="60" Tilt="-35" RotationAngle="20" EnableSelection="true">
     <CircularChart3DSeriesCollection>
         <CircularChart3DSeries DataSource="@SalesData" XName="Category" YName="Sales" Name="Sales">
         </CircularChart3DSeries>
@@ -56,7 +56,7 @@ Set the `AllowMultiSelection` property to `true` to select more than one slice. 
 ```cshtml
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
-<SfCircularChart3D Title="Annual Sales by Product Category" Depth="60" Tilt="-40" RotationAngle="40" EnableSelection="true" AllowMultiSelection="true">
+<SfCircularChart3D Depth="60" Tilt="-40" RotationAngle="40" EnableSelection="true" AllowMultiSelection="true">
     <CircularChart3DSeriesCollection>
         <CircularChart3DSeries DataSource="@SalesData" XName="Category" YName="Sales" Name="Sales">
         </CircularChart3DSeries>
@@ -88,7 +88,7 @@ Use the `CircularChart3DSelectedDataIndexes` component to select slices when the
 ```cshtml
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
-<SfCircularChart3D Title="Annual Sales by Product Category" Depth="70" Tilt="-30" RotationAngle="30" EnableSelection="true">
+<SfCircularChart3D Depth="70" Tilt="-30" RotationAngle="30" EnableSelection="true">
     <CircularChart3DSeriesCollection>
         <CircularChart3DSeries DataSource="@SalesData" XName="Category" YName="Sales" Name="Sales">
         </CircularChart3DSeries>
@@ -144,7 +144,7 @@ The `SelectionPattern` property fills the selected slices with a tactile SVG pat
 ```cshtml
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
-<SfCircularChart3D Title="Annual Sales by Product Category" Depth="60" Tilt="-35" RotationAngle="60" EnableSelection="true" SelectionPattern="SelectionPattern.Dots">
+<SfCircularChart3D Depth="60" Tilt="-35" RotationAngle="60" EnableSelection="true" SelectionPattern="SelectionPattern.Dots">
     <CircularChart3DSeriesCollection>
         <CircularChart3DSeries DataSource="@SalesData" XName="Category" YName="Sales" Name="Sales">
         </CircularChart3DSeries>
@@ -178,7 +178,7 @@ Set the `EnableHighlight` property to `true` to emphasize the slice under the po
 ```cshtml
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
-<SfCircularChart3D Title="Annual Sales by Product Category" Depth="50" Tilt="-40" RotationAngle="20" EnableHighlight="true" HighlightColor="#ff6b6b">
+<SfCircularChart3D Depth="50" Tilt="-40" RotationAngle="20" EnableHighlight="true" HighlightColor="#ff6b6b">
     <CircularChart3DSeriesCollection>
         <CircularChart3DSeries DataSource="@SalesData" XName="Category" YName="Sales" Name="Sales">
         </CircularChart3DSeries>
@@ -208,7 +208,7 @@ Set the `EnableHighlight` property to `true` to emphasize the slice under the po
 ```cshtml
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
-<SfCircularChart3D Title="Annual Sales by Product Category" Depth="60" Tilt="-30" RotationAngle="45" EnableHighlight="true" HighlightPattern="SelectionPattern.Crosshatch">
+<SfCircularChart3D Depth="60" Tilt="-30" RotationAngle="45" EnableHighlight="true" HighlightPattern="SelectionPattern.Crosshatch">
     <CircularChart3DSeriesCollection>
         <CircularChart3DSeries DataSource="@SalesData" XName="Category" YName="Sales" Name="Sales">
         </CircularChart3DSeries>

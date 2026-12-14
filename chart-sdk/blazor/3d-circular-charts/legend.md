@@ -26,7 +26,7 @@ Set the `Visible` property of `CircularChart3DLegendSettings` to `true` to displ
 ```cshtml
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
-<SfCircularChart3D Title="Household Budget Allocation" Depth="60" Tilt="-35" RotationAngle="20">
+<SfCircularChart3D Depth="60" Tilt="-35" RotationAngle="20">
     <CircularChart3DLegendSettings Visible="true"></CircularChart3DLegendSettings>
     <CircularChart3DSeriesCollection>
         <CircularChart3DSeries DataSource="@ExpenseData" XName="Category" YName="Amount" Name="Expense">
@@ -67,7 +67,7 @@ The `Position` property places the legend by using the `LegendPosition` enum. Th
 ```cshtml
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
-<SfCircularChart3D Title="Household Budget Allocation" Depth="60" Tilt="-40" RotationAngle="40">
+<SfCircularChart3D Depth="60" Tilt="-40" RotationAngle="40">
     <CircularChart3DLegendSettings Visible="true" Position="LegendPosition.Bottom"></CircularChart3DLegendSettings>
     <CircularChart3DSeriesCollection>
         <CircularChart3DSeries DataSource="@ExpenseData" XName="Category" YName="Amount" Name="Expense">
@@ -102,7 +102,7 @@ To place the legend at a specific location, set `Position` to `LegendPosition.Cu
 ```cshtml
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
-<SfCircularChart3D Title="Household Budget Allocation" Depth="60" Tilt="-30" RotationAngle="0">
+<SfCircularChart3D Depth="60" Tilt="-30" RotationAngle="0">
     <CircularChart3DLegendSettings Visible="true" Position="LegendPosition.Custom">
         <CircularChart3DLocation X="100" Y="40"></CircularChart3DLocation>
     </CircularChart3DLegendSettings>
@@ -145,7 +145,7 @@ The `Alignment` property aligns the legend relative to the chart by using the `A
 ```cshtml
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
-<SfCircularChart3D Title="Household Budget Allocation" Depth="60" Tilt="-35" RotationAngle="30">
+<SfCircularChart3D Depth="60" Tilt="-35" RotationAngle="30">
     <CircularChart3DLegendSettings Visible="true" Position="LegendPosition.Bottom" Alignment="Alignment.Far"></CircularChart3DLegendSettings>
     <CircularChart3DSeriesCollection>
         <CircularChart3DSeries DataSource="@ExpenseData" XName="Category" YName="Amount" Name="Expense">
@@ -184,7 +184,7 @@ When the `ToggleVisibility` property is `true`, clicking a legend item shows or 
 ```cshtml
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
-<SfCircularChart3D Title="Household Budget Allocation" Depth="70" Tilt="-40" RotationAngle="20">
+<SfCircularChart3D Depth="70" Tilt="-40" RotationAngle="20">
     <CircularChart3DLegendSettings Visible="true" ToggleVisibility="true"></CircularChart3DLegendSettings>
     <CircularChart3DSeriesCollection>
         <CircularChart3DSeries DataSource="@ExpenseData" XName="Category" YName="Amount" Name="Expense">
@@ -222,7 +222,7 @@ When the legend items do not fit in the available area, the legend is split into
 ```cshtml
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
-<SfCircularChart3D Title="Household Budget Allocation" Depth="50" Tilt="-30" RotationAngle="45">
+<SfCircularChart3D Depth="50" Tilt="-30" RotationAngle="45">
     <CircularChart3DLegendSettings Visible="true" Position="LegendPosition.Right" Height="120px" Width="120px" AllowPaging="true"></CircularChart3DLegendSettings>
     <CircularChart3DSeriesCollection>
         <CircularChart3DSeries DataSource="@ExpenseData" XName="Category" YName="Amount" Name="Expense">
@@ -261,7 +261,7 @@ The `Title` property adds a title to the legend. The `TitlePosition` property pl
 ```cshtml
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
-<SfCircularChart3D Title="Household Budget Allocation" Depth="60" Tilt="-35" RotationAngle="10">
+<SfCircularChart3D Depth="60" Tilt="-35" RotationAngle="10">
     <CircularChart3DLegendSettings Visible="true" Title="Expense categories" TitlePosition="Chart3DLegendTitlePosition.Top" MaximumTitleWidth="120">
         <CircularChart3DLegendTitleStyle Size="16px" Color="#498fff" FontWeight="600"></CircularChart3DLegendTitleStyle>
     </CircularChart3DLegendSettings>
@@ -316,7 +316,7 @@ To use your own icon, set the `LegendImageUrl` property of the series to the URL
 ```cshtml
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
-<SfCircularChart3D Title="Household Budget Allocation" Depth="60" Tilt="-40" RotationAngle="60">
+<SfCircularChart3D Depth="60" Tilt="-40" RotationAngle="60">
     <CircularChart3DLegendSettings Visible="true"></CircularChart3DLegendSettings>
     <CircularChart3DSeriesCollection>
         <CircularChart3DSeries DataSource="@ExpenseData" XName="Category" YName="Amount" Name="Expense" LegendShape="LegendShape.Diamond">
@@ -353,7 +353,7 @@ Use the `LegendImageUrl` property of `CircularChart3DSeries` to specify the URL 
 ```cshtml
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
-<SfCircularChart3D Title="Household Budget Allocation" Depth="50" Tilt="-30" RotationAngle="25">
+<SfCircularChart3D Depth="50" Tilt="-30" RotationAngle="25">
     <CircularChart3DSeriesCollection>
         <CircularChart3DSeries DataSource="@ExpenseData" XName="Category" YName="Amount" Name="Expense" LegendImageUrl="images/legend-icon.png">
         </CircularChart3DSeries>
@@ -390,7 +390,7 @@ The `ShapeWidth` and `ShapeHeight` properties set the size of the legend shape i
 ```cshtml
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
-<SfCircularChart3D Title="Household Budget Allocation" Depth="50" Tilt="-35" RotationAngle="35">
+<SfCircularChart3D Depth="50" Tilt="-35" RotationAngle="35">
     <CircularChart3DLegendSettings Visible="true" ShapeWidth="16" ShapeHeight="16" ShapePadding="10"></CircularChart3DLegendSettings>
     <CircularChart3DSeriesCollection>
         <CircularChart3DSeries DataSource="@ExpenseData" XName="Category" YName="Amount" Name="Expense">
@@ -432,7 +432,7 @@ Use the `MaxWidth` property to restrict the width of each legend label in pixels
 ```cshtml
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
-<SfCircularChart3D Title="Household Budget Allocation" Depth="60" Tilt="-30" RotationAngle="15">
+<SfCircularChart3D Depth="60" Tilt="-30" RotationAngle="15">
     <CircularChart3DLegendSettings Visible="true" Position="LegendPosition.Right" MaxWidth="80" TextWrap="TextWrap.Wrap" TextOverflow="LabelOverflow.Ellipse"></CircularChart3DLegendSettings>
     <CircularChart3DSeriesCollection>
         <CircularChart3DSeries DataSource="@ExpenseData" XName="Category" YName="Amount" Name="Expense">
@@ -471,7 +471,7 @@ N> The `CircularChart3DLegendBorder` component can also be used inside `Circular
 ```cshtml
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
-<SfCircularChart3D Title="Household Budget Allocation" Depth="70" Tilt="-35" RotationAngle="30">
+<SfCircularChart3D Depth="70" Tilt="-35" RotationAngle="30">
     <CircularChart3DLegendSettings Visible="true" Position="LegendPosition.Right" Background="#f0f4ff" Opacity="0.9" Padding="10" ItemPadding="14">
         <CircularChart3DBorder Color="#498fff" Width="1"></CircularChart3DBorder>
         <CircularChart3DLegendMargin Left="10" Right="10" Top="10" Bottom="10"></CircularChart3DLegendMargin>
@@ -511,7 +511,7 @@ The `Reverse` property reverses the order of the legend items, and the `IsInvers
 ```cshtml
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
-<SfCircularChart3D Title="Household Budget Allocation" Depth="60" Tilt="-40" RotationAngle="50">
+<SfCircularChart3D Depth="60" Tilt="-40" RotationAngle="50">
     <CircularChart3DLegendSettings Visible="true" Reverse="true" IsInversed="true"></CircularChart3DLegendSettings>
     <CircularChart3DSeriesCollection>
         <CircularChart3DSeries DataSource="@ExpenseData" XName="Category" YName="Amount" Name="Expense">
@@ -548,7 +548,7 @@ The `CircularChart3DLegendTextStyle` component customizes the legend item text t
 ```cshtml
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
-<SfCircularChart3D Title="Household Budget Allocation" Depth="55" Tilt="-35" RotationAngle="20">
+<SfCircularChart3D Depth="55" Tilt="-35" RotationAngle="20">
     <CircularChart3DLegendSettings Visible="true">
         <CircularChart3DLegendTextStyle Size="14px" Color="#333333" FontWeight="600" FontFamily="Segoe UI"></CircularChart3DLegendTextStyle>
     </CircularChart3DLegendSettings>

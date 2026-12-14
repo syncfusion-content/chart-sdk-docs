@@ -23,7 +23,7 @@ The `PrintAsync` method opens the browser print dialog for the rendered chart. C
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
 @using Syncfusion.Blazor.Buttons
-<SfCircularChart3D @ref="Chart" Title="Daily Commute Mode Share" Depth="60" Tilt="-35" RotationAngle="20">
+<SfCircularChart3D @ref="Chart" Depth="60" Tilt="-35" RotationAngle="20">
     <CircularChart3DSeriesCollection>
         <CircularChart3DSeries DataSource="@CommuteData" XName="Mode" YName="Share" Name="Commute">
         </CircularChart3DSeries>
@@ -80,7 +80,7 @@ Pass `ExportType.PNG`, `ExportType.JPEG`, or `ExportType.SVG` to export the char
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
 @using Syncfusion.Blazor.Buttons
-<SfCircularChart3D @ref="Chart" Title="Daily Commute Mode Share" Depth="60" Tilt="-40" RotationAngle="35">
+<SfCircularChart3D @ref="Chart" Depth="60" Tilt="-40" RotationAngle="35">
     <CircularChart3DSeriesCollection>
         <CircularChart3DSeries DataSource="@CommuteData" XName="Mode" YName="Share" Name="Commute">
         </CircularChart3DSeries>
@@ -120,7 +120,7 @@ Pass `ExportType.PDF` to export the chart to a PDF document. Use the `orientatio
 @using Syncfusion.Blazor.Chart3D
 @using Syncfusion.Blazor.Buttons
 @using Syncfusion.PdfExport
-<SfCircularChart3D @ref="Chart" Title="Daily Commute Mode Share" Depth="50" Tilt="-30" RotationAngle="50">
+<SfCircularChart3D @ref="Chart" Depth="50" Tilt="-30" RotationAngle="50">
     <CircularChart3DSeriesCollection>
         <CircularChart3DSeries DataSource="@CommuteData" XName="Mode" YName="Share" Name="Commute">
         </CircularChart3DSeries>
@@ -160,7 +160,7 @@ Pass `ExportType.XLSX` or `ExportType.CSV` to export the data of the chart as a 
 @using Syncfusion.Blazor.Chart3D
 @using Syncfusion.Blazor.Buttons
 @using Syncfusion.ExcelExport
-<SfCircularChart3D @ref="Chart" Title="Daily Commute Mode Share" Depth="70" Tilt="-35" RotationAngle="15">
+<SfCircularChart3D @ref="Chart" Depth="70" Tilt="-35" RotationAngle="15">
     <CircularChart3DSeriesCollection>
         <CircularChart3DSeries DataSource="@CommuteData" XName="Mode" YName="Share" Name="Commute">
         </CircularChart3DSeries>
@@ -199,7 +199,7 @@ By default, the exported file is downloaded by the browser. Set `allowDownload` 
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
 @using Syncfusion.Blazor.Buttons
-<SfCircularChart3D @ref="Chart" ExportCompleted="@OnExportCompleted" Title="Daily Commute Mode Share" Depth="60" Tilt="-30" RotationAngle="40">
+<SfCircularChart3D @ref="Chart" ExportCompleted="@OnExportCompleted" Depth="60" Tilt="-30" RotationAngle="40">
     <CircularChart3DSeriesCollection>
         <CircularChart3DSeries DataSource="@CommuteData" XName="Mode" YName="Share" Name="Commute">
         </CircularChart3DSeries>

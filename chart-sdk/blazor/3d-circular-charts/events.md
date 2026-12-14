@@ -44,7 +44,7 @@ The `CircularChart3DLoadedEventArgs` provides the following properties:
 ```cshtml
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
-<SfCircularChart3D Title="Mobile Operating System Share" Depth="50" Tilt="-30" RotationAngle="20" Loaded="@OnLoaded">
+<SfCircularChart3D Depth="50" Tilt="-30" RotationAngle="20" Loaded="@OnLoaded">
     <CircularChart3DSeriesCollection>
         <CircularChart3DSeries DataSource="@OsShareData" XName="System" YName="Share" Name="Share">
         </CircularChart3DSeries>
@@ -87,7 +87,7 @@ The `CircularChart3DResizedEventArgs` provides the following properties:
 ```cshtml
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
-<SfCircularChart3D Title="Mobile Operating System Share" Depth="50" Tilt="-35" RotationAngle="40" SizeChanged="@OnSizeChanged">
+<SfCircularChart3D Depth="50" Tilt="-35" RotationAngle="40" SizeChanged="@OnSizeChanged">
     <CircularChart3DSeriesCollection>
         <CircularChart3DSeries DataSource="@OsShareData" XName="System" YName="Share" Name="Share">
         </CircularChart3DSeries>
@@ -139,7 +139,7 @@ The `CircularChart3DSeriesRenderEventArgs` provides the following properties:
 ```cshtml
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
-<SfCircularChart3D Title="Mobile Operating System Share" Depth="60" Tilt="-30" RotationAngle="10" SeriesRendering="@OnSeriesRendering">
+<SfCircularChart3D Depth="60" Tilt="-30" RotationAngle="10" SeriesRendering="@OnSeriesRendering">
     <CircularChart3DSeriesCollection>
         <CircularChart3DSeries DataSource="@OsShareData" XName="System" YName="Share" Name="Share">
         </CircularChart3DSeries>
@@ -187,7 +187,7 @@ The `CircularChart3DPointRenderEventArgs` provides the following properties:
 ```cshtml
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
-<SfCircularChart3D Title="Mobile Operating System Share" Depth="60" Tilt="-40" RotationAngle="30" PointRendering="@OnPointRendering">
+<SfCircularChart3D Depth="60" Tilt="-40" RotationAngle="30" PointRendering="@OnPointRendering">
     <CircularChart3DSeriesCollection>
         <CircularChart3DSeries DataSource="@OsShareData" XName="System" YName="Share" Name="Share">
         </CircularChart3DSeries>
@@ -241,7 +241,7 @@ The `CircularChart3DDataLabelRenderEventArgs` provides the following properties:
 ```cshtml
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
-<SfCircularChart3D Title="Mobile Operating System Share" Depth="45" Tilt="-30" RotationAngle="50" DataLabelRendering="@OnDataLabelRendering">
+<SfCircularChart3D Depth="45" Tilt="-30" RotationAngle="50" DataLabelRendering="@OnDataLabelRendering">
     <CircularChart3DSeriesCollection>
         <CircularChart3DSeries DataSource="@OsShareData" XName="System" YName="Share" Name="Share">
             <CircularChart3DDataLabelSettings Visible="true"></CircularChart3DDataLabelSettings>
@@ -292,7 +292,7 @@ The `CircularChart3DTooltipRenderEventArgs` provides the following properties:
 ```cshtml
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
-<SfCircularChart3D Title="Mobile Operating System Share" Depth="70" Tilt="-35" RotationAngle="15" TooltipRendering="@OnTooltipRendering">
+<SfCircularChart3D Depth="70" Tilt="-35" RotationAngle="15" TooltipRendering="@OnTooltipRendering">
     <CircularChart3DSeriesCollection>
         <CircularChart3DSeries DataSource="@OsShareData" XName="System" YName="Share" Name="Share">
         </CircularChart3DSeries>
@@ -340,7 +340,7 @@ The `CircularChart3DLegendRenderEventArgs` provides the following properties:
 ```cshtml
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
-<SfCircularChart3D Title="Mobile Operating System Share" Depth="55" Tilt="-40" RotationAngle="25" LegendItemRendering="@OnLegendItemRendering">
+<SfCircularChart3D Depth="55" Tilt="-40" RotationAngle="25" LegendItemRendering="@OnLegendItemRendering">
     <CircularChart3DSeriesCollection>
         <CircularChart3DSeries DataSource="@OsShareData" XName="System" YName="Share" Name="Share">
         </CircularChart3DSeries>
@@ -396,7 +396,7 @@ The `CircularChart3DPointClickEventArgs` provides the following properties:
 ```cshtml
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
-<SfCircularChart3D Title="Mobile Operating System Share" Depth="50" Tilt="-30" RotationAngle="35" PointClick="@OnPointClick">
+<SfCircularChart3D Depth="50" Tilt="-30" RotationAngle="35" PointClick="@OnPointClick">
     <CircularChart3DSeriesCollection>
         <CircularChart3DSeries DataSource="@OsShareData" XName="System" YName="Share" Name="Share">
         </CircularChart3DSeries>
@@ -444,7 +444,7 @@ The `CircularChart3DLegendClickEventArgs` provides the following properties:
 ```cshtml
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
-<SfCircularChart3D Title="Mobile Operating System Share" Depth="65" Tilt="-35" RotationAngle="0" LegendClick="@OnLegendClick">
+<SfCircularChart3D Depth="65" Tilt="-35" RotationAngle="0" LegendClick="@OnLegendClick">
     <CircularChart3DSeriesCollection>
         <CircularChart3DSeries DataSource="@OsShareData" XName="System" YName="Share" Name="Share">
         </CircularChart3DSeries>
@@ -491,7 +491,7 @@ The `CircularChart3DSelectionChangedEventArgs` provides the following properties
 ```cshtml
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
-<SfCircularChart3D Title="Mobile Operating System Share" Depth="60" Tilt="-30" RotationAngle="45" SelectionChanged="@OnSelectionChanged" EnableSelection="true">
+<SfCircularChart3D Depth="60" Tilt="-30" RotationAngle="45" SelectionChanged="@OnSelectionChanged" EnableSelection="true">
     <CircularChart3DSeriesCollection>
         <CircularChart3DSeries DataSource="@OsShareData" XName="System" YName="Share" Name="Share">
         </CircularChart3DSeries>
@@ -532,7 +532,7 @@ The `MouseClick`, `MouseDown`, `MouseUp`, and `MouseMove` events are raised when
 ```cshtml
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
-<SfCircularChart3D Title="Mobile Operating System Share" Depth="50" Tilt="-40" RotationAngle="20" MouseClick="@OnMouseClick" MouseMove="@OnMouseMove">
+<SfCircularChart3D Depth="50" Tilt="-40" RotationAngle="20" MouseClick="@OnMouseClick" MouseMove="@OnMouseMove">
     <CircularChart3DSeriesCollection>
         <CircularChart3DSeries DataSource="@OsShareData" XName="System" YName="Share" Name="Share">
         </CircularChart3DSeries>
@@ -574,7 +574,7 @@ The `ExportCompleted` event is raised after the chart is exported by the `Export
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
 @using Syncfusion.Blazor.Buttons
-<SfCircularChart3D @ref="Chart" Title="Mobile Operating System Share" Depth="70" Tilt="-30" RotationAngle="30" ExportCompleted="@OnExportCompleted">
+<SfCircularChart3D @ref="Chart" Depth="70" Tilt="-30" RotationAngle="30" ExportCompleted="@OnExportCompleted">
     <CircularChart3DSeriesCollection>
         <CircularChart3DSeries DataSource="@OsShareData" XName="System" YName="Share" Name="Share">
         </CircularChart3DSeries>
@@ -618,7 +618,7 @@ The `PrintCompleted` event is raised after the chart is printed by the `PrintAsy
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
 @using Syncfusion.Blazor.Buttons
-<SfCircularChart3D @ref="Chart" Title="Mobile Operating System Share" Depth="55" Tilt="-35" RotationAngle="10" PrintCompleted="@OnPrintCompleted">
+<SfCircularChart3D @ref="Chart" Depth="55" Tilt="-35" RotationAngle="10" PrintCompleted="@OnPrintCompleted">
     <CircularChart3DSeriesCollection>
         <CircularChart3DSeries DataSource="@OsShareData" XName="System" YName="Share" Name="Share">
         </CircularChart3DSeries>

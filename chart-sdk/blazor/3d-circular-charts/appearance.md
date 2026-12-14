@@ -24,7 +24,7 @@ The 3D Circular Chart ships with built-in themes that control the overall look a
 ```cshtml
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
-<SfCircularChart3D Title="Electricity Generation by Source" Depth="50" Tilt="-30" RotationAngle="20" Theme="Theme.Material3">
+<SfCircularChart3D Depth="50" Tilt="-30" RotationAngle="20" Theme="Theme.Material3">
     <CircularChart3DSeriesCollection>
         <CircularChart3DSeries DataSource="@PowerSources" XName="Source" YName="Share" Name="Generation">
         </CircularChart3DSeries>
@@ -61,7 +61,7 @@ Set the `Palettes` property of `SfCircularChart3D` to apply the palette to all t
 
 ```cshtml
 @using Syncfusion.Blazor.Chart3D
-<SfCircularChart3D Title="Electricity Generation by Source" Depth="60" Tilt="-35" RotationAngle="30" Palettes="@Palettes">
+<SfCircularChart3D Depth="60" Tilt="-35" RotationAngle="30" Palettes="@Palettes">
     <CircularChart3DSeriesCollection>
         <CircularChart3DSeries DataSource="@PowerSources" XName="Source" YName="Share" Name="Generation">
         </CircularChart3DSeries>
@@ -95,7 +95,7 @@ Set the `Palettes` property of `CircularChart3DSeries` to apply the palette to a
 
 ```cshtml
 @using Syncfusion.Blazor.Chart3D
-<SfCircularChart3D Title="Electricity Generation by Source" Depth="60" Tilt="-40" RotationAngle="60">
+<SfCircularChart3D Depth="60" Tilt="-40" RotationAngle="60">
     <CircularChart3DSeriesCollection>
         <CircularChart3DSeries DataSource="@PowerSources" XName="Source" YName="Share" Name="Generation" Palettes="@Palettes">
         </CircularChart3DSeries>
@@ -129,7 +129,7 @@ Use the `Width` and `Height` properties of `SfCircularChart3D` to set the size o
 
 ```cshtml
 @using Syncfusion.Blazor.Chart3D
-<SfCircularChart3D Title="Electricity Generation by Source" Depth="50" Tilt="-30" RotationAngle="0" Width="600px" Height="400px">
+<SfCircularChart3D Depth="50" Tilt="-30" RotationAngle="0" Width="600px" Height="400px">
     <CircularChart3DSeriesCollection>
         <CircularChart3DSeries DataSource="@PowerSources" XName="Source" YName="Share" Name="Generation">
         </CircularChart3DSeries>
@@ -165,7 +165,7 @@ Use the following properties of `SfCircularChart3D` to configure the chart conta
 
 ```cshtml
 @using Syncfusion.Blazor.Chart3D
-<SfCircularChart3D ID="powerChart" Title="Electricity Generation by Source" Depth="40" Tilt="-25" RotationAngle="15" CustomClass="power-chart" TabIndex="0">
+<SfCircularChart3D ID="powerChart" Depth="40" Tilt="-25" RotationAngle="15" CustomClass="power-chart" TabIndex="0">
     <CircularChart3DSeriesCollection>
         <CircularChart3DSeries DataSource="@PowerSources" XName="Source" YName="Share" Name="Generation">
         </CircularChart3DSeries>
@@ -197,7 +197,7 @@ Use the `Background` property of `SfCircularChart3D` to set the background color
 
 ```cshtml
 @using Syncfusion.Blazor.Chart3D
-<SfCircularChart3D Title="Electricity Generation by Source" Depth="50" Tilt="-30" RotationAngle="25" Background="#e6f2ff">
+<SfCircularChart3D Depth="50" Tilt="-30" RotationAngle="25" Background="#e6f2ff">
     <CircularChart3DSeriesCollection>
         <CircularChart3DSeries DataSource="@PowerSources" XName="Source" YName="Share" Name="Generation">
         </CircularChart3DSeries>
@@ -229,7 +229,7 @@ Use the `BackgroundImage` property of `SfCircularChart3D` to render an image beh
 
 ```cshtml
 @using Syncfusion.Blazor.Chart3D
-<SfCircularChart3D Title="Electricity Generation by Source" Depth="60" Tilt="-35" RotationAngle="25" BackgroundImage="images/background.png">
+<SfCircularChart3D Depth="60" Tilt="-35" RotationAngle="25" BackgroundImage="images/background.png">
     <CircularChart3DSeriesCollection>
         <CircularChart3DSeries DataSource="@PowerSources" XName="Source" YName="Share" Name="Generation">
         </CircularChart3DSeries>
@@ -261,7 +261,7 @@ Add a visible border around the chart area using the `CircularChart3DBorder` chi
 
 ```cshtml
 @using Syncfusion.Blazor.Chart3D
-<SfCircularChart3D Title="Electricity Generation by Source" Depth="60" Tilt="-40" RotationAngle="40">
+<SfCircularChart3D Depth="60" Tilt="-40" RotationAngle="40">
     <CircularChart3DBorder Color="#498fff" Width="2"></CircularChart3DBorder>
     <CircularChart3DSeriesCollection>
         <CircularChart3DSeries DataSource="@PowerSources" XName="Source" YName="Share" Name="Generation">
@@ -294,7 +294,7 @@ Use the `CircularChart3DMargin` child component to control the spacing between t
 
 ```cshtml
 @using Syncfusion.Blazor.Chart3D
-<SfCircularChart3D Title="Electricity Generation by Source" Depth="50" Tilt="-30" RotationAngle="35">
+<SfCircularChart3D Depth="50" Tilt="-30" RotationAngle="35">
     <CircularChart3DMargin Left="30" Right="30" Top="20" Bottom="20"></CircularChart3DMargin>
     <CircularChart3DSeriesCollection>
         <CircularChart3DSeries DataSource="@PowerSources" XName="Source" YName="Share" Name="Generation">
@@ -331,7 +331,7 @@ The 3D view of the chart is controlled by the `Depth`, `Tilt`, and `RotationAngl
 
 ```cshtml
 @using Syncfusion.Blazor.Chart3D
-<SfCircularChart3D Title="Electricity Generation by Source" Depth="100" Tilt="-50" RotationAngle="40">
+<SfCircularChart3D Depth="100" Tilt="-50" RotationAngle="40">
     <CircularChart3DSeriesCollection>
         <CircularChart3DSeries DataSource="@PowerSources" XName="Source" YName="Share" Name="Generation">
         </CircularChart3DSeries>
@@ -363,7 +363,7 @@ The chart can be rotated and tilted at runtime by using mouse or touch interacti
 
 ```cshtml
 @using Syncfusion.Blazor.Chart3D
-<SfCircularChart3D Title="Electricity Generation by Source" Depth="70" Tilt="-30" RotationAngle="0" EnableRotation="true">
+<SfCircularChart3D Depth="70" Tilt="-30" RotationAngle="0" EnableRotation="true">
     <CircularChart3DSeriesCollection>
         <CircularChart3DSeries DataSource="@PowerSources" XName="Source" YName="Share" Name="Generation">
         </CircularChart3DSeries>
@@ -400,7 +400,7 @@ Slices can be moved outward from the center to emphasize them. Configure this be
 
 ```cshtml
 @using Syncfusion.Blazor.Chart3D
-<SfCircularChart3D Title="Electricity Generation by Source" Depth="60" Tilt="-35" RotationAngle="30">
+<SfCircularChart3D Depth="60" Tilt="-35" RotationAngle="30">
     <CircularChart3DSeriesCollection>
         <CircularChart3DSeries DataSource="@PowerSources" XName="Source" YName="Share" Name="Generation"
                                Explode="true" ExplodeIndex="0" ExplodeOffset="20%">
@@ -433,7 +433,7 @@ Use the `EnableAnimation` property of `SfCircularChart3D` to enable or disable t
 
 ```cshtml
 @using Syncfusion.Blazor.Chart3D
-<SfCircularChart3D Title="Electricity Generation by Source" Depth="50" Tilt="-30" RotationAngle="20" EnableAnimation="false">
+<SfCircularChart3D Depth="50" Tilt="-30" RotationAngle="20" EnableAnimation="false">
     <CircularChart3DSeriesCollection>
         <CircularChart3DSeries DataSource="@PowerSources" XName="Source" YName="Share" Name="Generation">
         </CircularChart3DSeries>
@@ -469,7 +469,7 @@ Use the `CircularChart3DAnimation` child component of `CircularChart3DSeries` to
 
 ```cshtml
 @using Syncfusion.Blazor.Chart3D
-<SfCircularChart3D Title="Electricity Generation by Source" Depth="50" Tilt="-30" RotationAngle="20">
+<SfCircularChart3D Depth="50" Tilt="-30" RotationAngle="20">
     <CircularChart3DSeriesCollection>
         <CircularChart3DSeries DataSource="@PowerSources" XName="Source" YName="Share" Name="Generation">
             <CircularChart3DAnimation Enable="true" Duration="2000" Delay="500"></CircularChart3DAnimation>
