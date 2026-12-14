@@ -1505,7 +1505,7 @@ The following properties are available in the [SharedTooltipRenderEventArgs](htt
 
 * [HeaderText](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SharedTooltipRenderEventArgs.html#Syncfusion_Blazor_Charts_SharedTooltipRenderEventArgs_HeaderText) – Specifies the header text for the tooltip.
 * [Text](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SharedTooltipRenderEventArgs.html#Syncfusion_Blazor_Charts_SharedTooltipRenderEventArgs_Text) – Specifies the text for the tooltip.  
-* `Data` – Specifies the collection of [PointInfo](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.PointInfo.html) items shown in the shared tooltip. When `HighlightNearestSeries` is enabled, the `IsNearestSeries` value is **true** for the point of the series closest to the pointer.
+* [Data](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SharedTooltipRenderEventArgs.html#Syncfusion_Blazor_Charts_SharedTooltipRenderEventArgs_Data) – Specifies the collection of [PointInfo](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.PointInfo.html) items shown in the shared tooltip. When `HighlightNearestSeries` is enabled, the `IsNearestSeries` value is **true** for the point of the series closest to the pointer.
 
 ```cshtml
 
