@@ -1723,7 +1723,7 @@ The following fields are available in `ChartDrillEventArgs`.
 
 ## OnDrillUpStarting
 
-The `OnDrillUpStarting` event triggers before a drill-up commits from a breadcrumb click, `DrillUpAsync`, or `ResetDrillDownLevelAsync`. Set `Cancel` to `true` in `ChartDrillStartingEventArgs` to stay at the current level.
+The `OnDrillUpStarting` event triggers before a drill-up commits from a breadcrumb click, `DrillUpAsync`, or `ResetDrillDownLevelAsync`. Set `Cancel` to `true` in [ChartDrillStartingEventArgs](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartDrillStartingEventArgs.html) to stay at the current level.
 
 ### Arguments
 
