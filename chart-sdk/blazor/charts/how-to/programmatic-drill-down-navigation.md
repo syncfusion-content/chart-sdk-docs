@@ -77,7 +77,8 @@ N> This example requires the [Syncfusion.Blazor.Buttons](https://www.nuget.org/p
 @code {
     private SfChart? chart;
 
-    private readonly string[] ColumnColors = { "#5B8FF9", "#5AD8A6", "#9270CA", "#F6BD16" };
+    private readonly string[] ColumnColors = { "#2563EB", "#06B6D4", "#F97316", "#8B5CF6" };
+
 
     public void PointRender(PointRenderEventArgs args)
     {

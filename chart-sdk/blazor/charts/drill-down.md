@@ -98,7 +98,14 @@ Users drill down by clicking a data point whose `ChartSeriesDescriptor` has a no
 }
 ```
 
-![Blazor column chart drilling down from regions to countries](images/drill-down/blazor-chart-enable-drill-down.gif)
+**Initial view**
+
+![Blazor column chart showing top-level regional sales data before drill-down](images/drill-down/blazor-column-chart-drill-down-initial.webp)
+
+**After drill-down**
+
+![Blazor column chart displaying country-level sales breakdown after drilling down into a region](images/drill-down/blazor-column-chart-drill-down-result.webp)
+
 
 ### ChartSeriesDescriptor properties
 
@@ -279,7 +286,7 @@ N> To build multi-level drill paths, set `DrillDownField` on `ChartSeriesDescrip
 }
 ```
 
-![Drill-down breadcrumb trail above a Blazor column chart](images/drill-down/blazor-chart-breadcrumbs.gif)
+![Drill-down breadcrumb trail above a Blazor column chart](images/drill-down/blazor-chart-breadcrumbs.webp)
 
 ## Customization
 
