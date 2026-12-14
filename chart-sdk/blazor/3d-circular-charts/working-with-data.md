@@ -24,36 +24,28 @@ N> **Default values:** `DataSource`, `Query`, and `DataManager` are `null`.
 An `IEnumerable<object>` object can be assigned to the `DataSource` property of `CircularChart3DSeries`. The data fields should be mapped to the `XName` and `YName` properties of the series.
 
 ```cshtml
-
 @using Syncfusion.Blazor.Chart3D
-
-<SfCircularChart3D Title="Mobile Browser Statistics">
+<SfCircularChart3D Title="Land Use Distribution" Depth="60" Tilt="-35" RotationAngle="20">
     <CircularChart3DSeriesCollection>
-        <CircularChart3DSeries DataSource="@StatisticsDetails" XName="Browser" YName="Users" Name="Browser">
+        <CircularChart3DSeries DataSource="@LandUseData" XName="Type" YName="Area" Name="Area">
         </CircularChart3DSeries>
     </CircularChart3DSeriesCollection>
-
-    <CircularChart3DLegendSettings Visible="true"></CircularChart3DLegendSettings>
 </SfCircularChart3D>
-
 @code {
-    public class Statistics
+    public class LandUse
     {
-        public string Browser { get; set; }
-        public double Users { get; set; }
+        public string Type { get; set; }
+        public double Area { get; set; }
     }
-
-    public List<Statistics> StatisticsDetails = new List<Statistics>
+    public List<LandUse> LandUseData = new List<LandUse>
     {
-        new Statistics { Browser = "Chrome", Users = 37 },
-        new Statistics { Browser = "UC Browser", Users = 17 },
-        new Statistics { Browser = "iPhone", Users = 19 },
-        new Statistics { Browser = "Others", Users = 4 },
-        new Statistics { Browser = "Opera", Users = 11 },
-        new Statistics { Browser = "Android", Users = 12 },
+        new LandUse { Type = "Cropland", Area = 38 },
+        new LandUse { Type = "Pasture", Area = 26 },
+        new LandUse { Type = "Forest", Area = 20 },
+        new LandUse { Type = "Urban", Area = 8 },
+        new LandUse { Type = "Wetland", Area = 8 },
     };
 }
-
 ```
 
 ![Blazor 3D Circular Chart - List binding](images/working-with-data/blazor-3d-circular-chart-list-binding.webp)
@@ -67,37 +59,31 @@ The `DataSource` property of `SfCircularChart3D` specifies chart-level data. Eac
 Assign a `DataManager` to the `DataManager` property of `SfCircularChart3D` or `CircularChart3DSeries`, and use the `Query` property to filter, sort, or take data from it. The `Query` is applied only when it is paired with a `DataManager`.
 
 ```cshtml
-
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Data
 @using Syncfusion.Blazor.Chart3D
-
-<SfCircularChart3D Title="Mobile Browser Statistics" DataManager="@Manager" Query="@BrowserQuery">
+<SfCircularChart3D Title="Land Use Distribution" Depth="60" Tilt="-40" RotationAngle="35" DataManager="@Manager" Query="@LandUseQuery">
     <CircularChart3DSeriesCollection>
-        <CircularChart3DSeries XName="Browser" YName="Users" Name="Browser">
+        <CircularChart3DSeries XName="Type" YName="Area" Name="Area">
         </CircularChart3DSeries>
     </CircularChart3DSeriesCollection>
-
-    <CircularChart3DLegendSettings Visible="true"></CircularChart3DLegendSettings>
 </SfCircularChart3D>
-
 @code {
+#pragma warning disable BL0005
     public DataManager Manager = new DataManager
     {
         Json = new object[]
         {
-            new { Browser = "Chrome", Users = 37 },
-            new { Browser = "UC Browser", Users = 17 },
-            new { Browser = "iPhone", Users = 19 },
-            new { Browser = "Others", Users = 4 },
-            new { Browser = "Opera", Users = 11 },
-            new { Browser = "Android", Users = 12 }
+            new { Type = "Cropland", Area = 38 },
+            new { Type = "Pasture", Area = 26 },
+            new { Type = "Forest", Area = 20 },
+            new { Type = "Urban", Area = 8 },
+            new { Type = "Wetland", Area = 8 }
         }
     };
-
-    public Query BrowserQuery = new Query().Take(4);
+#pragma warning restore BL0005
+    public Query LandUseQuery = new Query().Take(4);
 }
-
 ```
 
 ![Blazor 3D Circular Chart - DataManager and Query binding](images/working-with-data/blazor-3d-circular-chart-data-manager-and-query-binding.webp)
@@ -111,47 +97,36 @@ The `RefreshAsync` method re-measures the chart container, re-reads the data, re
 N> `RefreshAsync` re-reads and reprocesses the whole data source, so avoid calling it repeatedly for large data sources.
 
 ```cshtml
-
 @using Syncfusion.Blazor.Chart3D
 @using Syncfusion.Blazor.Buttons
-
 <SfButton Content="Update" IsPrimary="true" CssClass="e-flat" @onclick="UpdateChart"></SfButton>
-
-<SfCircularChart3D @ref="Chart" Title="Mobile Browser Statistics">
+<SfCircularChart3D @ref="Chart" Title="Land Use Distribution" Depth="50" Tilt="-30" RotationAngle="50">
     <CircularChart3DSeriesCollection>
-        <CircularChart3DSeries DataSource="@StatisticsDetails" XName="Browser" YName="Users" Name="Browser">
+        <CircularChart3DSeries DataSource="@LandUseData" XName="Type" YName="Area" Name="Area">
         </CircularChart3DSeries>
     </CircularChart3DSeriesCollection>
-
-    <CircularChart3DLegendSettings Visible="true"></CircularChart3DLegendSettings>
 </SfCircularChart3D>
-
 @code {
     private SfCircularChart3D Chart = null!;
-
-    public class Statistics
+    public class LandUse
     {
-        public string Browser { get; set; }
-        public double Users { get; set; }
+        public string Type { get; set; }
+        public double Area { get; set; }
     }
-
-    public List<Statistics> StatisticsDetails = new List<Statistics>
+    public List<LandUse> LandUseData = new List<LandUse>
     {
-        new Statistics { Browser = "Chrome", Users = 37 },
-        new Statistics { Browser = "UC Browser", Users = 17 },
-        new Statistics { Browser = "iPhone", Users = 19 },
-        new Statistics { Browser = "Others", Users = 4 },
-        new Statistics { Browser = "Opera", Users = 11 },
-        new Statistics { Browser = "Android", Users = 12 },
+        new LandUse { Type = "Cropland", Area = 38 },
+        new LandUse { Type = "Pasture", Area = 26 },
+        new LandUse { Type = "Forest", Area = 20 },
+        new LandUse { Type = "Urban", Area = 8 },
+        new LandUse { Type = "Wetland", Area = 8 },
     };
-
     private async Task UpdateChart()
     {
-        StatisticsDetails[0].Users = 45;
+        LandUseData[0].Area = 45;
         await Chart.RefreshAsync(false);
     }
 }
-
 ```
 
 ![Blazor 3D Circular Chart - Refresh the chart](images/working-with-data/blazor-3d-circular-chart-refresh-the-chart.webp)
