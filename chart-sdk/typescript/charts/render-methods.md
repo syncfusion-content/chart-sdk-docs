@@ -15,9 +15,9 @@ The Chart supports the following rendering methods:
 
 - SVG
 - Canvas
-- WebGL Boost
+- WebGL
 
-SVG is the default rendering method. Use Canvas when the application needs to plot a large number of data points or perform high-frequency live updates. Use WebGL Boost to render large Cartesian series on the GPU while keeping axes, grid lines, legends, titles, and tooltips in SVG.
+SVG is the default rendering method. Use Canvas when the application needs to plot a large number of data points or perform high-frequency live updates. Use WebGL to render large Cartesian datasets on the GPU for high-performance rendering.
 
 ## SVG
 
@@ -69,50 +69,45 @@ var chart = new ej.charts.Chart({
 
 > **Note:** Canvas rendering can improve performance for large datasets and frequent updates, but it can limit features that depend on individual SVG elements.
 
-## WebGL Boost
+## WebGL
 
-WebGL Boost improves the rendering performance of large Cartesian chart datasets by using GPU-based rendering. Supported chart series are rendered on a WebGL canvas layered above the SVG elements, while axes, grid lines, legends, titles, tooltips, and data labels remain in SVG.
+WebGL rendering draws large Cartesian chart series on the GPU using a WebGL canvas layered above the SVG elements, while axes, grid lines, legends, titles, and tooltips remain in SVG.
 
-To enable WebGL Boost, inject the `Boost` module using `Chart.Inject(Boost)` and set [`boostSettings.enable`](https://ej2.syncfusion.com/documentation/api/chart/boostsettingsmodel#enable) to `true`.
+To use WebGL rendering, inject the `Boost` module and set [`boostSettings.enable`](https://ej2.syncfusion.com/documentation/api/chart/boostsettingsmodel#enable) to `true`.
 
-{% tabs %}
-{% highlight ts tabtitle="index.ts" %}
-{% include code-snippet/chart-sdk/typescript/charts/render-methods-cs1/index.ts %}
-{% endhighlight %}
-{% highlight html tabtitle="index.html" %}
-{% include code-snippet/chart-sdk/typescript/charts/render-methods-cs1/index.html %}
-{% endhighlight %}
-{% endtabs %}
+```javascript
+ej.charts.Chart.Inject(ej.charts.LineSeries, ej.charts.Boost);
 
-{% previewsample "https://help.syncfusion.com/code-snippet/chart-sdk/typescript/charts/render-methods-cs1" %}
+var chartData = [];
+for (var i = 0; i < 100000; i++) {
+    chartData.push({ x: i, y: Math.random() * 100 });
+}
 
-### WebGL Boost Settings
+var chart = new ej.charts.Chart({
+    boostSettings: {
+        enable: true
+    },
+    primaryXAxis: {
+        valueType: 'Double'
+    },
+    primaryYAxis: {
+        valueType: 'Double'
+    },
+    series: [{
+        dataSource: chartData,
+        xName: 'x',
+        yName: 'y',
+        type: 'Line'
+    }],
+    title: 'WebGL Rendering'
+}, '#element');
+```
 
-The [`boostSettings`](https://ej2.syncfusion.com/documentation/api/chart/chartmodel#boostsettings) property allows you to configure WebGL Boost rendering behavior in the Chart component.
+For full configuration options, see [WebGL Boost in TypeScript Charts](./webgl-boost).
 
-| Property | Type | Default | Description |
-|---|---|---|---|
-| [`enable`](https://ej2.syncfusion.com/documentation/api/chart/boostsettingsmodel#enable) | `boolean` | `false` | Enables or disables WebGL Boost rendering. |
-| [`seriesThreshold`](https://ej2.syncfusion.com/documentation/api/chart/boostsettingsmodel#seriesthreshold) | `number` | `50` | Specifies the minimum number of boostable series required to enable WebGL rendering for all boostable series, regardless of their point count. |
-| [`useGPUTranslation`](https://ej2.syncfusion.com/documentation/api/chart/boostsettingsmodel#usegputranslation) | `boolean` | `true` | Enables GPU-based coordinate translation for Line and Scatter series on linear axes without empty points or markers. |
-| [`chunkSize`](https://ej2.syncfusion.com/documentation/api/chart/boostsettingsmodel#chunksize) | `number` | `3000` | Specifies the number of data points processed per frame when building the hover index. |
-| [`pixelRatio`](https://ej2.syncfusion.com/documentation/api/chart/boostsettingsmodel#pixelratio) | `number` | `null` | Specifies the device pixel ratio for the WebGL canvas. When set to `null`, `window.devicePixelRatio` is used. |
+## SVG, Canvas, and WebGL comparison
 
-### Series boostThreshold
-
-Set [`boostThreshold`](https://ej2.syncfusion.com/documentation/api/chart/seriesmodel#boostthreshold) (default `5000`) on a series to control the point count at which that series switches to WebGL rendering. Set `boostThreshold` to `0` to disable WebGL Boost for that series.
-
-### Limitations
-
-- `enableCanvas: true`, Stock Chart, Polar/Radar, Pie/Accumulation, 3D, Sparkline, and Range Navigator charts are not boosted.
-- Supported X-axis types are `Double` and `DateTime` (`Category`, `DateTimeCategory`, and `Logarithmic` stay on SVG).
-- Y-axis `valueType` must be `Double`.
-- Series with `pointColorMapping`, `marker.dataLabel.visible: true`, `errorBarColorMapping`, or `showNormalDistribution: true` (Histogram) stay on SVG.
-- If WebGL context creation fails or is lost, the chart falls back to SVG and raises `boostFallback`.
-
-## SVG, Canvas, and WebGL Boost comparison
-
-| Feature | SVG | Canvas | WebGL Boost |
+| Feature | SVG | Canvas | WebGL |
 |---|---|---|---|
 | Default rendering method | Yes | No | No |
 | Series animation | Supported | Not supported | Not supported |
@@ -123,6 +118,7 @@ Set [`boostThreshold`](https://ej2.syncfusion.com/documentation/api/chart/series
 
 ## See also
 
+- [WebGL Boost in TypeScript Charts](./webgl-boost)
 - [Getting started with JavaScript Charts](./getting-started)
 - [Appearance in JavaScript Charts](./appearance)
 - [Print and export in JavaScript Charts](./chart-print)

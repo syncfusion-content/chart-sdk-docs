@@ -28,6 +28,8 @@ The TypeScript Chart control supports multiple data binding approaches to suit d
 
 ## Local data
 
+### JSON Data Binding
+
 Bind an array of data objects to a series using the [`dataSource`](https://ej2.syncfusion.com/documentation/api/chart/seriesmodel#datasource) property in the series configuration. Map the JSON fields to the [`xName`](https://ej2.syncfusion.com/documentation/api/chart/seriesmodel#xname) and [`yName`](https://ej2.syncfusion.com/documentation/api/chart/seriesmodel#yname) properties to specify which fields represent the X-axis and Y-axis values.
 
 {% tabs %}
@@ -43,7 +45,7 @@ Bind an array of data objects to a series using the [`dataSource`](https://ej2.s
 
 Local `dataSource` values can be arrays of objects or other local structures supported by the series. Financial series require `open`, `high`, `low`, and `close` mappings, while Bubble series also require a `size` mapping.
 
-## Column Data Source
+### Column-Based Data Binding
 
 The Chart component supports column-based data sources through the [`dataSource`](https://ej2.syncfusion.com/documentation/api/chart/seriesmodel#datasource) property. A column data source is a plain object in which each property contains an array or typed array, such as `{ x: Float64Array, y: Float64Array }`. Column-based data sources work with both SVG and WebGL rendering.
 
