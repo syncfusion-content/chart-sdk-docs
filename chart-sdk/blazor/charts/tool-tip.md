@@ -393,7 +393,7 @@ N> By default, `ShowNearestTooltip` property in [ChartSeries](https://help.syncf
 
 {% previewsample "https://blazorplayground.syncfusion.com/embed/rjBRNxMrTSSSftnE?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Chart shows nearest tooltip](images/tooltip/blazor-chart-nearest-tooltip.webp)" %}
 
-## Highlight Nearest Series in Shared Tooltip
+## Highlight nearest series in shared tooltip
 
 Set the `HighlightNearestSeries` property to **true** to highlight the tooltip indicator of the series closest to the pointer, while the tooltip still lists every series at that X-axis value. The default value is **false**.
 
@@ -405,7 +405,7 @@ N> In the [SharedTooltipRender](./events#sharedtooltiprender) event, the `IsNear
 
 @using Syncfusion.Blazor.Charts
 
-<SfChart Title="Average Monthly Temperature" Theme="Theme.Bootstrap5">
+<SfChart Title="Average Monthly Temperature" Theme="Syncfusion.Blazor.Theme.Bootstrap5">
     <ChartEvents SharedTooltipRender="SharedTooltipRender"></ChartEvents>
     <ChartPrimaryXAxis ValueType="Syncfusion.Blazor.Charts.ValueType.Category" Title="Month"></ChartPrimaryXAxis>
     <ChartPrimaryYAxis Title="Temperature (°C)" LabelFormat="{value}°C"></ChartPrimaryYAxis>

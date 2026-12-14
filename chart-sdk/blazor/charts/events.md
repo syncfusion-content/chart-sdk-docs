@@ -1169,7 +1169,7 @@ The following properties are available in the [LegendClickEventArgs](https://hel
 * [LegendShape](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.LegendClickEventArgs.html#Syncfusion_Blazor_Charts_LegendClickEventArgs_LegendShape) – Specifies the shape of the legend item.
 * [LegendText](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.LegendClickEventArgs.html#Syncfusion_Blazor_Charts_LegendClickEventArgs_LegendText) – Specifies the shape of the legend item.
 * [Series](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.LegendClickEventArgs.html#Syncfusion_Blazor_Charts_LegendClickEventArgs_Series) – Specifies the series.
-* `IsLegendGrouped` – Indicates whether the clicked legend item represents a legend group containing two or more series.
+* `IsLegendGrouped` – Specifies whether the clicked legend item represents a legend group containing two or more series. The value is **true** for a group.
 * `LegendGroup` – Specifies the trimmed `LegendGroup` key of the clicked legend item, or `string.Empty` when not set.
 * `LegendSeriesIndexes` – Specifies a read-only list of series indexes in declaration order represented by the clicked legend item.
 
@@ -1505,7 +1505,7 @@ The following properties are available in the [SharedTooltipRenderEventArgs](htt
 
 * [HeaderText](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SharedTooltipRenderEventArgs.html#Syncfusion_Blazor_Charts_SharedTooltipRenderEventArgs_HeaderText) – Specifies the header text for the tooltip.
 * [Text](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SharedTooltipRenderEventArgs.html#Syncfusion_Blazor_Charts_SharedTooltipRenderEventArgs_Text) – Specifies the text for the tooltip.  
-* `Data` – Specifies the collection of `PointInfo` items shown in the shared tooltip. When `HighlightNearestSeries` is enabled, `IsNearestSeries` is **true** for the point of the series closest to the pointer.
+* `Data` – Specifies the collection of `PointInfo` items shown in the shared tooltip. When `HighlightNearestSeries` is enabled, the `IsNearestSeries` value is **true** for the point of the series closest to the pointer.
 
 ```cshtml
 
@@ -1558,7 +1558,7 @@ The `OnDrillDownStarting` event triggers before a drill-down navigation commits.
 
 ### Arguments
 
-The following fields are available in `ChartDrillStartingEventArgs` (inherits `ChartDrillEventArgs`).
+The following fields are available in [ChartDrillStartingEventArgs](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartDrillStartingEventArgs.html), which inherits `ChartDrillEventArgs`.
 
 * `Cancel` – Set to `true` to cancel the drill-down and stay at the current level.
 * `EventName` – Specifies the name of the drill event (`OnDrillDownStarting`).
@@ -1569,8 +1569,8 @@ The following fields are available in `ChartDrillStartingEventArgs` (inherits `C
 * `PointX` – Specifies the X value of the clicked point.
 * `PointY` – Specifies the Y value of the clicked point.
 * `Path` – Specifies the trail labels joined by `/`.
-* `Label` – Specifies the breadcrumb label of the level.
-* `Descriptor` – Specifies the `ChartSeriesDescriptor` for the entered level.
+* `Label` – Specifies the breadcrumb label of the level being entered.
+* `Descriptor` – Specifies the `ChartSeriesDescriptor` for the level being entered.
 
 ```cshtml
 
@@ -1585,7 +1585,11 @@ The following fields are available in `ChartDrillStartingEventArgs` (inherits `C
     </ChartSeriesCollection>
 </SfChart>
 
+<p>@message</p>
+
 @code {
+    private string message = string.Empty;
+
     public class PopulationData
     {
         public string Location { get; set; } = string.Empty;
@@ -1610,14 +1614,35 @@ The following fields are available in `ChartDrillStartingEventArgs` (inherits `C
                     new PopulationData { Location = "India", Population = 1463865525 }
                 }
             }
+        },
+        new PopulationData
+        {
+            Location = "Europe",
+            Population = 742000000,
+            Details = new ChartSeriesDescriptor
+            {
+                Type = ChartSeriesType.Column,
+                XName = "Location",
+                YName = "Population",
+                DataSource = new List<PopulationData>
+                {
+                    new PopulationData { Location = "Russia", Population = 144000000 },
+                    new PopulationData { Location = "Germany", Population = 84000000 }
+                }
+            }
         }
     };
 
     private void OnDrillDownStarting(ChartDrillStartingEventArgs args)
     {
-        if (args.PointIndex == 0)
+        if (args.PointX?.ToString() == "Asia")
         {
             args.Cancel = true;
+            message = "Drill-down into Asia is cancelled.";
+        }
+        else
+        {
+            message = $"Drilling down into {args.PointX}.";
         }
     }
 }
@@ -1656,7 +1681,11 @@ The following fields are available in `ChartDrillEventArgs`.
     </ChartSeriesCollection>
 </SfChart>
 
+<p>@message</p>
+
 @code {
+    private string message = string.Empty;
+
     public class PopulationData
     {
         public string Location { get; set; } = string.Empty;
@@ -1686,7 +1715,7 @@ The following fields are available in `ChartDrillEventArgs`.
 
     private void OnDrillDownCompleted(ChartDrillEventArgs args)
     {
-        // Here, you can customize your code.
+        message = $"Drilled down to level {args.ToLevel}. Path: {args.Path}";
     }
 }
 
@@ -1698,7 +1727,7 @@ The `OnDrillUpStarting` event triggers before a drill-up commits from a breadcru
 
 ### Arguments
 
-The following fields are available in `ChartDrillStartingEventArgs` (inherits `ChartDrillEventArgs`).
+The following fields are available in [ChartDrillStartingEventArgs](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartDrillStartingEventArgs.html), which inherits `ChartDrillEventArgs`.
 
 * `Cancel` – Set to `true` to cancel the drill-up and stay at the current level.
 * `EventName` – Specifies the name of the drill event (`OnDrillUpStarting`).
@@ -1709,7 +1738,7 @@ The following fields are available in `ChartDrillStartingEventArgs` (inherits `C
 * `PointX` – `null` on drill-up.
 * `PointY` – `null` on drill-up.
 * `Path` – Specifies the trail labels joined by `/`.
-* `Label` – Specifies the breadcrumb label of the level.
+* `Label` – Specifies the breadcrumb label of the level being exited.
 * `Descriptor` – Specifies the `ChartSeriesDescriptor` of the level being exited, or `null` when no descriptor exists.
 
 ```cshtml
@@ -1725,7 +1754,11 @@ The following fields are available in `ChartDrillStartingEventArgs` (inherits `C
     </ChartSeriesCollection>
 </SfChart>
 
+<p>@message</p>
+
 @code {
+    private string message = string.Empty;
+
     public class PopulationData
     {
         public string Location { get; set; } = string.Empty;
@@ -1756,6 +1789,7 @@ The following fields are available in `ChartDrillStartingEventArgs` (inherits `C
     private void OnDrillUpStarting(ChartDrillStartingEventArgs args)
     {
         // Set args.Cancel = true to prevent drill-up.
+        message = $"Drilling up from level {args.FromLevel} to level {args.ToLevel}.";
     }
 }
 
@@ -1793,7 +1827,11 @@ The following fields are available in `ChartDrillEventArgs`.
     </ChartSeriesCollection>
 </SfChart>
 
+<p>@message</p>
+
 @code {
+    private string message = string.Empty;
+
     public class PopulationData
     {
         public string Location { get; set; } = string.Empty;
@@ -1823,7 +1861,7 @@ The following fields are available in `ChartDrillEventArgs`.
 
     private void OnDrillUpCompleted(ChartDrillEventArgs args)
     {
-        // Here, you can customize your code.
+        message = $"Drilled up to level {args.ToLevel}. Path: {args.Path}";
     }
 }
 
