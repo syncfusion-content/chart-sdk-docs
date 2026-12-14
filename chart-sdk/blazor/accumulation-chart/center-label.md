@@ -88,12 +88,13 @@ N> Line breaks can be provided to texts in the `HoverTextFormat` property using 
 
 ## Format center label values
 
-The `Format` property formats the total value displayed in the center label. `Format` is either a .NET numeric format such as `C0` or `N2`, or a pattern in which each `{value}` is replaced by the total and the rest is literal text (`<br>` adds a line break). When `Format` is set, it replaces `Text` in the default state. If no data point is visible, the center label shows `Text` instead.
+The `Format` property formats the total value displayed in the center label. `Format` is either a .NET numeric format such as `C0` or `N2`, or a pattern in which each `{value}` is replaced by the total and the rest is literal text (`<br>` adds a line break). To format the total inside a pattern, add a .NET numeric format after a colon, such as `{value:C0}`. When `Format` is set, it replaces `Text` in the default state. If no data point is visible, the center label shows `Text` instead.
 
 | Format | Total | Center label output (en-US) |
 |---|---|---|
 | `C2` | `1250.5` | `$1,250.50` |
 | `Total Sales<br>{value}` | `1250.5` | Line 1: `Total Sales`<br>Line 2: `1250.5` |
+| `Total Sales<br>{value:C0}` | `1250.5` | Line 1: `Total Sales`<br>Line 2: `$1,251` |
 
 The `HoverFormat` property applies a .NET numeric format to the active data point's Y value. It formats the `${point.y}` token in [HoverTextFormat](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.AccumulationChartCenterLabel.html#Syncfusion_Blazor_Charts_AccumulationChartCenterLabel_HoverTextFormat) or displays the formatted value directly when `HoverTextFormat` is not specified.
 
@@ -183,87 +184,85 @@ The center label supports custom Razor content using the `Template` and `HoverTe
 The template context is of type [AccumulationChartDataPointInfo](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.AccumulationChartDataPointInfo.html). In the default template, the `Y` property, of type `object`, contains the total value of the visible data points. Convert it, for example with `Convert.ToDouble`, before doing arithmetic or formatting. In the hover template, the context contains information about the active data point.
 
 ```cshtml
-
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Charts
 @using System.Globalization
 
-    <SfAccumulationChart Title="Mobile Browser Statistics" Theme="Theme.Bootstrap5" Height="460px" Width="100%" EnableBorderOnMouseMove="false" HighlightMode="AccumulationSelectionMode.Point">
-        <AccumulationChartTooltipSettings Enable="false"></AccumulationChartTooltipSettings>
+<SfAccumulationChart Title="Mobile Browser Statistics" Theme="Theme.Bootstrap5" Height="460px" Width="100%" EnableBorderOnMouseMove="false" HighlightMode="AccumulationSelectionMode.Point">
+    <AccumulationChartTooltipSettings Enable="false"></AccumulationChartTooltipSettings>
     <AccumulationChartLegendSettings Visible="false" />
-        <AccumulationChartSeriesCollection>
-            <AccumulationChartSeries DataSource="@StatisticsDetails" XName="Browser" YName="Users" PointColorMapping="Color" Radius="85%" InnerRadius="68%" BorderRadius="4">
-                <AccumulationChartSeriesBorder Color="#FFFFFF" Width="2"></AccumulationChartSeriesBorder>
-            </AccumulationChartSeries>
-        </AccumulationChartSeriesCollection>
-        <AccumulationChartCenterLabel Text="No browsers selected">
-            <Template>
-                <div class="donut-center-kpi">
-                    @if (context.Y is null)
-                    {
-                        <span class="kpi-caption">Total Users</span>
-                        <span class="kpi-hint">No browsers selected</span>
-                    }
-                    else
-                    {
-                        var total = Convert.ToDouble(context.Y);
-
-                        <span class="kpi-icon" aria-hidden="true">
-                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false">
-                                <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
-                                <circle cx="9" cy="7" r="4" />
-                                <path d="M22 21v-2a4 4 0 0 0-3-3.87" />
-                                <path d="M16 3.13a4 4 0 0 1 0 7.75" />
-                            </svg>
-                        </span>
-                        <span class="kpi-caption">Total Users</span>
-                        <span class="kpi-value">@total.ToString("0.#")M</span>
-                        <span class="kpi-chip">All Browsers</span>
-                    }
-                </div>
-            </Template>
-            <HoverTemplate>
-                @{
-                    var browser = StatisticsDetails.FirstOrDefault(item => item.Browser == context.X?.ToString());
-                    var users = context.Y is null ? 0 : Convert.ToDouble(context.Y);
-                    var totalUsers = StatisticsDetails.Sum(item => item.Users);
-                    var otherUsers = totalUsers - users;
-                    var rank = StatisticsDetails
-                        .OrderByDescending(item => item.Users)
-                        .Select((item, index) => new { item.Browser, Rank = index + 1 })
-                        .FirstOrDefault(item => item.Browser == browser?.Browser)?.Rank ?? 0;
+    <AccumulationChartSeriesCollection>
+        <AccumulationChartSeries DataSource="@StatisticsDetails" XName="Browser" YName="Users" Radius="85%" InnerRadius="68%" BorderRadius="4">
+            <AccumulationChartSeriesBorder Color="#FFFFFF" Width="2"></AccumulationChartSeriesBorder>
+        </AccumulationChartSeries>
+    </AccumulationChartSeriesCollection>
+    <AccumulationChartCenterLabel Text="No browsers selected">
+        <Template>
+            <div class="donut-center-kpi">
+                @if (context.Y is null)
+                {
+                    <span class="kpi-caption">Total Users</span>
+                    <span class="kpi-hint">No browsers selected</span>
                 }
+                else
+                {
+                    var total = Convert.ToDouble(context.Y);
 
-                <div class="donut-center-kpi kpi-details">
-                    <span class="kpi-region">
-                        <span class="kpi-dot" style="background: @(browser?.Color)" aria-hidden="true"></span>
-                        <span>@context.X</span>
+                    <span class="kpi-icon" aria-hidden="true">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+                            <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+                            <circle cx="9" cy="7" r="4" />
+                            <path d="M22 21v-2a4 4 0 0 0-3-3.87" />
+                            <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                        </svg>
                     </span>
+                    <span class="kpi-caption">Total Users</span>
+                    <span class="kpi-value">@total.ToString("0.#")M</span>
+                    <span class="kpi-chip">All Browsers</span>
+                }
+            </div>
+        </Template>
+        <HoverTemplate>
+            @{
+                var browser = StatisticsDetails.FirstOrDefault(item => item.Browser == context.X?.ToString());
+                var users = context.Y is null ? 0 : Convert.ToDouble(context.Y);
+                var totalUsers = StatisticsDetails.Sum(item => item.Users);
+                var otherUsers = totalUsers - users;
+                var rank = StatisticsDetails
+                    .OrderByDescending(item => item.Users)
+                    .Select((item, index) => new { item.Browser, Rank = index + 1 })
+                    .FirstOrDefault(item => item.Browser == browser?.Browser)?.Rank ?? 0;
+            }
 
-                    <span class="kpi-value">@users.ToString("0.#")M</span>
+            <div class="donut-center-kpi kpi-details">
+                <span class="kpi-region">
+                    <span>@context.X</span>
+                </span>
 
-                    <span class="kpi-share">
-                        @context.Percentage.ToString("0.#", CultureInfo.CurrentCulture)% of total
-                    </span>
+                <span class="kpi-value">@users.ToString("0.#")M</span>
 
-                    @if (browser is not null)
-                    {
-                        <span class="kpi-badges">
-                            <span class="kpi-badge kpi-up">
-                                Rank #@rank
-                            </span>
-                            <span class="kpi-badge kpi-target">
-                                @otherUsers.ToString("0.#")M Other Users
-                            </span>
+                <span class="kpi-share">
+                    @context.Percentage.ToString("0.#", CultureInfo.CurrentCulture)% of total
+                </span>
+
+                @if (browser is not null)
+                {
+                    <span class="kpi-badges">
+                        <span class="kpi-badge kpi-up">
+                            Rank #@rank
                         </span>
-                    }
-                </div>
-            </HoverTemplate>
-            <ChildContent>
-                <AccumulationChartCenterLabelFont Size="22px" FontWeight="600" FontFamily="inherit"></AccumulationChartCenterLabelFont>
-            </ChildContent>
-        </AccumulationChartCenterLabel>
-    </SfAccumulationChart>
+                        <span class="kpi-badge kpi-target">
+                            @otherUsers.ToString("0.#")M Other Users
+                        </span>
+                    </span>
+                }
+            </div>
+        </HoverTemplate>
+        <ChildContent>
+            <AccumulationChartCenterLabelFont Size="22px" FontWeight="600" FontFamily="inherit"></AccumulationChartCenterLabelFont>
+        </ChildContent>
+    </AccumulationChartCenterLabel>
+</SfAccumulationChart>
 
 <style>
     .donut-center-kpi {
@@ -338,13 +337,6 @@ The template context is of type [AccumulationChartDataPointInfo](https://help.sy
             white-space: nowrap;
         }
 
-        .donut-center-kpi .kpi-dot {
-            flex: none;
-            width: 11px;
-            height: 11px;
-            border-radius: 3px;
-        }
-
         .donut-center-kpi .kpi-badges {
             display: flex;
             flex-wrap: wrap;
@@ -400,7 +392,6 @@ The template context is of type [AccumulationChartDataPointInfo](https://help.sy
     {
         public string Browser { get; set; } = string.Empty;
         public double Users { get; set; }
-        public string Color { get; set; } = string.Empty;
     }
 
     public List<Statistics> StatisticsDetails { get; set; } = new()
