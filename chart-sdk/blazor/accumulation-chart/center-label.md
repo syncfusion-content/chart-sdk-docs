@@ -1,7 +1,7 @@
 ---
 layout: post
-title: Blazor Accumulation Chart Center Label Examples | Syncfusion®
-description: Learn how to use center labels in Syncfusion Blazor Accumulation Chart. Display custom text, totals, or percentages at the center of pie and donut charts.
+title: Blazor Accumulation Chart Center Label Format and Template | Syncfusion®
+description: Learn how to add, format, and template center labels in Blazor Accumulation Chart to show text, totals, or percentages in pie and donut charts.
 platform: chart-sdk
 control: Accumulation Chart
 documentation: ug
@@ -88,22 +88,22 @@ N> Line breaks can be provided to texts in the `HoverTextFormat` property using 
 
 ## Format center label values
 
-The `Format` property formats the total value displayed in the center label. `Format` is either a .NET numeric format such as `C0` or `N2`, or a pattern in which each `{value}` is replaced by the total and the rest is literal text (`<br>` adds a line break). When `Format` is set, it replaces `Text` in the default state. It is skipped when no data point is visible, and `Text` is shown instead.
+The `Format` property formats the total value displayed in the center label. `Format` is either a .NET numeric format such as `C0` or `N2`, or a pattern in which each `{value}` is replaced by the total and the rest is literal text (`<br>` adds a line break). When `Format` is set, it replaces `Text` in the default state. If no data point is visible, the center label shows `Text` instead.
 
 | Format | Total | Center label output (en-US) |
 |---|---|---|
 | `C2` | `1250.5` | `$1,250.50` |
-| `Total Sales<br>{value}` | `1250.5` | `Total Sales` and `1250.5` on two lines |
+| `Total Sales<br>{value}` | `1250.5` | Line 1: `Total Sales`<br>Line 2: `1250.5` |
 
 The `HoverFormat` property applies a .NET numeric format to the active data point's Y value. It formats the `${point.y}` token in [HoverTextFormat](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.AccumulationChartCenterLabel.html#Syncfusion_Blazor_Charts_AccumulationChartCenterLabel_HoverTextFormat) or displays the formatted value directly when `HoverTextFormat` is not specified.
 
-```cshtml
+In the following sample, the four quarterly sales add up to 6602, so the default state of the center label shows `$6,602`. When a slice is hovered, the center label shows the quarter name and its sales formatted with `HoverFormat`, for example `First Quarter` and `$1,250.50`.
 
+```cshtml
 @using Syncfusion.Blazor.Charts
 @using Syncfusion.Blazor
 
 <SfAccumulationChart Title="Quarterly Sales" Theme="Theme.Bootstrap5">
-    <AccumulationChartTitleStyle TextAlignment="Alignment.Center"></AccumulationChartTitleStyle>
     <AccumulationChartSeriesCollection>
         <AccumulationChartSeries DataSource="@SalesData" XName="Quarter" YName="Sales" InnerRadius="65%">
         </AccumulationChartSeries>
@@ -116,12 +116,12 @@ The `HoverFormat` property applies a .NET numeric format to the active data poin
 
 @code {
     public List<SalesInfo> SalesData { get; set; } = new()
-{
-    new SalesInfo { Quarter = "First Quarter", Sales = 1250.5 },
-    new SalesInfo { Quarter = "Second Quarter", Sales = 1800.75 },
-    new SalesInfo { Quarter = "Third Quarter", Sales = 1450.25 },
-    new SalesInfo { Quarter = "Fourth Quarter", Sales = 2100.5 }
-};
+    {
+        new SalesInfo { Quarter = "First Quarter", Sales = 1250.5 },
+        new SalesInfo { Quarter = "Second Quarter", Sales = 1800.75 },
+        new SalesInfo { Quarter = "Third Quarter", Sales = 1450.25 },
+        new SalesInfo { Quarter = "Fourth Quarter", Sales = 2100.5 }
+    };
 
     public class SalesInfo
     {
@@ -129,7 +129,6 @@ The `HoverFormat` property applies a .NET numeric format to the active data poin
         public double Sales { get; set; }
     }
 }
-
 ```
 
 ![Blazor Accumulation Chart with formatted center label](./images/center-label/blazor-accumulation-chart-formatted-center-label.gif)
@@ -201,7 +200,7 @@ The template context is of type [AccumulationChartDataPointInfo](https://help.sy
             }
             <div style="display:flex; flex-direction:column; align-items:center; justify-content:center; line-height:1.2;">
                 <span style="font-size:13px; color:#666;">Total users</span>
-                <span style="font-size:24px; font-weight:700; color:#4f46e5;">@total million</span>
+                <span style="font-size:24px; font-weight:700; color:#4f46e5;">@total.ToString("N0")</span>
                 <span style="font-size:11px; color:#777;">All browsers</span>
             </div>
         </Template>
@@ -213,7 +212,7 @@ The template context is of type [AccumulationChartDataPointInfo](https://help.sy
             }
             <div style="display:flex; flex-direction:column; align-items:center; justify-content:center; line-height:1.2;">
                 <span style="font-size:14px; font-weight:700; color:#4f46e5;">@browser</span>
-                <span style="font-size:22px; font-weight:800;">@users million</span>
+                <span style="font-size:22px; font-weight:800;">@users.ToString("N0")</span>
                 <span style="font-size:11px; color:#777;">Browser users</span>
             </div>
         </HoverTemplate>
