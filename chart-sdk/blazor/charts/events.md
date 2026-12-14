@@ -1505,7 +1505,7 @@ The following properties are available in the [SharedTooltipRenderEventArgs](htt
 
 * [HeaderText](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SharedTooltipRenderEventArgs.html#Syncfusion_Blazor_Charts_SharedTooltipRenderEventArgs_HeaderText) – Specifies the header text for the tooltip.
 * [Text](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SharedTooltipRenderEventArgs.html#Syncfusion_Blazor_Charts_SharedTooltipRenderEventArgs_Text) – Specifies the text for the tooltip.  
-* [Data](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SharedTooltipRenderEventArgs.html#Syncfusion_Blazor_Charts_SharedTooltipRenderEventArgs_Data) – Specifies the collection of [PointInfo](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.PointInfo.html) items shown in the shared tooltip. When `HighlightNearestSeries` is enabled, the `IsNearestSeries` value is **true** for the point of the series closest to the pointer.
+* `Data` – Specifies the collection of [PointInfo](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.PointInfo.html) items shown in the shared tooltip. When `HighlightNearestSeries` is enabled, the `IsNearestSeries` value is **true** for the point of the series closest to the pointer.
 
 ```cshtml
 
@@ -1558,7 +1558,7 @@ The `OnDrillDownStarting` event triggers before a drill-down navigation commits.
 
 ### Arguments
 
-The following fields are available in [ChartDrillStartingEventArgs](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartDrillStartingEventArgs.html), which inherits `ChartDrillEventArgs`.
+The following fields are available in `ChartDrillStartingEventArgs` (inherits `ChartDrillEventArgs`).
 
 * `Cancel` – Set to `true` to cancel the drill-down and stay at the current level.
 * `EventName` – Specifies the name of the drill event (`OnDrillDownStarting`).
@@ -1723,11 +1723,11 @@ The following fields are available in `ChartDrillEventArgs`.
 
 ## OnDrillUpStarting
 
-The `OnDrillUpStarting` event triggers before a drill-up commits from a breadcrumb click, `DrillUpAsync`, or `ResetDrillDownLevelAsync`. Set `Cancel` to `true` in [ChartDrillStartingEventArgs](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartDrillStartingEventArgs.html) to stay at the current level.
+The `OnDrillUpStarting` event triggers before a drill-up commits from a breadcrumb click, `DrillUpAsync`, or `ResetDrillDownLevelAsync`. Set `Cancel` to `true` in `ChartDrillStartingEventArgs` to stay at the current level.
 
 ### Arguments
 
-The following fields are available in [ChartDrillStartingEventArgs](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartDrillStartingEventArgs.html), which inherits `ChartDrillEventArgs`.
+The following fields are available in `ChartDrillStartingEventArgs` (inherits `ChartDrillEventArgs`).
 
 * `Cancel` – Set to `true` to cancel the drill-up and stay at the current level.
 * `EventName` – Specifies the name of the drill event (`OnDrillUpStarting`).
