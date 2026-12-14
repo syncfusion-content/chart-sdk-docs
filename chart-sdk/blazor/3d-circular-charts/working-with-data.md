@@ -85,16 +85,16 @@ The Blazor 3D Circular Chart is a generic component that is strongly bound to a 
 
 The remote data can be bound to the Blazor 3D Circular Chart by using [SfDataManager](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Data.SfDataManager.html). The `SfDataManager` requires minimal information such as the web service URL and the adaptor to interact with the service endpoint. Add the `SfDataManager` component inside `SfCircularChart3D`, and map the fields of the data to the `XName` and `YName` properties of the series.
 
-N> Remote data is loaded when the chart is rendered. Use the `Query` property to limit the number of slices, because a circular chart is easier to read with a few points.
+N> Remote data is loaded when the chart is rendered. Use the `Query` property of the chart to limit the number of slices, because a circular chart is easier to read with a few points.
 
 ```cshtml
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Data
 @using Syncfusion.Blazor.Chart3D
-<SfCircularChart3D Depth="100" Tilt="-30" RotationAngle="20">
+<SfCircularChart3D Depth="100" Tilt="-30" RotationAngle="20" Query="@ChartQuery">
     <SfDataManager Url="https://blazor.syncfusion.com/services/production/api/chart" Adaptor="Adaptors.WebApiAdaptor"></SfDataManager>
     <CircularChart3DSeriesCollection>
-        <CircularChart3DSeries Query="@ChartQuery" XName="FoodName" YName="Price"></CircularChart3DSeries>
+        <CircularChart3DSeries XName="FoodName" YName="Price"></CircularChart3DSeries>
     </CircularChart3DSeriesCollection>
 </SfCircularChart3D>
 @code {
@@ -114,33 +114,10 @@ The `SfDataManager` can retrieve and consume OData v4 services. Refer to the [OD
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Data
 @using Syncfusion.Blazor.Chart3D
-<SfCircularChart3D Depth="100" Tilt="-30" RotationAngle="20">
+<SfCircularChart3D Depth="100" Tilt="-30" RotationAngle="20" Query="@ChartQuery">
     <SfDataManager Url="https://services.odata.org/V4/Northwind/Northwind.svc/Orders" Adaptor="Adaptors.ODataV4Adaptor"></SfDataManager>
     <CircularChart3DSeriesCollection>
-        <CircularChart3DSeries Query="@ChartQuery" XName="OrderID" YName="Freight"></CircularChart3DSeries>
-    </CircularChart3DSeriesCollection>
-</SfCircularChart3D>
-@code {
-    public Query ChartQuery { get; set; }
-    protected override void OnInitialized()
-    {
-        ChartQuery = new Query().Take(5);
-    }
-}
-```
-
-### Web API
-
-The [WebApiAdaptor](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Data.WebApiAdaptor.html) can be used to bind the chart to a Web API created by using an [OData](https://www.odata.org/documentation/odata-version-3-0/) endpoint.
-
-```cshtml
-@using Syncfusion.Blazor
-@using Syncfusion.Blazor.Data
-@using Syncfusion.Blazor.Chart3D
-<SfCircularChart3D Depth="100" Tilt="-30" RotationAngle="20">
-    <SfDataManager Url="https://blazor.syncfusion.com/services/production/api/Orders" Adaptor="Adaptors.WebApiAdaptor"></SfDataManager>
-    <CircularChart3DSeriesCollection>
-        <CircularChart3DSeries Query="@ChartQuery" XName="OrderID" YName="Freight"></CircularChart3DSeries>
+        <CircularChart3DSeries XName="OrderID" YName="Freight"></CircularChart3DSeries>
     </CircularChart3DSeriesCollection>
 </SfCircularChart3D>
 @code {
@@ -154,25 +131,25 @@ The [WebApiAdaptor](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Data
 
 ### Sending additional parameters to the server
 
-To create a data request with custom parameters, add them to the `Query` object and assign it to the `Query` property of the series. The `Query` is applied only when the chart has an `SfDataManager` or a `DataManager`.
+To create a data request with custom parameters, add them to the `Query` object and assign it to the `Query` property of the chart. The `Query` is applied when the chart has an `SfDataManager` or a `DataManager`.
 
-The following sample takes the first three items whose price is greater than 10.
+The following sample takes the first five orders whose freight is greater than 300.
 
 ```cshtml
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Data
 @using Syncfusion.Blazor.Chart3D
-<SfCircularChart3D Depth="100" Tilt="-30" RotationAngle="20" EnableRotation="true">
-    <SfDataManager Url="https://blazor.syncfusion.com/services/production/api/chart" Adaptor="Adaptors.WebApiAdaptor"></SfDataManager>
+<SfCircularChart3D Depth="100" Tilt="-30" RotationAngle="20" Query="@ChartQuery">
+    <SfDataManager Url="https://services.odata.org/V4/Northwind/Northwind.svc/Orders" Adaptor="Adaptors.ODataV4Adaptor"></SfDataManager>
     <CircularChart3DSeriesCollection>
-        <CircularChart3DSeries Query="@ChartQuery" XName="FoodName" YName="Price"></CircularChart3DSeries>
+        <CircularChart3DSeries XName="OrderID" YName="Freight"></CircularChart3DSeries>
     </CircularChart3DSeriesCollection>
 </SfCircularChart3D>
 @code {
     public Query ChartQuery { get; set; }
     protected override void OnInitialized()
     {
-        ChartQuery = new Query().Take(3).Where("Price", "GreaterThan", 10, false);
+        ChartQuery = new Query().Take(5).Where("Freight", "greaterthan", 300, false);
     }
 }
 ```
