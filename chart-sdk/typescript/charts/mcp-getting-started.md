@@ -196,19 +196,19 @@ chart.appendTo('#container');
 
 Add [`webMcpSettings`](https://ej2.syncfusion.com/documentation/api/chart/index-default#webmcpsettings) to assign a unique [`name`](https://ej2.syncfusion.com/documentation/api/chart/chartwebmcpsettings#name) and expose only the required Chart [`tools`](https://ej2.syncfusion.com/documentation/api/chart/chartwebmcpsettings#tools).
 
-In TypeScript Charts, features such as exporting, zooming, tooltips, legends, indicators, and annotations are provided by modules (`Export`, `Zoom`, `Tooltip`, `Legend`, etc.). When a WebMCP tool executes an operation corresponding to a feature, the required module must be injected using `Chart.Inject`. For example, exposing the `exportChart` tool requires the `Export` module to be injected; if the module is missing, the tool cannot perform the export operation.
+In TypeScript Charts, features such as exporting, zooming, tooltips, legends, indicators, and annotations are provided by modules (`Export`, `Zoom`, `Tooltip`, `Legend`, etc.). When a WebMCP tool executes an operation corresponding to a feature, the required module must be injected using `Chart.Inject`. For example, exposing the `export` tool requires the `Export` module to be injected; if the module is missing, the tool cannot perform the export operation.
 
 The table below lists the available Chart tools and the corresponding feature modules required for each category:
 
 <table>
 <tr><th>Category</th><th>Available Chart Tools</th><th>Purpose</th><th>Required Feature Module</th></tr>
-<tr><td><strong>Chart inspection</strong></td><td><code>inspectChart</code>, <code>getChartAxes</code>, <code>getChartLegend</code>, <code>getChartIndicators</code>, <code>getChartStriplines</code>, <code>getChartAnnotations</code></td><td>Inspect chart configuration, axis ranges, indicator settings, and visual metadata</td><td>Core chart modules, <code>Legend</code> (for legend details)</td></tr>
-<tr><td><strong>Series and data</strong></td><td><code>addChartSeries</code>, <code>updateChartSeries</code>, <code>removeChartSeries</code>, <code>clearChartSeries</code>, <code>toggleChartSeriesVisibility</code>, <code>getSeriesData</code>, <code>appendChartData</code>, <code>updateChartDataSource</code>, <code>getChartPoint</code>, <code>updateChartPoint</code>, <code>removeChartPoints</code></td><td>Manage series definitions, update data sources, and manipulate individual data points</td><td>Relevant series modules (e.g. <code>LineSeries</code>, <code>SplineSeries</code>, <code>ColumnSeries</code>)</td></tr>
-<tr><td><strong>Axes and zoom</strong></td><td><code>addChartAxis</code>, <code>updateChartAxis</code>, <code>removeChartAxis</code>, <code>configureChartZoom</code>, <code>resetChartZoom</code></td><td>Configure axis ranges, intervals, titles, and manage zooming and panning states</td><td><code>Zoom</code> (for zoom operations), relevant axis modules (e.g. <code>Category</code>, <code>DateTime</code>)</td></tr>
-<tr><td><strong>Annotations</strong></td><td><code>addChartAnnotation</code>, <code>updateChartAnnotation</code>, <code>removeChartAnnotation</code></td><td>Add, modify, or remove custom text and shape annotations</td><td><code>ChartAnnotation</code></td></tr>
-<tr><td><strong>Selection and interaction</strong></td><td><code>selectChartPoints</code>, <code>clearChartSelection</code>, <code>getSelectedChartData</code>, <code>showChartTooltip</code>, <code>hideChartTooltip</code>, <code>showChartCrosshair</code>, <code>hideChartCrosshair</code></td><td>Control point selection, trigger or dismiss tooltips, and display crosshair lines</td><td><code>Selection</code>, <code>Tooltip</code>, <code>Crosshair</code></td></tr>
-<tr><td><strong>Chart configuration</strong></td><td><code>updateChartProperties</code>, <code>updateChartTitle</code>, <code>animateChart</code></td><td>Update chart-level properties such as title, subtitle, themes, and re-trigger animation</td><td>Core chart modules</td></tr>
-<tr><td><strong>Export and output</strong></td><td><code>exportChart</code>, <code>printChart</code></td><td>Export the chart to PNG, JPEG, SVG, or PDF formats, or trigger browser printing</td><td><code>Export</code></td></tr>
+<tr><td><strong>Chart inspection</strong></td><td><code>getInfo</code>, <code>getAxes</code>, <code>getLegend</code>, <code>getIndicators</code>, <code>getStriplines</code>, <code>getAnnotations</code></td><td>Inspect chart configuration, axis ranges, indicator settings, and visual metadata</td><td>Core chart modules, <code>Legend</code> (for legend details)</td></tr>
+<tr><td><strong>Series and data</strong></td><td><code>addSeries</code>, <code>updateSeries</code>, <code>removeSeries</code>, <code>clearSeries</code>, <code>setSeriesVisibility</code>, <code>getSeriesData</code>, <code>appendData</code>, <code>updateDataSource</code>, <code>getPoint</code>, <code>updatePoint</code>, <code>removePoints</code></td><td>Manage series definitions, update data sources, and manipulate individual data points</td><td>Relevant series modules (e.g. <code>LineSeries</code>, <code>SplineSeries</code>, <code>ColumnSeries</code>)</td></tr>
+<tr><td><strong>Axes and zoom</strong></td><td><code>addAxis</code>, <code>updateAxis</code>, <code>removeAxis</code>, <code>setZoom</code>, <code>resetZoom</code></td><td>Configure axis ranges, intervals, titles, and manage zooming and panning states</td><td><code>Zoom</code> (for zoom operations), relevant axis modules (e.g. <code>Category</code>, <code>DateTime</code>)</td></tr>
+<tr><td><strong>Annotations</strong></td><td><code>addAnnotation</code>, <code>updateAnnotation</code>, <code>removeAnnotation</code></td><td>Add, modify, or remove custom text and shape annotations</td><td><code>ChartAnnotation</code></td></tr>
+<tr><td><strong>Selection and interaction</strong></td><td><code>selectPoints</code>, <code>clearSelection</code>, <code>getSelectedData</code>, <code>showTooltip</code>, <code>hideTooltip</code>, <code>showCrosshair</code>, <code>hideCrosshair</code></td><td>Control point selection, trigger or dismiss tooltips, and display crosshair lines</td><td><code>Selection</code>, <code>Tooltip</code>, <code>Crosshair</code></td></tr>
+<tr><td><strong>Chart configuration</strong></td><td><code>updateTitle</code>, <code>animate</code></td><td>Update chart's title, subtitle and re-trigger animation</td><td>Core chart modules</td></tr>
+<tr><td><strong>Export and output</strong></td><td><code>export</code>, <code>print</code></td><td>Export the chart to PNG, JPEG, SVG, or PDF formats, or trigger browser printing</td><td><code>Export</code></td></tr>
 </table>
 
 {% tabs %}
@@ -228,7 +228,7 @@ const chart = new Chart({
     title: 'Revenue Performance',
     dataSource: data,
     enableWebMcp: true,
-    webMcpSettings: { name: 'revenueChart', tools: ['inspectChart', 'getSeriesData', 'getChartAxes', 'updateChartTitle', 'toggleChartSeriesVisibility', 'exportChart'] },
+    webMcpSettings: { name: 'revenueChart', tools: ['getInfo', 'getSeriesData', 'getAxes', 'updateTitle', 'toggleSeriesVisibility', 'export'] },
     primaryXAxis: { valueType: 'Category' },
     tooltip: { enable: true, shared: true },
     series: [{ type: 'Spline', name: 'Revenue', xName: 'month', yName: 'revenue' }]
@@ -288,9 +288,9 @@ const chart = new Chart({
     title: 'Revenue Performance',
     dataSource: data,
     enableWebMcp: true,
-    webMcpSettings: { name: 'revenueChart', tools: ['inspectChart', 'getSeriesData', 'getChartAxes', 'updateChartTitle', 'toggleChartSeriesVisibility', 'exportChart'] },
+    webMcpSettings: { name: 'revenueChart', tools: ['getInfo', 'getSeriesData', 'getAxes', 'updateTitle', 'toggleSeriesVisibility', 'export'] },
     beforeWebMcpToolExecute: (args) => {
-        if (args.toolName === 'exportChart') {
+        if (args.toolName === 'export') {
             args.cancel = !window.confirm('Do you want to export the chart?');
         }
     },
@@ -336,7 +336,7 @@ chart.appendTo('#container');
 
 ## Supported features
 
-The Chart exposes WebMCP tools for inspection, data management, configuration, interaction, and output. A tool can use a Chart feature only when the corresponding module or service is injected. For example, `exportChart` requires `ExportService` in Angular Charts and `Export` in TypeScript, React, and Vue.
+The Chart exposes WebMCP tools for inspection, data management, configuration, interaction, and output. A tool can use a Chart feature only when the corresponding module or service is injected. For example, `export` requires `ExportService` in Angular Charts and `Export` in TypeScript, React, and Vue.
 
 ## Writing effective prompts
 
@@ -362,10 +362,10 @@ The Chart exposes WebMCP tools for inspection, data management, configuration, i
 
 ## Best practices
 
-- Expose only the tools required by the application. Register the corresponding Chart feature module or service for tools such as `exportChart`.
+- Expose only the tools required by the application. Register the corresponding Chart feature module or service for tools such as `export`.
 - Assign a unique [`webMcpSettings.name`](https://ej2.syncfusion.com/documentation/api/chart/chartwebmcpsettings#name) when multiple Chart instances are present.
-- Require confirmation for mutating and output operations such as `updateChartTitle`, `toggleChartSeriesVisibility`, and `exportChart`.
-- Allow read-only operations such as `inspectChart`, `getSeriesData`, and `getChartAxes` to run without unnecessary confirmation.
+- Require confirmation for mutating and output operations such as `updateTitle`, `toggleSeriesVisibility`, and `export`.
+- Allow read-only operations such as `getInfo`, `getSeriesData`, and `getAxes` to run without unnecessary confirmation.
 - Keep application authentication, authorization, validation, and auditing in place.
 
 ## Explore the demo
