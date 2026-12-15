@@ -219,13 +219,19 @@ When using remote data binding, all filtering, sorting, and pagination normally 
 
 ## Empty points
 
-Data points with `null` or `undefined` values are interpreted as empty points. Empty data points are skipped and not rendered in the chart. Customize empty points with the [`emptyPointSettings`](https://ej2.syncfusion.com/react/documentation/api/chart/emptypointsettingsmodel) property in the series configuration. By default, empty points create a gap in the series line or bar.
+Data points with `null` or `undefined` values are interpreted as empty points. Empty data points are skipped and not rendered in the chart. Customize empty points with the [`emptyPointSettings`](https://ej2.syncfusion.com/react/documentation/api/chart/emptypointsettingsmodel) property in the series configuration. By default, empty points create a gap in the series line or bar. Use [mode](https://ej2.syncfusion.com/react/documentation/api/chart/emptyPointSettings#mode) to handle null or undefined Y-values and [xValueMode](https://ej2.syncfusion.com/react/documentation/api/chart/emptyPointSettings#xvaluemode) to handle null or undefined X-values.
+
+### Handling null or undefined Y-values
+
+Use the [mode](https://ej2.syncfusion.com/react/documentation/api/chart/emptyPointSettings#mode) property in [emptyPointSettings](https://ej2.syncfusion.com/react/documentation/api/chart/emptypointsettingsmodel) to control how data points with `null` or `undefined` Y-values are rendered.
+
+
 
 **Default behavior:** Empty points use the `Gap` mode, which leaves a blank space in the chart visualization.
 
 **Available modes**
 
-The `mode` property of `emptyPointSettings` accepts the following values:
+The [mode](https://ej2.syncfusion.com/react/documentation/api/chart/emptyPointSettings#mode) property of [emptyPointSettings](https://ej2.syncfusion.com/react/documentation/api/chart/emptypointsettingsmodel) accepts the following values:
 
 * `Gap` - Leaves a blank space in the chart.
 * `Zero` - Treats the empty point as zero.
@@ -249,7 +255,7 @@ The `mode` property of `emptyPointSettings` accepts the following values:
 
 {% previewsample "https://help.syncfusion.com/code-snippet/chart-sdk/react/charts/preview-sample/series/column-cs12" %}
 
-**Empty point color**
+#### Empty point color
 
 Assign a specific color to empty points by setting the [`fill`](https://ej2.syncfusion.com/react/documentation/api/chart/emptypointsettingsmodel#fill) property in the `emptyPointSettings` object. This allows you to visually distinguish empty data points from regular data in your chart.
 
@@ -274,7 +280,7 @@ Assign a specific color to empty points by setting the [`fill`](https://ej2.sync
 
 Use the [xValueMode](https://ej2.syncfusion.com/react/documentation/api/chart/emptyPointSettings#xvaluemode) property in the series [emptyPointSettings](https://ej2.syncfusion.com/react/documentation/api/chart/seriesmodel#emptypointsettings) to control how the chart handles data points whose x-value is `null` or `undefined`. The [xValueMode](https://ej2.syncfusion.com/react/documentation/api/chart/emptyPointSettings#xvaluemode) property supports three values: `Drop`, `Gap` and `Show`. The following sections describe each value.
 
-> **Note:** The [xValueMode](https://ej2.syncfusion.com/react/documentation/api/chart/emptyPointSettings#xvaluemode) and [xValueText](https://ej2.syncfusion.com/react/documentation/api/chart/emptyPointSettings#xvaluetext) properties handle null or undefined x-values. To customize null or undefined y-values, use the other options of the [emptyPointSettings](https://ej2.syncfusion.com/react/documentation/api/chart/seriesmodel#emptypointsettings) property.
+> **Note:** The [mode](https://ej2.syncfusion.com/react/documentation/api/chart/emptyPointSettings#mode) property handles null or undefined Y-values, while [xValueMode](https://ej2.syncfusion.com/react/documentation/api/chart/emptyPointSettings#xvaluemode) and [xValueText](https://ej2.syncfusion.com/react/documentation/api/chart/emptyPointSettings#xvaluetext) handle null or undefined X-values.
 
 #### Drop
 
