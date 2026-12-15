@@ -70,23 +70,23 @@ The width, overflow, wrap and connector settings in the following sections work 
 
 ### Maximum width
 
-The [`maxWidth`](../api/accumulation-chart/accumulationDataLabelSettings#maxwidth) property sets the largest width, in pixels, that a data label can use. A label that is wider than `maxWidth` is trimmed or wrapped, based on the [`textWrap`](../api/accumulation-chart/accumulationDataLabelSettings#textwrap) and [`textOverflow`](../api/accumulation-chart/accumulationDataLabelSettings#textoverflow) properties.
+The [`maxWidth`](../api/accumulation-chart/accumulationDataLabelSettings#maxwidth) property sets the largest width, in pixels, that a data label can use. A label that is wider than [`maxWidth`](../api/accumulation-chart/accumulationDataLabelSettings#maxwidth) is trimmed or wrapped, based on the [`textWrap`](../api/accumulation-chart/accumulationDataLabelSettings#textwrap) and [`textOverflow`](../api/accumulation-chart/accumulationDataLabelSettings#textoverflow) properties.
 
-The default value of `maxWidth` is `null`. When `maxWidth` is not set, the chart calculates the width for each label:
+The default value of [`maxWidth`](../api/accumulation-chart/accumulationDataLabelSettings#maxwidth) is `null`. When [`maxWidth`](../api/accumulation-chart/accumulationDataLabelSettings#maxwidth) is not set, the chart calculates the width for each label:
 
 * For a label with [`position`](../api/accumulation-chart/accumulationDataLabelSettings#position) set to `Outside`, the width is the space between the label position and the left or right edge of the chart area, less 20 pixels of padding.
 * For a label with [`position`](../api/accumulation-chart/accumulationDataLabelSettings#position) set to `Inside`, the width is the thickness of the slice ring (the pie radius minus the inner radius), less 20 pixels. For a pie, the ring thickness is the full radius.
 
-`maxWidth` works with the other text properties as follows:
+[`maxWidth`](../api/accumulation-chart/accumulationDataLabelSettings#maxwidth) works with the other text properties as follows:
 
-| `textWrap` | `textOverflow` | Result when the label is wider than `maxWidth` |
+| [`textWrap`](../api/accumulation-chart/accumulationDataLabelSettings#textwrap) | [`textOverflow`](../api/accumulation-chart/accumulationDataLabelSettings#textoverflow) | Result when the label is wider than [`maxWidth`](../api/accumulation-chart/accumulationDataLabelSettings#maxwidth) |
 | --- | --- | --- |
 | `Normal` | `Ellipsis` | The label stays on one line and ends with an ellipsis ("..."). |
 | `Normal` | `Clip` | The label stays on one line, and the characters that do not fit are removed. No ellipsis is added. |
-| `Wrap` | `Ellipsis` or `Clip` | The label breaks into several lines at spaces. Each line is at most `maxWidth` wide. |
-| `AnyWhere` | `Ellipsis` or `Clip` | The label breaks into several lines at any character. Each line is at most `maxWidth` wide. |
+| `Wrap` | `Ellipsis` or `Clip` | The label breaks into several lines at spaces. Each line is at most [`maxWidth`](../api/accumulation-chart/accumulationDataLabelSettings#maxwidth) wide. |
+| `AnyWhere` | `Ellipsis` or `Clip` | The label breaks into several lines at any character. Each line is at most [`maxWidth`](../api/accumulation-chart/accumulationDataLabelSettings#maxwidth) wide. |
 
-When `maxWidth` is set, the chart uses that width for both `Inside` and `Outside` labels (see [`position`](../api/accumulation-chart/accumulationDataLabelSettings#position)), instead of the calculated width. A label narrower than `maxWidth` is not changed. When the legend is visible and [`enableSmartLabels`](../api/accumulation-chart/accumulationChartModel#enablesmartlabels) is `true`, a label limited by `maxWidth` that overlaps the legend is trimmed or wrapped again to fit beside it, and is hidden if it still overlaps.
+When [`maxWidth`](../api/accumulation-chart/accumulationDataLabelSettings#maxwidth) is set, the chart uses that width for both `Inside` and `Outside` labels (see [`position`](../api/accumulation-chart/accumulationDataLabelSettings#position)), instead of the calculated width. A label narrower than [`maxWidth`](../api/accumulation-chart/accumulationDataLabelSettings#maxwidth) is not changed. When the legend is visible and [`enableSmartLabels`](../api/accumulation-chart/accumulationChartModel#enablesmartlabels) is `true`, a label limited by [`maxWidth`](../api/accumulation-chart/accumulationDataLabelSettings#maxwidth) that overlaps the legend is trimmed or wrapped again to fit beside it, and is hidden if it still overlaps.
 
 In the following example, the outside labels are limited to 100 pixels, and [`textWrap`](../api/accumulation-chart/accumulationDataLabelSettings#textwrap) is set to `Wrap`, so long category names show as two lines.
 
@@ -110,12 +110,12 @@ The [`textOverflow`](../api/accumulation-chart/accumulationDataLabelSettings#tex
 
 The difference between the two values is that `Ellipsis` keeps room for the "..." and shows the reader that text was removed, while `Clip` shows as many characters as fit in the width.
 
-`textOverflow` depends on the other text properties:
+[`textOverflow`](../api/accumulation-chart/accumulationDataLabelSettings#textoverflow) depends on the other text properties:
 
-* With [`textWrap`](../api/accumulation-chart/accumulationDataLabelSettings#textwrap) set to `Normal`, `textOverflow` decides how the single line is shortened. For `Clip` to shorten a label before it is placed, set [`maxWidth`](../api/accumulation-chart/accumulationDataLabelSettings#maxwidth). Without `maxWidth`, a `Clip` label is shown in full and is cut only where it reaches the chart area or the legend.
-* With `textWrap` set to `Wrap`, a single word that is longer than the line width is shortened with "..." when `textOverflow` is `Ellipsis`. When `textOverflow` is `Clip`, the word is kept whole on its own line.
-* With `textWrap` set to `AnyWhere`, every line already fits the width, so `textOverflow` has no visible effect.
-* For a pie or doughnut with [`position`](../api/accumulation-chart/accumulationDataLabelSettings#position) set to `Inside`, `textWrap` set to `Normal` and `textOverflow` set to `Clip`, the labels are also clipped at the outer edge of the series.
+* With [`textWrap`](../api/accumulation-chart/accumulationDataLabelSettings#textwrap) set to `Normal`, [`textOverflow`](../api/accumulation-chart/accumulationDataLabelSettings#textoverflow) decides how the single line is shortened. For `Clip` to shorten a label before it is placed, set [`maxWidth`](../api/accumulation-chart/accumulationDataLabelSettings#maxwidth). Without [`maxWidth`](../api/accumulation-chart/accumulationDataLabelSettings#maxwidth), a `Clip` label is shown in full and is cut only where it reaches the chart area or the legend.
+* With [`textWrap`](../api/accumulation-chart/accumulationDataLabelSettings#textwrap) set to `Wrap`, a single word that is longer than the line width is shortened with "..." when [`textOverflow`](../api/accumulation-chart/accumulationDataLabelSettings#textoverflow) is `Ellipsis`. When [`textOverflow`](../api/accumulation-chart/accumulationDataLabelSettings#textoverflow) is `Clip`, the word is kept whole on its own line.
+* With [`textWrap`](../api/accumulation-chart/accumulationDataLabelSettings#textwrap) set to `AnyWhere`, every line already fits the width, so [`textOverflow`](../api/accumulation-chart/accumulationDataLabelSettings#textoverflow) has no visible effect.
+* For a pie or doughnut with [`position`](../api/accumulation-chart/accumulationDataLabelSettings#position) set to `Inside`, [`textWrap`](../api/accumulation-chart/accumulationDataLabelSettings#textwrap) set to `Normal` and [`textOverflow`](../api/accumulation-chart/accumulationDataLabelSettings#textoverflow) set to `Clip`, the labels are also clipped at the outer edge of the series.
 
 In the following example, [`textOverflow`](../api/accumulation-chart/accumulationDataLabelSettings#textoverflow) is set to `Clip` and [`maxWidth`](../api/accumulation-chart/accumulationDataLabelSettings#maxwidth) is set to 90 pixels. The long labels are cut at 90 pixels without an ellipsis.
 
@@ -137,8 +137,8 @@ Text trimming shortens a label that is wider than its available width. Trimming 
 The chart trims a label in these cases:
 
 * The label is wider than [`maxWidth`](../api/accumulation-chart/accumulationDataLabelSettings#maxwidth).
-* `maxWidth` is not set, and the label is wider than the calculated width described in [Maximum width](#maximum-width).
-* `maxWidth` is not set, and the label reaches the left or right edge of the chart area or overlaps the legend.
+* [`maxWidth`](../api/accumulation-chart/accumulationDataLabelSettings#maxwidth) is not set, and the label is wider than the calculated width described in [Maximum width](#maximum-width).
+* [`maxWidth`](../api/accumulation-chart/accumulationDataLabelSettings#maxwidth) is not set, and the label reaches the left or right edge of the chart area or overlaps the legend.
 
 With `Ellipsis`, the chart removes characters from the end of the label until the text and "..." fit in the width. When [`enableRtl`](../api/accumulation-chart/accumulationChartModel#enablertl) is `true`, the "..." is placed at the start of the label. When you move the pointer over a label that ends with "...", a tooltip shows the full text.
 
@@ -147,7 +147,7 @@ With `Clip`, the chart removes characters from the end of the label until the re
 Note the following limitations:
 
 * A label that is trimmed down to only "..." or to an empty string is hidden.
-* When [`enableSmartLabels`](../api/accumulation-chart/accumulationChartModel#enablesmartlabels) is `true`, a label with [`position`](../api/accumulation-chart/accumulationDataLabelSettings#position) set to `Outside` and `textWrap` set to `Normal` can be moved up or down to a position with more room before it is trimmed.
+* When [`enableSmartLabels`](../api/accumulation-chart/accumulationChartModel#enablesmartlabels) is `true`, a label with [`position`](../api/accumulation-chart/accumulationDataLabelSettings#position) set to `Outside` and [`textWrap`](../api/accumulation-chart/accumulationDataLabelSettings#textwrap) set to `Normal` can be moved up or down to a position with more room before it is trimmed.
 * Text that contains the `<br>` tag is split into lines at each `<br>`, and is not trimmed or wrapped.
 * Data labels that use [`template`](../api/accumulation-chart/accumulationDataLabelSettings#template) are not trimmed.
 
@@ -172,11 +172,11 @@ The [`textWrap`](../api/accumulation-chart/accumulationDataLabelSettings#textwra
 * `Wrap`: the label breaks into lines at spaces. Words are added to a line until the next word does not fit, and that word starts a new line. A single word that is longer than the width gets its own line, and is shortened with "..." unless [`textOverflow`](../api/accumulation-chart/accumulationDataLabelSettings#textoverflow) is `Clip`.
 * `AnyWhere`: the label breaks at any character when the line is full. Spaces are not used as preferred break points, so a word can be split across two lines. Long single words, such as product codes or URLs, fit the width this way.
 
-The line width is [`maxWidth`](../api/accumulation-chart/accumulationDataLabelSettings#maxwidth) when it is set. When `maxWidth` is not set, the chart uses the calculated width described in [Maximum width](#maximum-width). For a label with [`position`](../api/accumulation-chart/accumulationDataLabelSettings#position) set to `Outside` and no `maxWidth`, the lines are calculated again when smart labels ([`enableSmartLabels`](../api/accumulation-chart/accumulationChartModel#enablesmartlabels)) move the label to a new position.
+The line width is [`maxWidth`](../api/accumulation-chart/accumulationDataLabelSettings#maxwidth) when it is set. When [`maxWidth`](../api/accumulation-chart/accumulationDataLabelSettings#maxwidth) is not set, the chart uses the calculated width described in [Maximum width](#maximum-width). For a label with [`position`](../api/accumulation-chart/accumulationDataLabelSettings#position) set to `Outside` and no [`maxWidth`](../api/accumulation-chart/accumulationDataLabelSettings#maxwidth), the lines are calculated again when smart labels ([`enableSmartLabels`](../api/accumulation-chart/accumulationChartModel#enablesmartlabels)) move the label to a new position.
 
 Each line of a wrapped label is drawn as a separate line of text. The height of the label is the sum of the line heights, and the label background and border cover all the lines.
 
-In the following example, [`textWrap`](../api/accumulation-chart/accumulationDataLabelSettings#textwrap) is set to `AnyWhere` and [`maxWidth`](../api/accumulation-chart/accumulationDataLabelSettings#maxwidth) is set to 70 pixels. Long words such as "Telecommunications" break in the middle so that every line fits in 70 pixels. To break only at spaces, set `textWrap` to `Wrap`.
+In the following example, [`textWrap`](../api/accumulation-chart/accumulationDataLabelSettings#textwrap) is set to `AnyWhere` and [`maxWidth`](../api/accumulation-chart/accumulationDataLabelSettings#maxwidth) is set to 70 pixels. Long words such as "Telecommunications" break in the middle so that every line fits in 70 pixels. To break only at spaces, set [`textWrap`](../api/accumulation-chart/accumulationDataLabelSettings#textwrap) to `Wrap`.
 
 {% tabs %}
 {% highlight js tabtitle="index.js" %}
@@ -367,7 +367,7 @@ Individual text can be customized using the `textRender` event.
 
 ## Show percentages in data labels of pie chart
 
-You can show the percentages in data labels of pie chart using `textRender` event and `template` option.
+You can show the percentages in data labels of pie chart using `textRender` event and [`template`](../api/accumulation-chart/accumulationDataLabelSettings#template) option.
 
 ### Using textRender event
 
@@ -386,7 +386,7 @@ You can customize the data label of pie chart using [textRender](../api/accumula
 
 ### Using template
 
-You can display the percentage values in data label of pie chart using `template` option.
+You can display the percentage values in data label of pie chart using [`template`](../api/accumulation-chart/accumulationDataLabelSettings#template) option.
 
 {% tabs %}
 {% highlight js tabtitle="index.js" %}
