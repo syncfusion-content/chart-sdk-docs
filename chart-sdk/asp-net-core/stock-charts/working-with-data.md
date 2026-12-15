@@ -83,7 +83,7 @@ Data grouping combines dense time-series points into larger time intervals (such
 
 ### To Force Grouping on Small Datasets
 
-By default, the chart groups data only when the visible points would crowd the plot area. Set [`forced`](https://help.syncfusion.com/cr/aspnetcore-js2/Syncfusion.EJ2.Charts.StockChartDataGroupingSettings.html) to `true` to group data points even when all visible points already fit in the plot area.
+By default, the chart groups data only when the visible points would crowd the plot area. Set [`forced`](https://help.syncfusion.com/cr/aspnetcore-js2/Syncfusion.EJ2.Charts.StockChartDataGroupingSettings.html#Syncfusion_EJ2_Charts_StockChartDataGroupingSettings_Forced) to `true` to group data points even when all visible points already fit in the plot area.
 
 {% tabs %}
 {% highlight cshtml tabtitle="CSHTML" %}
@@ -96,7 +96,7 @@ By default, the chart groups data only when the visible points would crowd the p
 
 ### To Keep Groups Consistent Across the Visible Range (Group All)
 
-By default, the chart crops the series to the visible range first and then groups the visible points, which means group boundaries can shift as you pan or zoom. Set [`groupAll`](https://help.syncfusion.com/cr/aspnetcore-js2/Syncfusion.EJ2.Charts.StockChartDataGroupingSettings.html) to `true` to group the complete series first and then crop the grouped result to the visible range, keeping the groups consistent while zooming or panning.
+By default, the chart crops the series to the visible range first and then groups the visible points, which means group boundaries can shift as you pan or zoom. Set [`groupAll`](https://help.syncfusion.com/cr/aspnetcore-js2/Syncfusion.EJ2.Charts.StockChartDataGroupingSettings.html#Syncfusion_EJ2_Charts_StockChartDataGroupingSettings_GroupAll) to `true` to group the complete series first and then crop the grouped result to the visible range, keeping the groups consistent while zooming or panning.
 
 {% tabs %}
 {% highlight cshtml tabtitle="CSHTML" %}
@@ -109,11 +109,11 @@ By default, the chart crops the series to the visible range first and then group
 
 ### To Set Group Intervals and Pixel Width
 
-Use [`units`](https://help.syncfusion.com/cr/aspnetcore-js2/Syncfusion.EJ2.Charts.StockChartDataGroupingSettings.html) to define the allowed time intervals (such as 5 minutes, 15 minutes, 30 minutes, or 1 hour) and [`groupPixelWidth`](https://help.syncfusion.com/cr/aspnetcore-js2/Syncfusion.EJ2.Charts.StockChartDataGroupingSettings.html) to set the target width in pixels for each grouped point. The chart selects the smallest unit from `units` that satisfies `groupPixelWidth`: smaller pixel widths allow more groups with shorter intervals, while larger pixel widths produce fewer, wider groups with longer intervals.
+Use [`units`](https://help.syncfusion.com/cr/aspnetcore-js2/Syncfusion.EJ2.Charts.StockChartDataGroupingSettings.html#Syncfusion_EJ2_Charts_StockChartDataGroupingSettings_Units) to define the allowed time intervals (such as 5 minutes, 15 minutes, 30 minutes, or 1 hour) and [`groupPixelWidth`](https://help.syncfusion.com/cr/aspnetcore-js2/Syncfusion.EJ2.Charts.StockChartDataGroupingSettings.html#Syncfusion_EJ2_Charts_StockChartDataGroupingSettings_GroupPixelWidth) to set the target width in pixels for each grouped point. The chart selects the smallest unit from `units` that satisfies `groupPixelWidth`: smaller pixel widths allow more groups with shorter intervals, while larger pixel widths produce fewer, wider groups with longer intervals.
 
 ### To Choose How Group Values Combine (Approximation)
 
-Use [`approximation`](https://help.syncfusion.com/cr/aspnetcore-js2/Syncfusion.EJ2.Charts.StockChartDataGroupingSettings.html) to control how raw values in each interval combine into a single point:
+Use [`approximation`](https://help.syncfusion.com/cr/aspnetcore-js2/Syncfusion.EJ2.Charts.StockChartDataGroupingSettings.html#Syncfusion_EJ2_Charts_StockChartDataGroupingSettings_Approximation) to control how raw values in each interval combine into a single point:
 
 | Approximation | Behavior |
 |---|---|
@@ -126,7 +126,7 @@ Use [`approximation`](https://help.syncfusion.com/cr/aspnetcore-js2/Syncfusion.E
 
 ### To Align Grouped Points with Anchors
 
-Use [`anchor`](https://help.syncfusion.com/cr/aspnetcore-js2/Syncfusion.EJ2.Charts.StockChartDataGroupingSettings.html) to position each grouped point within its time interval:
+Use [`anchor`](https://help.syncfusion.com/cr/aspnetcore-js2/Syncfusion.EJ2.Charts.StockChartDataGroupingSettings.html#Syncfusion_EJ2_Charts_StockChartDataGroupingSettings_Anchor) to position each grouped point within its time interval:
 
 * `Start` places the point at the beginning of its interval (matching the first raw point's time).
 * `Middle` places the point at the center of its interval.
@@ -134,8 +134,8 @@ Use [`anchor`](https://help.syncfusion.com/cr/aspnetcore-js2/Syncfusion.EJ2.Char
 
 To align the boundary points of the entire dataset independently of `anchor`:
 
-* [`firstAnchor`](https://help.syncfusion.com/cr/aspnetcore-js2/Syncfusion.EJ2.Charts.StockChartDataGroupingSettings.html): Set to `FirstPoint` to place the first grouped point exactly on the first raw point, or `Inherit` to use the `anchor` setting.
-* [`lastAnchor`](https://help.syncfusion.com/cr/aspnetcore-js2/Syncfusion.EJ2.Charts.StockChartDataGroupingSettings.html): Set to `LastPoint` to place the last grouped point exactly on the last raw point, or `Inherit` to use the `anchor` setting.
+* [`firstAnchor`](https://help.syncfusion.com/cr/aspnetcore-js2/Syncfusion.EJ2.Charts.StockChartDataGroupingSettings.html#Syncfusion_EJ2_Charts_StockChartDataGroupingSettings_FirstAnchor): Set to `FirstPoint` to place the first grouped point exactly on the first raw point, or `Inherit` to use the `anchor` setting.
+* [`lastAnchor`](https://help.syncfusion.com/cr/aspnetcore-js2/Syncfusion.EJ2.Charts.StockChartDataGroupingSettings.html#Syncfusion_EJ2_Charts_StockChartDataGroupingSettings_LastAnchor): Set to `LastPoint` to place the last grouped point exactly on the last raw point, or `Inherit` to use the `anchor` setting.
 
 ## See Also
 
