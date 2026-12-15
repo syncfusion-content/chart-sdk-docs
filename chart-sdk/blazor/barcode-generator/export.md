@@ -28,6 +28,9 @@ documentation: ug
 }
 
  ```
+
+A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Barcode/BarcodeSamples/BarcodeSamples.Client/Pages/Export/Export.razor)
+
 {% previewsample "https://blazorplayground.syncfusion.com/embed/BZLHXnMsTBUxakMy?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 ### ExportAsBaseImage
@@ -53,6 +56,9 @@ Barcode provides support to export as an image in the specified image type and r
 }
 
 ```
+
+A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Barcode/BarcodeSamples/BarcodeSamples.Client/Pages/Export/ExportAsBaseImage.razor)
+
 {% previewsample "https://blazorplayground.syncfusion.com/embed/BZVxZnMCphJlUjJS?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 N> Format specifies the image type of the exported file. The following export formats are supported:
