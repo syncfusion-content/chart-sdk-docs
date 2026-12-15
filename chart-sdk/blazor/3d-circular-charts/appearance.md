@@ -359,38 +359,6 @@ Slices can be moved outward from the center to emphasize them. Configure this be
 
 ## Animation
 
-Use the `EnableAnimation` property to enable or disable the initial sweep animation that plays when the chart renders for the first time. The default value is `true`. The animation is skipped automatically when the user's system prefers reduced motion.
-
-```cshtml
-@using Syncfusion.Blazor.Chart3D
-<SfCircularChart3D Depth="50" Tilt="-30" RotationAngle="20" EnableAnimation="false">
-    <CircularChart3DSeriesCollection>
-        <CircularChart3DSeries DataSource="@PowerSources" XName="Source" YName="Share" Name="Generation">
-        </CircularChart3DSeries>
-    </CircularChart3DSeriesCollection>
-</SfCircularChart3D>
-@code {
-    public class PowerSource
-    {
-        public string Source { get; set; }
-        public double Share { get; set; }
-    }
-    public List<PowerSource> PowerSources = new List<PowerSource>
-    {
-        new PowerSource { Source = "Natural Gas", Share = 38 },
-        new PowerSource { Source = "Nuclear", Share = 19 },
-        new PowerSource { Source = "Coal", Share = 16 },
-        new PowerSource { Source = "Wind", Share = 10 },
-        new PowerSource { Source = "Hydro", Share = 6 },
-        new PowerSource { Source = "Solar", Share = 11 },
-    };
-}
-```
-
-![Blazor 3D Circular Chart - Animation](images/appearance/blazor-3d-circular-chart-animation.webp)
-
-### Series animation settings
-
 Use the `CircularChart3DAnimation` child component of `CircularChart3DSeries` to configure the entry animation of a series with the following properties:
 
 * `Enable`: Specifies whether the series is animated. The default value is `true`.
@@ -399,7 +367,7 @@ Use the `CircularChart3DAnimation` child component of `CircularChart3DSeries` to
 
 ```cshtml
 @using Syncfusion.Blazor.Chart3D
-<SfCircularChart3D Depth="50" Tilt="-30" RotationAngle="20">
+<SfCircularChart3D Depth="50" Tilt="-45">
     <CircularChart3DSeriesCollection>
         <CircularChart3DSeries DataSource="@PowerSources" XName="Source" YName="Share" Name="Generation">
             <CircularChart3DAnimation Enable="true" Duration="2000" Delay="500"></CircularChart3DAnimation>

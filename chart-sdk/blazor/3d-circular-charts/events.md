@@ -72,8 +72,6 @@ The `CircularChart3DLoadedEventArgs` provides the following properties:
 }
 ```
 
-![Blazor 3D Circular Chart - Loaded](images/events/blazor-3d-circular-chart-created.webp)
-
 ### SizeChanged
 
 The `SizeChanged` event is raised when the size of the chart element changes, for example when the browser window is resized.
@@ -114,8 +112,6 @@ The `CircularChart3DResizedEventArgs` provides the following properties:
     };
 }
 ```
-
-![Blazor 3D Circular Chart - SizeChanged](images/events/blazor-3d-circular-chart-sizechanged.webp)
 
 ## Rendering customization events
 
@@ -167,8 +163,6 @@ The `CircularChart3DSeriesRenderEventArgs` provides the following properties:
     };
 }
 ```
-
-![Blazor 3D Circular Chart - SeriesRendering](images/events/blazor-3d-circular-chart-seriesrendering.webp)
 
 ### PointRendering
 
@@ -424,8 +418,6 @@ The `CircularChart3DPointClickEventArgs` provides the following properties:
 }
 ```
 
-![Blazor 3D Circular Chart - PointClick](images/events/blazor-3d-circular-chart-pointclick.webp)
-
 ### LegendClick
 
 The `LegendClick` event is raised when a legend item is clicked.
@@ -473,8 +465,6 @@ The `CircularChart3DLegendClickEventArgs` provides the following properties:
 }
 ```
 
-![Blazor 3D Circular Chart - LegendClick](images/events/blazor-3d-circular-chart-legendclick.webp)
-
 ### SelectionChanged
 
 The `SelectionChanged` event is raised after the selection of slices changes.
@@ -519,8 +509,6 @@ The `CircularChart3DSelectionChangedEventArgs` provides the following properties
 }
 ```
 
-![Blazor 3D Circular Chart - SelectionChanged](images/events/blazor-3d-circular-chart-selectionchanged.webp)
-
 ### Mouse events
 
 The `MouseClick`, `MouseDown`, `MouseUp`, and `MouseMove` events are raised when the pointer interacts with the chart surface. They share the `CircularChart3DMouseEventArgs` argument type, which provides the following properties:
@@ -564,8 +552,6 @@ The `MouseClick`, `MouseDown`, `MouseUp`, and `MouseMove` events are raised when
 }
 ```
 
-![Blazor 3D Circular Chart - Mouse events](images/events/blazor-3d-circular-chart-mouse-events.webp)
-
 ### ExportCompleted
 
 The `ExportCompleted` event is raised after the chart is exported by the `ExportAsync` method. The `CircularChart3DExportedEventArgs` provides the `Type`, `FileName`, `DataUrl`, and `Base64` properties.
@@ -608,8 +594,6 @@ The `ExportCompleted` event is raised after the chart is exported by the `Export
 }
 ```
 
-![Blazor 3D Circular Chart - ExportCompleted](images/events/blazor-3d-circular-chart-exportcompleted.webp)
-
 ### PrintCompleted
 
 The `PrintCompleted` event is raised after the chart is printed by the `PrintAsync` method. It has no arguments.
@@ -651,8 +635,6 @@ The `PrintCompleted` event is raised after the chart is printed by the `PrintAsy
     };
 }
 ```
-
-![Blazor 3D Circular Chart - PrintCompleted](images/events/blazor-3d-circular-chart-printcompleted.webp)
 
 ## Point information
 

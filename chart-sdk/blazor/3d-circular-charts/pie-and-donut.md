@@ -215,7 +215,7 @@ Use the following properties of `CircularChart3DSeries` to control how the serie
 
 ```cshtml
 @using Syncfusion.Blazor.Chart3D
-<SfCircularChart3D Depth="80" Tilt="-40" RotationAngle="15">
+<SfCircularChart3D Depth="80" Tilt="-45">
     <CircularChart3DSeriesCollection>
         <CircularChart3DSeries DataSource="@MarketShareData" XName="Brand" YName="Share" Name="Share" Opacity="0.7">
         </CircularChart3DSeries>
@@ -238,6 +238,7 @@ Use the following properties of `CircularChart3DSeries` to control how the serie
     };
 }
 ```
+![Blazor 3D Circular Chart - Series Opacity](images/pie-and-donut/blazor-3d-circular-chart-series-opacity.webp)
 
 ## See also
 
