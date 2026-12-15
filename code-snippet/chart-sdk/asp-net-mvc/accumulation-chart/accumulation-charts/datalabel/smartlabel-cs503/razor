@@ -1,0 +1,8 @@
+@(Html.EJS().AccumulationChart("container").Title("Online Store Sales by Category").EnableSmartLabels(true)
+    .LegendSettings(l => l.Visible(false))
+    .Series(s => s.DataSource(ViewBag.dataSource).XName("x").YName("y").InnerRadius("40%")
+        .DataLabel(d => d.Visible(true).Name("x")
+        .Position(Syncfusion.EJ2.Charts.AccumulationLabelPosition.Inside)
+        .TextWrap(Syncfusion.EJ2.Charts.TextWrap.Normal)
+        .TextOverflow(Syncfusion.EJ2.Charts.TextOverflow.Ellipsis)).Add()
+    ).Render())

@@ -1,0 +1,9 @@
+<ejs-accumulationchart id="container" title="IT Department Budget Allocation" enableSmartLabels="true">
+    <e-accumulationchart-legendsettings visible="false"></e-accumulationchart-legendsettings>
+    <e-accumulation-series-collection>
+        <e-accumulation-series dataSource="ViewBag.dataSource" xName="x" yName="y" radius="65%">
+            <e-accumulationseries-datalabel visible="true" name="x" position="Outside" max-width="70" text-wrap="AnyWhere">
+            </e-accumulationseries-datalabel>
+        </e-accumulation-series>
+    </e-accumulation-series-collection>
+</ejs-accumulationchart>

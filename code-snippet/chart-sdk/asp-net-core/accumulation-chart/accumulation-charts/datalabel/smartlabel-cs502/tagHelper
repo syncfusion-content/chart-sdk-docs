@@ -1,0 +1,9 @@
+<ejs-accumulationchart id="container" title="Monthly Household Expenses" enableSmartLabels="true">
+    <e-accumulationchart-legendsettings visible="false"></e-accumulationchart-legendsettings>
+    <e-accumulation-series-collection>
+        <e-accumulation-series dataSource="ViewBag.dataSource" xName="x" yName="y" radius="65%">
+            <e-accumulationseries-datalabel visible="true" name="x" position="Outside" max-width="90" text-wrap="Normal" text-overflow="Clip">
+            </e-accumulationseries-datalabel>
+        </e-accumulation-series>
+    </e-accumulation-series-collection>
+</ejs-accumulationchart>
