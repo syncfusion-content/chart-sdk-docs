@@ -11,11 +11,7 @@ let startTime: number = performance.now();
 
 let chart: Chart = new Chart({
     boostSettings: {
-        enable: true,
-        seriesThreshold: 50,
-        useGPUTranslation: true,
-        chunkSize: 3000,
-        pixelRatio: 1
+        enable: true
     },
     primaryXAxis: {
         valueType: 'Double'
@@ -27,8 +23,7 @@ let chart: Chart = new Chart({
         dataSource: data,
         xName: 'x',
         yName: 'y',
-        type: 'Line',
-        boostThreshold: 5000
+        type: 'Line'
     }],
     loaded: (): void => {
         let renderTime: string = (performance.now() - startTime).toFixed(2);

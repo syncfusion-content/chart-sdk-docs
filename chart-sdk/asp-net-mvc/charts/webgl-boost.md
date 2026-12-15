@@ -10,7 +10,7 @@ appliesto: UI Component Suite, Chart SDK
 
 # WebGL Boost in ASP.NET MVC Charts
 
-WebGL Boost improves the rendering performance of large Cartesian chart datasets by using GPU-based rendering. Supported chart series are rendered on a WebGL canvas layered above the SVG elements, while axes, grid lines, legends, titles, tooltips, and data labels remain in SVG.
+WebGL Boost improves the rendering performance of large Cartesian chart datasets by using GPU-based rendering. Supported chart series are rendered on a WebGL canvas layered above the SVG elements, while axes, grid lines, legends, titles, and tooltips remain in SVG.
 
 To use WebGL Boost, configure [`BoostSettings`](https://help.syncfusion.com/cr/aspnetmvc-js2/Syncfusion.EJ2.Charts.Chart.html#Syncfusion_EJ2_Charts_Chart_BoostSettings).
 
@@ -20,7 +20,7 @@ The [`BoostSettings`](https://help.syncfusion.com/cr/aspnetmvc-js2/Syncfusion.EJ
 
 ### Enabling WebGL Boost
 
-Use [`BoostSettings.Enable`](https://help.syncfusion.com/cr/aspnetmvc-js2/Syncfusion.EJ2.Charts.ChartBoostSettings.html#Syncfusion_EJ2_Charts_ChartBoostSettings_Enable) to turn WebGL Boost on or off for the chart. It accepts a boolean value and defaults to `false`. When set to `true`, eligible series switch to WebGL rendering once they meet the configured point or series thresholds.
+Use [`BoostSettings.Enable`](https://help.syncfusion.com/cr/aspnetmvc-js2/Syncfusion.EJ2.Charts.ChartBoostSettings.html#Syncfusion_EJ2_Charts_ChartBoostSettings_Enable) to turn WebGL Boost on or off for the chart. It accepts a boolean value and defaults to `false`. When set to `true`, a series switches to WebGL rendering when its number of data points reaches its [`BoostThreshold`](#series-level-boost-threshold), or when the number of series reaches [`SeriesThreshold`](#series-count-threshold).
 
 {% tabs %}
 {% highlight cshtml tabtitle="CSHTML" %}
@@ -35,7 +35,7 @@ Use [`BoostSettings.Enable`](https://help.syncfusion.com/cr/aspnetmvc-js2/Syncfu
 
 Use [`BoostSettings.SeriesThreshold`](https://help.syncfusion.com/cr/aspnetmvc-js2/Syncfusion.EJ2.Charts.ChartBoostSettings.html#Syncfusion_EJ2_Charts_ChartBoostSettings_SeriesThreshold) to specify the minimum number of boostable series required to enable WebGL rendering for all boostable series, regardless of their individual point counts. The default value is `50`.
 
-In the following example, the chart has 4 series with 100 data points each, and `SeriesThreshold` is set to `3`. Because the number of series exceeds the configured threshold, WebGL Boost is enabled for all 4 series even though each series has fewer points than the default point threshold.
+In the following example, the chart has 4 series with 100 data points each, and `SeriesThreshold` is set to `3`. Because the number of series meets or exceeds the configured threshold, WebGL Boost is enabled for all 4 series even though each series has fewer points than the default `BoostThreshold`.
 
 {% tabs %}
 {% highlight cshtml tabtitle="CSHTML" %}
@@ -48,15 +48,15 @@ In the following example, the chart has 4 series with 100 data points each, and 
 
 ### GPU Coordinate Translation
 
-Use [`BoostSettings.UseGPUTranslation`](https://help.syncfusion.com/cr/aspnetmvc-js2/Syncfusion.EJ2.Charts.ChartBoostSettings.html#Syncfusion_EJ2_Charts_ChartBoostSettings_UseGPUTranslation) to convert data values to screen coordinates directly in the vertex shader. It defaults to `true` and applies to Line and Scatter series on linear axes without empty points or markers, making pan and zoom operations faster.
+Use [`BoostSettings.UseGPUTranslation`](https://help.syncfusion.com/cr/aspnetmvc-js2/Syncfusion.EJ2.Charts.ChartBoostSettings.html#Syncfusion_EJ2_Charts_ChartBoostSettings_UseGPUTranslation) to convert data values to screen coordinates directly in the vertex shader. It defaults to `true` and applies to Line and Scatter series on linear axes without empty points or markers, making pan and zoom operations faster. Set it to `false` to translate the coordinates on the CPU instead.
 
 ### Hover Index Chunk Size
 
-Use [`BoostSettings.ChunkSize`](https://help.syncfusion.com/cr/aspnetmvc-js2/Syncfusion.EJ2.Charts.ChartBoostSettings.html#Syncfusion_EJ2_Charts_ChartBoostSettings_ChunkSize) to control how many data points are processed per frame while building the spatial hover index for tooltips, crosshairs, and selection. The default value is `3000`.
+Use [`BoostSettings.ChunkSize`](https://help.syncfusion.com/cr/aspnetmvc-js2/Syncfusion.EJ2.Charts.ChartBoostSettings.html#Syncfusion_EJ2_Charts_ChartBoostSettings_ChunkSize) to control how many data points are processed per frame while building the spatial hover index for tooltips, crosshairs, and selection. The default value is `3000`. Increase the value to finish building the index sooner, or decrease it to keep the page responsive while a very large dataset loads.
 
 ### Canvas Pixel Ratio
 
-Use [`BoostSettings.PixelRatio`](https://help.syncfusion.com/cr/aspnetmvc-js2/Syncfusion.EJ2.Charts.ChartBoostSettings.html#Syncfusion_EJ2_Charts_ChartBoostSettings_PixelRatio) to set the device pixel ratio for the WebGL canvas. It defaults to `null`, which uses `window.devicePixelRatio` for crisp rendering on high-DPI displays.
+Use [`BoostSettings.PixelRatio`](https://help.syncfusion.com/cr/aspnetmvc-js2/Syncfusion.EJ2.Charts.ChartBoostSettings.html#Syncfusion_EJ2_Charts_ChartBoostSettings_PixelRatio) to set the device pixel ratio for the WebGL canvas. It defaults to `null`, which uses `window.devicePixelRatio` for crisp rendering on high-DPI displays. Set a lower value, such as `1`, to reduce GPU memory use on high-DPI screens at the cost of sharpness.
 
 ## Series-Level Boost Threshold
 

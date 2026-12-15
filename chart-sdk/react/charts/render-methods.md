@@ -90,7 +90,7 @@ For full configuration options, see [WebGL Boost in React Charts](./webgl-boost)
 | Series animation | Supported | Not supported | Not supported |
 | Large dataset performance | Moderate | High | Very high (GPU) |
 | High-frequency updates | Moderate | High | High |
-| Print and export quality | High | Moderate for very large canvases | High (SVG + WebGL snapshot) |
+| Print and export quality | High | Moderate for very large canvases | High (WebGL content is captured as an image) |
 | Accessibility | Full | Limited | Full for SVG elements |
 
 ## See also

@@ -6,7 +6,7 @@
       :primaryYAxis='primaryYAxis'
       :loaded='loaded'>
       <e-series-collection>
-        <e-series :dataSource='seriesData' type='Line' xName='x' yName='y' :boostThreshold='5000'></e-series>
+        <e-series :dataSource='seriesData' type='Line' xName='x' yName='y'></e-series>
       </e-series-collection>
     </ejs-chart>
     <div id="render-time"></div>
@@ -32,11 +32,7 @@ export default {
     return {
       seriesData: seriesData,
       boostSettings: {
-        enable: true,
-        seriesThreshold: 50,
-        useGPUTranslation: true,
-        chunkSize: 3000,
-        pixelRatio: 1
+        enable: true
       },
       primaryXAxis: {
         valueType: 'Double'

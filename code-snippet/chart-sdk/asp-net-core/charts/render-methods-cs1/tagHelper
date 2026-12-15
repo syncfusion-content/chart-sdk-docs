@@ -1,9 +1,9 @@
 <ejs-chart id="container" loaded="onChartLoaded">
-    <e-chart-boostsettings enable="true" seriesThreshold="50" useGPUTranslation="true" chunkSize="3000" pixelRatio="1"></e-chart-boostsettings>
+    <e-chart-boostsettings enable="true"></e-chart-boostsettings>
     <e-chart-primaryxaxis valueType="@Syncfusion.EJ2.Charts.ValueType.Double"></e-chart-primaryxaxis>
     <e-chart-primaryyaxis valueType="@Syncfusion.EJ2.Charts.ValueType.Double"></e-chart-primaryyaxis>
     <e-series-collection>
-        <e-series dataSource="ViewBag.dataSource" xName="x" yName="y" boostThreshold="5000"
+        <e-series dataSource="ViewBag.dataSource" xName="x" yName="y"
                   type="@Syncfusion.EJ2.Charts.ChartSeriesType.Line"></e-series>
     </e-series-collection>
 </ejs-chart>

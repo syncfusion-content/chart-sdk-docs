@@ -75,15 +75,17 @@ WebGL rendering draws large Cartesian chart series on the GPU using a WebGL canv
 
 To use WebGL rendering, inject the `Boost` module and set [`boostSettings.enable`](https://ej2.syncfusion.com/documentation/api/chart/boostsettingsmodel#enable) to `true`.
 
-```javascript
-ej.charts.Chart.Inject(ej.charts.LineSeries, ej.charts.Boost);
+```ts
+import { Chart, LineSeries, Boost } from '@syncfusion/ej2-charts';
 
-var chartData = [];
-for (var i = 0; i < 100000; i++) {
+Chart.Inject(LineSeries, Boost);
+
+let chartData: { x: number; y: number }[] = [];
+for (let i = 0; i < 100000; i++) {
     chartData.push({ x: i, y: Math.random() * 100 });
 }
 
-var chart = new ej.charts.Chart({
+let chart: Chart = new Chart({
     boostSettings: {
         enable: true
     },
@@ -113,13 +115,13 @@ For full configuration options, see [WebGL Boost in TypeScript Charts](./webgl-b
 | Series animation | Supported | Not supported | Not supported |
 | Large dataset performance | Moderate | High | Very high (GPU) |
 | High-frequency updates | Moderate | High | High |
-| Print and export quality | High | Moderate for very large canvases | High (SVG + WebGL snapshot) |
+| Print and export quality | High | Moderate for very large canvases | High (WebGL content is captured as an image) |
 | Accessibility | Full | Limited | Full for SVG elements |
 
 ## See also
 
 - [WebGL Boost in TypeScript Charts](./webgl-boost)
-- [Getting started with JavaScript Charts](./getting-started)
-- [Appearance in JavaScript Charts](./appearance)
-- [Print and export in JavaScript Charts](./chart-print)
-- [Feature modules in JavaScript Charts](./feature-modules)
+- [Getting started with TypeScript Charts](./getting-started)
+- [Appearance in TypeScript Charts](./appearance)
+- [Print and export in TypeScript Charts](./chart-print)
+- [Feature modules in TypeScript Charts](./feature-modules)

@@ -10,7 +10,7 @@
 </script>
 
 @(Html.EJS().Chart("container")
-    .BoostSettings(bs => bs.Enable(true).SeriesThreshold(50).UseGPUTranslation(true).ChunkSize(3000).PixelRatio(1))
+    .BoostSettings(bs => bs.Enable(true))
     .PrimaryXAxis(px => px.ValueType(Syncfusion.EJ2.Charts.ValueType.Double))
     .PrimaryYAxis(py => py.ValueType(Syncfusion.EJ2.Charts.ValueType.Double))
     .Series(series =>
@@ -19,7 +19,6 @@
             .DataSource(ViewBag.dataSource)
             .XName("x")
             .YName("y")
-            .BoostThreshold(5000)
             .Add();
     })
     .Loaded("loaded")

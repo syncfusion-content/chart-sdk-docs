@@ -8,7 +8,7 @@ import { Component } from '@angular/core';
     selector: 'app-container',
     template: `<ejs-chart id="chart-container" [primaryXAxis]='primaryXAxis' [primaryYAxis]='primaryYAxis' [boostSettings]='boostSettings' (loaded)='loaded()'>
         <e-series-collection>
-            <e-series [dataSource]='chartData' type='Line' xName='x' yName='y' [boostThreshold]='boostThreshold'></e-series>
+            <e-series [dataSource]='chartData' type='Line' xName='x' yName='y'></e-series>
         </e-series-collection>
     </ejs-chart>
     <div id="render-time">{{ renderTimeText }}</div>`
@@ -17,13 +17,8 @@ export class AppComponent {
     public primaryXAxis: Object = { valueType: 'Double' };
     public primaryYAxis: Object = { valueType: 'Double' };
     public boostSettings: Object = {
-        enable: true,
-        seriesThreshold: 50,
-        useGPUTranslation: true,
-        chunkSize: 3000,
-        pixelRatio: 1
+        enable: true
     };
-    public boostThreshold: number = 5000;
     public chartData: { x: number; y: number }[] = [];
     public renderTimeText: string = '';
     private startTime: number = 0;

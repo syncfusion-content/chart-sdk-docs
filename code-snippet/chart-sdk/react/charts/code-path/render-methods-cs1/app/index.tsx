@@ -24,11 +24,7 @@ function App() {
             <ChartComponent
                 id="charts"
                 boostSettings={{
-                    enable: true,
-                    seriesThreshold: 50,
-                    useGPUTranslation: true,
-                    chunkSize: 3000,
-                    pixelRatio: 1
+                    enable: true
                 }}
                 primaryXAxis={{ valueType: 'Double' }}
                 primaryYAxis={{ valueType: 'Double' }}
@@ -41,7 +37,6 @@ function App() {
                         xName="x"
                         yName="y"
                         type="Line"
-                        boostThreshold={5000}
                     />
                 </SeriesCollectionDirective>
             </ChartComponent>

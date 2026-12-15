@@ -113,7 +113,7 @@ In an ES5 (script-tag) setup, the modules are part of the global `ej.charts` nam
 | [`Highlight`](https://ej2.syncfusion.com/javascript/documentation/api/chart/highlight) | Inject this module to use the highlight feature on series points. Use `Highlight` to render a hovered state and `Selection` to render a persisted selected state. |
 | [`Export`](https://ej2.syncfusion.com/javascript/documentation/api/chart/export) | Inject this module to use the export feature (PNG, JPEG, SVG, PDF, or print). |
 | [`MultiLevelLabel`](https://ej2.syncfusion.com/javascript/documentation/api/chart/axisModel#multilevellabels) | Inject this module to use the multi-level label feature on an axis. |
-| `Boost` | Inject this module to render large Cartesian series on the GPU using WebGL Boost. |
+| [`Boost`](https://ej2.syncfusion.com/javascript/documentation/api/chart/boostsettingsmodel) | Inject this module to render large Cartesian series on the GPU using WebGL Boost. |
 
 > **Highlight vs selection:** `Highlight` is triggered on hover and is reset when the pointer leaves. `Selection` persists until cleared programmatically. Inject the module that matches the interaction you want.
 

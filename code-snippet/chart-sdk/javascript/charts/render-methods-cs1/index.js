@@ -9,11 +9,7 @@ var startTime = performance.now();
 
 var chart = new ej.charts.Chart({
     boostSettings: {
-        enable: true,
-        seriesThreshold: 50,
-        useGPUTranslation: true,
-        chunkSize: 3000,
-        pixelRatio: 1
+        enable: true
     },
     primaryXAxis: {
         valueType: 'Double'
@@ -25,8 +21,7 @@ var chart = new ej.charts.Chart({
         dataSource: data,
         xName: 'x',
         yName: 'y',
-        type: 'Line',
-        boostThreshold: 5000
+        type: 'Line'
     }],
     loaded: function () {
         var renderTime = (performance.now() - startTime).toFixed(2);
