@@ -1,11 +1,11 @@
 ---
 layout: post
 title: Data Binding in .NET MAUI Surface Chart | Syncfusion®
-description: Learn about supported data values, complex binding paths for nested and indexed data, updating bound data, and handling empty points in the .NET MAUI Surface Chart.
+description: Learn how to bind data in the .NET MAUI Surface Chart using nested and indexed properties, update bound data, and handle empty data points.
 platform: chart-sdk
 control: SfSurfaceChart
 documentation: ug
-keywords: .net maui surface chart data binding, sfSurfaceChart itemssource, surface chart binding path, surface chart complex binding, surface chart nested property binding, surface chart empty points, syncfusion surface chart maui.
+keywords: .net maui surface chart data binding, surface chart itemssource, surface chart binding path, surface chart complex binding, surface chart nested property binding, surface chart empty points, syncfusion surface chart maui.
 appliesto: UI Component Suite, Chart SDK
 ---
 
