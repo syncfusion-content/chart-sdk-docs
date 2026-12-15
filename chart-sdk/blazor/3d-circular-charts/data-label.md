@@ -11,7 +11,7 @@ appliesto: UI Component Suite, Chart SDK
 
 # Blazor 3D Circular Chart Data Label
 
-Data labels display information about the data points directly on the slices of the `Blazor 3D Circular Chart`, such as the category name, the value, or the percentage share. You can show the labels inside or outside the slices, format their content, avoid collisions with smart labels, style the connector lines, and customize the label appearance or replace it completely with a template.
+Data labels display information about the data points directly on the slices of the Blazor 3D Circular Chart, such as the category name, the value, or the percentage share. You can show the labels inside or outside the slices, format their content, avoid collisions with smart labels, style the connector lines, and customize the label appearance or replace it completely with a template.
 
 Data labels are configured through the `CircularChart3DDataLabelSettings` child component of `CircularChart3DSeries`. The connector, font, and border of the labels are configured through the `CircularChart3DConnector`, `CircularChart3DDataLabelFont`, and `CircularChart3DDataLabelBorder` components inside the data label settings.
 
@@ -458,7 +458,7 @@ The `Template` property of `CircularChart3DDataLabelSettings` replaces the defau
 
 ## Grouping separator
 
-Set the `EnableGroupingSeparator` property of `SfCircularChart3D` to `true` to format numeric values in data labels and tooltips with the group separator of the current culture. The default value is `false`.
+Set the `EnableGroupingSeparator` property to `true` to format numeric values in data labels and tooltips with the group separator of the current culture. The default value is `false`.
 
 ```cshtml
 @using Syncfusion.Blazor.Chart3D

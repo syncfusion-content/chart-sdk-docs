@@ -11,7 +11,7 @@ appliesto: UI Component Suite, Chart SDK
 
 # Blazor 3D Circular Chart Accessibility
 
-The `Blazor 3D Circular Chart` component follows the accessibility guidelines and standards, including [ADA](https://www.ada.gov/), [Section 508](https://www.section508.gov/), [WCAG 2.2](https://www.w3.org/TR/WCAG22/) standards, and [WCAG roles](https://www.w3.org/TR/wai-aria/#roles) that are commonly used to evaluate accessibility.
+The Blazor 3D Circular Chart component follows the accessibility guidelines and standards, including [ADA](https://www.ada.gov/), [Section 508](https://www.section508.gov/), [WCAG 2.2](https://www.w3.org/TR/WCAG22/) standards, and [WCAG roles](https://www.w3.org/TR/wai-aria/#roles) that are commonly used to evaluate accessibility.
 
 The accessibility compliance for the Blazor 3D Circular Chart component is outlined below.
 
@@ -102,14 +102,21 @@ In addition to standard ARIA attributes, the Blazor 3D Circular Chart component 
 
 The Blazor 3D Circular Chart component follows keyboard interaction guidelines, making it easy for people who use assistive technologies (AT) and those who completely rely on keyboard navigation.
 
-Each slice polygon in the 3D Circular Chart is keyboard focusable (`tabindex="0"`) and exposes an `aria-label` describing its category, value, and percentage. Once focus is inside the 3D Circular Chart, the following keyboard shortcuts let users navigate between slices, operate the legend, and select slices without using a pointer.
+Every slice exposes an `aria-label` that describes its category, value, and percentage. The following keyboard shortcuts let users move between slices, operate the legend, and select slices without using a pointer.
 
 | Windows | Mac | Description |
 |-----|-----|-----|
-| <kbd>Tab</kbd> | <kbd>Tab</kbd> | Moves focus to the next focusable element in the 3D Circular Chart, such as slices and legend items. |
-| <kbd>Shift</kbd> + <kbd>Tab</kbd> | <kbd>⇧</kbd> + <kbd>Tab</kbd> | Moves focus to the previous focusable element in the 3D Circular Chart. |
-| <kbd>Enter</kbd> / <kbd>Space</kbd> (slice) | <kbd>Enter</kbd> / <kbd>Space</kbd> (slice) | Selects or toggles selection for the focused slice when `EnableSelection` is `true`. |
-| <kbd>Enter</kbd> / <kbd>Space</kbd> (legend) | <kbd>Enter</kbd> / <kbd>Space</kbd> (legend) | Toggles the visibility of the slice represented by the focused legend item when `ToggleVisibility` is enabled. |
+| <kbd>Alt</kbd> + <kbd>J</kbd> | <kbd>⌥</kbd> + <kbd>J</kbd> | Moves the focus to the chart. |
+| <kbd>Tab</kbd> | <kbd>Tab</kbd> | Moves the focus to the next element in the chart, such as a slice or legend item. |
+| <kbd>Shift</kbd> + <kbd>Tab</kbd> | <kbd>⇧</kbd> + <kbd>Tab</kbd> | Moves the focus to the previous element in the chart. |
+| <kbd>↑</kbd> / <kbd>→</kbd> | <kbd>↑</kbd> / <kbd>→</kbd> | Moves the focus to the next slice. When a legend item is focused, moves to the next legend item. |
+| <kbd>↓</kbd> / <kbd>←</kbd> | <kbd>↓</kbd> / <kbd>←</kbd> | Moves the focus to the previous slice. When a legend item is focused, moves to the previous legend item. |
+| <kbd>Enter</kbd> / <kbd>Space</kbd> (slice) | <kbd>Enter</kbd> / <kbd>Space</kbd> (slice) | Selects the focused slice when `EnableSelection` is `true`. |
+| <kbd>Enter</kbd> / <kbd>Space</kbd> (legend) | <kbd>Enter</kbd> / <kbd>Space</kbd> (legend) | Shows or hides the slice for the focused legend item when `ToggleVisibility` is `true`. |
+| <kbd>Enter</kbd> / <kbd>Space</kbd> (legend page button) | <kbd>Enter</kbd> / <kbd>Space</kbd> (legend page button) | Moves to the previous or next legend page when the legend is paged. |
+| <kbd>Esc</kbd> | <kbd>Esc</kbd> | Hides the tooltip and the hover state. |
+
+N> In right-to-left mode, the <kbd>→</kbd> and <kbd>←</kbd> keys are reversed for legend items.
 
 ```cshtml
 @using Syncfusion.Blazor
