@@ -1,6 +1,6 @@
 ---
 layout: post
-title: How to Navigate Drill Down Programmatically in Blazor Charts | Syncfusion®
+title: Programmatic Drill Down Navigation in Blazor Charts | Syncfusion®
 description: Learn how to drill up and reset drill-down levels in Blazor Charts using the DrillUpAsync and ResetDrillDownLevelAsync methods from code.
 platform: chart-sdk
 control: Charts
