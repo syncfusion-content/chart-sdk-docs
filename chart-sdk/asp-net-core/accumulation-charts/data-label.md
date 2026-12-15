@@ -13,7 +13,7 @@ appliesto: UI Component Suite, Chart SDK
 
 Data labels display the values or categories of data points directly on accumulation charts, making the information easier to understand. Smart data labels automatically adjust their positions to avoid overlapping, while connector lines help maintain clear associations between labels and their corresponding data points.
 
-<img src="../images/accumulation-datalabel.png" alt="Accumulation Chart with data labels displayed">
+<img src="./images/accumulation-datalabel.png" alt="Accumulation Chart with data labels displayed">
 
 Data label can be added to a chart series by enabling the [`visible`](https://help.syncfusion.com/cr/aspnetcore-js2/Syncfusion.EJ2.Charts.AccumulationDataLabelSettings.html#Syncfusion_EJ2_Charts_AccumulationDataLabelSettings_Visible) option in the dataLabel property.
 
