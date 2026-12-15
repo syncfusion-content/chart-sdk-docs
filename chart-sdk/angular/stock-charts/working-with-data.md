@@ -105,7 +105,7 @@ Data grouping combines dense time-series points into larger time intervals (such
 
 {% previewsample "https://help.syncfusion.com/samples/chart-sdk/angular/stock-chart/datasource-cs4" %}
 
-### To Force Grouping on Small Datasets
+### Forced Grouping
 
 By default, the chart groups data only when the visible points would crowd the plot area. Set [`forced`](https://ej2.syncfusion.com/angular/documentation/api/stock-chart/stockChartDataGroupingSettingsModel#forced) to `true` to group data points even when all visible points already fit in the plot area.
 
@@ -121,7 +121,7 @@ By default, the chart groups data only when the visible points would crowd the p
 
 {% previewsample "https://help.syncfusion.com/samples/chart-sdk/angular/stock-chart/datasource-cs5" %}
 
-### To Keep Groups Consistent Across the Visible Range (Group All)
+### Group All
 
 By default, the chart crops the series to the visible range first and then groups the visible points, which means group boundaries can shift as you pan or zoom. Set [`groupAll`](https://ej2.syncfusion.com/angular/documentation/api/stock-chart/stockChartDataGroupingSettingsModel#groupall) to `true` to group the complete series first and then crop the grouped result to the visible range, keeping the groups consistent while zooming or panning.
 
@@ -137,11 +137,42 @@ By default, the chart crops the series to the visible range first and then group
 
 {% previewsample "https://help.syncfusion.com/samples/chart-sdk/angular/stock-chart/datasource-cs6" %}
 
-### To Set Group Intervals and Pixel Width
+### Units and Group Pixel Width
 
-Use [`units`](https://ej2.syncfusion.com/angular/documentation/api/stock-chart/stockChartDataGroupingSettingsModel#units) to define the allowed time intervals (such as 5 minutes, 15 minutes, 30 minutes, or 1 hour) and [`groupPixelWidth`](https://ej2.syncfusion.com/angular/documentation/api/stock-chart/stockChartDataGroupingSettingsModel#grouppixelwidth) to set the target width in pixels for each grouped point. The chart selects the smallest unit from `units` that satisfies `groupPixelWidth`: smaller pixel widths allow more groups with shorter intervals, while larger pixel widths produce fewer, wider groups with longer intervals.
+These two settings decide how long each group is, for example 5 minutes or 1 hour.
 
-### To Choose How Group Values Combine (Approximation)
+[`units`](https://ej2.syncfusion.com/angular/documentation/api/stock-chart/stockChartDataGroupingSettingsModel#units) lists the intervals the chart may use. Each entry has an `intervalType` and an `intervals` array, which holds the multiples of that type that are allowed:
+
+```ts
+units: [
+    { intervalType: 'Minutes', intervals: [5, 15, 30] },
+    { intervalType: 'Hours', intervals: [1] }
+]
+```
+
+This list allows 5-minute, 15-minute, 30-minute, and 1-hour groups, and no others.
+
+* `intervalType` accepts `Milliseconds`, `Seconds`, `Minutes`, `Hours`, `Days`, `Weeks`, `Months`, and `Years`. Weeks start on Sunday.
+* When `intervals` is left out, the multiple is 1. For example, `{ intervalType: 'Days' }` allows 1-day groups.
+* When `units` is not set, the chart uses a built-in list that runs from 1 millisecond to 1 year.
+
+[`groupPixelWidth`](https://ej2.syncfusion.com/angular/documentation/api/stock-chart/stockChartDataGroupingSettingsModel#grouppixelwidth) is the target width, in pixels, of one grouped point. When it is not set, it is 2 pixels for Line, Spline, and Area series and 10 pixels for other series.
+
+The chart picks the interval in three steps:
+
+1. It divides the plot width by `groupPixelWidth` to find how many groups fit. A 600-pixel plot with `groupPixelWidth: 20` fits 30 groups. If the visible points already fit, the chart does not group them, unless `forced` is `true`.
+2. It divides the visible time range by that number to find the shortest group length that fits. A 6-hour visible range over 30 groups gives 12 minutes.
+3. It picks the shortest interval in `units` that is at least that long. From the list above, that is 15 minutes.
+
+If no interval in `units` is long enough, the chart takes the largest interval type in the list and raises its multiple until the groups fit. With only `{ intervalType: 'Minutes', intervals: [5] }` in the example above, the chart uses 12-minute groups. So a single entry fixes the interval only while that interval is long enough.
+
+Use these settings as follows:
+
+* List only the intervals that make sense for your data. Intraday price data, for example, often uses 5-, 15-, and 30-minute bars and 1-hour bars.
+* Lower `groupPixelWidth` to get more, shorter groups. Raise it to get fewer, longer groups.
+* As the user zooms in, the visible range gets shorter, so the chart switches to a shorter interval from the list.
+
+### Approximation
 
 Use [`approximation`](https://ej2.syncfusion.com/angular/documentation/api/stock-chart/stockChartDataGroupingSettingsModel#approximation) to control how raw values in each interval combine into a single point:
 
@@ -154,7 +185,7 @@ Use [`approximation`](https://ej2.syncfusion.com/angular/documentation/api/stock
 | `Low` | Uses the minimum value in the group. |
 | `Sum` | Adds all values in the group together. |
 
-### To Align Grouped Points with Anchors
+### Anchors
 
 Use [`anchor`](https://ej2.syncfusion.com/angular/documentation/api/stock-chart/stockChartDataGroupingSettingsModel#anchor) to position each grouped point within its time interval:
 
