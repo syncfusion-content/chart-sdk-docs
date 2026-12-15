@@ -1,0 +1,13 @@
+<ejs-chart id="container" title="Axis Break Appearance Customization">
+    <e-chart-primaryxaxis valueType="Category" title="Month"></e-chart-primaryxaxis>
+    <e-chart-primaryyaxis title="Sales" minimum="0" maximum="150" interval="20">
+        <e-primaryyaxis-axisbreaks>
+            <e-primaryyaxis-axisbreak enable="true" start="40" end="80" gap="12" lineType="@Syncfusion.EJ2.Charts.AxisBreakLineType.Wave" fill="#FCE7F3" opacity="0.9" border="ViewBag.border"></e-primaryyaxis-axisbreak>
+        </e-primaryyaxis-axisbreaks>
+    </e-chart-primaryyaxis>
+    <e-chart-legendsettings visible="false"></e-chart-legendsettings>
+    <e-chart-tooltipsettings enable="true"></e-chart-tooltipsettings>
+    <e-series-collection>
+        <e-series dataSource="ViewBag.dataSource" xName="month" yName="sales" name="Sales" fill="#4F46E5" type="@Syncfusion.EJ2.Charts.ChartSeriesType.Column"></e-series>
+    </e-series-collection>
+</ejs-chart>
