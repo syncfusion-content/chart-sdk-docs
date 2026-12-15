@@ -34,8 +34,14 @@ Enable drill-down on the chart and get a reference to it using the `@ref` attrib
 Create buttons that call `DrillUpAsync` and `ResetDrillDownLevelAsync`.
 
 ```cshtml
+@using Syncfusion.Blazor.Buttons
+
 <SfButton @onclick="async () => await chart!.DrillUpAsync()">Drill Up</SfButton>
 <SfButton @onclick="async () => await chart!.ResetDrillDownLevelAsync()">Reset</SfButton>
+
+@code {
+    private SfChart? chart;
+}
 ```
 
 The `DrillUpAsync(int? level)` method accepts an optional zero-based `level` parameter.

@@ -27,6 +27,10 @@ Event Name|
 [OnAxisLabelClick](events#onaxislabelclick)|
 [OnAxisActualRangeCalculated](events#onaxisactualrangecalculated)|
 [OnAxisMultiLevelLabelRender](events#onaxismultilevellabelrender)|
+[OnDrillDownStarting](events#ondrilldownstarting)|
+[OnDrillDownCompleted](events#ondrilldowncompleted)|
+[OnDrillUpStarting](events#ondrillupstarting)|
+[OnDrillUpCompleted](events#ondrillupcompleted)|
 
 N> From `v18.4.*`, some event names are different from the previous releases. The following are the event name changes from `v18.3.*` to `v18.4.*`.
 
@@ -1167,7 +1171,7 @@ The following fields are available in the [DataEditingEventArgs](https://help.sy
 The following properties are available in the [LegendClickEventArgs](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.LegendClickEventArgs.html).
 
 * [LegendShape](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.LegendClickEventArgs.html#Syncfusion_Blazor_Charts_LegendClickEventArgs_LegendShape) – Specifies the shape of the legend item.
-* [LegendText](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.LegendClickEventArgs.html#Syncfusion_Blazor_Charts_LegendClickEventArgs_LegendText) – Specifies the shape of the legend item.
+* [LegendText](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.LegendClickEventArgs.html#Syncfusion_Blazor_Charts_LegendClickEventArgs_LegendText) – Specifies the text of the legend item.
 * [Series](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.LegendClickEventArgs.html#Syncfusion_Blazor_Charts_LegendClickEventArgs_Series) – Specifies the series.
 * `IsLegendGrouped` – Specifies whether the clicked legend item represents a legend group containing two or more series. The value is **true** for a group.
 * `LegendGroup` – Specifies the trimmed `LegendGroup` key of the clicked legend item, or `string.Empty` when not set.
