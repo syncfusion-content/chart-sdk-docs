@@ -85,7 +85,7 @@ Data grouping combines dense time-series points into larger time intervals (such
 
 {% previewsample "https://help.syncfusion.com/code-snippet/chart-sdk/typescript/stock-chart/working-with-data-cs3" %}
 
-### Forced Data Grouping
+### Grouping Small Datasets (Forced)
 
 By default, the chart groups data only when the visible points would crowd the plot area. Set [`forced`](../api/stock-chart/stockChartDataGroupingSettingsModel#forced) to `true` to group data points even when all visible points already fit in the plot area.
 
@@ -100,7 +100,7 @@ By default, the chart groups data only when the visible points would crowd the p
 
 {% previewsample "https://help.syncfusion.com/code-snippet/chart-sdk/typescript/stock-chart/working-with-data-cs4" %}
 
-### Group All Data Points
+### Consistent Grouping Across Zoom and Pan (Group All)
 
 By default, the chart crops the series to the visible range first and then groups the visible points, which means group boundaries can shift as you pan or zoom. Set [`groupAll`](../api/stock-chart/stockChartDataGroupingSettingsModel#groupall) to `true` to group the complete series first and then crop the grouped result to the visible range, keeping the groups consistent while zooming or panning.
 
@@ -115,11 +115,11 @@ By default, the chart crops the series to the visible range first and then group
 
 {% previewsample "https://help.syncfusion.com/code-snippet/chart-sdk/typescript/stock-chart/working-with-data-cs5" %}
 
-### Grouping Units and Pixel Width
+### Controlling Group Intervals (Units and Pixel Width)
 
 Use [`units`](../api/stock-chart/stockChartDataGroupingSettingsModel#units) to define the allowed time intervals (such as 5 minutes, 15 minutes, 30 minutes, or 1 hour) and [`groupPixelWidth`](../api/stock-chart/stockChartDataGroupingSettingsModel#grouppixelwidth) to set the target width in pixels for each grouped point. The chart selects the smallest unit from `units` that satisfies `groupPixelWidth`: smaller pixel widths allow more groups with shorter intervals, while larger pixel widths produce fewer, wider groups with longer intervals.
 
-### Data Approximation
+### Combining Group Values (Approximation)
 
 Use [`approximation`](../api/stock-chart/stockChartDataGroupingSettingsModel#approximation) to control how raw values in each interval combine into a single point:
 
@@ -132,7 +132,7 @@ Use [`approximation`](../api/stock-chart/stockChartDataGroupingSettingsModel#app
 | `Low` | Uses the minimum value in the group. |
 | `Sum` | Adds all values in the group together. |
 
-### Grouping Anchors
+### Positioning Grouped Points (Anchor, First Anchor, and Last Anchor)
 
 Use [`anchor`](../api/stock-chart/stockChartDataGroupingSettingsModel#anchor) to position each grouped point within its time interval:
 
