@@ -1,0 +1,14 @@
+@Html.EJS().Chart("container").Title("Column Chart with Axis Break").Series(series =>
+{
+    series.Type(Syncfusion.EJ2.Charts.ChartSeriesType.Column).
+        XName("month").
+        YName("sales").
+        DataSource(ViewBag.dataSource).
+        Fill("#4F46E5").
+        Name("Sales").Add();
+}).
+PrimaryXAxis(px => px.ValueType(Syncfusion.EJ2.Charts.ValueType.Category).Title("Month")).
+PrimaryYAxis(py => py.Title("Sales").Minimum(0).Maximum(150).Interval(20).Breaks(br => { br.Enable(true).Start(40).End(80).Gap(10).Add(); })).
+LegendSettings(lg => lg.Visible(false)).
+Tooltip(tt => tt.Enable(true)).
+Render()
