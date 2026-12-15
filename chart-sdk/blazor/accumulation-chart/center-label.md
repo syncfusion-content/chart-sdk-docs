@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Blazor Accumulation Chart Center Label Format and Template | Syncfusion®
+title: Blazor Accumulation Chart Center Label | Syncfusion®
 description: Learn how to add, format, and template center labels in Blazor Accumulation Chart to show text, totals, or percentages in pie and donut charts.
 platform: chart-sdk
 control: Accumulation Chart
