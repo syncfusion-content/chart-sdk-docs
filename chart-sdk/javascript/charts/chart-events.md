@@ -30,6 +30,7 @@ For a full list of supported JavaScript and Syncfusion package versions, see the
 | Selection and Drag | `dragComplete`, `selectionComplete` |
 | Mouse Events | `chartMouseDown`, `chartMouseMove`, `chartMouseUp`, `chartMouseLeave`, `chartMouseClick`, `chartDoubleClick` |
 | Life cycle and Layout | `load`, `loaded`, `beforeResize`, `resized`, `beforePrint`, `beforeExport`, `afterExport` |
+| WebGL Boost | `boostStateChanged`, `boostFallback` |
 
 
 ## Animation
@@ -618,6 +619,37 @@ Triggered after a chart export operation completes. Use this event to perform po
 
 {% previewsample "https://help.syncfusion.com/code-snippet/chart-sdk/javascript/charts/chart-events/afterExport" %}
 
+## WebGL Boost
+
+### boostStateChanged
+Triggered when a series enters or leaves WebGL Boost mode, or when its boost reason changes. To know more about the arguments of this event, refer [`here`](https://ej2.syncfusion.com/documentation/api/chart/ibooststatechangedeventargs).
+
+| Property | Type | Description |
+|---|---|---|
+| `name` | `string` | Defines the name of the event. |
+| `series` | `Series` | The series that changed state. |
+| `isBoosted` | `boolean` | Whether the series is drawn with WebGL. |
+| `reason` | `BoostReason` | Reason of the state (`'Threshold'`, `'SeriesThreshold'`, `'BelowThreshold'`, `'UnsupportedFeature'`, `'NoWebGL'`, `'ContextLost'`, `'Disabled'`, or `'GPUMemory'`). |
+
+### boostFallback
+Triggered when WebGL rendering is not possible and the chart falls back to SVG rendering. To know more about the arguments of this event, refer [`here`](https://ej2.syncfusion.com/documentation/api/chart/iboostfallbackeventargs).
+
+| Property | Type | Description |
+|---|---|---|
+| `name` | `string` | Defines the name of the event. |
+| `reason` | `'NoWebGL' \| 'ContextLost'` | Reason of the fallback. |
+| `message` | `string` | Description of the fallback. |
+
+{% tabs %}
+{% highlight js tabtitle="index.js" %}
+{% include code-snippet/chart-sdk/javascript/charts/chart-events/boostEvents/index.js %}
+{% endhighlight %}
+{% highlight html tabtitle="index.html" %}
+{% include code-snippet/chart-sdk/javascript/charts/chart-events/boostEvents/index.html %}
+{% endhighlight %}
+{% endtabs %}
+
+{% previewsample "https://help.syncfusion.com/code-snippet/chart-sdk/javascript/charts/chart-events/boostEvents" %}
 
 ## Troubleshooting
 

@@ -12,10 +12,11 @@ appliesto: UI Component Suite, Chart SDK
 
 # Rendering Modes in Angular Charts
 
-Chart supports two rendering modes:
+Chart supports three rendering modes:
 
 * SVG
 * Canvas
+* WebGL
 
 ## SVG
 
@@ -83,8 +84,58 @@ Performance note: exact behavior depends on data complexity, styling, device har
 - Use SVG for accessibility, fine-grained interactions, animations, and small-to-moderate data sizes.
 - Use Canvas (`[enableCanvas]="true"`) when you need raw rendering performance for very large datasets or high-frequency updates, and you can accept the limitations listed above.
 
+## WebGL
+
+WebGL rendering draws large Cartesian chart series on the GPU using a WebGL canvas layered above the SVG elements, while axes, grid lines, legends, titles, and tooltips remain in SVG.
+
+To use WebGL rendering, register `BoostService` in `providers` and set [`boostSettings.enable`](https://ej2.syncfusion.com/angular/documentation/api/chart/boostsettingsmodel#enable) to `true`.
+
+```typescript
+import { ChartModule, LineSeriesService, BoostService } from '@syncfusion/ej2-angular-charts';
+import { Component } from '@angular/core';
+
+@Component({
+    imports: [ChartModule],
+    providers: [LineSeriesService, BoostService],
+    standalone: true,
+    selector: 'app-container',
+    template: `<ejs-chart id="chart-container" [primaryXAxis]='primaryXAxis' [primaryYAxis]='primaryYAxis' [boostSettings]='boostSettings' [title]='title'>
+        <e-series-collection>
+            <e-series [dataSource]='chartData' type='Line' xName='x' yName='y'></e-series>
+        </e-series-collection>
+    </ejs-chart>`
+})
+export class AppComponent {
+    public primaryXAxis: Object = { valueType: 'Double' };
+    public primaryYAxis: Object = { valueType: 'Double' };
+    public boostSettings: Object = { enable: true };
+    public title: string = 'WebGL Rendering';
+    public chartData: { x: number; y: number }[] = [];
+
+    constructor() {
+        for (let i = 0; i < 100000; i++) {
+            this.chartData.push({ x: i, y: Math.random() * 100 });
+        }
+    }
+}
+```
+
+For full configuration options, see [WebGL Boost in Angular Charts](./webgl-boost).
+
+## SVG, Canvas, and WebGL comparison
+
+| Feature | SVG | Canvas | WebGL |
+|---|---|---|---|
+| Default rendering method | Yes | No | No |
+| Series animation | Supported | Not supported | Not supported |
+| Large dataset performance | Moderate | High | Very high (GPU) |
+| High-frequency updates | Moderate | High | High |
+| Print and export quality | High | Moderate for very large canvases | High (SVG + WebGL snapshot) |
+| Accessibility | Full | Limited | Full for SVG elements |
+
 ### See also
 
+- [WebGL Boost in Angular Charts](./webgl-boost)
 - [Getting started with Angular Chart](./getting-started)
 - [Chart appearance](./appearance)
 - [Chart accessibility](./accessibility)

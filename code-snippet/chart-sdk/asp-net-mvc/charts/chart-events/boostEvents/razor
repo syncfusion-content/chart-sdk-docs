@@ -1,0 +1,35 @@
+<script>
+    var startTime = performance.now();
+    function boostStateChanged(args) {
+        console.log('Boost state changed:', args.isBoosted, args.reason);
+    }
+    function boostFallback(args) {
+        console.warn('Boost fallback:', args.reason, args.message);
+    }
+    function loaded(args) {
+        var renderTime = (performance.now() - startTime).toFixed(2);
+        var timeElement = document.getElementById('render-time');
+        if (timeElement) {
+            timeElement.textContent = 'Rendering time of 100000 points using WebGL is: ' + renderTime + ' ms';
+        }
+    }
+</script>
+
+@(Html.EJS().Chart("container")
+    .BoostSettings(bs => bs.Enable(true))
+    .PrimaryXAxis(px => px.ValueType(Syncfusion.EJ2.Charts.ValueType.Double))
+    .PrimaryYAxis(py => py.ValueType(Syncfusion.EJ2.Charts.ValueType.Double))
+    .Series(series =>
+    {
+        series.Type(Syncfusion.EJ2.Charts.ChartSeriesType.Line)
+            .DataSource(ViewBag.dataSource)
+            .XName("x")
+            .YName("y")
+            .Add();
+    })
+    .BoostStateChanged("boostStateChanged")
+    .BoostFallback("boostFallback")
+    .Loaded("loaded")
+    .Render())
+
+<div id="render-time"></div>
