@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Blazor 3D Circular Chart Appearance Examples | Syncfusion®
-description: Learn how to customize the appearance of the Blazor 3D Circular Chart, including theme, palettes, background, border, margin, depth, tilt, and rotation.
+description: Learn how to customize the appearance of the Blazor 3D Circular Chart, including theme, slice colors, background, border, margin, depth, tilt, and rotation.
 platform: chart-sdk
 control: 3D Circular Chart
 documentation: ug
@@ -11,7 +11,7 @@ appliesto: UI Component Suite, Chart SDK
 
 # Blazor 3D Circular Chart Appearance
 
-The appearance of the `Blazor 3D Circular Chart` determines how slices and the surrounding chart area are rendered on the page. You can adjust the visual style using the depth, tilt, and rotation angle of the 3D view, slice explosion, built-in themes, a custom color palette, a background color or image, an outer border, layout margins, and the chart title and subtitle. Together these properties let the chart blend in with any application theme and make the 3D slices distinct and visually appealing.
+The appearance of the Blazor 3D Circular Chart determines how slices and the surrounding chart area are rendered on the page. You can adjust the visual style using the depth, tilt, and rotation angle of the 3D view, slice explosion, built-in themes, a custom color palette for the slices, a background color, an outer border, layout margins, and the chart title and subtitle. Together these properties let the chart blend in with any application theme and make the 3D slices distinct and visually appealing.
 
 The appearance of the Blazor 3D Circular Chart is configured through properties on `SfCircularChart3D` and `CircularChart3DSeries`, and through the `CircularChart3DBorder`, `CircularChart3DMargin`, `CircularChart3DTitleStyle`, and `CircularChart3DSubTitleStyle` child components.
 
@@ -53,45 +53,7 @@ The 3D Circular Chart ships with built-in themes that control the overall look a
 
 ## Custom color palette
 
-The 3D Circular Chart applies colors from the active theme by default. Pass an array of color values to the `Palettes` property to define a custom palette. Colors are applied sequentially to the slices. The `Palettes` property is available in both `SfCircularChart3D` and `CircularChart3DSeries`, and the palette set in the series takes precedence over the palette set in the chart.
-
-### Chart-level palette
-
-Set the `Palettes` property of `SfCircularChart3D` to apply the palette to all the series in the chart.
-
-```cshtml
-@using Syncfusion.Blazor.Chart3D
-<SfCircularChart3D Depth="60" Tilt="-35" RotationAngle="30" Palettes="@Palettes">
-    <CircularChart3DSeriesCollection>
-        <CircularChart3DSeries DataSource="@PowerSources" XName="Source" YName="Share" Name="Generation">
-        </CircularChart3DSeries>
-    </CircularChart3DSeriesCollection>
-    <CircularChart3DLegendSettings Visible="true"></CircularChart3DLegendSettings>
-</SfCircularChart3D>
-@code {
-    private string[] Palettes = new string[] { "#61EFCD", "#CDDE1F", "#FEC200", "#CA765A", "#2485FA", "#F57D7D" };
-    public class PowerSource
-    {
-        public string Source { get; set; }
-        public double Share { get; set; }
-    }
-    public List<PowerSource> PowerSources = new List<PowerSource>
-    {
-        new PowerSource { Source = "Natural Gas", Share = 38 },
-        new PowerSource { Source = "Nuclear", Share = 19 },
-        new PowerSource { Source = "Coal", Share = 16 },
-        new PowerSource { Source = "Wind", Share = 10 },
-        new PowerSource { Source = "Hydro", Share = 6 },
-        new PowerSource { Source = "Solar", Share = 11 },
-    };
-}
-```
-
-![Blazor 3D Circular Chart - Chart-level palette](images/appearance/blazor-3d-circular-chart-chart-level-palette.webp)
-
-### Series-level palette
-
-Set the `Palettes` property of `CircularChart3DSeries` to apply the palette to a specific series.
+The 3D Circular Chart applies colors from the active theme by default. To give each slice a color that matches your brand or data categories, pass an array of color values to the `Palettes` property of `CircularChart3DSeries`. The colors are applied to the slices in order, and the sequence repeats when there are more slices than colors. A 3D Circular Chart contains a single series, so the palette applies to every slice in the chart.
 
 ```cshtml
 @using Syncfusion.Blazor.Chart3D
@@ -121,7 +83,7 @@ Set the `Palettes` property of `CircularChart3DSeries` to apply the palette to a
 }
 ```
 
-![Blazor 3D Circular Chart - Series-level palette](images/appearance/blazor-3d-circular-chart-series-level-palette.webp)
+![Blazor 3D Circular Chart - Custom color palette](images/appearance/blazor-3d-circular-chart-series-level-palette.webp)
 
 ## Chart size
 
@@ -193,7 +155,7 @@ Use the following properties of `SfCircularChart3D` to configure the chart conta
 
 ## Background color
 
-Use the `Background` property of `SfCircularChart3D` to set the background color of the chart area. Any valid CSS color value is accepted, including named colors, hexadecimal values, RGB values, and RGBA values. The default value is an empty string, which uses the background resolved from the active theme.
+Use the `Background` property to set the background color of the chart area. Any valid CSS color value is accepted, including named colors, hexadecimal values, RGB values, and RGBA values. The default value is an empty string, which uses the background resolved from the active theme.
 
 ```cshtml
 @using Syncfusion.Blazor.Chart3D
@@ -222,38 +184,6 @@ Use the `Background` property of `SfCircularChart3D` to set the background color
 ```
 
 ![Blazor 3D Circular Chart - Background color](images/appearance/blazor-3d-circular-chart-background-color.webp)
-
-### Background image
-
-Use the `BackgroundImage` property of `SfCircularChart3D` to render an image behind the chart content by providing the image URL.
-
-```cshtml
-@using Syncfusion.Blazor.Chart3D
-<SfCircularChart3D Depth="60" Tilt="-35" RotationAngle="25" BackgroundImage="images/background.png">
-    <CircularChart3DSeriesCollection>
-        <CircularChart3DSeries DataSource="@PowerSources" XName="Source" YName="Share" Name="Generation">
-        </CircularChart3DSeries>
-    </CircularChart3DSeriesCollection>
-</SfCircularChart3D>
-@code {
-    public class PowerSource
-    {
-        public string Source { get; set; }
-        public double Share { get; set; }
-    }
-    public List<PowerSource> PowerSources = new List<PowerSource>
-    {
-        new PowerSource { Source = "Natural Gas", Share = 38 },
-        new PowerSource { Source = "Nuclear", Share = 19 },
-        new PowerSource { Source = "Coal", Share = 16 },
-        new PowerSource { Source = "Wind", Share = 10 },
-        new PowerSource { Source = "Hydro", Share = 6 },
-        new PowerSource { Source = "Solar", Share = 11 },
-    };
-}
-```
-
-![Blazor 3D Circular Chart - Background image](images/appearance/blazor-3d-circular-chart-background-image.webp)
 
 ## Chart border
 
@@ -359,7 +289,7 @@ The 3D view of the chart is controlled by the `Depth`, `Tilt`, and `RotationAngl
 
 ## Interactive 3D rotation
 
-The chart can be rotated and tilted at runtime by using mouse or touch interaction. Set the `EnableRotation` property of `SfCircularChart3D` to `true` to enable this. Dragging horizontally changes the rotation angle, and dragging vertically changes the tilt angle. The default value is `false`.
+Rotate the chart in any direction to explore your data from different perspectives. Set the `EnableRotation` property of `SfCircularChart3D` to `true` to enable this. The default value is `false`.
 
 ```cshtml
 @using Syncfusion.Blazor.Chart3D
@@ -429,7 +359,7 @@ Slices can be moved outward from the center to emphasize them. Configure this be
 
 ## Animation
 
-Use the `EnableAnimation` property of `SfCircularChart3D` to enable or disable the initial sweep animation that plays when the chart renders for the first time. The default value is `true`. The animation is skipped automatically when the user's system prefers reduced motion.
+Use the `EnableAnimation` property to enable or disable the initial sweep animation that plays when the chart renders for the first time. The default value is `true`. The animation is skipped automatically when the user's system prefers reduced motion.
 
 ```cshtml
 @using Syncfusion.Blazor.Chart3D

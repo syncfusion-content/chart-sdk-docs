@@ -11,7 +11,7 @@ appliesto: UI Component Suite, Chart SDK
 
 # Blazor 3D Circular Chart Selection and Highlighting
 
-Selection and highlighting let users focus on individual slices of the `Blazor 3D Circular Chart`. Selection marks a slice when it is clicked or tapped, whereas highlighting emphasizes a slice while the pointer hovers over it. Both features can use a fill color or a tactile pattern so that the emphasized slice remains distinguishable without relying on color alone.
+Selection and highlighting let users focus on individual slices of the Blazor 3D Circular Chart. Selection marks a slice when it is clicked or tapped, whereas highlighting emphasizes a slice while the pointer hovers over it. Both features can use a fill color or a tactile pattern so that the emphasized slice remains distinguishable without relying on color alone.
 
 Selection and highlighting are configured through properties on `SfCircularChart3D`. Slices that must be selected when the chart loads are defined with the `CircularChart3DSelectedDataIndexes` child component.
 
@@ -19,7 +19,7 @@ N> **Default values:** `EnableSelection` is `false`, `SelectionPattern` is `Sele
 
 ## Point selection
 
-Set the `EnableSelection` property of `SfCircularChart3D` to `true` to select a slice by clicking or tapping it. Clicking the selected slice again clears the selection.
+Set the `EnableSelection` property to `true` to select a slice by clicking or tapping it. Clicking the selected slice again clears the selection.
 
 ```cshtml
 @using Syncfusion.Blazor
