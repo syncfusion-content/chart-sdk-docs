@@ -1,0 +1,40 @@
+var chart = new ej.charts.Chart({
+    primaryXAxis: {
+        valueType: 'Category',
+        title: 'Month'
+    },
+    primaryYAxis: {
+        title: 'Sales',
+        minimum: 0,
+        maximum: 150,
+        interval: 20,
+        breaks: [
+            {
+                enable: true,
+                start: 40,
+                end: 80,
+                gap: 10
+            }
+        ]
+    },
+    series: [
+        {
+            type: 'Column',
+            dataSource: [
+                { month: 'Jan', sales: 20 },
+                { month: 'Feb', sales: 35 },
+                { month: 'Mar', sales: 90 },
+                { month: 'Apr', sales: 110 },
+                { month: 'May', sales: 130 },
+                { month: 'Jun', sales: 145 }
+            ],
+            xName: 'month',
+            yName: 'sales',
+            name: 'Sales',
+            fill: '#4F46E5'
+        }
+    ],
+    title: 'Column Chart with Axis Break',
+    legendSettings: { visible: false },
+    tooltip: { enable: true }
+}, '#element');
