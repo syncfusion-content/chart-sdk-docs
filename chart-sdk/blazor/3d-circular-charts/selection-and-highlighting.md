@@ -1,7 +1,7 @@
 ---
 layout: post
-title: Blazor 3D Circular Chart Selection and Highlighting | Syncfusion®
-description: Learn how to enable point selection, multi-selection, initial selection, hover highlighting, and tactile patterns in the Blazor 3D Circular Chart.
+title: Blazor 3D Circular Chart Selection | Syncfusion®
+description: Enable slice selection, multiple selection, initial selection, hover highlighting, and patterns in the Blazor 3D Circular Chart.
 platform: chart-sdk
 control: 3D Circular Chart
 documentation: ug
@@ -33,10 +33,10 @@ Set the `EnableSelection` property to `true` to select a slice by clicking or ta
 @code {
     public class CategorySales
     {
-        public string Category { get; set; }
+        public string Category { get; set; } = string.Empty;
         public double Sales { get; set; }
     }
-    public List<CategorySales> SalesData = new List<CategorySales>
+    private List<CategorySales> SalesData = new List<CategorySales>
     {
         new CategorySales { Category = "Electronics", Sales = 35 },
         new CategorySales { Category = "Clothing", Sales = 25 },
@@ -47,7 +47,7 @@ Set the `EnableSelection` property to `true` to select a slice by clicking or ta
 }
 ```
 
-![Blazor 3D Circular Chart - Point selection](images/selection-and-highlighting/blazor-3d-circular-chart-point-selection.webp)
+![3D circular chart with a selected slice](images/selection-and-highlighting/blazor-3d-circular-chart-point-selection.webp)
 
 ### Multiple selection
 
@@ -65,10 +65,10 @@ Set the `AllowMultiSelection` property to `true` to select more than one slice. 
 @code {
     public class CategorySales
     {
-        public string Category { get; set; }
+        public string Category { get; set; } = string.Empty;
         public double Sales { get; set; }
     }
-    public List<CategorySales> SalesData = new List<CategorySales>
+    private List<CategorySales> SalesData = new List<CategorySales>
     {
         new CategorySales { Category = "Electronics", Sales = 35 },
         new CategorySales { Category = "Clothing", Sales = 25 },
@@ -79,7 +79,7 @@ Set the `AllowMultiSelection` property to `true` to select more than one slice. 
 }
 ```
 
-![Blazor 3D Circular Chart - Multiple selection](images/selection-and-highlighting/blazor-3d-circular-chart-multiple-selection.webp)
+![3D circular chart with several selected slices](images/selection-and-highlighting/blazor-3d-circular-chart-multiple-selection.webp)
 
 ### Initial selection
 
@@ -100,10 +100,10 @@ Use the `CircularChart3DSelectedDataIndexes` component to select slices when the
 @code {
     public class CategorySales
     {
-        public string Category { get; set; }
+        public string Category { get; set; } = string.Empty;
         public double Sales { get; set; }
     }
-    public List<CategorySales> SalesData = new List<CategorySales>
+    private List<CategorySales> SalesData = new List<CategorySales>
     {
         new CategorySales { Category = "Electronics", Sales = 35 },
         new CategorySales { Category = "Clothing", Sales = 25 },
@@ -114,7 +114,7 @@ Use the `CircularChart3DSelectedDataIndexes` component to select slices when the
 }
 ```
 
-![Blazor 3D Circular Chart - Initial selection](images/selection-and-highlighting/blazor-3d-circular-chart-initial-selection.webp)
+![3D circular chart with slices selected when it loads](images/selection-and-highlighting/blazor-3d-circular-chart-initial-selection.webp)
 
 ### Selection pattern
 
@@ -153,10 +153,10 @@ The `SelectionPattern` property fills the selected slices with a tactile SVG pat
 @code {
     public class CategorySales
     {
-        public string Category { get; set; }
+        public string Category { get; set; } = string.Empty;
         public double Sales { get; set; }
     }
-    public List<CategorySales> SalesData = new List<CategorySales>
+    private List<CategorySales> SalesData = new List<CategorySales>
     {
         new CategorySales { Category = "Electronics", Sales = 35 },
         new CategorySales { Category = "Clothing", Sales = 25 },
@@ -167,7 +167,7 @@ The `SelectionPattern` property fills the selected slices with a tactile SVG pat
 }
 ```
 
-![Blazor 3D Circular Chart - Selection pattern](images/selection-and-highlighting/blazor-3d-circular-chart-selection-pattern.webp)
+![3D circular chart with a pattern on the selected slice](images/selection-and-highlighting/blazor-3d-circular-chart-selection-pattern.webp)
 
 ## Hover highlighting
 
@@ -187,10 +187,10 @@ Set the `EnableHighlight` property to `true` to emphasize the slice under the po
 @code {
     public class CategorySales
     {
-        public string Category { get; set; }
+        public string Category { get; set; } = string.Empty;
         public double Sales { get; set; }
     }
-    public List<CategorySales> SalesData = new List<CategorySales>
+    private List<CategorySales> SalesData = new List<CategorySales>
     {
         new CategorySales { Category = "Electronics", Sales = 35 },
         new CategorySales { Category = "Clothing", Sales = 25 },
@@ -201,7 +201,7 @@ Set the `EnableHighlight` property to `true` to emphasize the slice under the po
 }
 ```
 
-![Blazor 3D Circular Chart - Highlight color](images/selection-and-highlighting/blazor-3d-circular-chart-highlight-color.webp)
+![3D circular chart with a custom highlight color on a hovered slice](images/selection-and-highlighting/blazor-3d-circular-chart-highlight-color.webp)
 
 ### Highlight pattern
 
@@ -217,10 +217,10 @@ Set the `EnableHighlight` property to `true` to emphasize the slice under the po
 @code {
     public class CategorySales
     {
-        public string Category { get; set; }
+        public string Category { get; set; } = string.Empty;
         public double Sales { get; set; }
     }
-    public List<CategorySales> SalesData = new List<CategorySales>
+    private List<CategorySales> SalesData = new List<CategorySales>
     {
         new CategorySales { Category = "Electronics", Sales = 35 },
         new CategorySales { Category = "Clothing", Sales = 25 },
@@ -231,7 +231,7 @@ Set the `EnableHighlight` property to `true` to emphasize the slice under the po
 }
 ```
 
-![Blazor 3D Circular Chart - Highlight pattern](images/selection-and-highlighting/blazor-3d-circular-chart-highlight-pattern.webp)
+![3D circular chart with a pattern on a hovered slice](images/selection-and-highlighting/blazor-3d-circular-chart-highlight-pattern.webp)
 
 N> Use the `SelectionChanged` event to respond when the selection changes. Refer to the [Events](./events#selectionchanged) page for details.
 
@@ -242,4 +242,3 @@ N> Use the `SelectionChanged` event to respond when the selection changes. Refer
 * [Tooltip](./tooltip)
 * [Accessibility](./accessibility)
 * [Events](./events)
-* [Getting started with Blazor Web App](./getting-started-with-web-app)

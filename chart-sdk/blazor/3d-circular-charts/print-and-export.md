@@ -1,7 +1,7 @@
 ---
 layout: post
-title: Blazor 3D Circular Chart Print and Export Examples | Syncfusion®
-description: Learn how to print and export the Blazor 3D Circular Chart to PNG, JPEG, SVG, PDF, XLSX, and CSV by using the PrintAsync and ExportAsync methods.
+title: Blazor 3D Circular Chart Print and Export | Syncfusion®
+description: Print the Blazor 3D Circular Chart or export it to PNG, JPEG, SVG, PDF, XLSX, and CSV by using the PrintAsync and ExportAsync methods.
 platform: chart-sdk
 control: 3D Circular Chart
 documentation: ug
@@ -31,17 +31,17 @@ The `PrintAsync` method opens the browser print dialog for the rendered chart. C
 </SfCircularChart3D>
 <SfButton Content="Print" IsPrimary="true" CssClass="e-flat" @onclick="PrintChart"></SfButton>
 @code {
-    private SfCircularChart3D Chart;
+    private SfCircularChart3D Chart = null!;
     private async Task PrintChart()
     {
         await Chart.PrintAsync();
     }
     public class CommuteMode
     {
-        public string Mode { get; set; }
+        public string Mode { get; set; } = string.Empty;
         public double Share { get; set; }
     }
-    public List<CommuteMode> CommuteData = new List<CommuteMode>
+    private List<CommuteMode> CommuteData = new List<CommuteMode>
     {
         new CommuteMode { Mode = "Car", Share = 45 },
         new CommuteMode { Mode = "Bus", Share = 20 },
@@ -52,7 +52,7 @@ The `PrintAsync` method opens the browser print dialog for the rendered chart. C
 }
 ```
 
-![Blazor 3D Circular Chart - Print](images/print-and-export/blazor-3d-circular-chart-print.webp)
+![Browser window showing the 3D circular chart and the Print button](images/print-and-export/blazor-3d-circular-chart-print.webp)
 
 ## Export
 
@@ -88,17 +88,17 @@ Pass `ExportType.PNG`, `ExportType.JPEG`, or `ExportType.SVG` to export the char
 </SfCircularChart3D>
 <SfButton Content="Export as PNG" IsPrimary="true" CssClass="e-flat" @onclick="ExportChart"></SfButton>
 @code {
-    private SfCircularChart3D Chart;
+    private SfCircularChart3D Chart = null!;
     private async Task ExportChart()
     {
         await Chart.ExportAsync(ExportType.PNG, "CommuteChart");
     }
     public class CommuteMode
     {
-        public string Mode { get; set; }
+        public string Mode { get; set; } = string.Empty;
         public double Share { get; set; }
     }
-    public List<CommuteMode> CommuteData = new List<CommuteMode>
+    private List<CommuteMode> CommuteData = new List<CommuteMode>
     {
         new CommuteMode { Mode = "Car", Share = 45 },
         new CommuteMode { Mode = "Bus", Share = 20 },
@@ -109,7 +109,7 @@ Pass `ExportType.PNG`, `ExportType.JPEG`, or `ExportType.SVG` to export the char
 }
 ```
 
-![Blazor 3D Circular Chart - Image formats](images/print-and-export/blazor-3d-circular-chart-image-formats.webp)
+![Browser window showing the 3D circular chart and its image export buttons](images/print-and-export/blazor-3d-circular-chart-image-formats.webp)
 
 ### PDF
 
@@ -128,17 +128,17 @@ Pass `ExportType.PDF` to export the chart to a PDF document. Use the `orientatio
 </SfCircularChart3D>
 <SfButton Content="Export as PDF" IsPrimary="true" CssClass="e-flat" @onclick="ExportChart"></SfButton>
 @code {
-    private SfCircularChart3D Chart;
+    private SfCircularChart3D Chart = null!;
     private async Task ExportChart()
     {
         await Chart.ExportAsync(ExportType.PDF, "CommuteChart", PdfPageOrientation.Landscape);
     }
     public class CommuteMode
     {
-        public string Mode { get; set; }
+        public string Mode { get; set; } = string.Empty;
         public double Share { get; set; }
     }
-    public List<CommuteMode> CommuteData = new List<CommuteMode>
+    private List<CommuteMode> CommuteData = new List<CommuteMode>
     {
         new CommuteMode { Mode = "Car", Share = 45 },
         new CommuteMode { Mode = "Bus", Share = 20 },
@@ -149,7 +149,7 @@ Pass `ExportType.PDF` to export the chart to a PDF document. Use the `orientatio
 }
 ```
 
-![Blazor 3D Circular Chart - PDF](images/print-and-export/blazor-3d-circular-chart-pdf.webp)
+![Browser window showing the 3D circular chart and its PDF export button](images/print-and-export/blazor-3d-circular-chart-pdf.webp)
 
 ### Excel and CSV
 
@@ -168,17 +168,17 @@ Pass `ExportType.XLSX` or `ExportType.CSV` to export the data of the chart as a 
 </SfCircularChart3D>
 <SfButton Content="Export as XLSX" IsPrimary="true" CssClass="e-flat" @onclick="ExportChart"></SfButton>
 @code {
-    private SfCircularChart3D Chart;
+    private SfCircularChart3D Chart = null!;
     private async Task ExportChart()
     {
         await Chart.ExportAsync(ExportType.XLSX, "CommuteChart");
     }
     public class CommuteMode
     {
-        public string Mode { get; set; }
+        public string Mode { get; set; } = string.Empty;
         public double Share { get; set; }
     }
-    public List<CommuteMode> CommuteData = new List<CommuteMode>
+    private List<CommuteMode> CommuteData = new List<CommuteMode>
     {
         new CommuteMode { Mode = "Car", Share = 45 },
         new CommuteMode { Mode = "Bus", Share = 20 },
@@ -205,7 +205,7 @@ By default, the exported file is downloaded by the browser. Set `allowDownload` 
 </SfCircularChart3D>
 <SfButton Content="Export" IsPrimary="true" CssClass="e-flat" @onclick="ExportChart"></SfButton>
 @code {
-    private SfCircularChart3D Chart;
+    private SfCircularChart3D Chart = null!;
     private async Task ExportChart()
     {
         await Chart.ExportAsync(ExportType.PNG, "CommuteChart", null, false, true);
@@ -217,10 +217,10 @@ By default, the exported file is downloaded by the browser. Set `allowDownload` 
     }
     public class CommuteMode
     {
-        public string Mode { get; set; }
+        public string Mode { get; set; } = string.Empty;
         public double Share { get; set; }
     }
-    public List<CommuteMode> CommuteData = new List<CommuteMode>
+    private List<CommuteMode> CommuteData = new List<CommuteMode>
     {
         new CommuteMode { Mode = "Car", Share = 45 },
         new CommuteMode { Mode = "Bus", Share = 20 },
@@ -239,4 +239,3 @@ N> The `ExportCompleted` and `PrintCompleted` events are described on the [Event
 * [Legend](./legend)
 * [Events](./events)
 * [Accessibility](./accessibility)
-* [Getting started with Blazor Web App](./getting-started-with-web-app)

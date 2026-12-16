@@ -1,15 +1,13 @@
 ---
 layout: post
-title: Blazor 3D Circular Chart Empty Points Examples | Syncfusion®
-description: Learn how to handle empty data points in Blazor 3D Circular Chart, including null and NaN values, and customize their rendering.
+title: Blazor 3D Circular Chart Empty Points | Syncfusion®
+description: Learn how the Blazor 3D Circular Chart handles null and NaN values with the Gap, Zero, Drop, and Average modes, and how to set the empty point fill.
 platform: chart-sdk
 control: 3D Circular Chart
 documentation: ug
 keywords: Blazor 3D Circular Chart, SfCircularChart3D, empty points, null values, NaN, EmptyPointMode, Syncfusion Blazor Charts
 appliesto: UI Component Suite, Chart SDK
 ---
-
-<!-- markdownlint-disable MD040 -->
 
 # Blazor 3D Circular Chart Empty Points
 
@@ -25,13 +23,13 @@ Data points that contain **NaN** or **null** value are considered as empty point
     </CircularChart3DSeriesCollection>
 </SfCircularChart3D>
 @code {
-    public EmptyPointMode Mode = EmptyPointMode.Gap;
+    private EmptyPointMode Mode = EmptyPointMode.Gap;
     public class ProductSales
     {
-        public string Category { get; set; }
+        public string Category { get; set; } = string.Empty;
         public double? Sales { get; set; }
     }
-    public List<ProductSales> SalesData = new List<ProductSales>
+    private List<ProductSales> SalesData = new List<ProductSales>
     {
         new ProductSales { Category = "Laptops", Sales = 38 },
         new ProductSales { Category = "Tablets", Sales = 22 },
@@ -42,7 +40,7 @@ Data points that contain **NaN** or **null** value are considered as empty point
 }
 ```
 
-![Blazor 3D Circular Chart - Empty Points](images/empty-points/blazor-3d-circular-chart-empty-points.webp)
+![3D circular chart with empty points shown as gaps](images/empty-points/blazor-3d-circular-chart-empty-points.webp)
 
 ## Empty point mode
 
@@ -69,10 +67,10 @@ The `Mode` property of the `CircularChart3DEmptyPointSettings` can be used to ha
 @code {
     public class ProductSales
     {
-        public string Category { get; set; }
+        public string Category { get; set; } = string.Empty;
         public double? Sales { get; set; }
     }
-    public List<ProductSales> SalesData = new List<ProductSales>
+    private List<ProductSales> SalesData = new List<ProductSales>
     {
         new ProductSales { Category = "Laptops", Sales = 38 },
         new ProductSales { Category = "Tablets", Sales = 22 },
@@ -83,7 +81,7 @@ The `Mode` property of the `CircularChart3DEmptyPointSettings` can be used to ha
 }
 ```
 
-![Blazor 3D Circular Chart - Zero](images/empty-points/blazor-3d-circular-chart-zero.webp)
+![3D circular chart with empty points plotted as zero](images/empty-points/blazor-3d-circular-chart-zero.webp)
 
 ## Empty point fill
 
@@ -101,10 +99,10 @@ The `Fill` property of the `CircularChart3DEmptyPointSettings` can be used to se
 @code {
     public class ProductSales
     {
-        public string Category { get; set; }
+        public string Category { get; set; } = string.Empty;
         public double? Sales { get; set; }
     }
-    public List<ProductSales> SalesData = new List<ProductSales>
+    private List<ProductSales> SalesData = new List<ProductSales>
     {
         new ProductSales { Category = "Laptops", Sales = 38 },
         new ProductSales { Category = "Tablets", Sales = 22 },
@@ -115,10 +113,9 @@ The `Fill` property of the `CircularChart3DEmptyPointSettings` can be used to se
 }
 ```
 
-![Blazor 3D Circular Chart - Empty point fill](images/empty-points/blazor-3d-circular-chart-empty-point-fill.webp)
+![3D circular chart with a custom fill for empty points](images/empty-points/blazor-3d-circular-chart-empty-point-fill.webp)
 
 ## See also
 
 * [Pie and Doughnut](./pie-and-donut)
 * [Appearance](./appearance)
-* [Getting started with Blazor Web App](./getting-started-with-web-app)

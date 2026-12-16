@@ -1,7 +1,7 @@
 ---
 layout: post
-title: Blazor 3D Circular Chart Events Examples and Reference | Syncfusion®
-description: Learn how to handle the lifecycle, rendering, interaction, and export events of the Blazor 3D Circular Chart.
+title: Blazor 3D Circular Chart Events | Syncfusion®
+description: Handle the loading, rendering, click, selection, export, and print events of the Blazor 3D Circular Chart with examples and argument details.
 platform: chart-sdk
 control: 3D Circular Chart
 documentation: ug
@@ -57,10 +57,10 @@ The `CircularChart3DLoadedEventArgs` provides the following properties:
     }
     public class OsShare
     {
-        public string System { get; set; }
+        public string System { get; set; } = string.Empty;
         public double Share { get; set; }
     }
-    public List<OsShare> OsShareData = new List<OsShare>
+    private List<OsShare> OsShareData = new List<OsShare>
     {
         new OsShare { System = "Android", Share = 43 },
         new OsShare { System = "iOS", Share = 28 },
@@ -98,10 +98,10 @@ The `CircularChart3DResizedEventArgs` provides the following properties:
     }
     public class OsShare
     {
-        public string System { get; set; }
+        public string System { get; set; } = string.Empty;
         public double Share { get; set; }
     }
-    public List<OsShare> OsShareData = new List<OsShare>
+    private List<OsShare> OsShareData = new List<OsShare>
     {
         new OsShare { System = "Android", Share = 43 },
         new OsShare { System = "iOS", Share = 28 },
@@ -149,10 +149,10 @@ The `CircularChart3DSeriesRenderEventArgs` provides the following properties:
     }
     public class OsShare
     {
-        public string System { get; set; }
+        public string System { get; set; } = string.Empty;
         public double Share { get; set; }
     }
-    public List<OsShare> OsShareData = new List<OsShare>
+    private List<OsShare> OsShareData = new List<OsShare>
     {
         new OsShare { System = "Android", Share = 43 },
         new OsShare { System = "iOS", Share = 28 },
@@ -199,10 +199,10 @@ The `CircularChart3DPointRenderEventArgs` provides the following properties:
     }
     public class OsShare
     {
-        public string System { get; set; }
+        public string System { get; set; } = string.Empty;
         public double Share { get; set; }
     }
-    public List<OsShare> OsShareData = new List<OsShare>
+    private List<OsShare> OsShareData = new List<OsShare>
     {
         new OsShare { System = "Android", Share = 43 },
         new OsShare { System = "iOS", Share = 28 },
@@ -214,7 +214,7 @@ The `CircularChart3DPointRenderEventArgs` provides the following properties:
 }
 ```
 
-![Blazor 3D Circular Chart - PointRendering](images/events/blazor-3d-circular-chart-pointrendering.webp)
+![3D circular chart with slice colors set in the PointRendering event](images/events/blazor-3d-circular-chart-pointrendering.webp)
 
 ### DataLabelRendering
 
@@ -250,10 +250,10 @@ The `CircularChart3DDataLabelRenderEventArgs` provides the following properties:
     }
     public class OsShare
     {
-        public string System { get; set; }
+        public string System { get; set; } = string.Empty;
         public double Share { get; set; }
     }
-    public List<OsShare> OsShareData = new List<OsShare>
+    private List<OsShare> OsShareData = new List<OsShare>
     {
         new OsShare { System = "Android", Share = 43 },
         new OsShare { System = "iOS", Share = 28 },
@@ -265,7 +265,7 @@ The `CircularChart3DDataLabelRenderEventArgs` provides the following properties:
 }
 ```
 
-![Blazor 3D Circular Chart - DataLabelRendering](images/events/blazor-3d-circular-chart-datalabelrendering.webp)
+![3D circular chart with data label text changed in the DataLabelRendering event](images/events/blazor-3d-circular-chart-datalabelrendering.webp)
 
 ### TooltipRendering
 
@@ -301,10 +301,10 @@ The `CircularChart3DTooltipRenderEventArgs` provides the following properties:
     }
     public class OsShare
     {
-        public string System { get; set; }
+        public string System { get; set; } = string.Empty;
         public double Share { get; set; }
     }
-    public List<OsShare> OsShareData = new List<OsShare>
+    private List<OsShare> OsShareData = new List<OsShare>
     {
         new OsShare { System = "Android", Share = 43 },
         new OsShare { System = "iOS", Share = 28 },
@@ -316,7 +316,7 @@ The `CircularChart3DTooltipRenderEventArgs` provides the following properties:
 }
 ```
 
-![Blazor 3D Circular Chart - TooltipRendering](images/events/blazor-3d-circular-chart-tooltiprendering.webp)
+![3D circular chart with tooltip text changed in the TooltipRendering event](images/events/blazor-3d-circular-chart-tooltiprendering.webp)
 
 ### LegendItemRendering
 
@@ -355,10 +355,10 @@ The `CircularChart3DLegendRenderEventArgs` provides the following properties:
     }
     public class OsShare
     {
-        public string System { get; set; }
+        public string System { get; set; } = string.Empty;
         public double Share { get; set; }
     }
-    public List<OsShare> OsShareData = new List<OsShare>
+    private List<OsShare> OsShareData = new List<OsShare>
     {
         new OsShare { System = "Android", Share = 43 },
         new OsShare { System = "iOS", Share = 28 },
@@ -370,7 +370,7 @@ The `CircularChart3DLegendRenderEventArgs` provides the following properties:
 }
 ```
 
-![Blazor 3D Circular Chart - LegendItemRendering](images/events/blazor-3d-circular-chart-legenditemrendering.webp)
+![3D circular chart with legend item text changed in the LegendItemRendering event](images/events/blazor-3d-circular-chart-legenditemrendering.webp)
 
 ## Interaction and export events
 
@@ -403,10 +403,10 @@ The `CircularChart3DPointClickEventArgs` provides the following properties:
     }
     public class OsShare
     {
-        public string System { get; set; }
+        public string System { get; set; } = string.Empty;
         public double Share { get; set; }
     }
-    public List<OsShare> OsShareData = new List<OsShare>
+    private List<OsShare> OsShareData = new List<OsShare>
     {
         new OsShare { System = "Android", Share = 43 },
         new OsShare { System = "iOS", Share = 28 },
@@ -450,10 +450,10 @@ The `CircularChart3DLegendClickEventArgs` provides the following properties:
     }
     public class OsShare
     {
-        public string System { get; set; }
+        public string System { get; set; } = string.Empty;
         public double Share { get; set; }
     }
-    public List<OsShare> OsShareData = new List<OsShare>
+    private List<OsShare> OsShareData = new List<OsShare>
     {
         new OsShare { System = "Android", Share = 43 },
         new OsShare { System = "iOS", Share = 28 },
@@ -494,10 +494,10 @@ The `CircularChart3DSelectionChangedEventArgs` provides the following properties
     }
     public class OsShare
     {
-        public string System { get; set; }
+        public string System { get; set; } = string.Empty;
         public double Share { get; set; }
     }
-    public List<OsShare> OsShareData = new List<OsShare>
+    private List<OsShare> OsShareData = new List<OsShare>
     {
         new OsShare { System = "Android", Share = 43 },
         new OsShare { System = "iOS", Share = 28 },
@@ -537,10 +537,10 @@ The `MouseClick`, `MouseDown`, `MouseUp`, and `MouseMove` events are raised when
     }
     public class OsShare
     {
-        public string System { get; set; }
+        public string System { get; set; } = string.Empty;
         public double Share { get; set; }
     }
-    public List<OsShare> OsShareData = new List<OsShare>
+    private List<OsShare> OsShareData = new List<OsShare>
     {
         new OsShare { System = "Android", Share = 43 },
         new OsShare { System = "iOS", Share = 28 },
@@ -568,7 +568,7 @@ The `ExportCompleted` event is raised after the chart is exported by the `Export
 </SfCircularChart3D>
 <SfButton Content="Export" IsPrimary="true" CssClass="e-flat" @onclick="ExportChart"></SfButton>
 @code {
-    private SfCircularChart3D Chart;
+    private SfCircularChart3D Chart = null!;
     private async Task ExportChart()
     {
         await Chart.ExportAsync(ExportType.PNG, "ShareChart");
@@ -579,10 +579,10 @@ The `ExportCompleted` event is raised after the chart is exported by the `Export
     }
     public class OsShare
     {
-        public string System { get; set; }
+        public string System { get; set; } = string.Empty;
         public double Share { get; set; }
     }
-    public List<OsShare> OsShareData = new List<OsShare>
+    private List<OsShare> OsShareData = new List<OsShare>
     {
         new OsShare { System = "Android", Share = 43 },
         new OsShare { System = "iOS", Share = 28 },
@@ -610,7 +610,7 @@ The `PrintCompleted` event is raised after the chart is printed by the `PrintAsy
 </SfCircularChart3D>
 <SfButton Content="Print" IsPrimary="true" CssClass="e-flat" @onclick="PrintChart"></SfButton>
 @code {
-    private SfCircularChart3D Chart;
+    private SfCircularChart3D Chart = null!;
     private async Task PrintChart()
     {
         await Chart.PrintAsync();
@@ -621,10 +621,10 @@ The `PrintCompleted` event is raised after the chart is printed by the `PrintAsy
     }
     public class OsShare
     {
-        public string System { get; set; }
+        public string System { get; set; } = string.Empty;
         public double Share { get; set; }
     }
-    public List<OsShare> OsShareData = new List<OsShare>
+    private List<OsShare> OsShareData = new List<OsShare>
     {
         new OsShare { System = "Android", Share = 43 },
         new OsShare { System = "iOS", Share = 28 },
@@ -664,4 +664,3 @@ The `Point` property of the event arguments is a `CircularChart3DPointInfo` obje
 * [Data label](./data-label)
 * [Legend](./legend)
 * [Tooltip](./tooltip)
-* [Getting started with Blazor Web App](./getting-started-with-web-app)

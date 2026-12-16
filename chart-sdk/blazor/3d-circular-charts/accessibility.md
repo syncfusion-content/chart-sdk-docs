@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Blazor 3D Circular Chart Accessibility | Syncfusion®
-description: Learn about Blazor 3D Circular Chart accessibility compliance. Review WCAG 2.2, Section 508, screen reader, and keyboard navigation support.
+description: Learn about Blazor 3D Circular Chart accessibility: WCAG 2.2 and Section 508 support, ARIA attributes, screen readers, and keyboard shortcuts.
 platform: chart-sdk
 control: 3D Circular Chart
 documentation: ug
@@ -11,20 +11,20 @@ appliesto: UI Component Suite, Chart SDK
 
 # Blazor 3D Circular Chart Accessibility
 
-The `Blazor 3D Circular Chart` component follows the accessibility guidelines and standards, including [ADA](https://www.ada.gov/), [Section 508](https://www.section508.gov/), [WCAG 2.2](https://www.w3.org/TR/WCAG22/) standards, and [WCAG roles](https://www.w3.org/TR/wai-aria/#roles) that are commonly used to evaluate accessibility.
+The Blazor 3D Circular Chart follows accessibility guidelines and standards, including [ADA](https://www.ada.gov/), [Section 508](https://www.section508.gov/), [WCAG 2.2](https://www.w3.org/TR/WCAG22/) standards, and [WCAG roles](https://www.w3.org/TR/wai-aria/#roles) that are commonly used to evaluate accessibility.
 
-The accessibility compliance for the Blazor 3D Circular Chart component is outlined below.
+The accessibility compliance of the Blazor 3D Circular Chart is outlined below.
 
 | Accessibility Criteria | Compatibility |
 | -- | -- |
-| [WCAG 2.2 Support](../common/accessibility#accessibility-standards) | AA |
-| [Section 508 Support](../common/accessibility#accessibility-standards) | <img src="https://cdn.syncfusion.com/content/images/landing-page/yes.png" alt="Yes"> |
-| [Screen Reader Support](../common/accessibility#screen-reader-support) | <img src="https://cdn.syncfusion.com/content/images/landing-page/yes.png" alt="Yes">  |
-| [Right-to-Left Support](../common/accessibility#right-to-left-support) | <img src="https://cdn.syncfusion.com/content/images/landing-page/yes.png" alt="Yes"> |
-| [Color Contrast](../common/accessibility#color-contrast) | <img src="https://cdn.syncfusion.com/content/images/landing-page/yes.png" alt="Yes"> |
-| [Mobile Device Support](../common/accessibility#mobile-device-support) | <img src="https://cdn.syncfusion.com/content/images/landing-page/yes.png" alt="Yes"> |
-| [Keyboard Navigation Support](../common/accessibility#keyboard-navigation-support) |<img src="https://cdn.syncfusion.com/content/images/landing-page/yes.png" alt="Yes"> |
-| [Axe-core Accessibility Validation](../common/accessibility#ensuring-accessibility) | <img src="https://cdn.syncfusion.com/content/images/landing-page/yes.png" alt="Yes"> |
+| [WCAG 2.2 Support](https://blazor.syncfusion.com/documentation/common/accessibility#accessibility-standards) | AA |
+| [Section 508 Support](https://blazor.syncfusion.com/documentation/common/accessibility#accessibility-standards) | <img src="https://cdn.syncfusion.com/content/images/landing-page/yes.png" alt="Yes"> |
+| [Screen Reader Support](https://blazor.syncfusion.com/documentation/common/accessibility#screen-reader-support) | <img src="https://cdn.syncfusion.com/content/images/landing-page/yes.png" alt="Yes">  |
+| [Right-to-Left Support](https://blazor.syncfusion.com/documentation/common/accessibility#right-to-left-support) | <img src="https://cdn.syncfusion.com/content/images/landing-page/yes.png" alt="Yes"> |
+| [Color Contrast](https://blazor.syncfusion.com/documentation/common/accessibility#color-contrast) | <img src="https://cdn.syncfusion.com/content/images/landing-page/yes.png" alt="Yes"> |
+| [Mobile Device Support](https://blazor.syncfusion.com/documentation/common/accessibility#mobile-device-support) | <img src="https://cdn.syncfusion.com/content/images/landing-page/yes.png" alt="Yes"> |
+| [Keyboard Navigation Support](https://blazor.syncfusion.com/documentation/common/accessibility#keyboard-navigation-support) |<img src="https://cdn.syncfusion.com/content/images/landing-page/yes.png" alt="Yes"> |
+| [Axe-core Accessibility Validation](https://blazor.syncfusion.com/documentation/common/accessibility#ensuring-accessibility) | <img src="https://cdn.syncfusion.com/content/images/landing-page/yes.png" alt="Yes"> |
 
 <style>
     .post .post-content img {
@@ -61,13 +61,13 @@ The Blazor 3D Circular Chart component follows the WAI-ARIA pattern for interact
 * aria-hidden (attribute)
 * aria-pressed (attribute)
 
-In addition to standard ARIA attributes, the Blazor 3D Circular Chart component exposes the following accessibility-aware properties, which let you customize how the chart and legend are announced by assistive technologies:
+The following properties let you customize how the chart and legend are announced by assistive technologies:
 
 * `AccessibilityDescription` on `<SfCircularChart3D>` - Provides an accessible description for the chart container, injected into the container's `aria-label` attribute (falling back to `Title` or `"3D circular chart"` when empty).
 * `TabIndex` on `<SfCircularChart3D>` - Specifies the keyboard navigation tab index for the chart container element (default is `0`).
 * `AccessibilityDescription` on `<CircularChart3DLegendSettings>` - Provides an accessible description for the legend container announced by screen readers.
 * `TabIndex` on `<CircularChart3DLegendSettings>` - Specifies the keyboard navigation tab index for the legend container (default is `0`).
-* `SelectionPattern` and `HighlightPattern` - Applies tactile SVG fill patterns (`Dots`, `DiagonalForward`, `Crosshatch`, etc.) to selected and hovered slices to ensure non-color distinction.
+* `SelectionPattern` and `HighlightPattern` - Apply a fill pattern, such as `Dots` or `Crosshatch`, to selected and hovered slices so they are distinguishable without relying on color.
 
 ```cshtml
 @using Syncfusion.Blazor
@@ -82,10 +82,10 @@ In addition to standard ARIA attributes, the Blazor 3D Circular Chart component 
 @code {
     public class DepartmentStaff
     {
-        public string Department { get; set; }
+        public string Department { get; set; } = string.Empty;
         public double Employees { get; set; }
     }
-    public List<DepartmentStaff> StaffData = new List<DepartmentStaff>
+    private List<DepartmentStaff> StaffData = new List<DepartmentStaff>
     {
         new DepartmentStaff { Department = "Engineering", Employees = 120 },
         new DepartmentStaff { Department = "Sales", Employees = 80 },
@@ -122,10 +122,10 @@ Each slice polygon in the 3D Circular Chart is keyboard focusable (`tabindex="0"
 @code {
     public class DepartmentStaff
     {
-        public string Department { get; set; }
+        public string Department { get; set; } = string.Empty;
         public double Employees { get; set; }
     }
-    public List<DepartmentStaff> StaffData = new List<DepartmentStaff>
+    private List<DepartmentStaff> StaffData = new List<DepartmentStaff>
     {
         new DepartmentStaff { Department = "Engineering", Employees = 120 },
         new DepartmentStaff { Department = "Sales", Employees = 80 },
@@ -135,25 +135,6 @@ Each slice polygon in the 3D Circular Chart is keyboard focusable (`tabindex="0"
     };
 }
 ```
-
-![Blazor 3D Circular Chart - Keyboard navigation](images/accessibility/blazor-3d-circular-chart-keyboard-navigation.gif)
-
-## Accessibility-aware behavior
-
-Beyond ARIA attributes and keyboard navigation, the Blazor 3D Circular Chart component provides the following accessibility-aware behaviors so the visualization is usable in real-world scenarios:
-
-* **WCAG 2.2 AA target** - The component targets the WCAG 2.2 AA criteria used to evaluate charts, including color contrast, non-color state indicators, and focus visibility.
-* **Semantic roles** - The chart container element (`<div>`) carries `role="region"` and an accessible name (`aria-label`) matching `AccessibilityDescription` or `Title` so screen readers identify the chart landmark properly.
-* **Keyboard-focusable slices** - Each 3D slice polygon is keyboard focusable, allowing keyboard users to systematically explore each slice in sequence.
-* **Accessible slice names** - Every slice polygon exposes a descriptive `aria-label` containing its category name, numeric value, and percentage share.
-* **Keyboard-accessible legend** - Legend items are focusable and can be toggled using <kbd>Enter</kbd> or <kbd>Space</kbd> with full angular re-flow of remaining active slices.
-* **Reduced motion support** - Animations automatically honor the user's CSS `prefers-reduced-motion` media query by bypassing sweep transitions for users sensitive to motion.
-* **Non-color state indicators** - Complies with WCAG non-color distinction guidelines via `SelectionPattern` and `HighlightPattern` (`Dots`, `DiagonalForward`, `Crosshatch`, etc.) so selected and hovered slices are distinguishable without relying on color perception alone.
-
-## Ensuring accessibility
-
-The Blazor 3D Circular Chart component's accessibility levels are ensured through automated [axe-core](../common/accessibility#ensuring-accessibility) checks combined with manual keyboard and screen reader testing. The automated accessibility gate verifies zero critical or serious WCAG accessibility violations, WCAG 2.2 AA target compliance, keyboard focus support, accessible ARIA labels, non-color tactile pattern distinction, reduced motion honoring, and high-contrast theme compatibility.
-
 
 ## See also
 

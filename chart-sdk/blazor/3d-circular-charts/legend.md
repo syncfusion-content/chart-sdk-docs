@@ -1,7 +1,7 @@
 ---
 layout: post
-title: Blazor 3D Circular Chart Legend Examples | Syncfusion®
-description: Learn how to enable and customize the legend in the Blazor 3D Circular Chart, including position, alignment, toggling, highlighting, paging, and styling.
+title: Blazor 3D Circular Chart Legend | Syncfusion®
+description: Enable and customize the Blazor 3D Circular Chart legend, including position, alignment, toggling, paging, title, shape, and text style.
 platform: chart-sdk
 control: 3D Circular Chart
 documentation: ug
@@ -36,10 +36,10 @@ Set the `Visible` property of `CircularChart3DLegendSettings` to `true` to displ
 @code {
     public class HouseholdExpense
     {
-        public string Category { get; set; }
+        public string Category { get; set; } = string.Empty;
         public double Amount { get; set; }
     }
-    public List<HouseholdExpense> ExpenseData = new List<HouseholdExpense>
+    private List<HouseholdExpense> ExpenseData = new List<HouseholdExpense>
     {
         new HouseholdExpense { Category = "Housing", Amount = 32 },
         new HouseholdExpense { Category = "Food", Amount = 18 },
@@ -54,7 +54,7 @@ Set the `Visible` property of `CircularChart3DLegendSettings` to `true` to displ
 }
 ```
 
-![Blazor 3D Circular Chart - Show or hide the legend](images/legend/blazor-3d-circular-chart-show-or-hide-the-legend.webp)
+![3D circular chart with a legend](images/legend/blazor-3d-circular-chart-show-or-hide-the-legend.webp)
 
 ### Legend position
 
@@ -77,10 +77,10 @@ The `Position` property places the legend by using the `LegendPosition` enum. Th
 @code {
     public class HouseholdExpense
     {
-        public string Category { get; set; }
+        public string Category { get; set; } = string.Empty;
         public double Amount { get; set; }
     }
-    public List<HouseholdExpense> ExpenseData = new List<HouseholdExpense>
+    private List<HouseholdExpense> ExpenseData = new List<HouseholdExpense>
     {
         new HouseholdExpense { Category = "Housing", Amount = 32 },
         new HouseholdExpense { Category = "Food", Amount = 18 },
@@ -95,7 +95,7 @@ The `Position` property places the legend by using the `LegendPosition` enum. Th
 }
 ```
 
-![Blazor 3D Circular Chart - Legend position](images/legend/blazor-3d-circular-chart-legend-position.webp)
+![3D circular chart with the legend at the bottom](images/legend/blazor-3d-circular-chart-legend-position.webp)
 
 To place the legend at a specific location, set `Position` to `LegendPosition.Custom` and add the `CircularChart3DLocation` component inside `CircularChart3DLegendSettings`. Its `X` and `Y` properties specify the horizontal and vertical position of the legend in pixels. The default value of both properties is `0`.
 
@@ -114,10 +114,10 @@ To place the legend at a specific location, set `Position` to `LegendPosition.Cu
 @code {
     public class HouseholdExpense
     {
-        public string Category { get; set; }
+        public string Category { get; set; } = string.Empty;
         public double Amount { get; set; }
     }
-    public List<HouseholdExpense> ExpenseData = new List<HouseholdExpense>
+    private List<HouseholdExpense> ExpenseData = new List<HouseholdExpense>
     {
         new HouseholdExpense { Category = "Housing", Amount = 32 },
         new HouseholdExpense { Category = "Food", Amount = 18 },
@@ -128,7 +128,7 @@ To place the legend at a specific location, set `Position` to `LegendPosition.Cu
 }
 ```
 
-![Blazor 3D Circular Chart - Custom legend position](images/legend/blazor-3d-circular-chart-custom-legend-position.webp)
+![3D circular chart with the legend at a custom location](images/legend/blazor-3d-circular-chart-custom-legend-position.webp)
 
 ### Legend alignment
 
@@ -151,10 +151,10 @@ The `Alignment` property aligns the legend relative to the chart by using the `A
 @code {
     public class HouseholdExpense
     {
-        public string Category { get; set; }
+        public string Category { get; set; } = string.Empty;
         public double Amount { get; set; }
     }
-    public List<HouseholdExpense> ExpenseData = new List<HouseholdExpense>
+    private List<HouseholdExpense> ExpenseData = new List<HouseholdExpense>
     {
         new HouseholdExpense { Category = "Housing", Amount = 32 },
         new HouseholdExpense { Category = "Food", Amount = 18 },
@@ -165,7 +165,7 @@ The `Alignment` property aligns the legend relative to the chart by using the `A
 }
 ```
 
-![Blazor 3D Circular Chart - Legend alignment](images/legend/blazor-3d-circular-chart-legend-alignment.webp)
+![3D circular chart with the legend aligned to the far end](images/legend/blazor-3d-circular-chart-legend-alignment.webp)
 
 ## Interactive legend
 
@@ -187,10 +187,10 @@ When the `ToggleVisibility` property is `true`, clicking a legend item shows or 
 @code {
     public class HouseholdExpense
     {
-        public string Category { get; set; }
+        public string Category { get; set; } = string.Empty;
         public double Amount { get; set; }
     }
-    public List<HouseholdExpense> ExpenseData = new List<HouseholdExpense>
+    private List<HouseholdExpense> ExpenseData = new List<HouseholdExpense>
     {
         new HouseholdExpense { Category = "Housing", Amount = 32 },
         new HouseholdExpense { Category = "Food", Amount = 18 },
@@ -204,8 +204,6 @@ When the `ToggleVisibility` property is `true`, clicking a legend item shows or 
     };
 }
 ```
-
-![Blazor 3D Circular Chart - Toggle slice visibility](images/legend/blazor-3d-circular-chart-toggle-slice-visibility.gif)
 
 ### Legend paging
 
@@ -224,10 +222,10 @@ When the legend items do not fit in the available area, the legend is split into
 @code {
     public class HouseholdExpense
     {
-        public string Category { get; set; }
+        public string Category { get; set; } = string.Empty;
         public double Amount { get; set; }
     }
-    public List<HouseholdExpense> ExpenseData = new List<HouseholdExpense>
+    private List<HouseholdExpense> ExpenseData = new List<HouseholdExpense>
     {
         new HouseholdExpense { Category = "Housing", Amount = 32 },
         new HouseholdExpense { Category = "Food", Amount = 18 },
@@ -242,7 +240,7 @@ When the legend items do not fit in the available area, the legend is split into
 }
 ```
 
-![Blazor 3D Circular Chart - Legend paging](images/legend/blazor-3d-circular-chart-legend-paging.webp)
+![3D circular chart with a paged legend](images/legend/blazor-3d-circular-chart-legend-paging.webp)
 
 ## Legend title, shapes, and styling
 
@@ -265,10 +263,10 @@ The `Title` property adds a title to the legend. The `TitlePosition` property pl
 @code {
     public class HouseholdExpense
     {
-        public string Category { get; set; }
+        public string Category { get; set; } = string.Empty;
         public double Amount { get; set; }
     }
-    public List<HouseholdExpense> ExpenseData = new List<HouseholdExpense>
+    private List<HouseholdExpense> ExpenseData = new List<HouseholdExpense>
     {
         new HouseholdExpense { Category = "Housing", Amount = 32 },
         new HouseholdExpense { Category = "Food", Amount = 18 },
@@ -283,7 +281,7 @@ The `Title` property adds a title to the legend. The `TitlePosition` property pl
 }
 ```
 
-![Blazor 3D Circular Chart - Legend title](images/legend/blazor-3d-circular-chart-legend-title.webp)
+![3D circular chart with a legend title](images/legend/blazor-3d-circular-chart-legend-title.webp)
 
 ### Legend shape
 
@@ -318,10 +316,10 @@ To use your own icon, set the `LegendImageUrl` property of the series to the URL
 @code {
     public class HouseholdExpense
     {
-        public string Category { get; set; }
+        public string Category { get; set; } = string.Empty;
         public double Amount { get; set; }
     }
-    public List<HouseholdExpense> ExpenseData = new List<HouseholdExpense>
+    private List<HouseholdExpense> ExpenseData = new List<HouseholdExpense>
     {
         new HouseholdExpense { Category = "Housing", Amount = 32 },
         new HouseholdExpense { Category = "Food", Amount = 18 },
@@ -336,7 +334,7 @@ To use your own icon, set the `LegendImageUrl` property of the series to the URL
 }
 ```
 
-![Blazor 3D Circular Chart - Legend shape](images/legend/blazor-3d-circular-chart-legend-shape.webp)
+![3D circular chart with custom legend shapes](images/legend/blazor-3d-circular-chart-legend-shape.webp)
 
 ### Shape size
 
@@ -355,10 +353,10 @@ The `ShapeWidth` and `ShapeHeight` properties set the size of the legend shape i
 @code {
     public class HouseholdExpense
     {
-        public string Category { get; set; }
+        public string Category { get; set; } = string.Empty;
         public double Amount { get; set; }
     }
-    public List<HouseholdExpense> ExpenseData = new List<HouseholdExpense>
+    private List<HouseholdExpense> ExpenseData = new List<HouseholdExpense>
     {
         new HouseholdExpense { Category = "Housing", Amount = 32 },
         new HouseholdExpense { Category = "Food", Amount = 18 },
@@ -373,7 +371,7 @@ The `ShapeWidth` and `ShapeHeight` properties set the size of the legend shape i
 }
 ```
 
-![Blazor 3D Circular Chart - Shape size](images/legend/blazor-3d-circular-chart-shape-size.webp)
+![3D circular chart with larger legend shapes](images/legend/blazor-3d-circular-chart-shape-size.webp)
 
 ### Text wrap and overflow
 
@@ -397,10 +395,10 @@ Use the `MaxWidth` property to restrict the width of each legend label in pixels
 @code {
     public class HouseholdExpense
     {
-        public string Category { get; set; }
+        public string Category { get; set; } = string.Empty;
         public double Amount { get; set; }
     }
-    public List<HouseholdExpense> ExpenseData = new List<HouseholdExpense>
+    private List<HouseholdExpense> ExpenseData = new List<HouseholdExpense>
     {
         new HouseholdExpense { Category = "Housing and rent payments", Amount = 32 },
         new HouseholdExpense { Category = "Food and groceries", Amount = 18 },
@@ -415,7 +413,7 @@ Use the `MaxWidth` property to restrict the width of each legend label in pixels
 }
 ```
 
-![Blazor 3D Circular Chart - Text wrap and overflow](images/legend/blazor-3d-circular-chart-text-wrap-and-overflow.webp)
+![3D circular chart with wrapped legend text](images/legend/blazor-3d-circular-chart-text-wrap-and-overflow.webp)
 
 ### Background, border, and margin
 
@@ -439,10 +437,10 @@ N> The `CircularChart3DLegendBorder` component can also be used inside `Circular
 @code {
     public class HouseholdExpense
     {
-        public string Category { get; set; }
+        public string Category { get; set; } = string.Empty;
         public double Amount { get; set; }
     }
-    public List<HouseholdExpense> ExpenseData = new List<HouseholdExpense>
+    private List<HouseholdExpense> ExpenseData = new List<HouseholdExpense>
     {
         new HouseholdExpense { Category = "Housing", Amount = 32 },
         new HouseholdExpense { Category = "Food", Amount = 18 },
@@ -457,7 +455,7 @@ N> The `CircularChart3DLegendBorder` component can also be used inside `Circular
 }
 ```
 
-![Blazor 3D Circular Chart - Background, border, and margin](images/legend/blazor-3d-circular-chart-background-border-and-margin.webp)
+![3D circular chart with a legend that has a background, border, and margin](images/legend/blazor-3d-circular-chart-background-border-and-margin.webp)
 
 ### Legend item order
 
@@ -476,10 +474,10 @@ The `Reverse` property reverses the order of the legend items, and the `IsInvers
 @code {
     public class HouseholdExpense
     {
-        public string Category { get; set; }
+        public string Category { get; set; } = string.Empty;
         public double Amount { get; set; }
     }
-    public List<HouseholdExpense> ExpenseData = new List<HouseholdExpense>
+    private List<HouseholdExpense> ExpenseData = new List<HouseholdExpense>
     {
         new HouseholdExpense { Category = "Housing", Amount = 32 },
         new HouseholdExpense { Category = "Food", Amount = 18 },
@@ -494,7 +492,7 @@ The `Reverse` property reverses the order of the legend items, and the `IsInvers
 }
 ```
 
-![Blazor 3D Circular Chart - Legend item order](images/legend/blazor-3d-circular-chart-legend-item-order.webp)
+![3D circular chart with the legend items in reverse order](images/legend/blazor-3d-circular-chart-legend-item-order.webp)
 
 ### Legend text style
 
@@ -515,10 +513,10 @@ The `CircularChart3DLegendTextStyle` component customizes the legend item text t
 @code {
     public class HouseholdExpense
     {
-        public string Category { get; set; }
+        public string Category { get; set; } = string.Empty;
         public double Amount { get; set; }
     }
-    public List<HouseholdExpense> ExpenseData = new List<HouseholdExpense>
+    private List<HouseholdExpense> ExpenseData = new List<HouseholdExpense>
     {
         new HouseholdExpense { Category = "Housing", Amount = 32 },
         new HouseholdExpense { Category = "Food", Amount = 18 },
@@ -533,7 +531,7 @@ The `CircularChart3DLegendTextStyle` component customizes the legend item text t
 }
 ```
 
-![Blazor 3D Circular Chart - Legend text style](images/legend/blazor-3d-circular-chart-legend-text-style.webp)
+![3D circular chart with a styled legend text](images/legend/blazor-3d-circular-chart-legend-text-style.webp)
 
 ## See also
 
@@ -542,4 +540,3 @@ The `CircularChart3DLegendTextStyle` component customizes the legend item text t
 * [Empty points](./empty-points)
 * [Data label](./data-label)
 * [Tooltip](./tooltip)
-* [Getting started with Blazor Web App](./getting-started-with-web-app)

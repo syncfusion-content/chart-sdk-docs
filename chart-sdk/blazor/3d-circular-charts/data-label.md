@@ -1,7 +1,7 @@
 ---
 layout: post
-title: Blazor 3D Circular Chart Data Label Examples | Syncfusion®
-description: Learn how to add and customize data labels in the Blazor 3D Circular Chart, including position, format, smart labels, connectors, styling, and templates.
+title: Blazor 3D Circular Chart Data Labels | Syncfusion®
+description: Add and customize data labels in the Blazor 3D Circular Chart, including position, format, smart labels, connector lines, styling, and templates.
 platform: chart-sdk
 control: 3D Circular Chart
 documentation: ug
@@ -34,10 +34,10 @@ Set the `Visible` property of `CircularChart3DDataLabelSettings` to `true` to di
 @code {
     public class RegionRevenue
     {
-        public string Region { get; set; }
+        public string Region { get; set; } = string.Empty;
         public double Revenue { get; set; }
     }
-    public List<RegionRevenue> RevenueData = new List<RegionRevenue>
+    private List<RegionRevenue> RevenueData = new List<RegionRevenue>
     {
         new RegionRevenue { Region = "North America", Revenue = 3000 },
         new RegionRevenue { Region = "Europe", Revenue = 2400 },
@@ -51,7 +51,7 @@ Set the `Visible` property of `CircularChart3DDataLabelSettings` to `true` to di
 }
 ```
 
-![Blazor 3D Circular Chart - Data labels](images/data-label/blazor-3d-circular-chart-data-labels.webp)
+![3D circular chart with data labels on the slices](images/data-label/blazor-3d-circular-chart-data-labels.webp)
 
 ## Label position
 
@@ -74,10 +74,10 @@ Set `Position` to `Outside` to place the labels around the chart. Outside labels
 @code {
     public class RegionRevenue
     {
-        public string Region { get; set; }
+        public string Region { get; set; } = string.Empty;
         public double Revenue { get; set; }
     }
-    public List<RegionRevenue> RevenueData = new List<RegionRevenue>
+    private List<RegionRevenue> RevenueData = new List<RegionRevenue>
     {
         new RegionRevenue { Region = "North America", Revenue = 3000 },
         new RegionRevenue { Region = "Europe", Revenue = 2400 },
@@ -91,7 +91,7 @@ Set `Position` to `Outside` to place the labels around the chart. Outside labels
 }
 ```
 
-![Blazor 3D Circular Chart - Outside](images/data-label/blazor-3d-circular-chart-outside.webp)
+![3D circular chart with data labels outside the slices](images/data-label/blazor-3d-circular-chart-outside.webp)
 
 ## Label content and formatting
 
@@ -112,11 +112,11 @@ The `Name` property of `CircularChart3DDataLabelSettings` maps a property from t
 @code {
     public class RegionRevenue
     {
-        public string Region { get; set; }
+        public string Region { get; set; } = string.Empty;
         public double Revenue { get; set; }
-        public string Text { get; set; }
+        public string Text { get; set; } = string.Empty;
     }
-    public List<RegionRevenue> RevenueData = new List<RegionRevenue>
+    private List<RegionRevenue> RevenueData = new List<RegionRevenue>
     {
         new RegionRevenue { Region = "North America", Revenue = 3200, Text = "North America: 32%" },
         new RegionRevenue { Region = "Europe", Revenue = 2400, Text = "Europe: 24%" },
@@ -130,7 +130,7 @@ The `Name` property of `CircularChart3DDataLabelSettings` maps a property from t
 }
 ```
 
-![Blazor 3D Circular Chart - Custom text mapping](images/data-label/blazor-3d-circular-chart-custom-text-mapping.webp)
+![3D circular chart with data labels that show custom text from the data](images/data-label/blazor-3d-circular-chart-custom-text-mapping.webp)
 
 ### Label format
 
@@ -155,10 +155,10 @@ The `Format` property customizes the label content by using the following tokens
 @code {
     public class RegionRevenue
     {
-        public string Region { get; set; }
+        public string Region { get; set; } = string.Empty;
         public double Revenue { get; set; }
     }
-    public List<RegionRevenue> RevenueData = new List<RegionRevenue>
+    private List<RegionRevenue> RevenueData = new List<RegionRevenue>
     {
         new RegionRevenue { Region = "North America", Revenue = 3200 },
         new RegionRevenue { Region = "Europe", Revenue = 2400 },
@@ -172,7 +172,7 @@ The `Format` property customizes the label content by using the following tokens
 }
 ```
 
-![Blazor 3D Circular Chart - Label format](images/data-label/blazor-3d-circular-chart-label-format.webp)
+![3D circular chart with formatted data labels](images/data-label/blazor-3d-circular-chart-label-format.webp)
 
 ### Maximum label width
 
@@ -190,11 +190,11 @@ When the label text is longer than the available space, use the `MaxWidth` prope
 @code {
     public class RegionRevenue
     {
-        public string Region { get; set; }
+        public string Region { get; set; } = string.Empty;
         public double Revenue { get; set; }
-        public string Text { get; set; }
+        public string Text { get; set; } = string.Empty;
     }
-    public List<RegionRevenue> RevenueData = new List<RegionRevenue>
+    private List<RegionRevenue> RevenueData = new List<RegionRevenue>
     {
         new RegionRevenue { Region = "North America", Revenue = 3200, Text = "North America region revenue: 32%" },
         new RegionRevenue { Region = "Europe", Revenue = 2400, Text = "Europe region revenue: 24%" },
@@ -208,7 +208,7 @@ When the label text is longer than the available space, use the `MaxWidth` prope
 }
 ```
 
-![Blazor 3D Circular Chart - Maximum label width](images/data-label/blazor-3d-circular-chart-maximum-label-width.webp)
+![3D circular chart with wrapped data labels](images/data-label/blazor-3d-circular-chart-maximum-label-width.webp)
 
 ## Smart labels and connectors
 
@@ -232,11 +232,11 @@ When the slices are small or close to each other, the outside labels can overlap
 @code {
     public class RegionRevenue
     {
-        public string Region { get; set; }
+        public string Region { get; set; } = string.Empty;
         public double Revenue { get; set; }
     }
 
-    public List<RegionRevenue> RevenueData = new List<RegionRevenue>
+    private List<RegionRevenue> RevenueData = new List<RegionRevenue>
     {
         new RegionRevenue { Region = "North America", Revenue = 3000 },
         new RegionRevenue { Region = "Europe", Revenue = 2000 },
@@ -258,7 +258,7 @@ When the slices are small or close to each other, the outside labels can overlap
 }
 ```
 
-![Blazor 3D Circular Chart - Smart labels](images/data-label/blazor-3d-circular-chart-smart-labels.webp)
+![3D circular chart with data labels arranged to avoid overlap](images/data-label/blazor-3d-circular-chart-smart-labels.webp)
 
 ### Connector lines
 
@@ -284,10 +284,10 @@ The `CircularChart3DConnector` component customizes the lines that connect the o
 @code {
     public class RegionRevenue
     {
-        public string Region { get; set; }
+        public string Region { get; set; } = string.Empty;
         public double Revenue { get; set; }
     }
-    public List<RegionRevenue> RevenueData = new List<RegionRevenue>
+    private List<RegionRevenue> RevenueData = new List<RegionRevenue>
     {
         new RegionRevenue { Region = "North America", Revenue = 3200 },
         new RegionRevenue { Region = "Europe", Revenue = 2400 },
@@ -301,7 +301,7 @@ The `CircularChart3DConnector` component customizes the lines that connect the o
 }
 ```
 
-![Blazor 3D Circular Chart - Connector lines](images/data-label/blazor-3d-circular-chart-connector-lines.webp)
+![3D circular chart with connector lines from slices to outside labels](images/data-label/blazor-3d-circular-chart-connector-lines.webp)
 
 ## Label styling, rotation, and templates
 
@@ -324,10 +324,10 @@ The `Fill` property of `CircularChart3DDataLabelSettings` sets the background co
 @code {
     public class RegionRevenue
     {
-        public string Region { get; set; }
+        public string Region { get; set; } = string.Empty;
         public double Revenue { get; set; }
     }
-    public List<RegionRevenue> RevenueData = new List<RegionRevenue>
+    private List<RegionRevenue> RevenueData = new List<RegionRevenue>
     {
         new RegionRevenue { Region = "North America", Revenue = 3200 },
         new RegionRevenue { Region = "Europe", Revenue = 2400 },
@@ -341,7 +341,7 @@ The `Fill` property of `CircularChart3DDataLabelSettings` sets the background co
 }
 ```
 
-![Blazor 3D Circular Chart - Background and border](images/data-label/blazor-3d-circular-chart-background-and-border.webp)
+![3D circular chart with data labels that have a background and border](images/data-label/blazor-3d-circular-chart-background-and-border.webp)
 
 ### Font
 
@@ -371,10 +371,10 @@ The `CircularChart3DDataLabelFont` component customizes the label text through t
 @code {
     public class RegionRevenue
     {
-        public string Region { get; set; }
+        public string Region { get; set; } = string.Empty;
         public double Revenue { get; set; }
     }
-    public List<RegionRevenue> RevenueData = new List<RegionRevenue>
+    private List<RegionRevenue> RevenueData = new List<RegionRevenue>
     {
         new RegionRevenue { Region = "North America", Revenue = 3200 },
         new RegionRevenue { Region = "Europe", Revenue = 2400 },
@@ -388,7 +388,7 @@ The `CircularChart3DDataLabelFont` component customizes the label text through t
 }
 ```
 
-![Blazor 3D Circular Chart - Font](images/data-label/blazor-3d-circular-chart-font.webp)
+![3D circular chart with styled data label text](images/data-label/blazor-3d-circular-chart-font.webp)
 
 ### Label rotation
 
@@ -407,10 +407,10 @@ Set the `EnableRotation` property of `CircularChart3DDataLabelSettings` to `true
 @code {
     public class RegionRevenue
     {
-        public string Region { get; set; }
+        public string Region { get; set; } = string.Empty;
         public double Revenue { get; set; }
     }
-    public List<RegionRevenue> RevenueData = new List<RegionRevenue>
+    private List<RegionRevenue> RevenueData = new List<RegionRevenue>
     {
         new RegionRevenue { Region = "North America", Revenue = 3200 },
         new RegionRevenue { Region = "Europe", Revenue = 2400 },
@@ -424,7 +424,7 @@ Set the `EnableRotation` property of `CircularChart3DDataLabelSettings` to `true
 }
 ```
 
-![Blazor 3D Circular Chart - Label rotation](images/data-label/blazor-3d-circular-chart-label-rotation.webp)
+![3D circular chart with rotated data labels](images/data-label/blazor-3d-circular-chart-label-rotation.webp)
 
 ### Label template
 
@@ -449,10 +449,10 @@ The `Template` property of `CircularChart3DDataLabelSettings` replaces the defau
 @code {
     public class RegionRevenue
     {
-        public string Region { get; set; }
+        public string Region { get; set; } = string.Empty;
         public double Revenue { get; set; }
     }
-    public List<RegionRevenue> RevenueData = new List<RegionRevenue>
+    private List<RegionRevenue> RevenueData = new List<RegionRevenue>
     {
         new RegionRevenue { Region = "North America", Revenue = 3200 },
         new RegionRevenue { Region = "Europe", Revenue = 2400 },
@@ -466,7 +466,7 @@ The `Template` property of `CircularChart3DDataLabelSettings` replaces the defau
 }
 ```
 
-![Blazor 3D Circular Chart - Label template](images/data-label/blazor-3d-circular-chart-label-template.webp)
+![3D circular chart with templated data labels](images/data-label/blazor-3d-circular-chart-label-template.webp)
 
 ## Grouping separator
 
@@ -484,10 +484,10 @@ Set the `EnableGroupingSeparator` property to `true` to format numeric values in
 @code {
     public class RegionRevenue
     {
-        public string Region { get; set; }
+        public string Region { get; set; } = string.Empty;
         public double Revenue { get; set; }
     }
-    public List<RegionRevenue> RevenueData = new List<RegionRevenue>
+    private List<RegionRevenue> RevenueData = new List<RegionRevenue>
     {
         new RegionRevenue { Region = "North America", Revenue = 3000 },
         new RegionRevenue { Region = "Europe", Revenue = 2400 },
@@ -501,7 +501,7 @@ Set the `EnableGroupingSeparator` property to `true` to format numeric values in
 }
 ```
 
-![Blazor 3D Circular Chart - Grouping separator](images/data-label/blazor-3d-circular-chart-grouping-separator.webp)
+![3D circular chart with grouping separators in label values](images/data-label/blazor-3d-circular-chart-grouping-separator.webp)
 
 ## See also
 
@@ -510,4 +510,3 @@ Set the `EnableGroupingSeparator` property to `true` to format numeric values in
 * [Empty points](./empty-points)
 * [Legend](./legend)
 * [Tooltip](./tooltip)
-* [Getting started with Blazor Web App](./getting-started-with-web-app)

@@ -1,19 +1,21 @@
 ---
 layout: post
-title: Blazor 3D Circular Chart Pie and Doughnut Examples | Syncfusion®
-description: Learn how to create 3D Pie and 3D Doughnut charts in Blazor 3D Circular Chart, and customize the radius, start and end angles, and point colors.
+title: Blazor 3D Circular Chart Pie and Doughnut | Syncfusion®
+description: Create a Blazor 3D pie or doughnut chart and customize the radius, slice radius, start and end angles, point colors, and opacity.
 platform: chart-sdk
 control: 3D Circular Chart
 documentation: ug
-keywords: Blazor 3D Pie Chart, Blazor 3D Doughnut Chart, SfCircularChart3D, Blazor 3D Circular Chart, Syncfusion Blazor Charts, Semi-circular 3D chart
+keywords: Blazor 3D pie chart, Blazor 3D doughnut chart, SfCircularChart3D, Blazor 3D Circular Chart, semi-circular 3D chart, Syncfusion Blazor Charts
 appliesto: UI Component Suite, Chart SDK
 ---
 
-# Pie and Doughnut Chart in Blazor 3D Circular Chart
+# Blazor 3D Circular Chart Pie and Doughnut
 
-## 3D Pie Chart
+The Blazor 3D Circular Chart shows proportional data as pie or doughnut slices that have depth. This page explains how to create each type and customize its size, angle, and colors.
 
-The 3D Pie Chart is used to represent numeric proportional data in divided slices rendered with depth. The [CircularChart3DSeries](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DSeries.html) renders a pie chart by default, since its `InnerRadius` property is `0%`.
+## 3D pie chart
+
+A 3D pie chart shows proportional data as slices that have depth. The [CircularChart3DSeries](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DSeries.html) renders a pie chart by default because the default `InnerRadius` is `0%`.
 
 ```cshtml
 @using Syncfusion.Blazor.Chart3D
@@ -26,10 +28,10 @@ The 3D Pie Chart is used to represent numeric proportional data in divided slice
 @code {
     public class MarketShare
     {
-        public string Brand { get; set; }
+        public string Brand { get; set; } = string.Empty;
         public double Share { get; set; }
     }
-    public List<MarketShare> MarketShareData = new List<MarketShare>
+    private List<MarketShare> MarketShareData = new List<MarketShare>
     {
         new MarketShare { Brand = "Samsung", Share = 24 },
         new MarketShare { Brand = "Apple", Share = 20 },
@@ -41,11 +43,11 @@ The 3D Pie Chart is used to represent numeric proportional data in divided slice
 }
 ```
 
-![Blazor 3D Circular Chart - 3D Pie Chart](images/pie-and-donut/blazor-3d-circular-chart-3d-pie-chart.webp)
+![3D pie chart of smartphone market share](images/pie-and-donut/blazor-3d-circular-chart-3d-pie-chart.webp)
 
 ## Radius customization
 
-The radius of the series is set to `80%` of its size (minimum of chart width and height) by default. The `Radius` property of the series can be used to customize the radius of the chart. The value can be given either in percentage, for example `"80%"`, or in pixels, for example `"180px"`.
+By default, the pie radius is `80%` of the available radius of the chart. Use the `Radius` property of the series to change it. The value can be a percentage, for example `"80%"`, or a pixel value, for example `"180px"`.
 
 ```cshtml
 @using Syncfusion.Blazor.Chart3D
@@ -58,10 +60,10 @@ The radius of the series is set to `80%` of its size (minimum of chart width and
 @code {
     public class MarketShare
     {
-        public string Brand { get; set; }
+        public string Brand { get; set; } = string.Empty;
         public double Share { get; set; }
     }
-    public List<MarketShare> MarketShareData = new List<MarketShare>
+    private List<MarketShare> MarketShareData = new List<MarketShare>
     {
         new MarketShare { Brand = "Samsung", Share = 24 },
         new MarketShare { Brand = "Apple", Share = 20 },
@@ -73,11 +75,11 @@ The radius of the series is set to `80%` of its size (minimum of chart width and
 }
 ```
 
-![Blazor 3D Circular Chart - Radius customization](images/pie-and-donut/blazor-3d-circular-chart-radius-customization.webp)
+![3D pie chart with a larger radius](images/pie-and-donut/blazor-3d-circular-chart-radius-customization.webp)
 
 ## Various radius pie chart
 
-You can assign different radii to each slice of the pie by fetching the radius from the data source and mapping it to the `Radius` property of the `CircularChart3DSeries`.
+To give each slice its own radius, set the `Radius` property of the series to the name of a numeric field in the data source. The slice with the largest value fills the series radius, and the other slices are scaled in proportion to it. The values have no unit, so only their ratio matters.
 
 ```cshtml
 @using Syncfusion.Blazor.Chart3D
@@ -90,27 +92,27 @@ You can assign different radii to each slice of the pie by fetching the radius f
 @code {
     public class MarketShare
     {
-        public string Brand { get; set; }
+        public string Brand { get; set; } = string.Empty;
         public double Share { get; set; }
-        public string Radius { get; set; }
+        public double Radius { get; set; }
     }
-    public List<MarketShare> MarketShareData = new List<MarketShare>
+    private List<MarketShare> MarketShareData = new List<MarketShare>
     {
-        new MarketShare { Brand = "Samsung", Share = 24, Radius = "110" },
-        new MarketShare { Brand = "Apple", Share = 20, Radius = "120" },
-        new MarketShare { Brand = "Xiaomi", Share = 14, Radius = "130" },
-        new MarketShare { Brand = "Oppo", Share = 10, Radius = "100" },
-        new MarketShare { Brand = "Vivo", Share = 9, Radius = "115" },
-        new MarketShare { Brand = "Others", Share = 23, Radius = "125" },
+        new MarketShare { Brand = "Samsung", Share = 24, Radius = 110 },
+        new MarketShare { Brand = "Apple", Share = 20, Radius = 120 },
+        new MarketShare { Brand = "Xiaomi", Share = 14, Radius = 130 },
+        new MarketShare { Brand = "Oppo", Share = 10, Radius = 100 },
+        new MarketShare { Brand = "Vivo", Share = 9, Radius = 115 },
+        new MarketShare { Brand = "Others", Share = 23, Radius = 125 },
     };
 }
 ```
 
-![Blazor 3D Circular Chart - Various radius pie chart](images/pie-and-donut/blazor-3d-circular-chart-various-radius-pie-chart.webp)
+![3D pie chart with a different radius for each slice](images/pie-and-donut/blazor-3d-circular-chart-various-radius-pie-chart.webp)
 
-## 3D Doughnut Chart
+## 3D doughnut chart
 
-To render a 3D Doughnut Chart, set the `InnerRadius` property of the series to a value greater than `0%`. Use the `Radius` property along with `InnerRadius` to control the thickness of the ring.
+To render a 3D doughnut chart, set the `InnerRadius` property of the series to a value greater than `0%`. Use `Radius` together with `InnerRadius` to control the thickness of the ring.
 
 ```cshtml
 @using Syncfusion.Blazor.Chart3D
@@ -123,10 +125,10 @@ To render a 3D Doughnut Chart, set the `InnerRadius` property of the series to a
 @code {
     public class MarketShare
     {
-        public string Brand { get; set; }
+        public string Brand { get; set; } = string.Empty;
         public double Share { get; set; }
     }
-    public List<MarketShare> MarketShareData = new List<MarketShare>
+    private List<MarketShare> MarketShareData = new List<MarketShare>
     {
         new MarketShare { Brand = "Samsung", Share = 24 },
         new MarketShare { Brand = "Apple", Share = 20 },
@@ -138,11 +140,11 @@ To render a 3D Doughnut Chart, set the `InnerRadius` property of the series to a
 }
 ```
 
-![Blazor 3D Circular Chart - 3D Doughnut Chart](images/pie-and-donut/blazor-3d-circular-chart-3d-doughnut-chart.webp)
+![3D doughnut chart of smartphone market share](images/pie-and-donut/blazor-3d-circular-chart-3d-doughnut-chart.webp)
 
 ## Start and end angle
 
-By default, the series is rendered as a full circle from `0` to `360` degrees. The `StartAngle` and `EndAngle` properties of the series can be used to render a semi-circular or partial 3D Pie and Doughnut Chart.
+By default, the series is rendered as a full circle from `0` to `360` degrees. The `StartAngle` and `EndAngle` properties of the series can be used to render a semi-circular or partial pie or doughnut chart.
 
 ```cshtml
 @using Syncfusion.Blazor.Chart3D
@@ -155,10 +157,10 @@ By default, the series is rendered as a full circle from `0` to `360` degrees. T
 @code {
     public class MarketShare
     {
-        public string Brand { get; set; }
+        public string Brand { get; set; } = string.Empty;
         public double Share { get; set; }
     }
-    public List<MarketShare> MarketShareData = new List<MarketShare>
+    private List<MarketShare> MarketShareData = new List<MarketShare>
     {
         new MarketShare { Brand = "Samsung", Share = 24 },
         new MarketShare { Brand = "Apple", Share = 20 },
@@ -170,7 +172,7 @@ By default, the series is rendered as a full circle from `0` to `360` degrees. T
 }
 ```
 
-![Blazor 3D Circular Chart - Start and end angle](images/pie-and-donut/blazor-3d-circular-chart-start-and-end-angle.webp)
+![3D semi-circular doughnut chart using start and end angles](images/pie-and-donut/blazor-3d-circular-chart-start-and-end-angle.webp)
 
 ## Point color mapping
 
@@ -187,11 +189,11 @@ The fill color of each slice can be mapped from the data source by using the `Po
 @code {
     public class MarketShare
     {
-        public string Brand { get; set; }
+        public string Brand { get; set; } = string.Empty;
         public double Share { get; set; }
-        public string Fill { get; set; }
+        public string Fill { get; set; } = string.Empty;
     }
-    public List<MarketShare> MarketShareData = new List<MarketShare>
+    private List<MarketShare> MarketShareData = new List<MarketShare>
     {
         new MarketShare { Brand = "Samsung", Share = 24, Fill = "#498fff" },
         new MarketShare { Brand = "Apple", Share = 20, Fill = "#ffa060" },
@@ -203,15 +205,14 @@ The fill color of each slice can be mapped from the data source by using the `Po
 }
 ```
 
-![Blazor 3D Circular Chart - Point color mapping](images/pie-and-donut/blazor-3d-circular-chart-point-color-mapping.webp)
+![3D pie chart with slice colors mapped from the data](images/pie-and-donut/blazor-3d-circular-chart-point-color-mapping.webp)
 
 ## Series visibility and opacity
 
-Use the following properties of `CircularChart3DSeries` to control how the series is drawn:
+Use the following properties of the series to control how it is drawn:
 
 * `Visible`: Shows or hides the series. The default value is `true`. Only the first series whose `Visible` is `true` is drawn and shown in the legend.
 * `Opacity`: Specifies the opacity of the slices, from `0` (transparent) to `1` (opaque). The default value is `1`.
-* `ExplodeAll`: Explodes all the slices of the series. The type is `bool` and the default value is `false`. It requires `Explode` to be `true`.
 
 ```cshtml
 @using Syncfusion.Blazor.Chart3D
@@ -224,10 +225,10 @@ Use the following properties of `CircularChart3DSeries` to control how the serie
 @code {
     public class MarketShare
     {
-        public string Brand { get; set; }
+        public string Brand { get; set; } = string.Empty;
         public double Share { get; set; }
     }
-    public List<MarketShare> MarketShareData = new List<MarketShare>
+    private List<MarketShare> MarketShareData = new List<MarketShare>
     {
         new MarketShare { Brand = "Samsung", Share = 24 },
         new MarketShare { Brand = "Apple", Share = 20 },
@@ -238,10 +239,11 @@ Use the following properties of `CircularChart3DSeries` to control how the serie
     };
 }
 ```
-![Blazor 3D Circular Chart - Series Opacity](images/pie-and-donut/blazor-3d-circular-chart-series-opacity.webp)
+
+![3D pie chart with semi-transparent slices](images/pie-and-donut/blazor-3d-circular-chart-series-opacity.webp)
 
 ## See also
 
 * [Appearance](./appearance)
 * [Empty points](./empty-points)
-* [Getting started with Blazor Web App](./getting-started-with-web-app)
+* [Data label](./data-label)

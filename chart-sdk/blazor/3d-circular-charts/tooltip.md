@@ -1,7 +1,7 @@
 ---
 layout: post
-title: Blazor 3D Circular Chart Tooltip Examples | Syncfusion®
-description: Learn how to enable and customize tooltips in the Blazor 3D Circular Chart, including format, header, text mapping, animation, styling, and templates.
+title: Blazor 3D Circular Chart Tooltip | Syncfusion®
+description: Enable and customize tooltips in the Blazor 3D Circular Chart, including format, header, text mapping, animation, styling, and templates.
 platform: chart-sdk
 control: 3D Circular Chart
 documentation: ug
@@ -34,10 +34,10 @@ Set the `Enable` property of `CircularChart3DTooltipSettings` to `true` to displ
 @code {
     public class TrafficSource
     {
-        public string Source { get; set; }
+        public string Source { get; set; } = string.Empty;
         public double Visits { get; set; }
     }
-    public List<TrafficSource> TrafficData = new List<TrafficSource>
+    private List<TrafficSource> TrafficData = new List<TrafficSource>
     {
         new TrafficSource { Source = "Organic Search", Visits = 45 },
         new TrafficSource { Source = "Direct", Visits = 25 },
@@ -48,7 +48,7 @@ Set the `Enable` property of `CircularChart3DTooltipSettings` to `true` to displ
 }
 ```
 
-![Blazor 3D Circular Chart - Enabling tooltips](images/tooltip/blazor-3d-circular-chart-enabling-tooltips.webp)
+![3D circular chart with a tooltip on a hovered slice](images/tooltip/blazor-3d-circular-chart-enabling-tooltips.webp)
 
 ## Tooltip formatting and header
 
@@ -77,10 +77,10 @@ The `Format` property customizes the tooltip content by using the following toke
 @code {
     public class TrafficSource
     {
-        public string Source { get; set; }
+        public string Source { get; set; } = string.Empty;
         public double Visits { get; set; }
     }
-    public List<TrafficSource> TrafficData = new List<TrafficSource>
+    private List<TrafficSource> TrafficData = new List<TrafficSource>
     {
         new TrafficSource { Source = "Organic Search", Visits = 45 },
         new TrafficSource { Source = "Direct", Visits = 25 },
@@ -91,7 +91,7 @@ The `Format` property customizes the tooltip content by using the following toke
 }
 ```
 
-![Blazor 3D Circular Chart - Format](images/tooltip/blazor-3d-circular-chart-format.webp)
+![3D circular chart with a formatted tooltip](images/tooltip/blazor-3d-circular-chart-format.webp)
 
 ### Tooltip text mapping
 
@@ -110,11 +110,11 @@ The `TooltipMappingName` property of `CircularChart3DSeries` maps a property fro
 @code {
     public class TrafficSource
     {
-        public string Source { get; set; }
+        public string Source { get; set; } = string.Empty;
         public double Visits { get; set; }
-        public string Description { get; set; }
+        public string Description { get; set; } = string.Empty;
     }
-    public List<TrafficSource> TrafficData = new List<TrafficSource>
+    private List<TrafficSource> TrafficData = new List<TrafficSource>
     {
         new TrafficSource { Source = "Organic Search", Visits = 45, Description = "Organic Search drives the most visits" },
         new TrafficSource { Source = "Direct", Visits = 25, Description = "Direct visits from typed URLs and bookmarks" },
@@ -125,7 +125,7 @@ The `TooltipMappingName` property of `CircularChart3DSeries` maps a property fro
 }
 ```
 
-![Blazor 3D Circular Chart - Tooltip text mapping](images/tooltip/blazor-3d-circular-chart-tooltip-text-mapping.webp)
+![3D circular chart with a tooltip that shows text from the data](images/tooltip/blazor-3d-circular-chart-tooltip-text-mapping.webp)
 
 ### Header
 
@@ -144,10 +144,10 @@ The `Header` property sets the header text of the tooltip. By default, the serie
 @code {
     public class TrafficSource
     {
-        public string Source { get; set; }
+        public string Source { get; set; } = string.Empty;
         public double Visits { get; set; }
     }
-    public List<TrafficSource> TrafficData = new List<TrafficSource>
+    private List<TrafficSource> TrafficData = new List<TrafficSource>
     {
         new TrafficSource { Source = "Organic Search", Visits = 45 },
         new TrafficSource { Source = "Direct", Visits = 25 },
@@ -158,7 +158,7 @@ The `Header` property sets the header text of the tooltip. By default, the serie
 }
 ```
 
-![Blazor 3D Circular Chart - Header](images/tooltip/blazor-3d-circular-chart-header.webp)
+![3D circular chart with a custom tooltip header](images/tooltip/blazor-3d-circular-chart-header.webp)
 
 ## Tooltip customization and templates
 
@@ -191,10 +191,10 @@ N> The `CircularChart3DTooltipBorder` component can also be used inside `Circula
 @code {
     public class TrafficSource
     {
-        public string Source { get; set; }
+        public string Source { get; set; } = string.Empty;
         public double Visits { get; set; }
     }
-    public List<TrafficSource> TrafficData = new List<TrafficSource>
+    private List<TrafficSource> TrafficData = new List<TrafficSource>
     {
         new TrafficSource { Source = "Organic Search", Visits = 45 },
         new TrafficSource { Source = "Direct", Visits = 25 },
@@ -205,7 +205,7 @@ N> The `CircularChart3DTooltipBorder` component can also be used inside `Circula
 }
 ```
 
-![Blazor 3D Circular Chart - Appearance](images/tooltip/blazor-3d-circular-chart-appearance.webp)
+![3D circular chart with a customized tooltip appearance](images/tooltip/blazor-3d-circular-chart-appearance.webp)
 
 ### Animation
 
@@ -224,10 +224,10 @@ The tooltip moves smoothly between slices when `EnableAnimation` is `true`. The 
 @code {
     public class TrafficSource
     {
-        public string Source { get; set; }
+        public string Source { get; set; } = string.Empty;
         public double Visits { get; set; }
     }
-    public List<TrafficSource> TrafficData = new List<TrafficSource>
+    private List<TrafficSource> TrafficData = new List<TrafficSource>
     {
         new TrafficSource { Source = "Organic Search", Visits = 45 },
         new TrafficSource { Source = "Direct", Visits = 25 },
@@ -237,8 +237,6 @@ The tooltip moves smoothly between slices when `EnableAnimation` is `true`. The 
     };
 }
 ```
-
-![Blazor 3D Circular Chart - Animation](images/tooltip/blazor-3d-circular-chart-animation.gif)
 
 ### Tooltip location
 
@@ -258,10 +256,10 @@ The `CircularChart3DLocation` component is also accepted inside `CircularChart3D
 @code {
     public class TrafficSource
     {
-        public string Source { get; set; }
+        public string Source { get; set; } = string.Empty;
         public double Visits { get; set; }
     }
-    public List<TrafficSource> TrafficData = new List<TrafficSource>
+    private List<TrafficSource> TrafficData = new List<TrafficSource>
     {
         new TrafficSource { Source = "Organic Search", Visits = 45 },
         new TrafficSource { Source = "Direct", Visits = 25 },
@@ -272,7 +270,7 @@ The `CircularChart3DLocation` component is also accepted inside `CircularChart3D
 }
 ```
 
-![Blazor 3D Circular Chart - Tooltip location](images/tooltip/blazor-3d-circular-chart-tooltip-location.webp)
+![3D circular chart with a tooltip at a fixed location](images/tooltip/blazor-3d-circular-chart-tooltip-location.webp)
 
 ### Tooltip template
 
@@ -298,10 +296,10 @@ The `Template` property of `CircularChart3DTooltipSettings` replaces the default
 @code {
     public class TrafficSource
     {
-        public string Source { get; set; }
+        public string Source { get; set; } = string.Empty;
         public double Visits { get; set; }
     }
-    public List<TrafficSource> TrafficData = new List<TrafficSource>
+    private List<TrafficSource> TrafficData = new List<TrafficSource>
     {
         new TrafficSource { Source = "Organic Search", Visits = 45 },
         new TrafficSource { Source = "Direct", Visits = 25 },
@@ -312,7 +310,7 @@ The `Template` property of `CircularChart3DTooltipSettings` replaces the default
 }
 ```
 
-![Blazor 3D Circular Chart - Tooltip template](images/tooltip/blazor-3d-circular-chart-tooltip-template.webp)
+![3D circular chart with a templated tooltip](images/tooltip/blazor-3d-circular-chart-tooltip-template.webp)
 
 ## See also
 
@@ -321,4 +319,3 @@ The `Template` property of `CircularChart3DTooltipSettings` replaces the default
 * [Empty points](./empty-points)
 * [Data label](./data-label)
 * [Legend](./legend)
-* [Getting started with Blazor Web App](./getting-started-with-web-app)
