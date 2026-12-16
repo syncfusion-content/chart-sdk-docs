@@ -13,10 +13,6 @@ appliesto: UI Component Suite, Chart SDK
 
 The legend of the Blazor 3D Circular Chart lists the slices of the series, each with a shape and the text of its point. It helps you identify the slices and interact with them. You can control its visibility, position, and alignment, enable interactions such as toggling and highlighting slices, and customize its title, shapes, text, and surrounding area.
 
-The legend is configured through the `CircularChart3DLegendSettings` child component of `SfCircularChart3D`.
-
-N> **Default values:** `Visible` is `true`, `Position` is `LegendPosition.Auto`, `Alignment` is `Alignment.Center`, `ToggleVisibility` is `true`, `EnableHighlight` is `false`, `AllowPaging` is `true`, `ShapeWidth` and `ShapeHeight` are `10`, `TitlePosition` is `Chart3DLegendTitlePosition.Top`, `TextWrap` is `TextWrap.Normal`, and `TextOverflow` is `LabelOverflow.Ellipse`.
-
 ## Legend visibility and positioning
 
 ### Show or hide the legend
@@ -56,7 +52,7 @@ Set the `Visible` property of `CircularChart3DLegendSettings` to `true` to displ
 
 ![Blazor 3D Circular Chart - Show or hide the legend](images/legend/blazor-3d-circular-chart-show-or-hide-the-legend.webp)
 
-### Legend position
+### Position and alignment
 
 The `Position` property places the legend by using the `LegendPosition` enum. The available values are:
 
@@ -64,79 +60,7 @@ The `Position` property places the legend by using the `LegendPosition` enum. Th
 * `Top`, `Bottom`, `Left`, and `Right` - Places the legend at the specified side of the chart.
 * `Custom` - Places the legend at the coordinates given by the `CircularChart3DLocation` component.
 
-```cshtml
-@using Syncfusion.Blazor
-@using Syncfusion.Blazor.Chart3D
-<SfCircularChart3D Depth="60" Tilt="-40" RotationAngle="40">
-    <CircularChart3DLegendSettings Visible="true" Position="LegendPosition.Bottom"></CircularChart3DLegendSettings>
-    <CircularChart3DSeriesCollection>
-        <CircularChart3DSeries DataSource="@ExpenseData" XName="Category" YName="Amount" Name="Expense">
-        </CircularChart3DSeries>
-    </CircularChart3DSeriesCollection>
-</SfCircularChart3D>
-@code {
-    public class HouseholdExpense
-    {
-        public string Category { get; set; }
-        public double Amount { get; set; }
-    }
-    public List<HouseholdExpense> ExpenseData = new List<HouseholdExpense>
-    {
-        new HouseholdExpense { Category = "Housing", Amount = 32 },
-        new HouseholdExpense { Category = "Food", Amount = 18 },
-        new HouseholdExpense { Category = "Transport", Amount = 14 },
-        new HouseholdExpense { Category = "Healthcare", Amount = 9 },
-        new HouseholdExpense { Category = "Education", Amount = 8 },
-        new HouseholdExpense { Category = "Entertainment", Amount = 7 },
-        new HouseholdExpense { Category = "Savings", Amount = 6 },
-        new HouseholdExpense { Category = "Utilities", Amount = 4 },
-        new HouseholdExpense { Category = "Others", Amount = 2 },
-    };
-}
-```
-
-![Blazor 3D Circular Chart - Legend position](images/legend/blazor-3d-circular-chart-legend-position.webp)
-
-To place the legend at a specific location, set `Position` to `LegendPosition.Custom` and add the `CircularChart3DLocation` component inside `CircularChart3DLegendSettings`. Its `X` and `Y` properties specify the horizontal and vertical position of the legend in pixels. The default value of both properties is `0`.
-
-```cshtml
-@using Syncfusion.Blazor
-@using Syncfusion.Blazor.Chart3D
-<SfCircularChart3D Depth="60" Tilt="-30" RotationAngle="0">
-    <CircularChart3DLegendSettings Visible="true" Position="LegendPosition.Custom">
-        <CircularChart3DLocation X="130" Y="40"></CircularChart3DLocation>
-    </CircularChart3DLegendSettings>
-    <CircularChart3DSeriesCollection>
-        <CircularChart3DSeries DataSource="@ExpenseData" XName="Category" YName="Amount" Name="Expense">
-        </CircularChart3DSeries>
-    </CircularChart3DSeriesCollection>
-</SfCircularChart3D>
-@code {
-    public class HouseholdExpense
-    {
-        public string Category { get; set; }
-        public double Amount { get; set; }
-    }
-    public List<HouseholdExpense> ExpenseData = new List<HouseholdExpense>
-    {
-        new HouseholdExpense { Category = "Housing", Amount = 32 },
-        new HouseholdExpense { Category = "Food", Amount = 18 },
-        new HouseholdExpense { Category = "Transport", Amount = 14 },
-        new HouseholdExpense { Category = "Healthcare", Amount = 9 },
-        new HouseholdExpense { Category = "Education", Amount = 8 },
-    };
-}
-```
-
-![Blazor 3D Circular Chart - Custom legend position](images/legend/blazor-3d-circular-chart-custom-legend-position.webp)
-
-### Legend alignment
-
-The `Alignment` property aligns the legend relative to the chart by using the `Alignment` enum. The available values are:
-
-* `Near` - Aligns the legend to the near (start) edge.
-* `Center` - Aligns the legend to the center. This is the default value.
-* `Far` - Aligns the legend to the far (end) edge.
+The legend can be aligned at near, far or center to the 3D circular chart using the `Alignment` property.
 
 ```cshtml
 @using Syncfusion.Blazor
@@ -167,45 +91,7 @@ The `Alignment` property aligns the legend relative to the chart by using the `A
 
 ![Blazor 3D Circular Chart - Legend alignment](images/legend/blazor-3d-circular-chart-legend-alignment.webp)
 
-## Interactive legend
-
-### Toggle slice visibility
-
-When the `ToggleVisibility` property is `true`, clicking a legend item shows or hides its slice. The remaining visible slices are redistributed to form a complete disc, and their percentages are recalculated. Set the property to `false` to disable this behavior.
-
-```cshtml
-@using Syncfusion.Blazor
-@using Syncfusion.Blazor.Chart3D
-<SfCircularChart3D Depth="70" Tilt="-40" RotationAngle="20">
-    <CircularChart3DLegendSettings Visible="true" ToggleVisibility="true"></CircularChart3DLegendSettings>
-    <CircularChart3DSeriesCollection>
-        <CircularChart3DSeries DataSource="@ExpenseData" XName="Category" YName="Amount" Name="Expense">
-            <CircularChart3DDataLabelSettings Visible="true" Format="${point.x} : ${point.percentage}%" Position="CircularChart3DLabelPosition.Outside"></CircularChart3DDataLabelSettings>
-        </CircularChart3DSeries>
-    </CircularChart3DSeriesCollection>
-</SfCircularChart3D>
-@code {
-    public class HouseholdExpense
-    {
-        public string Category { get; set; }
-        public double Amount { get; set; }
-    }
-    public List<HouseholdExpense> ExpenseData = new List<HouseholdExpense>
-    {
-        new HouseholdExpense { Category = "Housing", Amount = 32 },
-        new HouseholdExpense { Category = "Food", Amount = 18 },
-        new HouseholdExpense { Category = "Transport", Amount = 14 },
-        new HouseholdExpense { Category = "Healthcare", Amount = 9 },
-        new HouseholdExpense { Category = "Education", Amount = 8 },
-        new HouseholdExpense { Category = "Entertainment", Amount = 7 },
-        new HouseholdExpense { Category = "Savings", Amount = 6 },
-        new HouseholdExpense { Category = "Utilities", Amount = 4 },
-        new HouseholdExpense { Category = "Others", Amount = 2 },
-    };
-}
-```
-
-![Blazor 3D Circular Chart - Toggle slice visibility](images/legend/blazor-3d-circular-chart-toggle-slice-visibility.gif)
+## Legend customization
 
 ### Legend paging
 
@@ -375,7 +261,7 @@ The `ShapeWidth` and `ShapeHeight` properties set the size of the legend shape i
 
 ![Blazor 3D Circular Chart - Shape size](images/legend/blazor-3d-circular-chart-shape-size.webp)
 
-### Text wrap and overflow
+### Legend text wrap
 
 The `TextWrap` property wraps long legend text, and the `TextOverflow` property specifies whether text that still exceeds the available width is shortened by using the `LabelOverflow` enum. The default value is `LabelOverflow.Ellipse`. The available values are:
 
@@ -428,7 +314,8 @@ N> The `CircularChart3DLegendBorder` component can also be used inside `Circular
 @using Syncfusion.Blazor.Chart3D
 <SfCircularChart3D Depth="70" Tilt="-35" RotationAngle="30">
     <CircularChart3DLegendSettings Visible="true" Position="LegendPosition.Right" Background="#f0f4ff" Opacity="0.9" Padding="10" ItemPadding="14">
-        <CircularChart3DBorder Color="#498fff" Width="1"></CircularChart3DBorder>
+        <CircularChart3DLegendBorder Color="#498fff" Width="1"></CircularChart3DLegendBorder>
+        <CircularChart3DLegendTextStyle Size="16px" Color="#333333" FontWeight="600" FontFamily="Segoe UI" FontStyle="Italic"></CircularChart3DLegendTextStyle>
         <CircularChart3DLegendMargin Left="10" Right="10" Top="10" Bottom="10"></CircularChart3DLegendMargin>
     </CircularChart3DLegendSettings>
     <CircularChart3DSeriesCollection>
@@ -495,45 +382,6 @@ The `Reverse` property reverses the order of the legend items, and the `IsInvers
 ```
 
 ![Blazor 3D Circular Chart - Legend item order](images/legend/blazor-3d-circular-chart-legend-item-order.webp)
-
-### Legend text style
-
-The `CircularChart3DLegendTextStyle` component customizes the legend item text through the `Size`, `Color`, `FontFamily`, `FontWeight`, `FontStyle`, and `Opacity` properties.
-
-```cshtml
-@using Syncfusion.Blazor
-@using Syncfusion.Blazor.Chart3D
-<SfCircularChart3D Depth="55" Tilt="-35" RotationAngle="20">
-    <CircularChart3DLegendSettings Visible="true">
-        <CircularChart3DLegendTextStyle Size="14px" Color="#333333" FontWeight="600" FontFamily="Segoe UI"></CircularChart3DLegendTextStyle>
-    </CircularChart3DLegendSettings>
-    <CircularChart3DSeriesCollection>
-        <CircularChart3DSeries DataSource="@ExpenseData" XName="Category" YName="Amount" Name="Expense">
-        </CircularChart3DSeries>
-    </CircularChart3DSeriesCollection>
-</SfCircularChart3D>
-@code {
-    public class HouseholdExpense
-    {
-        public string Category { get; set; }
-        public double Amount { get; set; }
-    }
-    public List<HouseholdExpense> ExpenseData = new List<HouseholdExpense>
-    {
-        new HouseholdExpense { Category = "Housing", Amount = 32 },
-        new HouseholdExpense { Category = "Food", Amount = 18 },
-        new HouseholdExpense { Category = "Transport", Amount = 14 },
-        new HouseholdExpense { Category = "Healthcare", Amount = 9 },
-        new HouseholdExpense { Category = "Education", Amount = 8 },
-        new HouseholdExpense { Category = "Entertainment", Amount = 7 },
-        new HouseholdExpense { Category = "Savings", Amount = 6 },
-        new HouseholdExpense { Category = "Utilities", Amount = 4 },
-        new HouseholdExpense { Category = "Others", Amount = 2 },
-    };
-}
-```
-
-![Blazor 3D Circular Chart - Legend text style](images/legend/blazor-3d-circular-chart-legend-text-style.webp)
 
 ## See also
 

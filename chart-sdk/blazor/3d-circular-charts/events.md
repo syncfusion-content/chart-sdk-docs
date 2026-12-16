@@ -33,13 +33,7 @@ Event Name | Argument Type
 
 ### Loaded
 
-The `Loaded` event is raised after the chart completes its initial rendering. Use it to run logic that depends on the chart being available.
-
-The `CircularChart3DLoadedEventArgs` provides the following properties:
-
-* `Chart`: The `SfCircularChart3D` instance.
-* `Theme`: The theme applied to the chart.
-* `Name`: The name of the event.
+The `Loaded` event is raised after the chart completes its initial rendering.
 
 ```cshtml
 @using Syncfusion.Blazor
@@ -214,8 +208,6 @@ The `CircularChart3DPointRenderEventArgs` provides the following properties:
 }
 ```
 
-![Blazor 3D Circular Chart - PointRendering](images/events/blazor-3d-circular-chart-pointrendering.webp)
-
 ### DataLabelRendering
 
 The `DataLabelRendering` event is raised before each data label is rendered. Use it to change the label text and its style, or to cancel the label.
@@ -265,8 +257,6 @@ The `CircularChart3DDataLabelRenderEventArgs` provides the following properties:
 }
 ```
 
-![Blazor 3D Circular Chart - DataLabelRendering](images/events/blazor-3d-circular-chart-datalabelrendering.webp)
-
 ### TooltipRendering
 
 The `TooltipRendering` event is raised before the tooltip is displayed. Use it to change the header and text of the tooltip or its text style.
@@ -315,8 +305,6 @@ The `CircularChart3DTooltipRenderEventArgs` provides the following properties:
     };
 }
 ```
-
-![Blazor 3D Circular Chart - TooltipRendering](images/events/blazor-3d-circular-chart-tooltiprendering.webp)
 
 ### LegendItemRendering
 
@@ -369,8 +357,6 @@ The `CircularChart3DLegendRenderEventArgs` provides the following properties:
     };
 }
 ```
-
-![Blazor 3D Circular Chart - LegendItemRendering](images/events/blazor-3d-circular-chart-legenditemrendering.webp)
 
 ## Interaction and export events
 
@@ -635,27 +621,6 @@ The `PrintCompleted` event is raised after the chart is printed by the `PrintAsy
     };
 }
 ```
-
-## Point information
-
-The `Point` property of the event arguments is a `CircularChart3DPointInfo` object. The data label and tooltip templates also receive it as `context`. It provides the following read-only properties:
-
-* `X`: The x value (category) of the point.
-* `Y`: The y value of the point. It is `null` for empty points.
-* `Index`: The zero-based index of the point in the data source.
-* `SeriesIndex`: The index of the series that owns the point.
-* `Percentage`: The percentage of the point relative to the sum of the visible points.
-* `StartAngle`: The start angle of the slice, in degrees, measured clockwise from 3 o'clock.
-* `EndAngle`: The end angle of the slice, in degrees, measured clockwise from 3 o'clock.
-* `MidAngle`: The mid angle of the slice, in degrees, measured clockwise from 3 o'clock.
-* `Degree`: The angular span of the slice, in degrees.
-* `Color`: The fill color of the point.
-* `Tooltip`: The tooltip text mapped through the `TooltipMappingName` property of the series.
-* `Label`: The data label text of the point.
-* `Visible`: Indicates whether the point is visible, that is, not hidden through the legend and not a gap.
-* `IsEmpty`: Indicates whether the point is an empty point.
-* `IsExploded`: Indicates whether the point is exploded.
-* `Data`: The source data item of the point.
 
 ## See also
 

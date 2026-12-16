@@ -43,38 +43,6 @@ The 3D Pie Chart is used to represent numeric proportional data in divided slice
 
 ![Blazor 3D Circular Chart - 3D Pie Chart](images/pie-and-donut/blazor-3d-circular-chart-3d-pie-chart.webp)
 
-## Radius customization
-
-The radius of the series is set to `80%` of its size (minimum of chart width and height) by default. The `Radius` property of the series can be used to customize the radius of the chart. The value can be given either in percentage, for example `"80%"`, or in pixels, for example `"180px"`.
-
-```cshtml
-@using Syncfusion.Blazor.Chart3D
-<SfCircularChart3D Depth="40" Tilt="-40" RotationAngle="45">
-    <CircularChart3DSeriesCollection>
-        <CircularChart3DSeries DataSource="@MarketShareData" XName="Brand" YName="Share" Name="Share" Radius="100%">
-        </CircularChart3DSeries>
-    </CircularChart3DSeriesCollection>
-</SfCircularChart3D>
-@code {
-    public class MarketShare
-    {
-        public string Brand { get; set; }
-        public double Share { get; set; }
-    }
-    public List<MarketShare> MarketShareData = new List<MarketShare>
-    {
-        new MarketShare { Brand = "Samsung", Share = 24 },
-        new MarketShare { Brand = "Apple", Share = 20 },
-        new MarketShare { Brand = "Xiaomi", Share = 14 },
-        new MarketShare { Brand = "Oppo", Share = 10 },
-        new MarketShare { Brand = "Vivo", Share = 9 },
-        new MarketShare { Brand = "Others", Share = 23 },
-    };
-}
-```
-
-![Blazor 3D Circular Chart - Radius customization](images/pie-and-donut/blazor-3d-circular-chart-radius-customization.webp)
-
 ## Various radius pie chart
 
 You can assign different radii to each slice of the pie by fetching the radius from the data source and mapping it to the `Radius` property of the `CircularChart3DSeries`.
@@ -204,41 +172,6 @@ The fill color of each slice can be mapped from the data source by using the `Po
 ```
 
 ![Blazor 3D Circular Chart - Point color mapping](images/pie-and-donut/blazor-3d-circular-chart-point-color-mapping.webp)
-
-## Series visibility and opacity
-
-Use the following properties of `CircularChart3DSeries` to control how the series is drawn:
-
-* `Visible`: Shows or hides the series. The default value is `true`. Only the first series whose `Visible` is `true` is drawn and shown in the legend.
-* `Opacity`: Specifies the opacity of the slices, from `0` (transparent) to `1` (opaque). The default value is `1`.
-* `ExplodeAll`: Explodes all the slices of the series. The type is `bool` and the default value is `false`. It requires `Explode` to be `true`.
-
-```cshtml
-@using Syncfusion.Blazor.Chart3D
-<SfCircularChart3D Depth="80" Tilt="-45">
-    <CircularChart3DSeriesCollection>
-        <CircularChart3DSeries DataSource="@MarketShareData" XName="Brand" YName="Share" Name="Share" Opacity="0.7">
-        </CircularChart3DSeries>
-    </CircularChart3DSeriesCollection>
-</SfCircularChart3D>
-@code {
-    public class MarketShare
-    {
-        public string Brand { get; set; }
-        public double Share { get; set; }
-    }
-    public List<MarketShare> MarketShareData = new List<MarketShare>
-    {
-        new MarketShare { Brand = "Samsung", Share = 24 },
-        new MarketShare { Brand = "Apple", Share = 20 },
-        new MarketShare { Brand = "Xiaomi", Share = 14 },
-        new MarketShare { Brand = "Oppo", Share = 10 },
-        new MarketShare { Brand = "Vivo", Share = 9 },
-        new MarketShare { Brand = "Others", Share = 23 },
-    };
-}
-```
-![Blazor 3D Circular Chart - Series Opacity](images/pie-and-donut/blazor-3d-circular-chart-series-opacity.webp)
 
 ## See also
 

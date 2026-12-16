@@ -170,7 +170,7 @@ Open a Razor file located in the **~/Pages/*.razor** (for example, **Home.razor*
         <CircularChart3DSeries DataSource="@BrowserShareData" XName="X" YName="Y">
         </CircularChart3DSeries>
     </CircularChart3DSeriesCollection>
-    <CircularChart3DLegendSettings Visible="true" Position="LegendPosition.Right" />
+    <CircularChart3DLegendSettings Visible="true" Position="LegendPosition.Bottom" />
 </SfCircularChart3D>
 
 @code {
