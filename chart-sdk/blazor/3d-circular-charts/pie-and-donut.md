@@ -1,23 +1,25 @@
 ---
 layout: post
 title: Blazor 3D Circular Chart Pie and Doughnut | Syncfusion®
-description: Create a Blazor 3D pie or doughnut chart and customize the radius, slice radius, start and end angles, point colors, and opacity.
+description: Create a Blazor 3D pie or doughnut chart and customize the radius, slice radius, start and end angles, and point colors.
 platform: chart-sdk
 control: 3D Circular Chart
 documentation: ug
-keywords: Blazor 3D pie chart, Blazor 3D doughnut chart, SfCircularChart3D, Blazor 3D Circular Chart, semi-circular 3D chart, Syncfusion Blazor Charts
+keywords: Blazor 3D pie chart, Blazor 3D doughnut chart, Blazor 3D donut chart, SfCircularChart3D, Blazor 3D Circular Chart, semi-circular 3D chart, Syncfusion Blazor Charts
 appliesto: UI Component Suite, Chart SDK
 ---
 
 # Blazor 3D Circular Chart Pie and Doughnut
 
-The Blazor 3D Circular Chart shows proportional data as pie or doughnut slices that have depth. This page explains how to create each type and customize its size, angle, and colors.
+The Blazor 3D Circular Chart shows proportional data as pie or doughnut slices that have depth. Each slice represents one data point. This page explains how to create each type and customize its size, angle, and colors.
 
 ## 3D pie chart
 
 A 3D pie chart shows proportional data as slices that have depth. The [CircularChart3DSeries](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DSeries.html) renders a pie chart by default because the default `InnerRadius` is `0%`.
 
-```cshtml
+{% tabs %}
+{% highlight razor tabtitle="Home.razor" %}
+
 @using Syncfusion.Blazor.Chart3D
 <SfCircularChart3D Depth="60" Tilt="-35" RotationAngle="20">
     <CircularChart3DSeriesCollection>
@@ -41,7 +43,9 @@ A 3D pie chart shows proportional data as slices that have depth. The [CircularC
         new MarketShare { Brand = "Others", Share = 23 },
     };
 }
-```
+
+{% endhighlight %}
+{% endtabs %}
 
 ![3D pie chart of smartphone market share](images/pie-and-donut/blazor-3d-circular-chart-3d-pie-chart.webp)
 
@@ -49,7 +53,9 @@ A 3D pie chart shows proportional data as slices that have depth. The [CircularC
 
 To give each slice its own radius, set the `Radius` property of the series to the name of a numeric field in the data source. The slice with the largest value fills the series radius, and the other slices are scaled in proportion to it. The values have no unit, so only their ratio matters.
 
-```cshtml
+{% tabs %}
+{% highlight razor tabtitle="Home.razor" %}
+
 @using Syncfusion.Blazor.Chart3D
 <SfCircularChart3D Depth="50" Tilt="-30" RotationAngle="10">
     <CircularChart3DSeriesCollection>
@@ -74,7 +80,9 @@ To give each slice its own radius, set the `Radius` property of the series to th
         new MarketShare { Brand = "Others", Share = 23, Radius = 125 },
     };
 }
-```
+
+{% endhighlight %}
+{% endtabs %}
 
 ![3D pie chart with a different radius for each slice](images/pie-and-donut/blazor-3d-circular-chart-various-radius-pie-chart.webp)
 
@@ -82,7 +90,9 @@ To give each slice its own radius, set the `Radius` property of the series to th
 
 To render a 3D doughnut chart, set the `InnerRadius` property of the series to a value greater than `0%`. Use `Radius` together with `InnerRadius` to control the thickness of the ring.
 
-```cshtml
+{% tabs %}
+{% highlight razor tabtitle="Home.razor" %}
+
 @using Syncfusion.Blazor.Chart3D
 <SfCircularChart3D Depth="70" Tilt="-40" RotationAngle="30">
     <CircularChart3DSeriesCollection>
@@ -106,7 +116,9 @@ To render a 3D doughnut chart, set the `InnerRadius` property of the series to a
         new MarketShare { Brand = "Others", Share = 23 },
     };
 }
-```
+
+{% endhighlight %}
+{% endtabs %}
 
 ![3D doughnut chart of smartphone market share](images/pie-and-donut/blazor-3d-circular-chart-3d-doughnut-chart.webp)
 
@@ -114,7 +126,9 @@ To render a 3D doughnut chart, set the `InnerRadius` property of the series to a
 
 By default, the series is rendered as a full circle from `0` to `360` degrees. The `StartAngle` and `EndAngle` properties of the series can be used to render a semi-circular or partial pie or doughnut chart.
 
-```cshtml
+{% tabs %}
+{% highlight razor tabtitle="Home.razor" %}
+
 @using Syncfusion.Blazor.Chart3D
 <SfCircularChart3D Depth="60" Tilt="-45" RotationAngle="0">
     <CircularChart3DSeriesCollection>
@@ -138,7 +152,9 @@ By default, the series is rendered as a full circle from `0` to `360` degrees. T
         new MarketShare { Brand = "Others", Share = 23 },
     };
 }
-```
+
+{% endhighlight %}
+{% endtabs %}
 
 ![3D semi-circular doughnut chart using start and end angles](images/pie-and-donut/blazor-3d-circular-chart-start-and-end-angle.webp)
 
@@ -146,7 +162,9 @@ By default, the series is rendered as a full circle from `0` to `360` degrees. T
 
 The fill color of each slice can be mapped from the data source by using the `PointColorMapping` property of the series. Specify the name of the data source property that holds the color value.
 
-```cshtml
+{% tabs %}
+{% highlight razor tabtitle="Home.razor" %}
+
 @using Syncfusion.Blazor.Chart3D
 <SfCircularChart3D Depth="50" Tilt="-30" RotationAngle="60">
     <CircularChart3DSeriesCollection>
@@ -171,7 +189,9 @@ The fill color of each slice can be mapped from the data source by using the `Po
         new MarketShare { Brand = "Others", Share = 23, Fill = "#f2c94c" },
     };
 }
-```
+
+{% endhighlight %}
+{% endtabs %}
 
 ![3D pie chart with slice colors mapped from the data](images/pie-and-donut/blazor-3d-circular-chart-point-color-mapping.webp)
 

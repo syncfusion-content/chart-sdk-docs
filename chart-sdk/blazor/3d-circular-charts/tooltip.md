@@ -15,9 +15,11 @@ The tooltip of the Blazor 3D Circular Chart displays information about a slice w
 
 ## Default tooltip
 
-By default, tooltip is not visible. Set the `Enable` property of `CircularChart3DTooltipSettings` to `true` to display the tooltip when you hover over a slice.
+By default, the tooltip is hidden. Set the `Enable` property of `CircularChart3DTooltipSettings` to `true` to display the tooltip when you hover over a slice.
 
-```cshtml
+{% tabs %}
+{% highlight razor tabtitle="Home.razor" %}
+
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
 <SfCircularChart3D Depth="60" Tilt="-35" RotationAngle="20">
@@ -42,7 +44,9 @@ By default, tooltip is not visible. Set the `Enable` property of `CircularChart3
         new TrafficSource { Source = "Email", Visits = 5 },
     };
 }
-```
+
+{% endhighlight %}
+{% endtabs %}
 
 ![3D circular chart with a tooltip on a hovered slice](images/tooltip/blazor-3d-circular-chart-enabling-tooltips.webp)
 
@@ -58,7 +62,9 @@ The `Format` property customizes the tooltip content by using the following toke
 | `${point.tooltip}` | Text mapped through the `TooltipMappingName` property of the series. |
 | `${series.name}` | Name of the series. |
 
-```cshtml
+{% tabs %}
+{% highlight razor tabtitle="Home.razor" %}
+
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
 <SfCircularChart3D Depth="60" Tilt="-40" RotationAngle="35">
@@ -83,15 +89,19 @@ The `Format` property customizes the tooltip content by using the following toke
         new TrafficSource { Source = "Email", Visits = 5 },
     };
 }
-```
+
+{% endhighlight %}
+{% endtabs %}
 
 ![3D circular chart with a formatted tooltip](images/tooltip/blazor-3d-circular-chart-format.webp)
 
 ## Customize the appearance of tooltip
 
-The `Fill` and `Border` properties are used to customize the background color and the border of the tooltip respectively. The `CircularChart3DTooltipSettings` is used to customize the tooltip text.
+Use the `Fill` and `Opacity` properties of `CircularChart3DTooltipSettings` to set the background color and transparency of the tooltip. Use the `CircularChart3DBorder` child component to add a border and the `CircularChart3DTooltipTextStyle` child component to style the text. Set `EnableMarker` to show or hide the marker in the tooltip, and set `EnableTextWrap` to wrap long text.
 
-```cshtml
+{% tabs %}
+{% highlight razor tabtitle="Home.razor" %}
+
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
 <SfCircularChart3D Depth="60" Tilt="-30" RotationAngle="40">
@@ -119,15 +129,19 @@ The `Fill` and `Border` properties are used to customize the background color an
         new TrafficSource { Source = "Email", Visits = 5 },
     };
 }
-```
+
+{% endhighlight %}
+{% endtabs %}
 
 ![3D circular chart with a customized tooltip appearance](images/tooltip/blazor-3d-circular-chart-appearance.webp)
 
 ## Fixed tooltip
 
-The `CircularChart3DLocation` component is also accepted inside `CircularChart3DTooltipSettings`. The tooltip is then placed at the `X` and `Y` coordinates, which are specified in pixels. The default value of both properties is `0`.
+Add the `CircularChart3DLocation` component inside `CircularChart3DTooltipSettings` to show the tooltip at a fixed position. The tooltip is then placed at the `X` and `Y` coordinates, which are specified in pixels. The default value of both properties is `0`.
 
-```cshtml
+{% tabs %}
+{% highlight razor tabtitle="Home.razor" %}
+
 @using Syncfusion.Blazor.Chart3D
 <SfCircularChart3D Depth="60" Tilt="-35" RotationAngle="0">
     <CircularChart3DSeriesCollection>
@@ -153,7 +167,9 @@ The `CircularChart3DLocation` component is also accepted inside `CircularChart3D
         new TrafficSource { Source = "Email", Visits = 5 },
     };
 }
-```
+
+{% endhighlight %}
+{% endtabs %}
 
 ![3D circular chart with a tooltip at a fixed location](images/tooltip/blazor-3d-circular-chart-tooltip-location.webp)
 
@@ -161,7 +177,9 @@ The `CircularChart3DLocation` component is also accepted inside `CircularChart3D
 
 The `Template` property of `CircularChart3DTooltipSettings` replaces the default tooltip with custom HTML content. The template receives the point information as `context`, and you can use the `X`, `Y`, and `Percentage` members of the point to build the content.
 
-```cshtml
+{% tabs %}
+{% highlight razor tabtitle="Home.razor" %}
+
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
 <SfCircularChart3D Depth="45" Tilt="-45">
@@ -194,7 +212,9 @@ The `Template` property of `CircularChart3DTooltipSettings` replaces the default
         new TrafficSource { Source = "Email", Visits = 5 },
     };
 }
-```
+
+{% endhighlight %}
+{% endtabs %}
 
 ![3D circular chart with a templated tooltip](images/tooltip/blazor-3d-circular-chart-tooltip-template.webp)
 
@@ -205,3 +225,4 @@ The `Template` property of `CircularChart3DTooltipSettings` replaces the default
 * [Empty points](./working-with-data#empty-points)
 * [Data label](./data-label)
 * [Legend](./legend)
+* [Blazor 3D Chart tooltip](../3d-charts/tool-tip)

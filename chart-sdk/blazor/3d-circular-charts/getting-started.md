@@ -1,7 +1,7 @@
 ---
 layout: post
-title: Blazor 3D Circular Chart Getting Started (Server App) | Syncfusion®
-description: Create a Blazor Web App with Server interactivity, install Syncfusion.Blazor.Chart3D, and render your first 3D pie or doughnut chart with step-by-step code.
+title: Blazor 3D Circular Chart Getting Started (Server) | Syncfusion®
+description: Create a Blazor Web App with Server interactivity, install Syncfusion.Blazor.Chart3D, and render your first 3D pie or doughnut chart.
 platform: chart-sdk
 control: 3D Circular Chart
 documentation: ug
@@ -10,6 +10,8 @@ appliesto: UI Component Suite, Chart SDK
 ---
 
 # Getting Started with Blazor 3D Circular Chart in a Server App
+
+In this guide, you build a 3D pie chart of browser market share with a title, legend, data labels, and tooltip.
 
 This section explains how to add the Blazor 3D Circular Chart to a Blazor Web App with the Server interactivity mode by using [Visual Studio](https://visualstudio.microsoft.com/vs/), [Visual Studio Code](https://code.visualstudio.com/), or the [.NET CLI](https://learn.microsoft.com/en-us/dotnet/core/tools/).
 
@@ -70,7 +72,7 @@ Install the [Syncfusion.Blazor.Chart3D](https://www.nuget.org/packages/Syncfusio
 {% tabcontent Visual Studio %}
 
 1. Go to *Tools → NuGet Package Manager → Manage NuGet Packages for Solution*.
-2. Search the required NuGet package (`Syncfusion.Blazor.Chart3D`) and install it.
+2. Search for the `Syncfusion.Blazor.Chart3D` NuGet package and install it.
 
 Alternatively, you can install the same package using the Package Manager Console with the following command.
 
@@ -244,7 +246,7 @@ To bind data, assign a collection to the `DataSource` property of `CircularChart
 {% endhighlight %}
 {% endtabs %}
 
-## Add the 3D Circular Chart title
+## Add a title
 
 Use the `Title` property to add a title that describes the plotted data.
 
@@ -281,7 +283,7 @@ Use the `Title` property to add a title that describes the plotted data.
 {% endhighlight %}
 {% endtabs %}
 
-## Enable legend
+## Enable the legend
 
 Set the `Visible` property of `CircularChart3DLegendSettings` to **true** to show the legend. Use `Position` to place it at the `Left`, `Right`, `Top`, `Bottom`, or `Auto` position.
 
@@ -319,7 +321,7 @@ Set the `Visible` property of `CircularChart3DLegendSettings` to **true** to sho
 {% endhighlight %}
 {% endtabs %}
 
-## Add data label
+## Add a data label
 
 Set the `Visible` property of `CircularChart3DDataLabelSettings` to **true** to show the value of each slice.
 
@@ -404,3 +406,4 @@ Set the `Enable` property of `CircularChart3DTooltipSettings` to **true** to sho
 
 * [Getting started with Blazor WebAssembly App](https://blazor.syncfusion.com/documentation/getting-started/blazor-webassembly-app)
 * [Getting started with Blazor Web App](https://blazor.syncfusion.com/documentation/getting-started/blazor-web-app)
+* [Getting started with the Blazor 3D Chart](../3d-charts/getting-started)
