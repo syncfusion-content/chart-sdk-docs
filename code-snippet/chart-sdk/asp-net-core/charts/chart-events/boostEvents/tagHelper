@@ -1,0 +1,27 @@
+<ejs-chart id="container" boostStateChanged="onBoostStateChanged" boostFallback="onBoostFallback" loaded="onChartLoaded">
+    <e-chart-boostsettings enable="true"></e-chart-boostsettings>
+    <e-chart-primaryxaxis valueType="@Syncfusion.EJ2.Charts.ValueType.Double"></e-chart-primaryxaxis>
+    <e-chart-primaryyaxis valueType="@Syncfusion.EJ2.Charts.ValueType.Double"></e-chart-primaryyaxis>
+    <e-series-collection>
+        <e-series dataSource="ViewBag.dataSource" xName="x" yName="y"
+                  type="@Syncfusion.EJ2.Charts.ChartSeriesType.Line"></e-series>
+    </e-series-collection>
+</ejs-chart>
+<div id="render-time"></div>
+
+<script>
+    var startTime = performance.now();
+    function onBoostStateChanged(args) {
+        console.log('Boost state changed:', args.isBoosted, args.reason);
+    }
+    function onBoostFallback(args) {
+        console.warn('Boost fallback:', args.reason, args.message);
+    }
+    function onChartLoaded(args) {
+        var renderTime = (performance.now() - startTime).toFixed(2);
+        var timeElement = document.getElementById('render-time');
+        if (timeElement) {
+            timeElement.textContent = 'Rendering time of 100000 points using WebGL is: ' + renderTime + ' ms';
+        }
+    }
+</script>
