@@ -291,6 +291,7 @@ npm install @syncfusion/ej2-react-charts axios
 
 Replace the contents of `frontend/src/App.jsx` (or `App.tsx` for TypeScript):
 
+{% raw %}
 ```
 import React, { useEffect, useState } from 'react';
 import axios from 'axios';
@@ -360,6 +361,7 @@ function App() {
 
 export default App;
 ```
+{% endraw %}
 
 Key points:
 
