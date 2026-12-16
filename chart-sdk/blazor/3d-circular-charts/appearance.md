@@ -355,7 +355,7 @@ Slices can be moved outward from the center to emphasize them. Configure this be
 }
 ```
 
-![Blazor 3D Circular Chart - Slice explosion](images/appearance/blazor-3d-circular-chart-slice-explosion.webp)
+![Blazor 3D Circular Chart - Slice explosion](images/appearance/blazor-3d-circular-chart-slice-explosion.gif)
 
 ## Animation
 

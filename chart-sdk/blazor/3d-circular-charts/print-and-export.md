@@ -189,8 +189,6 @@ Pass `ExportType.XLSX` or `ExportType.CSV` to export the data of the chart as a 
 }
 ```
 
-![Blazor 3D Circular Chart - Excel and CSV](images/print-and-export/blazor-3d-circular-chart-excel-and-csv.webp)
-
 ### Allow download and Base64 output
 
 By default, the exported file is downloaded by the browser. Set `allowDownload` to `false` to skip the download prompt, and set `isBase64` to `true` to receive the content as a Base64 string. Handle the `ExportCompleted` event to read the result, which is available in the `DataUrl` and `Base64` properties of `CircularChart3DExportedEventArgs`.
@@ -232,8 +230,6 @@ By default, the exported file is downloaded by the browser. Set `allowDownload` 
     };
 }
 ```
-
-![Blazor 3D Circular Chart - Base64 export without download](images/print-and-export/blazor-3d-circular-chart-allow-download-and-base64-output.webp)
 
 N> The `ExportCompleted` and `PrintCompleted` events are described on the [Events](./events#interaction-and-export-events) page.
 
