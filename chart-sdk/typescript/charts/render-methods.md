@@ -15,8 +15,9 @@ The Chart supports the following rendering methods:
 
 - SVG
 - Canvas
+- WebGL
 
-SVG is the default rendering method. Use Canvas when the application needs to plot a large number of data points or perform high-frequency live updates.
+SVG is the default rendering method. Use Canvas when the application needs to plot a large number of data points or perform high-frequency live updates. Use WebGL to render large Cartesian datasets on the GPU for high-performance rendering.
 
 ## SVG
 
@@ -68,20 +69,59 @@ var chart = new ej.charts.Chart({
 
 > **Note:** Canvas rendering can improve performance for large datasets and frequent updates, but it can limit features that depend on individual SVG elements.
 
-## SVG and Canvas comparison
+## WebGL
 
-| Feature | SVG | Canvas |
-|---|---|---|
-| Default rendering method | Yes | No |
-| Series animation | Supported | Not supported |
-| Large dataset performance | Moderate | High |
-| High-frequency updates | Moderate | High |
-| Print and export quality | High | Moderate for very large canvases |
-| Accessibility | Full | Limited |
+WebGL rendering draws large Cartesian chart series on the GPU using a WebGL canvas layered above the SVG elements, while axes, grid lines, legends, titles, and tooltips remain in SVG.
+
+To use WebGL rendering, inject the `Boost` module and set [`boostSettings.enable`](https://ej2.syncfusion.com/documentation/api/chart/chartmodel#boostsettings) to `true`.
+
+```ts
+import { Chart, LineSeries, Boost } from '@syncfusion/ej2-charts';
+
+Chart.Inject(LineSeries, Boost);
+
+let chartData: { x: number; y: number }[] = [];
+for (let i = 0; i < 100000; i++) {
+    chartData.push({ x: i, y: Math.random() * 100 });
+}
+
+let chart: Chart = new Chart({
+    boostSettings: {
+        enable: true
+    },
+    primaryXAxis: {
+        valueType: 'Double'
+    },
+    primaryYAxis: {
+        valueType: 'Double'
+    },
+    series: [{
+        dataSource: chartData,
+        xName: 'x',
+        yName: 'y',
+        type: 'Line'
+    }],
+    title: 'WebGL Rendering'
+}, '#element');
+```
+
+For full configuration options, see [WebGL Boost in TypeScript Charts](./webgl-boost).
+
+## SVG, Canvas, and WebGL comparison
+
+| Feature | SVG | Canvas | WebGL |
+|---|---|---|---|
+| Default rendering method | Yes | No | No |
+| Series animation | Supported | Not supported | Not supported |
+| Large dataset performance | Moderate | High | Very high (GPU) |
+| High-frequency updates | Moderate | High | High |
+| Print and export quality | High | Moderate for very large canvases | High (WebGL content is captured as an image) |
+| Accessibility | Full | Limited | Full for SVG elements |
 
 ## See also
 
-- [Getting started with JavaScript Charts](./getting-started)
-- [Appearance in JavaScript Charts](./appearance)
-- [Print and export in JavaScript Charts](./chart-print)
-- [Feature modules in JavaScript Charts](./feature-modules)
+- [WebGL Boost in TypeScript Charts](./webgl-boost)
+- [Getting started with TypeScript Charts](./getting-started)
+- [Appearance in TypeScript Charts](./appearance)
+- [Print and export in TypeScript Charts](./chart-print)
+- [Feature modules in TypeScript Charts](./feature-modules)

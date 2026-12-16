@@ -1,0 +1,30 @@
+<ejs-chart id="container" load="onChartLoad" loaded="onChartLoaded">
+    <e-chart-boostsettings enable="true"></e-chart-boostsettings>
+    <e-chart-primaryxaxis valueType="@Syncfusion.EJ2.Charts.ValueType.Double"></e-chart-primaryxaxis>
+    <e-chart-primaryyaxis valueType="@Syncfusion.EJ2.Charts.ValueType.Double"></e-chart-primaryyaxis>
+    <e-series-collection>
+        <e-series xName="x" yName="y" type="@Syncfusion.EJ2.Charts.ChartSeriesType.Line"></e-series>
+    </e-series-collection>
+</ejs-chart>
+<div id="render-time"></div>
+
+<script>
+    var count = 100000;
+    var x = new Float64Array(count);
+    var y = new Float64Array(count);
+    for (var i = 0; i < count; i++) {
+        x[i] = i;
+        y[i] = Math.random() * 100;
+    }
+    var startTime = performance.now();
+    function onChartLoad(args) {
+        args.chart.series[0].dataSource = { x: x, y: y };
+    }
+    function onChartLoaded(args) {
+        var renderTime = (performance.now() - startTime).toFixed(2);
+        var timeElement = document.getElementById('render-time');
+        if (timeElement) {
+            timeElement.textContent = 'Rendering time of 100000 points using WebGL is: ' + renderTime + ' ms';
+        }
+    }
+</script>

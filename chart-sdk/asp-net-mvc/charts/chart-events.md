@@ -30,6 +30,7 @@ For a full list of supported ASP.NET MVC and Syncfusion package versions, see th
 | Selection and Drag | `dragComplete`, `selectionComplete` |
 | Mouse Events | `chartMouseDown`, `chartMouseMove`, `chartMouseUp`, `chartMouseLeave`, `chartMouseClick`, `chartDoubleClick` |
 | Life cycle and Layout | `load`, `loaded`, `beforeResize`, `resized`, `beforePrint`, `beforeExport`, `afterExport` |
+| WebGL Boost | `boostStateChanged`, `boostFallback` |
 
 
 ## Animation
@@ -574,6 +575,36 @@ Triggered after a chart export operation completes. Use this event to perform po
 {% endhighlight %}
 {% highlight c# tabtitle="AfterExport.cs" %}
 {% include code-snippet/chart-sdk/asp-net-mvc/charts/chart-events/afterExport/afterExport.cs %}
+{% endhighlight %}
+{% endtabs %}
+
+## WebGL Boost
+
+### boostStateChanged
+Triggered when a series enters or leaves WebGL Boost mode, or when its boost reason changes. To know more about the arguments of this event, refer [`here`](https://help.syncfusion.com/cr/aspnetmvc-js2/Syncfusion.EJ2.Charts.Chart.html#Syncfusion_EJ2_Charts_Chart_BoostStateChanged).
+
+| Property | Type | Description |
+|---|---|---|
+| `name` | `string` | Defines the name of the event. |
+| `series` | `Series` | The series that changed state. |
+| `isBoosted` | `boolean` | Whether the series is drawn with WebGL. |
+| `reason` | `BoostReason` | Reason of the state (`'Threshold'`, `'SeriesThreshold'`, `'BelowThreshold'`, `'UnsupportedFeature'`, `'NoWebGL'`, `'ContextLost'`, `'Disabled'`, or `'GPUMemory'`). |
+
+### boostFallback
+Triggered when WebGL rendering is not possible and the chart falls back to SVG rendering. To know more about the arguments of this event, refer [`here`](https://help.syncfusion.com/cr/aspnetmvc-js2/Syncfusion.EJ2.Charts.Chart.html#Syncfusion_EJ2_Charts_Chart_BoostFallback).
+
+| Property | Type | Description |
+|---|---|---|
+| `name` | `string` | Defines the name of the event. |
+| `reason` | `'NoWebGL' \| 'ContextLost'` | Reason of the fallback. |
+| `message` | `string` | Description of the fallback. |
+
+{% tabs %}
+{% highlight cshtml tabtitle="CSHTML" %}
+{% include code-snippet/chart-sdk/asp-net-mvc/charts/chart-events/boostEvents/razor %}
+{% endhighlight %}
+{% highlight c# tabtitle="BoostEvents.cs" %}
+{% include code-snippet/chart-sdk/asp-net-mvc/charts/chart-events/boostEvents/boostEvents.cs %}
 {% endhighlight %}
 {% endtabs %}
 

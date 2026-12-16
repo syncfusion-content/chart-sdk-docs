@@ -1,0 +1,19 @@
+#controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px 20px;
+    font-family: 'Helvetica Neue', 'Calibri', sans-serif;
+    font-size: 14px;
+    margin-bottom: 16px;
+}
+
+#controls label {
+    align-items: center;
+    display: inline-flex;
+    gap: 6px;
+}
+
+#chart-container {
+    display: block;
+    height: 400px;
+}
