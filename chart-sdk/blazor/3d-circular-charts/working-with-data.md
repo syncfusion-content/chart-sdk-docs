@@ -1,7 +1,7 @@
 ---
 layout: post
-title: Blazor 3D Circular Chart Working with Data Examples | Syncfusion®
-description: Learn how to bind data to the Blazor 3D Circular Chart by using DataSource, SfDataManager, and Query, and how to refresh the chart by using RefreshAsync.
+title: Blazor 3D Circular Chart Working with Data | Syncfusion®
+description: Bind local or remote data to the Blazor 3D Circular Chart by using DataSource, SfDataManager, and Query, and refresh the chart with RefreshAsync.
 platform: chart-sdk
 control: 3D Circular Chart
 documentation: ug
@@ -14,6 +14,7 @@ appliesto: UI Component Suite, Chart SDK
 The Blazor 3D Circular Chart accepts data as a list of objects through the `DataSource` property, or from a remote service through [SfDataManager](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Data.SfDataManager.html) and a `Query`. Each `CircularChart3DSeries` can supply its own data, and `SfCircularChart3D` can supply chart-level data.
 
 It supports the following data binding methods:
+
 * List binding
 * Remote data
 
@@ -34,10 +35,10 @@ An `IEnumerable<object>` object can be assigned to the `DataSource` property of 
 @code {
     public class LandUse
     {
-        public string Type { get; set; }
+        public string Type { get; set; } = string.Empty;
         public double Area { get; set; }
     }
-    public List<LandUse> LandUseData = new List<LandUse>
+    private List<LandUse> LandUseData = new List<LandUse>
     {
         new LandUse { Type = "Cropland", Area = 38 },
         new LandUse { Type = "Pasture", Area = 26 },
@@ -48,8 +49,7 @@ An `IEnumerable<object>` object can be assigned to the `DataSource` property of 
 }
 ```
 
-![Blazor 3D Circular Chart - List binding](images/working-with-data/blazor-3d-circular-chart-list-binding.webp)
-
+![3D circular chart bound to a list of data](images/working-with-data/blazor-3d-circular-chart-list-binding.webp)
 
 ### ExpandoObject binding
 
@@ -81,11 +81,12 @@ The Blazor 3D Circular Chart is a generic component that is strongly bound to a 
     }
 }
 ```
-![Blazor 3D Circular Chart - ExpandoObject binding](images/working-with-data/blazor-3d-circular-chart-expando-object.webp)
+
+![3D circular chart bound to ExpandoObject data](images/working-with-data/blazor-3d-circular-chart-expando-object.webp)
 
 ## Remote data
 
-The remote data can be bound to the Blazor 3D Circular Chart by using [SfDataManager](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Data.SfDataManager.html). The `SfDataManager` requires minimal information such as the web service URL and the adaptor to interact with the service endpoint. Add the `SfDataManager` component inside `SfCircularChart3D`, and map the fields of the data to the `XName` and `YName` properties of the series.
+The remote data can be bound to the Blazor 3D Circular Chart by using [SfDataManager](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Data.SfDataManager.html). The `SfDataManager` requires minimal information such as the web service URL and the adaptor to interact with the service endpoint. Add the `SfDataManager` inside the chart, and map the fields of the data to the `XName` and `YName` properties of the series.
 
 N> Remote data is loaded when the chart is rendered. Use the `Query` property of the chart to limit the number of slices, because a circular chart is easier to read with a few points.
 
@@ -100,15 +101,11 @@ N> Remote data is loaded when the chart is rendered. Use the `Query` property of
     </CircularChart3DSeriesCollection>
 </SfCircularChart3D>
 @code {
-    public Query ChartQuery { get; set; }
-    protected override void OnInitialized()
-    {
-        ChartQuery = new Query().Take(5);
-    }
+    private Query ChartQuery = new Query().Take(5);
 }
 ```
 
-![Blazor 3D Circular Chart - Remote Data](images/working-with-data/blazor-3d-circular-chart-remote-data.webp)
+![3D circular chart bound to remote data](images/working-with-data/blazor-3d-circular-chart-remote-data.webp)
 
 ### Binding with OData v4 services
 
@@ -127,14 +124,11 @@ The `SfDataManager` can retrieve and consume OData v4 services. Refer to the [OD
     </CircularChart3DSeriesCollection>
 </SfCircularChart3D>
 @code {
-    public Query ChartQuery { get; set; }
-    protected override void OnInitialized()
-    {
-        ChartQuery = new Query().Take(5);
-    }
+    private Query ChartQuery = new Query().Take(5);
 }
 ```
-![Blazor 3D Circular Chart - OData binding](images/working-with-data/blazor-3d-circular-chart-odata-binding.webp)
+
+![3D circular chart bound to an OData v4 service](images/working-with-data/blazor-3d-circular-chart-odata-binding.webp)
 
 ### Sending additional parameters to the server
 
@@ -155,18 +149,15 @@ The following sample takes the first ten orders whose freight is greater than 30
     </CircularChart3DSeriesCollection>
 </SfCircularChart3D>
 @code {
-    public Query ChartQuery { get; set; }
-    protected override void OnInitialized()
-    {
-        ChartQuery = new Query().Take(10).Where("Freight", "greaterthan", 300, false);
-    }
+    private Query ChartQuery = new Query().Take(10).Where("Freight", "greaterthan", 300, false);
 }
 ```
-![Blazor 3D Circular Chart - Additional parameters](images/working-with-data/blazor-3d-circular-chart-additional-parameters.webp)
 
-## Empty point
+![3D circular chart showing the first ten orders with freight above 300](images/working-with-data/blazor-3d-circular-chart-additional-parameters.webp)
 
-The data points that uses the `null` or `undefined` as value are considered as empty points. The empty data points are ignored and is not plotted in the chart. When the data is provided by using the points property, by using `CircularChart3DEmptyPointSettings` property in series, the empty can be customized. The default `Mode` of the empty point is **Gap**. The supported modes are listed in the following table.
+## Empty points
+
+Data points whose value is `null` or `double.NaN` are empty points. By default, they are not plotted. Use the `CircularChart3DEmptyPointSettings` child component of the series to change how empty points are handled. The `Mode` property accepts the following values, and the default is `Gap`.
 
 | Mode | Description |
 |---|---|
@@ -175,7 +166,7 @@ The data points that uses the `null` or `undefined` as value are considered as e
 | `Drop` | The empty point is removed from the chart and the legend. |
 | `Average` | The empty point value is calculated as the average of its neighboring points. |
 
-The `Fill` property of the `CircularChart3DEmptyPointSettings` can be used to set a specific color for an empty point.
+Use the `Fill` property of `CircularChart3DEmptyPointSettings` to set the color of an empty point.
 
 ```cshtml
 @using Syncfusion.Blazor.Chart3D
@@ -189,10 +180,10 @@ The `Fill` property of the `CircularChart3DEmptyPointSettings` can be used to se
 @code {
     public class ProductSales
     {
-        public string Category { get; set; }
+        public string Category { get; set; } = string.Empty;
         public double? Sales { get; set; }
     }
-    public List<ProductSales> SalesData = new List<ProductSales>
+    private List<ProductSales> SalesData = new List<ProductSales>
     {
         new ProductSales { Category = "Laptops", Sales = 38 },
         new ProductSales { Category = "Tablets", Sales = 22 },
@@ -203,13 +194,13 @@ The `Fill` property of the `CircularChart3DEmptyPointSettings` can be used to se
 }
 ```
 
-![Blazor 3D Circular Chart - Empty point fill](images/working-with-data/blazor-3d-circular-chart-empty-point-fill.webp)
+![3D circular chart with a custom fill for empty points](images/working-with-data/blazor-3d-circular-chart-empty-point-fill.webp)
 
 ## Refresh the chart
 
 The `RefreshAsync` method re-measures the chart container, re-reads the data, reprocesses it, and re-renders the chart. Call it through a component reference after the items of the data source are changed in place. The method has the following parameter:
 
-* `shouldAnimate`: Specifies whether the entry animation is replayed after the refresh. The default value is `true`. Pass `false` to refresh without replaying the animation. The setting stays in effect until the next call.
+* `shouldAnimate`: Specifies whether the entry animation is replayed after the refresh. The default value is `true`. Pass `false` to refresh without replaying the animation.
 
 N> `RefreshAsync` re-reads and reprocesses the whole data source, so avoid calling it repeatedly for large data sources.
 
@@ -228,10 +219,10 @@ N> `RefreshAsync` re-reads and reprocesses the whole data source, so avoid calli
     private SfCircularChart3D Chart = null!;
     public class LandUse
     {
-        public string Type { get; set; }
+        public string Type { get; set; } = string.Empty;
         public double Area { get; set; }
     }
-    public List<LandUse> LandUseData = new List<LandUse>
+    private List<LandUse> LandUseData = new List<LandUse>
     {
         new LandUse { Type = "Cropland", Area = 38 },
         new LandUse { Type = "Pasture", Area = 26 },
@@ -251,5 +242,4 @@ N> `RefreshAsync` re-reads and reprocesses the whole data source, so avoid calli
 
 * [Pie and doughnut](./pie-and-donut)
 * [Data label](./data-label)
-* [Empty points](./empty-points)
 * [Print and export](./print-and-export)

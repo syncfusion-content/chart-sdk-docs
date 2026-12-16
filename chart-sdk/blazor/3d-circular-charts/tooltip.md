@@ -1,7 +1,7 @@
 ---
 layout: post
-title: Blazor 3D Circular Chart Tooltip Examples | Syncfusion®
-description: Learn how to enable and customize tooltips in the Blazor 3D Circular Chart, including format, header, text mapping, animation, styling, and templates.
+title: Blazor 3D Circular Chart Tooltip | Syncfusion®
+description: Enable and customize tooltips in the Blazor 3D Circular Chart, including format, header, text mapping, animation, styling, and templates.
 platform: chart-sdk
 control: 3D Circular Chart
 documentation: ug
@@ -12,7 +12,6 @@ appliesto: UI Component Suite, Chart SDK
 # Blazor 3D Circular Chart Tooltip
 
 The tooltip of the Blazor 3D Circular Chart displays information about a slice when you hover over it. You can enable it, format its content and header, map custom text from the data source, customize its appearance and animation, or replace the content with a custom template.
-
 
 ## Default tooltip
 
@@ -31,10 +30,10 @@ By default, tooltip is not visible. Set the `Enable` property of `CircularChart3
 @code {
     public class TrafficSource
     {
-        public string Source { get; set; }
+        public string Source { get; set; } = string.Empty;
         public double Visits { get; set; }
     }
-    public List<TrafficSource> TrafficData = new List<TrafficSource>
+    private List<TrafficSource> TrafficData = new List<TrafficSource>
     {
         new TrafficSource { Source = "Organic Search", Visits = 45 },
         new TrafficSource { Source = "Direct", Visits = 25 },
@@ -45,7 +44,7 @@ By default, tooltip is not visible. Set the `Enable` property of `CircularChart3
 }
 ```
 
-![Blazor 3D Circular Chart - Enabling tooltips](images/tooltip/blazor-3d-circular-chart-enabling-tooltips.webp)
+![3D circular chart with a tooltip on a hovered slice](images/tooltip/blazor-3d-circular-chart-enabling-tooltips.webp)
 
 ## Format the tooltip
 
@@ -72,10 +71,10 @@ The `Format` property customizes the tooltip content by using the following toke
 @code {
     public class TrafficSource
     {
-        public string Source { get; set; }
+        public string Source { get; set; } = string.Empty;
         public double Visits { get; set; }
     }
-    public List<TrafficSource> TrafficData = new List<TrafficSource>
+    private List<TrafficSource> TrafficData = new List<TrafficSource>
     {
         new TrafficSource { Source = "Organic Search", Visits = 45 },
         new TrafficSource { Source = "Direct", Visits = 25 },
@@ -86,8 +85,7 @@ The `Format` property customizes the tooltip content by using the following toke
 }
 ```
 
-![Blazor 3D Circular Chart - Format](images/tooltip/blazor-3d-circular-chart-format.webp)
-
+![3D circular chart with a formatted tooltip](images/tooltip/blazor-3d-circular-chart-format.webp)
 
 ## Customize the appearance of tooltip
 
@@ -109,10 +107,10 @@ The `Fill` and `Border` properties are used to customize the background color an
 @code {
     public class TrafficSource
     {
-        public string Source { get; set; }
+        public string Source { get; set; } = string.Empty;
         public double Visits { get; set; }
     }
-    public List<TrafficSource> TrafficData = new List<TrafficSource>
+    private List<TrafficSource> TrafficData = new List<TrafficSource>
     {
         new TrafficSource { Source = "Organic Search", Visits = 45 },
         new TrafficSource { Source = "Direct", Visits = 25 },
@@ -123,10 +121,9 @@ The `Fill` and `Border` properties are used to customize the background color an
 }
 ```
 
-![Blazor 3D Circular Chart - Appearance](images/tooltip/blazor-3d-circular-chart-appearance.webp)
+![3D circular chart with a customized tooltip appearance](images/tooltip/blazor-3d-circular-chart-appearance.webp)
 
-
-## Fixed Tooltip
+## Fixed tooltip
 
 The `CircularChart3DLocation` component is also accepted inside `CircularChart3DTooltipSettings`. The tooltip is then placed at the `X` and `Y` coordinates, which are specified in pixels. The default value of both properties is `0`.
 
@@ -144,10 +141,10 @@ The `CircularChart3DLocation` component is also accepted inside `CircularChart3D
 @code {
     public class TrafficSource
     {
-        public string Source { get; set; }
+        public string Source { get; set; } = string.Empty;
         public double Visits { get; set; }
     }
-    public List<TrafficSource> TrafficData = new List<TrafficSource>
+    private List<TrafficSource> TrafficData = new List<TrafficSource>
     {
         new TrafficSource { Source = "Organic Search", Visits = 45 },
         new TrafficSource { Source = "Direct", Visits = 25 },
@@ -158,7 +155,7 @@ The `CircularChart3DLocation` component is also accepted inside `CircularChart3D
 }
 ```
 
-![Blazor 3D Circular Chart - Tooltip location](images/tooltip/blazor-3d-circular-chart-tooltip-location.webp)
+![3D circular chart with a tooltip at a fixed location](images/tooltip/blazor-3d-circular-chart-tooltip-location.webp)
 
 ## Tooltip template
 
@@ -185,10 +182,10 @@ The `Template` property of `CircularChart3DTooltipSettings` replaces the default
 @code {
     public class TrafficSource
     {
-        public string Source { get; set; }
+        public string Source { get; set; } = string.Empty;
         public double Visits { get; set; }
     }
-    public List<TrafficSource> TrafficData = new List<TrafficSource>
+    private List<TrafficSource> TrafficData = new List<TrafficSource>
     {
         new TrafficSource { Source = "Organic Search", Visits = 45 },
         new TrafficSource { Source = "Direct", Visits = 25 },
@@ -199,13 +196,12 @@ The `Template` property of `CircularChart3DTooltipSettings` replaces the default
 }
 ```
 
-![Blazor 3D Circular Chart - Tooltip template](images/tooltip/blazor-3d-circular-chart-tooltip-template.webp)
+![3D circular chart with a templated tooltip](images/tooltip/blazor-3d-circular-chart-tooltip-template.webp)
 
 ## See also
 
 * [Appearance](./appearance)
 * [Pie and doughnut](./pie-and-donut)
-* [Empty points](./empty-points)
+* [Empty points](./working-with-data#empty-points)
 * [Data label](./data-label)
 * [Legend](./legend)
-* [Getting started with Blazor Web App](./getting-started-with-web-app)

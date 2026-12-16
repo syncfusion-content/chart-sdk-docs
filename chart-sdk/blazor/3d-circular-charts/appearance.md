@@ -1,7 +1,7 @@
 ---
 layout: post
-title: Blazor 3D Circular Chart Appearance Examples | Syncfusion®
-description: Learn how to customize the appearance of the Blazor 3D Circular Chart, including theme, slice colors, background, border, margin, depth, tilt, and rotation.
+title: Blazor 3D Circular Chart Appearance | Syncfusion®
+description: Customize the Blazor 3D Circular Chart look with themes, slice colors, background, border, margin, depth, tilt, rotation, explode, and titles.
 platform: chart-sdk
 control: 3D Circular Chart
 documentation: ug
@@ -28,10 +28,10 @@ The 3D Circular Chart ships with built-in themes that control the overall look a
 @code {
     public class PowerSource
     {
-        public string Source { get; set; }
+        public string Source { get; set; } = string.Empty;
         public double Share { get; set; }
     }
-    public List<PowerSource> PowerSources = new List<PowerSource>
+    private List<PowerSource> PowerSources = new List<PowerSource>
     {
         new PowerSource { Source = "Natural Gas", Share = 38 },
         new PowerSource { Source = "Nuclear", Share = 19 },
@@ -43,7 +43,7 @@ The 3D Circular Chart ships with built-in themes that control the overall look a
 }
 ```
 
-![Blazor 3D Circular Chart - Built-in themes](images/appearance/blazor-3d-circular-chart-built-in-themes.webp)
+![3D circular chart rendered with the Material 3 theme](images/appearance/blazor-3d-circular-chart-built-in-themes.webp)
 
 ## Custom color palette
 
@@ -62,10 +62,10 @@ The 3D Circular Chart applies colors from the active theme by default. To give e
     private string[] Palettes = new string[] { "#498fff", "#ffa060", "#ff68b6", "#81e2a1", "#9c6bff", "#f2c94c" };
     public class PowerSource
     {
-        public string Source { get; set; }
+        public string Source { get; set; } = string.Empty;
         public double Share { get; set; }
     }
-    public List<PowerSource> PowerSources = new List<PowerSource>
+    private List<PowerSource> PowerSources = new List<PowerSource>
     {
         new PowerSource { Source = "Natural Gas", Share = 38 },
         new PowerSource { Source = "Nuclear", Share = 19 },
@@ -77,7 +77,7 @@ The 3D Circular Chart applies colors from the active theme by default. To give e
 }
 ```
 
-![Blazor 3D Circular Chart - Custom color palette](images/appearance/blazor-3d-circular-chart-series-level-palette.webp)
+![3D circular chart with a custom color for each slice](images/appearance/blazor-3d-circular-chart-series-level-palette.webp)
 
 ## Chart size
 
@@ -94,10 +94,10 @@ Use the `Width` and `Height` properties of `SfCircularChart3D` to set the size o
 @code {
     public class PowerSource
     {
-        public string Source { get; set; }
+        public string Source { get; set; } = string.Empty;
         public double Share { get; set; }
     }
-    public List<PowerSource> PowerSources = new List<PowerSource>
+    private List<PowerSource> PowerSources = new List<PowerSource>
     {
         new PowerSource { Source = "Natural Gas", Share = 38 },
         new PowerSource { Source = "Nuclear", Share = 19 },
@@ -109,14 +109,13 @@ Use the `Width` and `Height` properties of `SfCircularChart3D` to set the size o
 }
 ```
 
-![Blazor 3D Circular Chart - Chart size](images/appearance/blazor-3d-circular-chart-chart-size.webp)
+![3D circular chart with a fixed width and height](images/appearance/blazor-3d-circular-chart-chart-size.webp)
 
 ## Chart area customization
 
 The background color and border of the 3D chart can be customized using the `BackgroundColor` and `CircularChart3DBorder` properties. Use the `CircularChart3DMargin` child component to control the spacing between the 3D Circular Chart content and the edges of its container. Margins are specified independently for the `Left`, `Right`, `Top`, and `Bottom` sides, in pixels. The default value is `10` on each side.
 
 ```cshtml
-@using Syncfusion.Blazor.Chart3D
 @using Syncfusion.Blazor.Chart3D
 <SfCircularChart3D Depth="50" Tilt="-30" RotationAngle="25" Background="#e6f2ff">
     <CircularChart3DBorder Color="#498fff" Width="2"></CircularChart3DBorder>
@@ -129,10 +128,10 @@ The background color and border of the 3D chart can be customized using the `Bac
 @code {
     public class PowerSource
     {
-        public string Source { get; set; }
+        public string Source { get; set; } = string.Empty;
         public double Share { get; set; }
     }
-    public List<PowerSource> PowerSources = new List<PowerSource>
+    private List<PowerSource> PowerSources = new List<PowerSource>
     {
         new PowerSource { Source = "Natural Gas", Share = 38 },
         new PowerSource { Source = "Nuclear", Share = 19 },
@@ -144,7 +143,7 @@ The background color and border of the 3D chart can be customized using the `Bac
 }
 ```
 
-![Blazor 3D Circular Chart - Background color](images/appearance/blazor-3d-circular-chart-background-and-border-color.webp)
+![3D circular chart with a light blue chart background](images/appearance/blazor-3d-circular-chart-background-and-border-color.webp)
 
 ## Depth, tilt, and rotation angle
 
@@ -165,10 +164,10 @@ The 3D view of the chart is controlled by the `Depth`, `Tilt`, and `RotationAngl
 @code {
     public class PowerSource
     {
-        public string Source { get; set; }
+        public string Source { get; set; } = string.Empty;
         public double Share { get; set; }
     }
-    public List<PowerSource> PowerSources = new List<PowerSource>
+    private List<PowerSource> PowerSources = new List<PowerSource>
     {
         new PowerSource { Source = "Natural Gas", Share = 38 },
         new PowerSource { Source = "Nuclear", Share = 19 },
@@ -180,7 +179,7 @@ The 3D view of the chart is controlled by the `Depth`, `Tilt`, and `RotationAngl
 }
 ```
 
-![Blazor 3D Circular Chart - Depth, tilt, and rotation angle](images/appearance/blazor-3d-circular-chart-depth-tilt-and-rotation-angle.webp)
+![3D circular chart with custom depth, tilt, and rotation angle](images/appearance/blazor-3d-circular-chart-depth-tilt-and-rotation-angle.webp)
 
 ## Interactive 3D rotation
 
@@ -197,10 +196,10 @@ Rotate the chart in any direction to explore your data from different perspectiv
 @code {
     public class PowerSource
     {
-        public string Source { get; set; }
+        public string Source { get; set; } = string.Empty;
         public double Share { get; set; }
     }
-    public List<PowerSource> PowerSources = new List<PowerSource>
+    private List<PowerSource> PowerSources = new List<PowerSource>
     {
         new PowerSource { Source = "Natural Gas", Share = 38 },
         new PowerSource { Source = "Nuclear", Share = 19 },
@@ -233,10 +232,10 @@ Slices can be moved outward from the center to emphasize them. Configure this be
 @code {
     public class PowerSource
     {
-        public string Source { get; set; }
+        public string Source { get; set; } = string.Empty;
         public double Share { get; set; }
     }
-    public List<PowerSource> PowerSources = new List<PowerSource>
+    private List<PowerSource> PowerSources = new List<PowerSource>
     {
         new PowerSource { Source = "Natural Gas", Share = 38 },
         new PowerSource { Source = "Nuclear", Share = 19 },
@@ -248,7 +247,7 @@ Slices can be moved outward from the center to emphasize them. Configure this be
 }
 ```
 
-![Blazor 3D Circular Chart - Slice explosion](images/appearance/blazor-3d-circular-chart-slice-explosion.webp)
+![3D circular chart with slice explosion](images/appearance/blazor-3d-circular-chart-slice-explosion.webp)
 
 ## Animation
 
@@ -266,10 +265,10 @@ To customize the animation for a particular series, the `CircularChart3DAnimatio
 @code {
     public class PowerSource
     {
-        public string Source { get; set; }
+        public string Source { get; set; } = string.Empty;
         public double Share { get; set; }
     }
-    public List<PowerSource> PowerSources = new List<PowerSource>
+    private List<PowerSource> PowerSources = new List<PowerSource>
     {
         new PowerSource { Source = "Natural Gas", Share = 38 },
         new PowerSource { Source = "Nuclear", Share = 19 },
@@ -296,10 +295,10 @@ The 3D Circular Chart exposes a chart heading through the `Title` property and a
 @code {
     public class PowerSource
     {
-        public string Source { get; set; }
+        public string Source { get; set; } = string.Empty;
         public double Share { get; set; }
     }
-    public List<PowerSource> PowerSources = new List<PowerSource>
+    private List<PowerSource> PowerSources = new List<PowerSource>
     {
         new PowerSource { Source = "Natural Gas", Share = 38 },
         new PowerSource { Source = "Nuclear", Share = 19 },
@@ -311,11 +310,11 @@ The 3D Circular Chart exposes a chart heading through the `Title` property and a
 }
 ```
 
-![Blazor 3D Circular Chart - Title and subtitle](images/appearance/blazor-3d-circular-chart-title-and-subtitle.webp)
+![3D circular chart with a title and subtitle](images/appearance/blazor-3d-circular-chart-title-and-subtitle.webp)
 
 ## Customize the title and subtitle
 
-Use `CircularChart3DTitleStyle` and `CircularChart3DSubTitleStyle` to customize how the heading and subheading appear. Both child components expose the same font-level styling properties.
+Use the `CircularChart3DTitleStyle` and `CircularChart3DSubTitleStyle` child components to customize the title and subtitle text. Both components have the same properties. When a property is not set, the active theme value is used.
 
 ```cshtml
 @using Syncfusion.Blazor.Chart3D
@@ -330,10 +329,10 @@ Use `CircularChart3DTitleStyle` and `CircularChart3DSubTitleStyle` to customize 
 @code {
     public class PowerSource
     {
-        public string Source { get; set; }
+        public string Source { get; set; } = string.Empty;
         public double Share { get; set; }
     }
-    public List<PowerSource> PowerSources = new List<PowerSource>
+    private List<PowerSource> PowerSources = new List<PowerSource>
     {
         new PowerSource { Source = "Natural Gas", Share = 38 },
         new PowerSource { Source = "Nuclear", Share = 19 },
@@ -345,10 +344,9 @@ Use `CircularChart3DTitleStyle` and `CircularChart3DSubTitleStyle` to customize 
 }
 ```
 
-![Blazor 3D Circular Chart with custom title and subtitle styling](images/appearance/blazor-3d-circular-chart-title-subtitle-custom.webp)
+![3D circular chart with a styled title and subtitle](images/appearance/blazor-3d-circular-chart-title-subtitle-custom.webp)
 
 ## See also
 
 * [Pie and Doughnut](./pie-and-donut)
-* [Empty points](./empty-points)
-* [Getting started with Blazor Web App](./getting-started-with-web-app)
+* [Empty points](./working-with-data#empty-points)

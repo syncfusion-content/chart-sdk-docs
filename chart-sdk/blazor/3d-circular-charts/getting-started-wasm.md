@@ -1,19 +1,17 @@
 ---
 layout: post
-title: Getting Started with Blazor 3D Circular Chart in WASM | Syncfusion®
-description: Learn how to configure and render the Blazor 3D Circular Chart in a Blazor WebAssembly standalone application.
+title: Blazor 3D Circular Chart Getting Started (WASM App) | Syncfusion®
+description: Add the Blazor 3D Circular Chart to a standalone Blazor WebAssembly app, install the Chart3D package, and render a 3D pie or doughnut chart.
 platform: chart-sdk
 control: 3D Circular Chart
 documentation: ug
-keywords: Blazor 3D Circular Chart, SfCircularChart3D, 3D Pie Chart, 3D Doughnut Chart, 3D Circular Chart getting started, Blazor Web App, Blazor WASM
+keywords: Blazor 3D Circular Chart, SfCircularChart3D, 3D pie chart, 3D doughnut chart, getting started, Blazor WebAssembly, Blazor WASM App
 appliesto: UI Component Suite, Chart SDK
 ---
 
-<!-- markdownlint-disable MD040 -->
+# Getting Started with Blazor 3D Circular Chart in a WASM App
 
-# Getting Started with Blazor 3D Circular Chart in WASM App
-
-This section briefly explains how to include the `Blazor 3D Circular Chart` component in a Blazor WebAssembly App using [Visual Studio](https://visualstudio.microsoft.com/vs/), [Visual Studio Code](https://code.visualstudio.com/), and the [.NET CLI](https://learn.microsoft.com/en-us/dotnet/core/tools/).
+This section explains how to add the Blazor 3D Circular Chart to a standalone Blazor WebAssembly App by using [Visual Studio](https://visualstudio.microsoft.com/vs/), [Visual Studio Code](https://code.visualstudio.com/), or the [.NET CLI](https://learn.microsoft.com/en-us/dotnet/core/tools/).
 
 > **Ready to streamline your Blazor development?** <br/>Discover the full potential of Blazor components with AI Coding Assistants. Effortlessly integrate, configure, and enhance your projects with intelligent, context-aware code suggestions, streamlined setups, and real-time insights—all seamlessly integrated into your preferred AI-powered IDEs like VS Code, Cursor, Code Studio and more. [Explore AI Coding Assistants](https://blazor.syncfusion.com/documentation/ai-coding-assistant/overview)
 
@@ -74,7 +72,7 @@ cd BlazorApp
 {% endhighlight %}
 {% endtabs %}
 
-Alternatively, create a **Blazor WebAssembly App** using Visual Studio Code via [Microsoft Templates](https://learn.microsoft.com/en-us/aspnet/core/blazor/tooling?view=aspnetcore-10.0&pivots=vsc) or the [Syncfusion® Blazor Extension](https://blazor.syncfusion.com/documentation/visual-studio-code-integration/create-project), or the [C# Dev Kit](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.csdevkit) extension.
+Alternatively, create a **Blazor WebAssembly App** using Visual Studio Code via [Microsoft Templates](https://learn.microsoft.com/en-us/aspnet/core/blazor/tooling?view=aspnetcore-10.0&pivots=vsc), the [Syncfusion® Blazor Extension](https://blazor.syncfusion.com/documentation/visual-studio-code-integration/create-project), or the [C# Dev Kit](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.csdevkit) extension.
 
 {% endtabcontent %}
 
@@ -146,7 +144,7 @@ builder.Services.AddSyncfusionBlazor();
 
 ### Add script resource
 
-Include the required [script references](https://blazor.syncfusion.com/documentation/common/adding-script-references) at the end of the `<body>` section in the **~wwwroot/index.html** file to enable 3D Circular Chart functionality.
+Include the required [script references](https://blazor.syncfusion.com/documentation/common/adding-script-references) before the closing `</body>` tag in the **~wwwroot/index.html** file to enable 3D Circular Chart functionality.
 
 {% tabs %}
 {% highlight html tabtitle="index.html" %}
@@ -156,51 +154,27 @@ Include the required [script references](https://blazor.syncfusion.com/documenta
 {% endhighlight %}
 {% endtabs %}
 
-### Add Blazor 3D Circular Chart component
+### Add the Blazor 3D Circular Chart component
 
-Open a Razor file located in the **~/Pages/*.razor** (for example, **Home.razor**) and add the `Blazor 3D Circular Chart` component inside the razor file.
+Open a Razor file in the **~/Pages** folder (for example, **Home.razor**) and add the Blazor 3D Circular Chart.
 
 {% tabs %}
 {% highlight razor tabtitle="Home.razor" %}
 
 @using Syncfusion.Blazor.Chart3D
 
-<SfCircularChart3D Title="Browser Market Shares in November 2023" Tilt="-45">
-    <CircularChart3DSeriesCollection>
-        <CircularChart3DSeries DataSource="@BrowserShareData" XName="X" YName="Y">
-        </CircularChart3DSeries>
-    </CircularChart3DSeriesCollection>
-    <CircularChart3DLegendSettings Visible="true" Position="LegendPosition.Bottom" />
-</SfCircularChart3D>
-
-@code {
-    public class BrowserData
-    {
-        public string X { get; set; } = string.Empty;
-        public double Y { get; set; }
-    }
-
-    private List<BrowserData> BrowserShareData = new List<BrowserData>
-    {
-        new BrowserData { X = "Chrome", Y = 62.92 },
-        new BrowserData { X = "Internet Explorer", Y = 6.12 },
-        new BrowserData { X = "Opera", Y = 3.15 },
-        new BrowserData { X = "Edge", Y = 5.5 },
-        new BrowserData { X = "Safari", Y = 19.97 },
-        new BrowserData { X = "Others", Y = 2.34 }
-    };
-}
+<SfCircularChart3D Depth="50" Tilt="-30" RotationAngle="30"></SfCircularChart3D>
 
 {% endhighlight %}
 {% endtabs %}
 
-### Run the application
+## Run the application
 
 {% tabcontents %}
 
 {% tabcontent Visual Studio %}
 
-Press <kbd>Ctrl</kbd>+<kbd>F5</kbd> (Windows) or <kbd>⌘</kbd>+<kbd>F5</kbd> (macOS) to launch the application. The `Blazor 3D Circular Chart` component will render in your default web browser.
+Press <kbd>Ctrl</kbd>+<kbd>F5</kbd> (Windows) or <kbd>⌘</kbd>+<kbd>F5</kbd> (macOS) to launch the application. The Blazor 3D Circular Chart renders in your default web browser.
 
 {% endtabcontent %}
 
@@ -220,19 +194,200 @@ dotnet run
 
 {% endtabcontents %}
 
-## Populate 3D Circular Chart with data
+## Populate the 3D Circular Chart with data
 
-The `Blazor 3D Circular Chart` (`SfCircularChart3D`) visualizes categorical data distributions as 3D pie or doughnut slices with true perspective depth, horizontal tilt, and axial rotation. Slices are rendered as three-dimensional polygon meshes sorted dynamically using Binary Space Partitioning (BSP) trees for artifact-free depth sorting.
+To bind data, assign a collection to the `DataSource` property of `CircularChart3DSeries`. Map the property that holds the category names to `XName` and the numeric property to `YName`. Each slice size is its share of the total.
 
-Key mappings to configure:
+{% tabs %}
+{% highlight razor tabtitle="Home.razor" %}
 
-* `DataSource` is the `IEnumerable<TItem>` collection that supplies data to the chart or series (`BrowserShareData`).
-* `XName` specifies the property name from the data source that supplies category names (`BrowserData.X`). These category names populate legend labels and tooltip headers.
-* `YName` specifies the numerical property name from the data source (`BrowserData.Y`). It determines the proportional angular sweep of each 3D slice relative to the sum of all valid points.
-* `CircularChart3DLegendSettings` configures the legend display. Setting `Visible="true"` enables the legend, with `Position` determining placement (`Right`, `Left`, `Top`, `Bottom`, or `Auto`).
-* `Tilt` specifies the horizontal inclination angle in degrees (ranging between `-90` and `90`) to view the 3D circular chart from different perspectives.
+@using Syncfusion.Blazor.Chart3D
+
+<SfCircularChart3D Depth="50" Tilt="-30" RotationAngle="30">
+    <CircularChart3DSeriesCollection>
+        <CircularChart3DSeries DataSource="@BrowserShareData" XName="X" YName="Y">
+        </CircularChart3DSeries>
+    </CircularChart3DSeriesCollection>
+</SfCircularChart3D>
+
+@code {
+    public class BrowserData
+    {
+        public string X { get; set; } = string.Empty;
+        public double Y { get; set; }
+    }
+
+    private List<BrowserData> BrowserShareData = new List<BrowserData>
+    {
+        new BrowserData { X = "Chrome", Y = 65.4 },
+        new BrowserData { X = "Safari", Y = 18.1 },
+        new BrowserData { X = "Edge", Y = 5.2 },
+        new BrowserData { X = "Firefox", Y = 2.5 },
+        new BrowserData { X = "Opera", Y = 2.1 },
+        new BrowserData { X = "Others", Y = 6.7 }
+    };
+}
+
+{% endhighlight %}
+{% endtabs %}
+
+## Add the 3D Circular Chart title
+
+Use the `Title` property to add a title that describes the plotted data.
+
+{% tabs %}
+{% highlight razor tabtitle="Home.razor" %}
+
+@using Syncfusion.Blazor.Chart3D
+
+<SfCircularChart3D Title="Browser Market Share" Depth="50" Tilt="-30" RotationAngle="30">
+    <CircularChart3DSeriesCollection>
+        <CircularChart3DSeries DataSource="@BrowserShareData" XName="X" YName="Y">
+        </CircularChart3DSeries>
+    </CircularChart3DSeriesCollection>
+</SfCircularChart3D>
+
+@code {
+    public class BrowserData
+    {
+        public string X { get; set; } = string.Empty;
+        public double Y { get; set; }
+    }
+
+    private List<BrowserData> BrowserShareData = new List<BrowserData>
+    {
+        new BrowserData { X = "Chrome", Y = 65.4 },
+        new BrowserData { X = "Safari", Y = 18.1 },
+        new BrowserData { X = "Edge", Y = 5.2 },
+        new BrowserData { X = "Firefox", Y = 2.5 },
+        new BrowserData { X = "Opera", Y = 2.1 },
+        new BrowserData { X = "Others", Y = 6.7 }
+    };
+}
+
+{% endhighlight %}
+{% endtabs %}
+
+## Enable legend
+
+Set the `Visible` property of `CircularChart3DLegendSettings` to **true** to show the legend. Use `Position` to place it at the `Left`, `Right`, `Top`, `Bottom`, or `Auto` position.
+
+{% tabs %}
+{% highlight razor tabtitle="Home.razor" %}
+
+@using Syncfusion.Blazor.Chart3D
+
+<SfCircularChart3D Title="Browser Market Share" Depth="50" Tilt="-30" RotationAngle="30">
+    <CircularChart3DSeriesCollection>
+        <CircularChart3DSeries DataSource="@BrowserShareData" XName="X" YName="Y">
+        </CircularChart3DSeries>
+    </CircularChart3DSeriesCollection>
+    <CircularChart3DLegendSettings Visible="true" Position="LegendPosition.Bottom"></CircularChart3DLegendSettings>
+</SfCircularChart3D>
+
+@code {
+    public class BrowserData
+    {
+        public string X { get; set; } = string.Empty;
+        public double Y { get; set; }
+    }
+
+    private List<BrowserData> BrowserShareData = new List<BrowserData>
+    {
+        new BrowserData { X = "Chrome", Y = 65.4 },
+        new BrowserData { X = "Safari", Y = 18.1 },
+        new BrowserData { X = "Edge", Y = 5.2 },
+        new BrowserData { X = "Firefox", Y = 2.5 },
+        new BrowserData { X = "Opera", Y = 2.1 },
+        new BrowserData { X = "Others", Y = 6.7 }
+    };
+}
+
+{% endhighlight %}
+{% endtabs %}
+
+## Add data label
+
+Set the `Visible` property of `CircularChart3DDataLabelSettings` to **true** to show the value of each slice.
+
+{% tabs %}
+{% highlight razor tabtitle="Home.razor" %}
+
+@using Syncfusion.Blazor.Chart3D
+
+<SfCircularChart3D Title="Browser Market Share" Depth="50" Tilt="-30" RotationAngle="30">
+    <CircularChart3DSeriesCollection>
+        <CircularChart3DSeries DataSource="@BrowserShareData" XName="X" YName="Y">
+            <CircularChart3DDataLabelSettings Visible="true"></CircularChart3DDataLabelSettings>
+        </CircularChart3DSeries>
+    </CircularChart3DSeriesCollection>
+    <CircularChart3DLegendSettings Visible="true" Position="LegendPosition.Bottom"></CircularChart3DLegendSettings>
+</SfCircularChart3D>
+
+@code {
+    public class BrowserData
+    {
+        public string X { get; set; } = string.Empty;
+        public double Y { get; set; }
+    }
+
+    private List<BrowserData> BrowserShareData = new List<BrowserData>
+    {
+        new BrowserData { X = "Chrome", Y = 65.4 },
+        new BrowserData { X = "Safari", Y = 18.1 },
+        new BrowserData { X = "Edge", Y = 5.2 },
+        new BrowserData { X = "Firefox", Y = 2.5 },
+        new BrowserData { X = "Opera", Y = 2.1 },
+        new BrowserData { X = "Others", Y = 6.7 }
+    };
+}
+
+{% endhighlight %}
+{% endtabs %}
+
+## Enable tooltip
+
+Set the `Enable` property of `CircularChart3DTooltipSettings` to **true** to show the details of a slice when you hover over it.
+
+{% tabs %}
+{% highlight razor tabtitle="Home.razor" %}
+
+@using Syncfusion.Blazor.Chart3D
+
+<SfCircularChart3D Title="Browser Market Share" Depth="50" Tilt="-30" RotationAngle="30">
+    <CircularChart3DSeriesCollection>
+        <CircularChart3DSeries DataSource="@BrowserShareData" XName="X" YName="Y">
+            <CircularChart3DDataLabelSettings Visible="true"></CircularChart3DDataLabelSettings>
+        </CircularChart3DSeries>
+    </CircularChart3DSeriesCollection>
+    <CircularChart3DLegendSettings Visible="true" Position="LegendPosition.Bottom"></CircularChart3DLegendSettings>
+    <CircularChart3DTooltipSettings Enable="true"></CircularChart3DTooltipSettings>
+</SfCircularChart3D>
+
+@code {
+    public class BrowserData
+    {
+        public string X { get; set; } = string.Empty;
+        public double Y { get; set; }
+    }
+
+    private List<BrowserData> BrowserShareData = new List<BrowserData>
+    {
+        new BrowserData { X = "Chrome", Y = 65.4 },
+        new BrowserData { X = "Safari", Y = 18.1 },
+        new BrowserData { X = "Edge", Y = 5.2 },
+        new BrowserData { X = "Firefox", Y = 2.5 },
+        new BrowserData { X = "Opera", Y = 2.1 },
+        new BrowserData { X = "Others", Y = 6.7 }
+    };
+}
+
+{% endhighlight %}
+{% endtabs %}
+
+![3D circular chart of browser market share with a title, data labels, and the legend at the bottom](images/getting-started/blazor-3d-circular-chart.webp)
 
 ## See also
 
-1. [Getting Started with Blazor WebAssembly App](https://blazor.syncfusion.com/documentation/getting-started/blazor-webassembly-app)
-2. [Getting Started with Blazor Web App](https://blazor.syncfusion.com/documentation/getting-started/blazor-web-app)
+* [Getting started with Blazor WebAssembly App](https://blazor.syncfusion.com/documentation/getting-started/blazor-webassembly-app)
+* [Getting started with Blazor Web App](https://blazor.syncfusion.com/documentation/getting-started/blazor-web-app)
