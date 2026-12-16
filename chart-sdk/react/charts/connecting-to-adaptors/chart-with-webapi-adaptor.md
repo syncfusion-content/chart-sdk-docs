@@ -415,6 +415,7 @@ Configure the Syncfusion React Chart component with `DataManager` and `WebApiAda
 client/src/App.jsx
 ```
 
+{% raw %}
 ```
 import React from "react";
 import {
@@ -507,6 +508,7 @@ function App() {
 
 export default App;
 ```
+{% endraw %}
 
 ## Run the React application
 

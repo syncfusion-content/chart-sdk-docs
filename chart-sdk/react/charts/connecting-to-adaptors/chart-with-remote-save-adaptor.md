@@ -138,6 +138,7 @@ remote-save-chart.client/src/App.jsx
 
 Replace the default content with the React Chart implementation.
 
+{% raw %}
 ```
 import React, { useEffect, useState } from 'react';
 import {
@@ -273,6 +274,7 @@ function App() {
 
 export default App;
 ```
+{% endraw %}
 
 ---
 
