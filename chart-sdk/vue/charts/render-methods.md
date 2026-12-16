@@ -41,7 +41,7 @@ Note: Canvas rendering improves performance for very large datasets or high-freq
 
 WebGL rendering draws large Cartesian chart series on the GPU using a WebGL canvas layered above the SVG elements, while axes, grid lines, legends, titles, and tooltips remain in SVG.
 
-To use WebGL rendering, provide the `Boost` module in `provide` (`chart: [Boost]`) and set [`boostSettings.enable`](https://ej2.syncfusion.com/vue/documentation/api/chart/boostsettingsmodel#enable) to `true`.
+To use WebGL rendering, provide the `Boost` module in `provide` (`chart: [Boost]`) and set [`boostSettings.enable`](https://ej2.syncfusion.com/vue/documentation/api/chart/chartmodel#boostsettings) to `true`.
 
 {% tabs %}
 {% highlight html tabtitle="Composition API (~/src/App.vue)" %}

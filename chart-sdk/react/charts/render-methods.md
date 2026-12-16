@@ -56,7 +56,7 @@ import { ChartComponent, SeriesCollectionDirective, SeriesDirective, Inject, Lin
 
 WebGL rendering draws large Cartesian chart series on the GPU using a WebGL canvas layered above the SVG elements, while axes, grid lines, legends, titles, and tooltips remain in SVG.
 
-To use WebGL rendering, inject the `Boost` module and set [`boostSettings.enable`](https://ej2.syncfusion.com/react/documentation/api/chart/boostsettingsmodel#enable) to `true`.
+To use WebGL rendering, inject the `Boost` module and set [`boostSettings.enable`](https://ej2.syncfusion.com/react/documentation/api/chart/chartmodel#boostsettings) to `true`.
 
 ```ts
 import { ChartComponent, SeriesCollectionDirective, SeriesDirective, Inject, LineSeries, Boost } from '@syncfusion/ej2-react-charts';

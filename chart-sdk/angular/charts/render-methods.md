@@ -88,7 +88,7 @@ Performance note: exact behavior depends on data complexity, styling, device har
 
 WebGL rendering draws large Cartesian chart series on the GPU using a WebGL canvas layered above the SVG elements, while axes, grid lines, legends, titles, and tooltips remain in SVG.
 
-To use WebGL rendering, register `BoostService` in `providers` and set [`boostSettings.enable`](https://ej2.syncfusion.com/angular/documentation/api/chart/boostsettingsmodel#enable) to `true`.
+To use WebGL rendering, register `BoostService` in `providers` and set [`boostSettings.enable`](https://ej2.syncfusion.com/angular/documentation/api/chart/chartmodel#boostsettings) to `true`.
 
 ```typescript
 import { ChartModule, LineSeriesService, BoostService } from '@syncfusion/ej2-angular-charts';

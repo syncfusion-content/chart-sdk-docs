@@ -21,7 +21,7 @@ The [`boostSettings`](https://ej2.syncfusion.com/javascript/documentation/api/ch
 
 ### Enabling WebGL Boost
 
-Use [`boostSettings.enable`](https://ej2.syncfusion.com/javascript/documentation/api/chart/boostsettingsmodel#enable) to turn WebGL Boost on or off for the chart. It accepts a boolean value and defaults to `false`. When set to `true`, a series switches to WebGL rendering when its number of data points reaches its [`boostThreshold`](#series-level-boost-threshold), or when the number of series reaches [`seriesThreshold`](#series-count-threshold).
+Use [`boostSettings.enable`](https://ej2.syncfusion.com/javascript/documentation/api/chart/chartmodel#boostsettings) to turn WebGL Boost on or off for the chart. It accepts a boolean value and defaults to `false`. When set to `true`, a series switches to WebGL rendering when its number of data points reaches its [`boostThreshold`](#series-level-boost-threshold), or when the number of series reaches [`seriesThreshold`](#series-count-threshold).
 
 {% tabs %}
 {% highlight js tabtitle="index.js" %}
@@ -36,7 +36,7 @@ Use [`boostSettings.enable`](https://ej2.syncfusion.com/javascript/documentation
 
 ### Series Count Threshold
 
-Use [`boostSettings.seriesThreshold`](https://ej2.syncfusion.com/javascript/documentation/api/chart/boostsettingsmodel#seriesthreshold) to specify the minimum number of boostable series required to enable WebGL rendering for all boostable series, regardless of their individual point counts. The default value is `50`.
+Use [`boostSettings.seriesThreshold`](https://ej2.syncfusion.com/javascript/documentation/api/chart/chartmodel#boostsettings) to specify the minimum number of series required to enable WebGL rendering for all eligible series, regardless of their individual point counts. The default value is `50`.
 
 In the following example, the chart has 4 series with 100 data points each, and `seriesThreshold` is set to `3`. Because the number of series meets or exceeds the configured threshold, WebGL Boost is enabled for all 4 series even though each series has fewer points than the default `boostThreshold`.
 
@@ -53,15 +53,15 @@ In the following example, the chart has 4 series with 100 data points each, and 
 
 ### GPU Coordinate Translation
 
-Use [`boostSettings.useGPUTranslation`](https://ej2.syncfusion.com/javascript/documentation/api/chart/boostsettingsmodel#usegputranslation) to convert data values to screen coordinates directly in the vertex shader. It defaults to `true` and applies to Line and Scatter series on linear axes without empty points or markers, making pan and zoom operations faster. Set it to `false` to translate the coordinates on the CPU instead.
+Use [`boostSettings.useGPUTranslation`](https://ej2.syncfusion.com/javascript/documentation/api/chart/chartmodel#boostsettings) to convert data values to screen coordinates directly in the vertex shader. It defaults to `true` and applies to Line and Scatter series on linear axes without empty points or markers, making pan and zoom operations faster. Set it to `false` to translate the coordinates on the CPU instead.
 
 ### Hover Index Chunk Size
 
-Use [`boostSettings.chunkSize`](https://ej2.syncfusion.com/javascript/documentation/api/chart/boostsettingsmodel#chunksize) to control how many data points are processed per frame while building the spatial hover index for tooltips, crosshairs, and selection. The default value is `3000`. Increase the value to finish building the index sooner, or decrease it to keep the page responsive while a very large dataset loads.
+Use [`boostSettings.chunkSize`](https://ej2.syncfusion.com/javascript/documentation/api/chart/chartmodel#boostsettings) to control how many data points are processed per frame while building the spatial hover index for tooltips, crosshairs, and selection. The default value is `3000`. Increase the value to finish building the index sooner, or decrease it to keep the page responsive while a very large dataset loads.
 
 ### Canvas Pixel Ratio
 
-Use [`boostSettings.pixelRatio`](https://ej2.syncfusion.com/javascript/documentation/api/chart/boostsettingsmodel#pixelratio) to set the device pixel ratio for the WebGL canvas. It defaults to `null`, which uses `window.devicePixelRatio` for crisp rendering on high-DPI displays. Set a lower value, such as `1`, to reduce GPU memory use on high-DPI screens at the cost of sharpness.
+Use [`boostSettings.pixelRatio`](https://ej2.syncfusion.com/javascript/documentation/api/chart/chartmodel#boostsettings) to set the device pixel ratio for the WebGL canvas. It defaults to `null`, which uses `window.devicePixelRatio` for crisp rendering on high-DPI displays. Set a lower value, such as `1`, to reduce GPU memory use on high-DPI screens at the cost of sharpness.
 
 ## Series-Level Boost Threshold
 

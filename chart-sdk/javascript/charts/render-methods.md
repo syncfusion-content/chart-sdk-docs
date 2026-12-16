@@ -73,7 +73,7 @@ var chart = new ej.charts.Chart({
 
 WebGL rendering draws large Cartesian chart series on the GPU using a WebGL canvas layered above the SVG elements, while axes, grid lines, legends, titles, and tooltips remain in SVG.
 
-To use WebGL rendering, inject the `Boost` module and set [`boostSettings.enable`](https://ej2.syncfusion.com/javascript/documentation/api/chart/boostsettingsmodel#enable) to `true`.
+To use WebGL rendering, inject the `Boost` module and set [`boostSettings.enable`](https://ej2.syncfusion.com/javascript/documentation/api/chart/chartmodel#boostsettings) to `true`.
 
 ```javascript
 ej.charts.Chart.Inject(ej.charts.LineSeries, ej.charts.Boost);

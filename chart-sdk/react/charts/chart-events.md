@@ -862,7 +862,7 @@ Triggered after a chart export operation completes. Use this event to perform po
 ## WebGL Boost
 
 ### boostStateChanged
-Triggered when a series enters or leaves WebGL Boost mode, or when its boost reason changes. To know more about the arguments of this event, refer [`here`](https://ej2.syncfusion.com/react/documentation/api/chart/ibooststatechangedeventargs).
+Triggered when a series enters or leaves WebGL Boost mode, or when its boost reason changes. To know more about the arguments of this event, refer [`here`](https://ej2.syncfusion.com/react/documentation/api/chart/chartmodel).
 
 | Property | Type | Description |
 |---|---|---|
@@ -872,7 +872,7 @@ Triggered when a series enters or leaves WebGL Boost mode, or when its boost rea
 | `reason` | `BoostReason` | Reason of the state (`'Threshold'`, `'SeriesThreshold'`, `'BelowThreshold'`, `'UnsupportedFeature'`, `'NoWebGL'`, `'ContextLost'`, `'Disabled'`, or `'GPUMemory'`). |
 
 ### boostFallback
-Triggered when WebGL rendering is not possible and the chart falls back to SVG rendering. To know more about the arguments of this event, refer [`here`](https://ej2.syncfusion.com/react/documentation/api/chart/iboostfallbackeventargs).
+Triggered when WebGL rendering is not possible and the chart falls back to SVG rendering. To know more about the arguments of this event, refer [`here`](https://ej2.syncfusion.com/react/documentation/api/chart/chartmodel).
 
 | Property | Type | Description |
 |---|---|---|

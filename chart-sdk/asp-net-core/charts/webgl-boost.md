@@ -35,7 +35,7 @@ Use [`enable`](https://help.syncfusion.com/cr/aspnetcore-js2/Syncfusion.EJ2.Char
 
 ### Series Count Threshold
 
-Use [`seriesThreshold`](https://help.syncfusion.com/cr/aspnetcore-js2/Syncfusion.EJ2.Charts.ChartBoostSettings.html#Syncfusion_EJ2_Charts_ChartBoostSettings_SeriesThreshold) to specify the minimum number of boostable series required to enable WebGL rendering for all boostable series, regardless of their individual point counts. The default value is `50`.
+Use [`seriesThreshold`](https://help.syncfusion.com/cr/aspnetcore-js2/Syncfusion.EJ2.Charts.ChartBoostSettings.html#Syncfusion_EJ2_Charts_ChartBoostSettings_SeriesThreshold) to specify the minimum number of series required to enable WebGL rendering for all eligible series, regardless of their individual point counts. The default value is `50`.
 
 In the following example, the chart has 4 series with 100 data points each, and `seriesThreshold` is set to `3`. Because the number of series meets or exceeds the configured threshold, WebGL Boost is enabled for all 4 series even though each series has fewer points than the default `boostThreshold`.
 
