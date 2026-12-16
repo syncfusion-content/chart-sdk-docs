@@ -52,8 +52,6 @@ The `PrintAsync` method opens the browser print dialog for the rendered chart. C
 }
 ```
 
-![Browser window showing the 3D circular chart and the Print button](images/print-and-export/blazor-3d-circular-chart-print.webp)
-
 ## Export
 
 The `ExportAsync` method exports the rendered chart. It accepts the following parameters:
@@ -109,8 +107,6 @@ Pass `ExportType.PNG`, `ExportType.JPEG`, or `ExportType.SVG` to export the char
 }
 ```
 
-![Browser window showing the 3D circular chart and its image export buttons](images/print-and-export/blazor-3d-circular-chart-image-formats.webp)
-
 ### PDF
 
 Pass `ExportType.PDF` to export the chart to a PDF document. Use the `orientation` parameter to set the page orientation to `PdfPageOrientation.Landscape` or `PdfPageOrientation.Portrait`.
@@ -148,8 +144,6 @@ Pass `ExportType.PDF` to export the chart to a PDF document. Use the `orientatio
     };
 }
 ```
-
-![Browser window showing the 3D circular chart and its PDF export button](images/print-and-export/blazor-3d-circular-chart-pdf.webp)
 
 ### Excel and CSV
 

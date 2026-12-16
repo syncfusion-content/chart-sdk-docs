@@ -11,12 +11,6 @@ appliesto: UI Component Suite, Chart SDK
 
 # Blazor 3D Circular Chart Appearance
 
-The appearance of the Blazor 3D Circular Chart determines how slices and the surrounding chart area are rendered on the page. You can adjust the visual style using the depth, tilt, and rotation angle of the 3D view, slice explosion, built-in themes, a custom color palette for the slices, a background color, an outer border, layout margins, and the chart title and subtitle. Together these properties let the chart blend in with any application theme and make the 3D slices distinct and visually appealing.
-
-The appearance of the Blazor 3D Circular Chart is configured through properties on `SfCircularChart3D` and `CircularChart3DSeries`, and through the `CircularChart3DBorder`, `CircularChart3DMargin`, `CircularChart3DTitleStyle`, and `CircularChart3DSubTitleStyle` child components.
-
-N> **Default values:** `Depth` is `50`, `Tilt` is `0`, `RotationAngle` is `0`, `EnableRotation` is `false`, `Theme` is `Bootstrap5`, `Background` is empty and uses the background resolved from the active theme, `CircularChart3DBorder.Color` is empty, which renders a transparent border, `CircularChart3DBorder.Width` is `0`, the default margins are `10` on each side of `CircularChart3DMargin`, `EnableAnimation` is `true`, and `ExplodeOffset` is `30%`.
-
 ## Built-in themes
 
 The 3D Circular Chart ships with built-in themes that control the overall look and feel of the chart, including slice colors, fonts, backgrounds, and supporting elements such as tooltips and legends. Set `Theme` on `SfCircularChart3D` to one of the available Syncfusion themes, such as `Bootstrap5`, `Tailwind`, `Fluent2`, `Material3`, or `HighContrast`, to match the visual style of your application. The default value is `Bootstrap5`.
@@ -117,114 +111,15 @@ Use the `Width` and `Height` properties of `SfCircularChart3D` to set the size o
 
 ![3D circular chart with a fixed width and height](images/appearance/blazor-3d-circular-chart-chart-size.webp)
 
-## Chart element attributes
+## Chart area customization
 
-Use the following properties of `SfCircularChart3D` to configure the chart container element:
-
-* `ID`: Sets the `id` attribute of the chart container. When it is not set, the chart uses a generated id made of `circularchart3d-` followed by eight characters.
-* `CustomClass`: Adds a CSS class to the chart container. The default value is an empty string.
-* `TabIndex`: Sets the tab order of the chart container for keyboard navigation. The default value is 0.
+The background color and border of the 3D chart can be customized using the `BackgroundColor` and `CircularChart3DBorder` properties. Use the `CircularChart3DMargin` child component to control the spacing between the 3D Circular Chart content and the edges of its container. Margins are specified independently for the `Left`, `Right`, `Top`, and `Bottom` sides, in pixels. The default value is `10` on each side.
 
 ```cshtml
 @using Syncfusion.Blazor.Chart3D
-<SfCircularChart3D ID="powerChart" Depth="40" Tilt="-25" RotationAngle="15" CustomClass="power-chart" TabIndex="0">
-    <CircularChart3DSeriesCollection>
-        <CircularChart3DSeries DataSource="@PowerSources" XName="Source" YName="Share" Name="Generation">
-        </CircularChart3DSeries>
-    </CircularChart3DSeriesCollection>
-</SfCircularChart3D>
-@code {
-    public class PowerSource
-    {
-        public string Source { get; set; } = string.Empty;
-        public double Share { get; set; }
-    }
-    private List<PowerSource> PowerSources = new List<PowerSource>
-    {
-        new PowerSource { Source = "Natural Gas", Share = 38 },
-        new PowerSource { Source = "Nuclear", Share = 19 },
-        new PowerSource { Source = "Coal", Share = 16 },
-        new PowerSource { Source = "Wind", Share = 10 },
-        new PowerSource { Source = "Hydro", Share = 6 },
-        new PowerSource { Source = "Solar", Share = 11 },
-    };
-}
-```
-
-![3D circular chart with a custom ID and CSS class](images/appearance/blazor-3d-circular-chart-chart-element-attributes.webp)
-
-## Background color
-
-Use the `Background` property to set the background color of the chart area. Any valid CSS color value is accepted, including named colors, hexadecimal values, RGB values, and RGBA values. The default value is an empty string, which uses the background resolved from the active theme.
-
-```cshtml
 @using Syncfusion.Blazor.Chart3D
 <SfCircularChart3D Depth="50" Tilt="-30" RotationAngle="25" Background="#e6f2ff">
-    <CircularChart3DSeriesCollection>
-        <CircularChart3DSeries DataSource="@PowerSources" XName="Source" YName="Share" Name="Generation">
-        </CircularChart3DSeries>
-    </CircularChart3DSeriesCollection>
-</SfCircularChart3D>
-@code {
-    public class PowerSource
-    {
-        public string Source { get; set; } = string.Empty;
-        public double Share { get; set; }
-    }
-    private List<PowerSource> PowerSources = new List<PowerSource>
-    {
-        new PowerSource { Source = "Natural Gas", Share = 38 },
-        new PowerSource { Source = "Nuclear", Share = 19 },
-        new PowerSource { Source = "Coal", Share = 16 },
-        new PowerSource { Source = "Wind", Share = 10 },
-        new PowerSource { Source = "Hydro", Share = 6 },
-        new PowerSource { Source = "Solar", Share = 11 },
-    };
-}
-```
-
-![3D circular chart with a light blue chart background](images/appearance/blazor-3d-circular-chart-background-color.webp)
-
-## Chart border
-
-Add a visible border around the chart area using the `CircularChart3DBorder` child component. Set the `Color` and `Width` of the border; the border is rendered only when `Width` is greater than `0`. The default value of `Color` is an empty string, which renders a transparent border, and the default value of `Width` is `0`.
-
-```cshtml
-@using Syncfusion.Blazor.Chart3D
-<SfCircularChart3D Depth="60" Tilt="-40" RotationAngle="40">
     <CircularChart3DBorder Color="#498fff" Width="2"></CircularChart3DBorder>
-    <CircularChart3DSeriesCollection>
-        <CircularChart3DSeries DataSource="@PowerSources" XName="Source" YName="Share" Name="Generation">
-        </CircularChart3DSeries>
-    </CircularChart3DSeriesCollection>
-</SfCircularChart3D>
-@code {
-    public class PowerSource
-    {
-        public string Source { get; set; } = string.Empty;
-        public double Share { get; set; }
-    }
-    private List<PowerSource> PowerSources = new List<PowerSource>
-    {
-        new PowerSource { Source = "Natural Gas", Share = 38 },
-        new PowerSource { Source = "Nuclear", Share = 19 },
-        new PowerSource { Source = "Coal", Share = 16 },
-        new PowerSource { Source = "Wind", Share = 10 },
-        new PowerSource { Source = "Hydro", Share = 6 },
-        new PowerSource { Source = "Solar", Share = 11 },
-    };
-}
-```
-
-![3D circular chart surrounded by a border](images/appearance/blazor-3d-circular-chart-chart-border.webp)
-
-## Chart margin
-
-Use the `CircularChart3DMargin` child component to control the spacing between the 3D Circular Chart content and the edges of its container. Margins are specified independently for the `Left`, `Right`, `Top`, and `Bottom` sides, in pixels. The default value is `10` on each side.
-
-```cshtml
-@using Syncfusion.Blazor.Chart3D
-<SfCircularChart3D Depth="50" Tilt="-30" RotationAngle="35">
     <CircularChart3DMargin Left="30" Right="30" Top="20" Bottom="20"></CircularChart3DMargin>
     <CircularChart3DSeriesCollection>
         <CircularChart3DSeries DataSource="@PowerSources" XName="Source" YName="Share" Name="Generation">
@@ -249,7 +144,7 @@ Use the `CircularChart3DMargin` child component to control the spacing between t
 }
 ```
 
-![3D circular chart with custom margins](images/appearance/blazor-3d-circular-chart-chart-margin.webp)
+![Blazor 3D Circular Chart - Background color](images/appearance/blazor-3d-circular-chart-background-and-border-color.webp)
 
 ## Depth, tilt, and rotation angle
 
@@ -353,13 +248,11 @@ Slices can be moved outward from the center to emphasize them. Configure this be
 }
 ```
 
+![Blazor 3D Circular Chart - Slice explosion](images/appearance/blazor-3d-circular-chart-slice-explosion.webp)
+
 ## Animation
 
-Use the `CircularChart3DAnimation` child component of `CircularChart3DSeries` to configure the entry animation of a series with the following properties:
-
-* `Enable`: Specifies whether the series is animated. The default value is `true`.
-* `Duration`: Specifies the animation duration in milliseconds. The default value is `1000`.
-* `Delay`: Specifies the delay, in milliseconds, before the animation starts. The default value is `0`.
+To customize the animation for a particular series, the `CircularChart3DAnimation` property can be used. It can be enabled or disabled by using the `Enable` property. The `Duration` property specifies the duration of an animation and the `Delay` property allows us to start the animation at desire time.
 
 ```cshtml
 @using Syncfusion.Blazor.Chart3D
@@ -423,13 +316,6 @@ The 3D Circular Chart exposes a chart heading through the `Title` property and a
 ## Customize the title and subtitle
 
 Use the `CircularChart3DTitleStyle` and `CircularChart3DSubTitleStyle` child components to customize the title and subtitle text. Both components have the same properties. When a property is not set, the active theme value is used.
-
-* `Size`: Specifies the font size, for example `"22px"`.
-* `Color`: Specifies the font color. Any valid CSS color value is accepted.
-* `FontFamily`: Specifies the font family.
-* `FontWeight`: Specifies the font weight, for example `Bold`, `400`, or `600`.
-* `FontStyle`: Specifies the font style, for example `normal` or `italic`. The default value is `normal`.
-* `Opacity`: Specifies the opacity of the text. The default value is `1`.
 
 ```cshtml
 @using Syncfusion.Blazor.Chart3D

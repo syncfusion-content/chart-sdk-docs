@@ -167,7 +167,7 @@ N> If the interactivity location is set to `Per page/component`, define a render
         <CircularChart3DSeries DataSource="@BrowserShareData" XName="X" YName="Y">
         </CircularChart3DSeries>
     </CircularChart3DSeriesCollection>
-    <CircularChart3DLegendSettings Visible="true" Position="LegendPosition.Left" />
+    <CircularChart3DLegendSettings Visible="true" Position="LegendPosition.Bottom" />
 </SfCircularChart3D>
 
 @code {

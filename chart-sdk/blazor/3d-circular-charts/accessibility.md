@@ -61,46 +61,9 @@ The Blazor 3D Circular Chart component follows the WAI-ARIA pattern for interact
 * aria-hidden (attribute)
 * aria-pressed (attribute)
 
-The following properties let you customize how the chart and legend are announced by assistive technologies:
-
-* `AccessibilityDescription` on `<SfCircularChart3D>` - Provides an accessible description for the chart container, injected into the container's `aria-label` attribute (falling back to `Title` or `"3D circular chart"` when empty).
-* `TabIndex` on `<SfCircularChart3D>` - Specifies the keyboard navigation tab index for the chart container element (default is `0`).
-* `AccessibilityDescription` on `<CircularChart3DLegendSettings>` - Provides an accessible description for the legend container announced by screen readers.
-* `TabIndex` on `<CircularChart3DLegendSettings>` - Specifies the keyboard navigation tab index for the legend container (default is `0`).
-* `SelectionPattern` and `HighlightPattern` - Apply a fill pattern, such as `Dots` or `Crosshatch`, to selected and hovered slices so they are distinguishable without relying on color.
-
-```cshtml
-@using Syncfusion.Blazor
-@using Syncfusion.Blazor.Chart3D
-<SfCircularChart3D Depth="60" Tilt="-35" RotationAngle="20" AccessibilityDescription="3D pie chart showing the number of employees in each department.">
-    <CircularChart3DSeriesCollection>
-        <CircularChart3DSeries DataSource="@StaffData" XName="Department" YName="Employees" Name="Employees">
-        </CircularChart3DSeries>
-    </CircularChart3DSeriesCollection>
-    <CircularChart3DLegendSettings Visible="true" AccessibilityDescription="Interactive legend: select items to toggle the corresponding departments." />
-</SfCircularChart3D>
-@code {
-    public class DepartmentStaff
-    {
-        public string Department { get; set; } = string.Empty;
-        public double Employees { get; set; }
-    }
-    private List<DepartmentStaff> StaffData = new List<DepartmentStaff>
-    {
-        new DepartmentStaff { Department = "Engineering", Employees = 120 },
-        new DepartmentStaff { Department = "Sales", Employees = 80 },
-        new DepartmentStaff { Department = "Support", Employees = 60 },
-        new DepartmentStaff { Department = "Marketing", Employees = 40 },
-        new DepartmentStaff { Department = "HR", Employees = 20 },
-    };
-}
-```
-
 ## Keyboard navigation
 
-The Blazor 3D Circular Chart component follows keyboard interaction guidelines, making it easy for people who use assistive technologies (AT) and those who completely rely on keyboard navigation.
-
-Each slice polygon in the 3D Circular Chart is keyboard focusable (`tabindex="0"`) and exposes an `aria-label` describing its category, value, and percentage. Once focus is inside the 3D Circular Chart, the following keyboard shortcuts let users navigate between slices, operate the legend, and select slices without using a pointer.
+The Blazor 3D Circular Chart component follows keyboard interaction guidelines, making it easy for people who use assistive technologies (AT) and those who completely rely on keyboard navigation. The following keyboard shortcuts are supported by the Blazor 3D Circular Chart component.
 
 | Windows | Mac | Description |
 |-----|-----|-----|
@@ -109,37 +72,6 @@ Each slice polygon in the 3D Circular Chart is keyboard focusable (`tabindex="0"
 | <kbd>Enter</kbd> / <kbd>Space</kbd> (slice) | <kbd>Enter</kbd> / <kbd>Space</kbd> (slice) | Selects or toggles selection for the focused slice when `EnableSelection` is `true`. |
 | <kbd>Enter</kbd> / <kbd>Space</kbd> (legend) | <kbd>Enter</kbd> / <kbd>Space</kbd> (legend) | Toggles the visibility of the slice represented by the focused legend item when `ToggleVisibility` is enabled. |
 
-```cshtml
-@using Syncfusion.Blazor
-@using Syncfusion.Blazor.Chart3D
-<SfCircularChart3D Depth="60" Tilt="-45" EnableSelection="true" Title="Department-wise Employee Distribution" SubTitle="Employee count across departments">
-    <CircularChart3DSeriesCollection>
-        <CircularChart3DSeries DataSource="@StaffData" XName="Department" YName="Employees" Name="Employees">
-        </CircularChart3DSeries>
-    </CircularChart3DSeriesCollection>
-    <CircularChart3DLegendSettings Visible="true" TabIndex="0" ToggleVisibility="true" />
-</SfCircularChart3D>
-@code {
-    public class DepartmentStaff
-    {
-        public string Department { get; set; } = string.Empty;
-        public double Employees { get; set; }
-    }
-    private List<DepartmentStaff> StaffData = new List<DepartmentStaff>
-    {
-        new DepartmentStaff { Department = "Engineering", Employees = 120 },
-        new DepartmentStaff { Department = "Sales", Employees = 80 },
-        new DepartmentStaff { Department = "Support", Employees = 60 },
-        new DepartmentStaff { Department = "Marketing", Employees = 40 },
-        new DepartmentStaff { Department = "HR", Employees = 20 },
-    };
-}
-```
-
 ## See also
 
-* [Selection and highlighting](./selection-and-highlighting)
-* [Legend](./legend)
-* [Tooltip](./tooltip)
-* [Data label](./data-label)
 * [Accessibility in Blazor components](https://blazor.syncfusion.com/documentation/common/accessibility)

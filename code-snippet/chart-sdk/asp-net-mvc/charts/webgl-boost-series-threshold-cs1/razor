@@ -1,0 +1,26 @@
+<script>
+    var startTime = performance.now();
+    function loaded(args) {
+        var renderTime = (performance.now() - startTime).toFixed(2);
+        var timeElement = document.getElementById('render-time');
+        if (timeElement) {
+            timeElement.textContent = 'Rendering time of 400 points using WebGL is: ' + renderTime + ' ms';
+        }
+    }
+</script>
+
+@(Html.EJS().Chart("container")
+    .BoostSettings(bs => bs.Enable(true).SeriesThreshold(3))
+    .PrimaryXAxis(px => px.ValueType(Syncfusion.EJ2.Charts.ValueType.Double))
+    .PrimaryYAxis(py => py.ValueType(Syncfusion.EJ2.Charts.ValueType.Double))
+    .Series(series =>
+    {
+        series.Type(Syncfusion.EJ2.Charts.ChartSeriesType.Line).DataSource(ViewBag.series0).XName("x").YName("y").Add();
+        series.Type(Syncfusion.EJ2.Charts.ChartSeriesType.Line).DataSource(ViewBag.series1).XName("x").YName("y").Add();
+        series.Type(Syncfusion.EJ2.Charts.ChartSeriesType.Line).DataSource(ViewBag.series2).XName("x").YName("y").Add();
+        series.Type(Syncfusion.EJ2.Charts.ChartSeriesType.Line).DataSource(ViewBag.series3).XName("x").YName("y").Add();
+    })
+    .Loaded("loaded")
+    .Render())
+
+<div id="render-time"></div>

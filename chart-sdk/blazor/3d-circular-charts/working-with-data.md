@@ -155,6 +155,47 @@ The following sample takes the first ten orders whose freight is greater than 30
 
 ![3D circular chart showing the first ten orders with freight above 300](images/working-with-data/blazor-3d-circular-chart-additional-parameters.webp)
 
+## Empty point
+
+The data points that uses the `null` or `undefined` as value are considered as empty points. The empty data points are ignored and is not plotted in the chart. When the data is provided by using the points property, by using `CircularChart3DEmptyPointSettings` property in series, the empty can be customized. The default `Mode` of the empty point is **Gap**. The supported modes are listed in the following table.
+
+| Mode | Description |
+|---|---|
+| `Gap` | The empty point slice is hidden. This is the default mode. |
+| `Zero` | The empty point is considered as zero. |
+| `Drop` | The empty point is removed from the chart and the legend. |
+| `Average` | The empty point value is calculated as the average of its neighboring points. |
+
+The `Fill` property of the `CircularChart3DEmptyPointSettings` can be used to set a specific color for an empty point.
+
+```cshtml
+@using Syncfusion.Blazor.Chart3D
+<SfCircularChart3D Depth="50" Tilt="-30" RotationAngle="60">
+    <CircularChart3DSeriesCollection>
+        <CircularChart3DSeries DataSource="@SalesData" XName="Category" YName="Sales" Name="Sales">
+            <CircularChart3DEmptyPointSettings Mode="EmptyPointMode.Average" Fill="#c0faf4"></CircularChart3DEmptyPointSettings>
+        </CircularChart3DSeries>
+    </CircularChart3DSeriesCollection>
+</SfCircularChart3D>
+@code {
+    public class ProductSales
+    {
+        public string Category { get; set; }
+        public double? Sales { get; set; }
+    }
+    public List<ProductSales> SalesData = new List<ProductSales>
+    {
+        new ProductSales { Category = "Laptops", Sales = 38 },
+        new ProductSales { Category = "Tablets", Sales = 22 },
+        new ProductSales { Category = "Phones", Sales = null },
+        new ProductSales { Category = "Accessories", Sales = 15 },
+        new ProductSales { Category = "Wearables", Sales = 10 },
+    };
+}
+```
+
+![Blazor 3D Circular Chart - Empty point fill](images/working-with-data/blazor-3d-circular-chart-empty-point-fill.webp)
+
 ## Refresh the chart
 
 The `RefreshAsync` method re-measures the chart container, re-reads the data, reprocesses it, and re-renders the chart. Call it through a component reference after the items of the data source are changed in place. The method has the following parameter:
