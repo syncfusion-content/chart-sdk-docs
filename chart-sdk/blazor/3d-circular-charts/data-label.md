@@ -51,7 +51,7 @@ Set the `Visible` property of `CircularChart3DDataLabelSettings` to `true` to di
 {% endhighlight %}
 {% endtabs %}
 
-![3D circular chart with data labels on the slices](images/data-label/blazor-3d-circular-chart-data-labels.webp)
+![Blazor 3D circular chart with data labels on the slices](images/data-label/blazor-3d-circular-chart-data-labels.webp)
 
 ## Position
 
@@ -100,7 +100,7 @@ The following sample sets `Position` to `Outside` to place the labels around the
 {% endhighlight %}
 {% endtabs %}
 
-![3D circular chart with connector lines from slices to outside labels](images/data-label/blazor-3d-circular-chart-connector-lines.webp)
+![Blazor 3D circular chart with connector lines from slices to outside labels](images/data-label/blazor-3d-circular-chart-connector-lines.webp)
 
 ## Template
 
@@ -145,7 +145,7 @@ The `Template` property of `CircularChart3DDataLabelSettings` replaces the defau
 {% endhighlight %}
 {% endtabs %}
 
-![3D circular chart with templated data labels](images/data-label/blazor-3d-circular-chart-label-template.webp)
+![Blazor 3D circular chart with templated data labels](images/data-label/blazor-3d-circular-chart-label-template.webp)
 
 ## Text mapping
 
@@ -186,7 +186,7 @@ The `Name` property of `CircularChart3DDataLabelSettings` maps a property from t
 {% endhighlight %}
 {% endtabs %}
 
-![3D circular chart with data labels that show custom text from the data](images/data-label/blazor-3d-circular-chart-custom-text-mapping.webp)
+![Blazor 3D circular chart with data labels that show custom text from the data](images/data-label/blazor-3d-circular-chart-custom-text-mapping.webp)
 
 ## Format
 
@@ -234,7 +234,7 @@ When `Format` is a standard numeric format string, such as `N1` (number), `P1` (
 {% endhighlight %}
 {% endtabs %}
 
-![3D circular chart with formatted data labels](images/data-label/blazor-3d-circular-chart-label-format.webp)
+![Blazor 3D circular chart with formatted data labels](images/data-label/blazor-3d-circular-chart-label-format.webp)
 
 ## Smart labels
 
@@ -286,7 +286,7 @@ When the slices are small or close to each other, the outside labels can overlap
 {% endhighlight %}
 {% endtabs %}
 
-![3D circular chart with data labels arranged to avoid overlap](images/data-label/blazor-3d-circular-chart-smart-labels.webp)
+![Blazor 3D circular chart with data labels arranged to avoid overlap](images/data-label/blazor-3d-circular-chart-smart-labels.webp)
 
 ## Customization
 
@@ -328,7 +328,7 @@ The `Fill` property of `CircularChart3DDataLabelSettings` sets the background co
 {% endhighlight %}
 {% endtabs %}
 
-![3D circular chart with data labels that have a background and border](images/data-label/blazor-3d-circular-chart-background-and-border.webp)
+![Blazor 3D circular chart with data labels that have a background and border](images/data-label/blazor-3d-circular-chart-background-and-border.webp)
 
 ## See also
 

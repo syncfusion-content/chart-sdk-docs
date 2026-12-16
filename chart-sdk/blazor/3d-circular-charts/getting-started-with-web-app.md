@@ -425,7 +425,7 @@ Set the `Enable` property of `CircularChart3DTooltipSettings` to **true** to sho
 {% endhighlight %}
 {% endtabs %}
 
-![3D circular chart of browser market share with a title, data labels, and the legend at the bottom](images/getting-started/blazor-3d-circular-chart.webp)
+![Blazor 3D circular chart of browser market share with a title, data labels, and the legend at the bottom](images/getting-started/blazor-3d-circular-chart.webp)
 
 ## See also
 

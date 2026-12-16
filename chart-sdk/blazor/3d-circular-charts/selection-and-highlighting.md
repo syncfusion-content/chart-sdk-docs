@@ -49,7 +49,7 @@ Set the `EnableSelection` property to `true` to select a slice by clicking or ta
 {% endhighlight %}
 {% endtabs %}
 
-![3D circular chart with a selected slice](images/selection-and-highlighting/blazor-3d-circular-chart-point-selection.webp)
+![Blazor 3D circular chart with a selected slice](images/selection-and-highlighting/blazor-3d-circular-chart-point-selection.webp)
 
 ### Multiple selection
 
@@ -86,7 +86,7 @@ Set the `AllowMultiSelection` property to `true` to select more than one slice. 
 {% endhighlight %}
 {% endtabs %}
 
-![3D circular chart with several selected slices](images/selection-and-highlighting/blazor-3d-circular-chart-multiple-selection.webp)
+![Blazor 3D circular chart with several selected slices](images/selection-and-highlighting/blazor-3d-circular-chart-multiple-selection.webp)
 
 ### Selection during initial loading
 
@@ -126,7 +126,7 @@ Use the `CircularChart3DSelectedDataIndexes` component to select slices when the
 {% endhighlight %}
 {% endtabs %}
 
-![3D circular chart with slices selected when it loads](images/selection-and-highlighting/blazor-3d-circular-chart-initial-selection.webp)
+![Blazor 3D circular chart with slices selected when it loads](images/selection-and-highlighting/blazor-3d-circular-chart-initial-selection.webp)
 
 ## Hover highlighting
 
@@ -165,7 +165,7 @@ Set the `EnableHighlight` property to `true` to emphasize the slice under the po
 {% endhighlight %}
 {% endtabs %}
 
-![3D circular chart with a custom highlight color on a hovered slice](images/selection-and-highlighting/blazor-3d-circular-chart-highlight-color.webp)
+![Blazor 3D circular chart with a custom highlight color on a hovered slice](images/selection-and-highlighting/blazor-3d-circular-chart-highlight-color.webp)
 
 N> Use the `SelectionChanged` event to respond when the selection changes. Refer to the [Events](./events#selectionchanged) page for details.
 

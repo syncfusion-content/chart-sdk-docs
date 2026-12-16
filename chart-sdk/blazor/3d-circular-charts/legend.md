@@ -52,7 +52,7 @@ Set the `Visible` property of `CircularChart3DLegendSettings` to `true` to displ
 {% endhighlight %}
 {% endtabs %}
 
-![3D circular chart with a legend](images/legend/blazor-3d-circular-chart-show-or-hide-the-legend.webp)
+![Blazor 3D circular chart with a legend](images/legend/blazor-3d-circular-chart-show-or-hide-the-legend.webp)
 
 ## Position and alignment
 
@@ -95,7 +95,7 @@ Use the `Alignment` property to align the legend to the `Near`, `Center`, or `Fa
 {% endhighlight %}
 {% endtabs %}
 
-![3D circular chart with the legend aligned to the far end](images/legend/blazor-3d-circular-chart-legend-alignment.webp)
+![Blazor 3D circular chart with the legend aligned to the far end](images/legend/blazor-3d-circular-chart-legend-alignment.webp)
 
 ## Legend customization
 
@@ -138,7 +138,7 @@ When the legend items do not fit in the available area, the legend is split into
 {% endhighlight %}
 {% endtabs %}
 
-![3D circular chart with a paged legend](images/legend/blazor-3d-circular-chart-legend-paging.webp)
+![Blazor 3D circular chart with a paged legend](images/legend/blazor-3d-circular-chart-legend-paging.webp)
 
 ## Legend title, shapes, and styling
 
@@ -183,7 +183,7 @@ The `Title` property adds a title to the legend. The `TitlePosition` property pl
 {% endhighlight %}
 {% endtabs %}
 
-![3D circular chart with a legend title](images/legend/blazor-3d-circular-chart-legend-title.webp)
+![Blazor 3D circular chart with a legend title](images/legend/blazor-3d-circular-chart-legend-title.webp)
 
 ### Legend shape
 
@@ -238,7 +238,7 @@ To use your own icon, set the `LegendImageUrl` property of the series to the URL
 {% endhighlight %}
 {% endtabs %}
 
-![3D circular chart with custom legend shapes](images/legend/blazor-3d-circular-chart-legend-shape.webp)
+![Blazor 3D circular chart with custom legend shapes](images/legend/blazor-3d-circular-chart-legend-shape.webp)
 
 ### Shape size
 
@@ -279,7 +279,7 @@ The `ShapeWidth` and `ShapeHeight` properties set the size of the legend shape i
 {% endhighlight %}
 {% endtabs %}
 
-![3D circular chart with larger legend shapes](images/legend/blazor-3d-circular-chart-shape-size.webp)
+![Blazor 3D circular chart with larger legend shapes](images/legend/blazor-3d-circular-chart-shape-size.webp)
 
 ### Legend text wrap
 
@@ -325,7 +325,7 @@ Use the `MaxWidth` property to restrict the width of each legend label in pixels
 {% endhighlight %}
 {% endtabs %}
 
-![3D circular chart with wrapped legend text](images/legend/blazor-3d-circular-chart-text-wrap-and-overflow.webp)
+![Blazor 3D circular chart with wrapped legend text](images/legend/blazor-3d-circular-chart-text-wrap-and-overflow.webp)
 
 ### Background, border, and margin
 
@@ -372,7 +372,7 @@ N> The `CircularChart3DLegendBorder` component can also be used inside `Circular
 {% endhighlight %}
 {% endtabs %}
 
-![3D circular chart with a legend that has a background, border, and margin](images/legend/blazor-3d-circular-chart-background-border-and-margin.webp)
+![Blazor 3D circular chart with a legend that has a background, border, and margin](images/legend/blazor-3d-circular-chart-background-border-and-margin.webp)
 
 ### Legend item order
 
@@ -413,7 +413,7 @@ The `Reverse` property reverses the order of the legend items, and the `IsInvers
 {% endhighlight %}
 {% endtabs %}
 
-![3D circular chart with the legend items in reverse order](images/legend/blazor-3d-circular-chart-legend-item-order.webp)
+![Blazor 3D circular chart with the legend items in reverse order](images/legend/blazor-3d-circular-chart-legend-item-order.webp)
 
 ## See also
 

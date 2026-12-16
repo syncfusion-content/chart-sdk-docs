@@ -48,7 +48,7 @@ By default, the tooltip is hidden. Set the `Enable` property of `CircularChart3D
 {% endhighlight %}
 {% endtabs %}
 
-![3D circular chart with a tooltip on a hovered slice](images/tooltip/blazor-3d-circular-chart-enabling-tooltips.webp)
+![Blazor 3D circular chart with a tooltip on a hovered slice](images/tooltip/blazor-3d-circular-chart-enabling-tooltips.webp)
 
 ## Format the tooltip
 
@@ -93,11 +93,11 @@ The `Format` property customizes the tooltip content by using the following toke
 {% endhighlight %}
 {% endtabs %}
 
-![3D circular chart with a formatted tooltip](images/tooltip/blazor-3d-circular-chart-format.webp)
+![Blazor 3D circular chart with a formatted tooltip](images/tooltip/blazor-3d-circular-chart-format.webp)
 
 ## Customize the appearance of tooltip
 
-Use the `Fill` and `Opacity` properties of `CircularChart3DTooltipSettings` to set the background color and transparency of the tooltip. Use the `CircularChart3DBorder` child component to add a border and the `CircularChart3DTooltipTextStyle` child component to style the text. Set `EnableMarker` to show or hide the marker in the tooltip, and set `EnableTextWrap` to wrap long text.
+Use the `Fill` and `Opacity` properties of `CircularChart3DTooltipSettings` to set the background color and transparency of the tooltip. Use the `CircularChart3DTooltipBorder` child component to add a border and the `CircularChart3DTooltipTextStyle` child component to style the text. Set `EnableMarker` to show or hide the marker in the tooltip, and set `EnableTextWrap` to wrap long text.
 
 {% tabs %}
 {% highlight razor tabtitle="Home.razor" %}
@@ -111,7 +111,7 @@ Use the `Fill` and `Opacity` properties of `CircularChart3DTooltipSettings` to s
     </CircularChart3DSeriesCollection>
     <CircularChart3DTooltipSettings Enable="true" Fill="#498fff" Opacity="0.85" EnableMarker="false" EnableTextWrap="true">
         <CircularChart3DTooltipTextStyle Size="14px" Color="#ffffff" FontWeight="600"></CircularChart3DTooltipTextStyle>
-        <CircularChart3DBorder Color="#1f4fb3" Width="2"></CircularChart3DBorder>
+        <CircularChart3DTooltipBorder Color="#1f4fb3" Width="2"></CircularChart3DTooltipBorder>
     </CircularChart3DTooltipSettings>
 </SfCircularChart3D>
 @code {
@@ -133,7 +133,7 @@ Use the `Fill` and `Opacity` properties of `CircularChart3DTooltipSettings` to s
 {% endhighlight %}
 {% endtabs %}
 
-![3D circular chart with a customized tooltip appearance](images/tooltip/blazor-3d-circular-chart-appearance.webp)
+![Blazor 3D circular chart with a customized tooltip appearance](images/tooltip/blazor-3d-circular-chart-appearance.webp)
 
 ## Fixed tooltip
 
@@ -171,7 +171,7 @@ Add the `CircularChart3DLocation` component inside `CircularChart3DTooltipSettin
 {% endhighlight %}
 {% endtabs %}
 
-![3D circular chart with a tooltip at a fixed location](images/tooltip/blazor-3d-circular-chart-tooltip-location.webp)
+![Blazor 3D circular chart with a tooltip at a fixed location](images/tooltip/blazor-3d-circular-chart-tooltip-location.webp)
 
 ## Tooltip template
 
@@ -216,7 +216,7 @@ The `Template` property of `CircularChart3DTooltipSettings` replaces the default
 {% endhighlight %}
 {% endtabs %}
 
-![3D circular chart with a templated tooltip](images/tooltip/blazor-3d-circular-chart-tooltip-template.webp)
+![Blazor 3D circular chart with a templated tooltip](images/tooltip/blazor-3d-circular-chart-tooltip-template.webp)
 
 ## See also
 

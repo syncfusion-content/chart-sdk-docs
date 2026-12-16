@@ -53,7 +53,7 @@ An `IEnumerable<object>` object can be assigned to the `DataSource` property of 
 {% endhighlight %}
 {% endtabs %}
 
-![3D circular chart bound to a list of data](images/working-with-data/blazor-3d-circular-chart-list-binding.webp)
+![Blazor 3D circular chart bound to a list of data](images/working-with-data/blazor-3d-circular-chart-list-binding.webp)
 
 ### ExpandoObject binding
 
@@ -90,7 +90,7 @@ When the model type is unknown at compile time, bind the data as a list of `Expa
 {% endhighlight %}
 {% endtabs %}
 
-![3D circular chart bound to ExpandoObject data](images/working-with-data/blazor-3d-circular-chart-expando-object.webp)
+![Blazor 3D circular chart bound to ExpandoObject data](images/working-with-data/blazor-3d-circular-chart-expando-object.webp)
 
 ## Remote data
 
@@ -117,7 +117,7 @@ N> Remote data is loaded when the chart is rendered. Use the `Query` property of
 {% endhighlight %}
 {% endtabs %}
 
-![3D circular chart bound to remote data](images/working-with-data/blazor-3d-circular-chart-remote-data.webp)
+![Blazor 3D circular chart bound to remote data](images/working-with-data/blazor-3d-circular-chart-remote-data.webp)
 
 ### Binding with OData v4 services
 
@@ -144,7 +144,7 @@ The `SfDataManager` can retrieve and consume OData v4 services. Refer to the [OD
 {% endhighlight %}
 {% endtabs %}
 
-![3D circular chart bound to an OData v4 service](images/working-with-data/blazor-3d-circular-chart-odata-binding.webp)
+![Blazor 3D circular chart bound to an OData v4 service](images/working-with-data/blazor-3d-circular-chart-odata-binding.webp)
 
 ### Sending additional parameters to the server
 
@@ -173,7 +173,7 @@ The following sample takes the first ten orders whose freight is greater than 30
 {% endhighlight %}
 {% endtabs %}
 
-![3D circular chart showing the first ten orders with freight above 300](images/working-with-data/blazor-3d-circular-chart-additional-parameters.webp)
+![Blazor 3D circular chart showing the first ten orders with freight above 300](images/working-with-data/blazor-3d-circular-chart-additional-parameters.webp)
 
 ## Empty points
 
@@ -218,7 +218,7 @@ Use the `Fill` property of `CircularChart3DEmptyPointSettings` to set the color 
 {% endhighlight %}
 {% endtabs %}
 
-![3D circular chart with a custom fill for empty points](images/working-with-data/blazor-3d-circular-chart-empty-point-fill.webp)
+![Blazor 3D circular chart with a custom fill for empty points](images/working-with-data/blazor-3d-circular-chart-empty-point-fill.webp)
 
 ## Refresh the chart
 

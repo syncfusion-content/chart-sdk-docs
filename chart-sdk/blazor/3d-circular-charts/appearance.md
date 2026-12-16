@@ -47,7 +47,7 @@ The 3D Circular Chart ships with built-in themes that control the overall look a
 {% endhighlight %}
 {% endtabs %}
 
-![3D circular chart rendered with the Material 3 theme](images/appearance/blazor-3d-circular-chart-built-in-themes.webp)
+![Blazor 3D circular chart rendered with the Material 3 theme](images/appearance/blazor-3d-circular-chart-built-in-themes.webp)
 
 ## Custom color palette
 
@@ -85,7 +85,7 @@ The 3D Circular Chart applies colors from the active theme by default. To give e
 {% endhighlight %}
 {% endtabs %}
 
-![3D circular chart with a custom color for each slice](images/appearance/blazor-3d-circular-chart-series-level-palette.webp)
+![Blazor 3D circular chart with a custom color for each slice](images/appearance/blazor-3d-circular-chart-series-level-palette.webp)
 
 ## Chart size
 
@@ -121,7 +121,7 @@ Use the `Width` and `Height` properties of `SfCircularChart3D` to set the size o
 {% endhighlight %}
 {% endtabs %}
 
-![3D circular chart with a fixed width and height](images/appearance/blazor-3d-circular-chart-chart-size.webp)
+![Blazor 3D circular chart with a fixed width and height](images/appearance/blazor-3d-circular-chart-chart-size.webp)
 
 ## Chart area customization
 
@@ -159,7 +159,7 @@ Customize the background color and border of the 3D Circular Chart by using the 
 {% endhighlight %}
 {% endtabs %}
 
-![3D circular chart with a light blue chart background](images/appearance/blazor-3d-circular-chart-background-and-border-color.webp)
+![Blazor 3D circular chart with a light blue chart background](images/appearance/blazor-3d-circular-chart-background-and-border-color.webp)
 
 ## Depth, tilt, and rotation angle
 
@@ -199,7 +199,7 @@ The 3D view of the chart is controlled by the `Depth`, `Tilt`, and `RotationAngl
 {% endhighlight %}
 {% endtabs %}
 
-![3D circular chart with custom depth, tilt, and rotation angle](images/appearance/blazor-3d-circular-chart-depth-tilt-and-rotation-angle.webp)
+![Blazor 3D circular chart with custom depth, tilt, and rotation angle](images/appearance/blazor-3d-circular-chart-depth-tilt-and-rotation-angle.webp)
 
 ## Interactive 3D rotation
 
@@ -275,7 +275,7 @@ Slices can be moved outward from the center to emphasize them. Configure this be
 {% endhighlight %}
 {% endtabs %}
 
-![3D circular chart with slice explosion](images/appearance/blazor-3d-circular-chart-slice-explosion.webp)
+![Blazor 3D circular chart with slice explosion](images/appearance/blazor-3d-circular-chart-slice-explosion.webp)
 
 ## Animation
 
@@ -346,7 +346,7 @@ The 3D Circular Chart exposes a chart heading through the `Title` property and a
 {% endhighlight %}
 {% endtabs %}
 
-![3D circular chart with a title and subtitle](images/appearance/blazor-3d-circular-chart-title-and-subtitle.webp)
+![Blazor 3D circular chart with a title and subtitle](images/appearance/blazor-3d-circular-chart-title-and-subtitle.webp)
 
 ## Customize the title and subtitle
 
@@ -384,7 +384,7 @@ Use the `CircularChart3DTitleStyle` and `CircularChart3DSubTitleStyle` child com
 {% endhighlight %}
 {% endtabs %}
 
-![3D circular chart with a styled title and subtitle](images/appearance/blazor-3d-circular-chart-title-subtitle-custom.webp)
+![Blazor 3D circular chart with a styled title and subtitle](images/appearance/blazor-3d-circular-chart-title-subtitle-custom.webp)
 
 ## See also
 
