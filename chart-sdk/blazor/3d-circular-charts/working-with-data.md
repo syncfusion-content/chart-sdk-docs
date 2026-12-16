@@ -61,6 +61,7 @@ The Blazor 3D Circular Chart is a generic component that is strongly bound to a 
 <SfCircularChart3D Depth="60" Tilt="-35" RotationAngle="20">
     <CircularChart3DSeriesCollection>
         <CircularChart3DSeries DataSource="@LandUseData" XName="Type" YName="Area" Name="Area">
+            <CircularChart3DDataLabelSettings Visible="true" Name="Type" Position="CircularChart3DLabelPosition.Outside"></CircularChart3DDataLabelSettings>
         </CircularChart3DSeries>
     </CircularChart3DSeriesCollection>
 </SfCircularChart3D>
@@ -80,6 +81,7 @@ The Blazor 3D Circular Chart is a generic component that is strongly bound to a 
     }
 }
 ```
+![Blazor 3D Circular Chart - ExpandoObject binding](images/working-with-data/blazor-3d-circular-chart-expando-object.webp)
 
 ## Remote data
 
@@ -91,7 +93,7 @@ N> Remote data is loaded when the chart is rendered. Use the `Query` property of
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Data
 @using Syncfusion.Blazor.Chart3D
-<SfCircularChart3D Depth="100" Tilt="-30" RotationAngle="20" Query="@ChartQuery">
+<SfCircularChart3D Depth="100" Tilt="-45" Query="@ChartQuery" Theme="Theme.Material">
     <SfDataManager Url="https://blazor.syncfusion.com/services/production/api/chart" Adaptor="Adaptors.WebApiAdaptor"></SfDataManager>
     <CircularChart3DSeriesCollection>
         <CircularChart3DSeries XName="FoodName" YName="Price"></CircularChart3DSeries>
@@ -106,6 +108,8 @@ N> Remote data is loaded when the chart is rendered. Use the `Query` property of
 }
 ```
 
+![Blazor 3D Circular Chart - Remote Data](images/working-with-data/blazor-3d-circular-chart-remote-data.webp)
+
 ### Binding with OData v4 services
 
 The `SfDataManager` can retrieve and consume OData v4 services. Refer to the [OData documentation](https://docs.oasis-open.org/odata/odata/v4.0/errata03/os/complete/part1-protocol/odata-v4.0-errata03-os-part1-protocol-complete.html#_Toc453752197) for more information on OData v4 services. To bind an OData v4 service, use the `ODataV4Adaptor`.
@@ -114,10 +118,12 @@ The `SfDataManager` can retrieve and consume OData v4 services. Refer to the [OD
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Data
 @using Syncfusion.Blazor.Chart3D
-<SfCircularChart3D Depth="100" Tilt="-30" RotationAngle="20" Query="@ChartQuery">
+<SfCircularChart3D Depth="100" Tilt="-45" Query="@ChartQuery">
     <SfDataManager Url="https://services.odata.org/V4/Northwind/Northwind.svc/Orders" Adaptor="Adaptors.ODataV4Adaptor"></SfDataManager>
     <CircularChart3DSeriesCollection>
-        <CircularChart3DSeries XName="OrderID" YName="Freight"></CircularChart3DSeries>
+        <CircularChart3DSeries XName="OrderID" YName="Freight">
+            <CircularChart3DDataLabelSettings Visible="true" Name="CustomerID" Position="CircularChart3DLabelPosition.Outside"></CircularChart3DDataLabelSettings>
+        </CircularChart3DSeries>
     </CircularChart3DSeriesCollection>
 </SfCircularChart3D>
 @code {
@@ -128,6 +134,7 @@ The `SfDataManager` can retrieve and consume OData v4 services. Refer to the [OD
     }
 }
 ```
+![Blazor 3D Circular Chart - OData binding](images/working-with-data/blazor-3d-circular-chart-odata-binding.webp)
 
 ### Sending additional parameters to the server
 
@@ -139,20 +146,23 @@ The following sample takes the first five orders whose freight is greater than 3
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Data
 @using Syncfusion.Blazor.Chart3D
-<SfCircularChart3D Depth="100" Tilt="-30" RotationAngle="20" Query="@ChartQuery">
+<SfCircularChart3D Depth="100" Tilt="-45" Query="@ChartQuery">
     <SfDataManager Url="https://services.odata.org/V4/Northwind/Northwind.svc/Orders" Adaptor="Adaptors.ODataV4Adaptor"></SfDataManager>
     <CircularChart3DSeriesCollection>
-        <CircularChart3DSeries XName="OrderID" YName="Freight"></CircularChart3DSeries>
+        <CircularChart3DSeries XName="OrderID" YName="Freight">
+            <CircularChart3DDataLabelSettings Visible="true" Name="Freight" Position="CircularChart3DLabelPosition.Outside"></CircularChart3DDataLabelSettings>
+        </CircularChart3DSeries>
     </CircularChart3DSeriesCollection>
 </SfCircularChart3D>
 @code {
     public Query ChartQuery { get; set; }
     protected override void OnInitialized()
     {
-        ChartQuery = new Query().Take(5).Where("Freight", "greaterthan", 300, false);
+        ChartQuery = new Query().Take(10).Where("Freight", "greaterthan", 300, false);
     }
 }
 ```
+![Blazor 3D Circular Chart - Additional parameters](images/working-with-data/blazor-3d-circular-chart-additional-parameters.webp)
 
 ## Refresh the chart
 
@@ -166,9 +176,10 @@ N> `RefreshAsync` re-reads and reprocesses the whole data source, so avoid calli
 @using Syncfusion.Blazor.Chart3D
 @using Syncfusion.Blazor.Buttons
 <SfButton Content="Update" IsPrimary="true" CssClass="e-flat" @onclick="UpdateChart"></SfButton>
-<SfCircularChart3D @ref="Chart" Depth="50" Tilt="-30" RotationAngle="50">
+<SfCircularChart3D @ref="Chart" Depth="50" Tilt="-45">
     <CircularChart3DSeriesCollection>
         <CircularChart3DSeries DataSource="@LandUseData" XName="Type" YName="Area" Name="Area">
+            <CircularChart3DDataLabelSettings Visible="true" Position="CircularChart3DLabelPosition.Outside"></CircularChart3DDataLabelSettings>
         </CircularChart3DSeries>
     </CircularChart3DSeriesCollection>
 </SfCircularChart3D>
@@ -195,7 +206,7 @@ N> `RefreshAsync` re-reads and reprocesses the whole data source, so avoid calli
 }
 ```
 
-![Blazor 3D Circular Chart - Refresh the chart](images/working-with-data/blazor-3d-circular-chart-refresh-the-chart.webp)
+![Blazor 3D Circular Chart - Refresh the chart](images/working-with-data/blazor-3d-circular-chart-refresh-data.gif)
 
 ## See also
 

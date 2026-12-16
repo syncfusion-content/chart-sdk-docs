@@ -24,7 +24,7 @@ Set the `Visible` property of `CircularChart3DDataLabelSettings` to `true` to di
 ```cshtml
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
-<SfCircularChart3D Depth="60" Tilt="-30" RotationAngle="20">
+<SfCircularChart3D Depth="60" Tilt="-20">
     <CircularChart3DSeriesCollection>
         <CircularChart3DSeries DataSource="@RevenueData" XName="Region" YName="Revenue" Name="Revenue">
             <CircularChart3DDataLabelSettings Visible="true"></CircularChart3DDataLabelSettings>
@@ -39,14 +39,14 @@ Set the `Visible` property of `CircularChart3DDataLabelSettings` to `true` to di
     }
     public List<RegionRevenue> RevenueData = new List<RegionRevenue>
     {
-        new RegionRevenue { Region = "North America", Revenue = 3200 },
+        new RegionRevenue { Region = "North America", Revenue = 3000 },
         new RegionRevenue { Region = "Europe", Revenue = 2400 },
-        new RegionRevenue { Region = "Asia Pacific", Revenue = 2200 },
+        new RegionRevenue { Region = "Asia Pacific", Revenue = 2000 },
         new RegionRevenue { Region = "Latin America", Revenue = 700 },
         new RegionRevenue { Region = "Middle East", Revenue = 600 },
         new RegionRevenue { Region = "Africa", Revenue = 400 },
-        new RegionRevenue { Region = "Central Asia", Revenue = 300 },
-        new RegionRevenue { Region = "Oceania", Revenue = 200 },
+        new RegionRevenue { Region = "Central Asia", Revenue = 500 },
+        new RegionRevenue { Region = "Oceania", Revenue = 400 },
     };
 }
 ```
@@ -64,7 +64,7 @@ Set `Position` to `Outside` to place the labels around the chart. Outside labels
 ```cshtml
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
-<SfCircularChart3D Depth="50" Tilt="-35" RotationAngle="35">
+<SfCircularChart3D Depth="60" Tilt="-20">
     <CircularChart3DSeriesCollection>
         <CircularChart3DSeries DataSource="@RevenueData" XName="Region" YName="Revenue" Name="Revenue">
             <CircularChart3DDataLabelSettings Visible="true" Position="CircularChart3DLabelPosition.Outside"></CircularChart3DDataLabelSettings>
@@ -79,14 +79,14 @@ Set `Position` to `Outside` to place the labels around the chart. Outside labels
     }
     public List<RegionRevenue> RevenueData = new List<RegionRevenue>
     {
-        new RegionRevenue { Region = "North America", Revenue = 3200 },
+        new RegionRevenue { Region = "North America", Revenue = 3000 },
         new RegionRevenue { Region = "Europe", Revenue = 2400 },
-        new RegionRevenue { Region = "Asia Pacific", Revenue = 2200 },
+        new RegionRevenue { Region = "Asia Pacific", Revenue = 2000 },
         new RegionRevenue { Region = "Latin America", Revenue = 700 },
         new RegionRevenue { Region = "Middle East", Revenue = 600 },
         new RegionRevenue { Region = "Africa", Revenue = 400 },
-        new RegionRevenue { Region = "Central Asia", Revenue = 300 },
-        new RegionRevenue { Region = "Oceania", Revenue = 200 },
+        new RegionRevenue { Region = "Central Asia", Revenue = 500 },
+        new RegionRevenue { Region = "Oceania", Revenue = 400 },
     };
 }
 ```
@@ -219,29 +219,41 @@ When the slices are small or close to each other, the outside labels can overlap
 ```cshtml
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
-<SfCircularChart3D Depth="45" Tilt="-35" RotationAngle="60" EnableSmartLabels="true">
+
+<SfCircularChart3D Depth="45" Tilt="-45" EnableSmartLabels="false">
     <CircularChart3DSeriesCollection>
         <CircularChart3DSeries DataSource="@RevenueData" XName="Region" YName="Revenue" Name="Revenue">
-            <CircularChart3DDataLabelSettings Visible="true" Name="Region" Position="CircularChart3DLabelPosition.Outside"></CircularChart3DDataLabelSettings>
+            <CircularChart3DDataLabelSettings Visible="true" Name="Region" Position="CircularChart3DLabelPosition.Outside">
+            </CircularChart3DDataLabelSettings>
         </CircularChart3DSeries>
     </CircularChart3DSeriesCollection>
 </SfCircularChart3D>
+
 @code {
     public class RegionRevenue
     {
         public string Region { get; set; }
         public double Revenue { get; set; }
     }
+
     public List<RegionRevenue> RevenueData = new List<RegionRevenue>
     {
-        new RegionRevenue { Region = "North America", Revenue = 3200 },
-        new RegionRevenue { Region = "Europe", Revenue = 2400 },
+        new RegionRevenue { Region = "North America", Revenue = 3000 },
+        new RegionRevenue { Region = "Europe", Revenue = 2000 },
         new RegionRevenue { Region = "Asia Pacific", Revenue = 2200 },
         new RegionRevenue { Region = "Latin America", Revenue = 700 },
         new RegionRevenue { Region = "Middle East", Revenue = 600 },
         new RegionRevenue { Region = "Africa", Revenue = 400 },
         new RegionRevenue { Region = "Central Asia", Revenue = 300 },
         new RegionRevenue { Region = "Oceania", Revenue = 200 },
+        new RegionRevenue { Region = "Caribbean", Revenue = 150 },
+        new RegionRevenue { Region = "Eastern Europe", Revenue = 130 },
+        new RegionRevenue { Region = "South Asia", Revenue = 110 },
+        new RegionRevenue { Region = "Southeast Asia", Revenue = 230 },
+        new RegionRevenue { Region = "Northern Europe", Revenue = 105 },
+        new RegionRevenue { Region = "Western Africa", Revenue = 120 },
+        new RegionRevenue { Region = "Central America", Revenue = 109 },
+        new RegionRevenue { Region = "Pacific Islands", Revenue = 152 }
     };
 }
 ```
@@ -260,7 +272,7 @@ The `CircularChart3DConnector` component customizes the lines that connect the o
 ```cshtml
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
-<SfCircularChart3D Depth="50" Tilt="-40" RotationAngle="90" EnableSmartLabels="true">
+<SfCircularChart3D Depth="50" Tilt="-40">
     <CircularChart3DSeriesCollection>
         <CircularChart3DSeries DataSource="@RevenueData" XName="Region" YName="Revenue" Name="Revenue">
             <CircularChart3DDataLabelSettings Visible="true" Name="Region" Position="CircularChart3DLabelPosition.Outside">
@@ -462,7 +474,7 @@ Set the `EnableGroupingSeparator` property to `true` to format numeric values in
 
 ```cshtml
 @using Syncfusion.Blazor.Chart3D
-<SfCircularChart3D Depth="60" Tilt="-35" RotationAngle="15" EnableGroupingSeparator="true">
+<SfCircularChart3D Depth="60" Tilt="-20" EnableGroupingSeparator="true">
     <CircularChart3DSeriesCollection>
         <CircularChart3DSeries DataSource="@RevenueData" XName="Region" YName="Revenue" Name="Revenue">
             <CircularChart3DDataLabelSettings Visible="true"></CircularChart3DDataLabelSettings>
@@ -477,14 +489,14 @@ Set the `EnableGroupingSeparator` property to `true` to format numeric values in
     }
     public List<RegionRevenue> RevenueData = new List<RegionRevenue>
     {
-        new RegionRevenue { Region = "North America", Revenue = 3200 },
+        new RegionRevenue { Region = "North America", Revenue = 3000 },
         new RegionRevenue { Region = "Europe", Revenue = 2400 },
-        new RegionRevenue { Region = "Asia Pacific", Revenue = 2200 },
+        new RegionRevenue { Region = "Asia Pacific", Revenue = 2000 },
         new RegionRevenue { Region = "Latin America", Revenue = 700 },
         new RegionRevenue { Region = "Middle East", Revenue = 600 },
         new RegionRevenue { Region = "Africa", Revenue = 400 },
-        new RegionRevenue { Region = "Central Asia", Revenue = 300 },
-        new RegionRevenue { Region = "Oceania", Revenue = 200 },
+        new RegionRevenue { Region = "Central Asia", Revenue = 500 },
+        new RegionRevenue { Region = "Oceania", Revenue = 400 },
     };
 }
 ```

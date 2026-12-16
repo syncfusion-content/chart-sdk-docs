@@ -151,7 +151,7 @@ Include the required [script references](https://blazor.syncfusion.com/documenta
 {% tabs %}
 {% highlight html tabtitle="index.html" %}
 
-<script src="_content/Syncfusion.Blazor.Core/scripts/syncfusion-blazor.min.js" type="text/javascript"></script>
+<script src="_content/Syncfusion.Blazor.Chart3D/scripts/sf-circular-chart-3d.min.js" type="text/javascript"></script>
 
 {% endhighlight %}
 {% endtabs %}
@@ -219,8 +219,6 @@ dotnet run
 {% endtabcontent %}
 
 {% endtabcontents %}
-
-![Blazor 3D Circular Chart](../images/getting-started/blazor-3d-circular-chart.webp)
 
 ## Populate 3D Circular Chart with data
 

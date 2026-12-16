@@ -104,7 +104,7 @@ To place the legend at a specific location, set `Position` to `LegendPosition.Cu
 @using Syncfusion.Blazor.Chart3D
 <SfCircularChart3D Depth="60" Tilt="-30" RotationAngle="0">
     <CircularChart3DLegendSettings Visible="true" Position="LegendPosition.Custom">
-        <CircularChart3DLocation X="100" Y="40"></CircularChart3DLocation>
+        <CircularChart3DLocation X="130" Y="40"></CircularChart3DLocation>
     </CircularChart3DLegendSettings>
     <CircularChart3DSeriesCollection>
         <CircularChart3DSeries DataSource="@ExpenseData" XName="Category" YName="Amount" Name="Expense">
@@ -124,10 +124,6 @@ To place the legend at a specific location, set `Position` to `LegendPosition.Cu
         new HouseholdExpense { Category = "Transport", Amount = 14 },
         new HouseholdExpense { Category = "Healthcare", Amount = 9 },
         new HouseholdExpense { Category = "Education", Amount = 8 },
-        new HouseholdExpense { Category = "Entertainment", Amount = 7 },
-        new HouseholdExpense { Category = "Savings", Amount = 6 },
-        new HouseholdExpense { Category = "Utilities", Amount = 4 },
-        new HouseholdExpense { Category = "Others", Amount = 2 },
     };
 }
 ```
@@ -145,7 +141,7 @@ The `Alignment` property aligns the legend relative to the chart by using the `A
 ```cshtml
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
-<SfCircularChart3D Depth="60" Tilt="-35" RotationAngle="30">
+<SfCircularChart3D Depth="60" Tilt="-30" RotationAngle="0">
     <CircularChart3DLegendSettings Visible="true" Position="LegendPosition.Bottom" Alignment="Alignment.Far"></CircularChart3DLegendSettings>
     <CircularChart3DSeriesCollection>
         <CircularChart3DSeries DataSource="@ExpenseData" XName="Category" YName="Amount" Name="Expense">
@@ -165,10 +161,6 @@ The `Alignment` property aligns the legend relative to the chart by using the `A
         new HouseholdExpense { Category = "Transport", Amount = 14 },
         new HouseholdExpense { Category = "Healthcare", Amount = 9 },
         new HouseholdExpense { Category = "Education", Amount = 8 },
-        new HouseholdExpense { Category = "Entertainment", Amount = 7 },
-        new HouseholdExpense { Category = "Savings", Amount = 6 },
-        new HouseholdExpense { Category = "Utilities", Amount = 4 },
-        new HouseholdExpense { Category = "Others", Amount = 2 },
     };
 }
 ```
@@ -213,7 +205,7 @@ When the `ToggleVisibility` property is `true`, clicking a legend item shows or 
 }
 ```
 
-![Blazor 3D Circular Chart - Toggle slice visibility](images/legend/blazor-3d-circular-chart-toggle-slice-visibility.webp)
+![Blazor 3D Circular Chart - Toggle slice visibility](images/legend/blazor-3d-circular-chart-toggle-slice-visibility.gif)
 
 ### Legend paging
 
@@ -345,43 +337,6 @@ To use your own icon, set the `LegendImageUrl` property of the series to the URL
 ```
 
 ![Blazor 3D Circular Chart - Legend shape](images/legend/blazor-3d-circular-chart-legend-shape.webp)
-
-### Legend image
-
-Use the `LegendImageUrl` property of `CircularChart3DSeries` to specify the URL of an image used as the legend icon. When it is set, the image is drawn instead of the `LegendShape` glyph. The default value is an empty string.
-
-```cshtml
-@using Syncfusion.Blazor
-@using Syncfusion.Blazor.Chart3D
-<SfCircularChart3D Depth="50" Tilt="-30" RotationAngle="25">
-    <CircularChart3DSeriesCollection>
-        <CircularChart3DSeries DataSource="@ExpenseData" XName="Category" YName="Amount" Name="Expense" LegendImageUrl="images/legend-icon.png">
-        </CircularChart3DSeries>
-    </CircularChart3DSeriesCollection>
-        <CircularChart3DLegendSettings Visible="true" ShapeWidth="22" ShapeHeight="22" ShapePadding="10" />
-</SfCircularChart3D>
-@code {
-    public class HouseholdExpense
-    {
-        public string Category { get; set; }
-        public double Amount { get; set; }
-    }
-    public List<HouseholdExpense> ExpenseData = new List<HouseholdExpense>
-    {
-        new HouseholdExpense { Category = "Housing", Amount = 32 },
-        new HouseholdExpense { Category = "Food", Amount = 18 },
-        new HouseholdExpense { Category = "Transport", Amount = 14 },
-        new HouseholdExpense { Category = "Healthcare", Amount = 9 },
-        new HouseholdExpense { Category = "Education", Amount = 8 },
-        new HouseholdExpense { Category = "Entertainment", Amount = 7 },
-        new HouseholdExpense { Category = "Savings", Amount = 6 },
-        new HouseholdExpense { Category = "Utilities", Amount = 4 },
-        new HouseholdExpense { Category = "Others", Amount = 2 },
-    };
-}
-```
-
-![Blazor 3D Circular Chart - Legend image](images/legend/blazor-3d-circular-chart-legend-image.webp)
 
 ### Shape size
 

@@ -179,7 +179,7 @@ Include the required [script references](https://blazor.syncfusion.com/documenta
 {% tabs %}
 {% highlight razor tabtitle="App.razor" %}
 
-<script src="_content/Syncfusion.Blazor.Core/scripts/syncfusion-blazor.min.js" type="text/javascript"></script>
+<script src="_content/Syncfusion.Blazor.Chart3D/scripts/sf-circular-chart-3d.min.js" type="text/javascript"></script>
 
 {% endhighlight %}
 {% endtabs %}
@@ -195,13 +195,12 @@ N> If the interactivity location is set to `Per page/component` in the Web App, 
 
 @rendermode InteractiveAuto
 @using Syncfusion.Blazor.Chart3D
-
 <SfCircularChart3D Title="Browser Market Shares in November 2023" Tilt="-45">
     <CircularChart3DSeriesCollection>
         <CircularChart3DSeries DataSource="@BrowserShareData" XName="X" YName="Y">
         </CircularChart3DSeries>
     </CircularChart3DSeriesCollection>
-    <CircularChart3DLegendSettings Visible="true" Position="LegendPosition.Right" />
+    <CircularChart3DLegendSettings Visible="true" Position="LegendPosition.Left" />
 </SfCircularChart3D>
 
 @code {
@@ -253,7 +252,7 @@ dotnet run
 
 {% endtabcontents %}
 
-![Blazor 3D Circular Chart](../images/getting-started/blazor-3d-circular-chart.webp)
+![Blazor 3D Circular Chart](images/getting-started/blazor-3d-circular-chart.webp)
 
 ## Populate 3D Circular Chart with data
 
