@@ -387,6 +387,6 @@ The `Reverse` property reverses the order of the legend items, and the `IsInvers
 
 * [Appearance](./appearance)
 * [Pie and doughnut](./pie-and-donut)
-* [Empty points](./empty-points)
+* [Empty points](./working-with-data#empty-points)
 * [Data label](./data-label)
 * [Tooltip](./tooltip)

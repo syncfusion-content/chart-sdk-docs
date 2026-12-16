@@ -92,7 +92,7 @@ Set `Position` to `Outside` to place the labels around the chart. Outside labels
 }
 ```
 
-![Blazor 3D Circular Chart - Connector lines](images/data-label/blazor-3d-circular-chart-connector-lines.webp)
+![3D circular chart with connector lines from slices to outside labels](images/data-label/blazor-3d-circular-chart-connector-lines.webp)
 
 ## Template
 
@@ -119,10 +119,10 @@ The `Template` property of `CircularChart3DDataLabelSettings` replaces the defau
 @code {
     public class RegionRevenue
     {
-        public string Region { get; set; }
+        public string Region { get; set; } = string.Empty;
         public double Revenue { get; set; }
     }
-    public List<RegionRevenue> RevenueData = new List<RegionRevenue>
+    private List<RegionRevenue> RevenueData = new List<RegionRevenue>
     {
         new RegionRevenue { Region = "North America", Revenue = 3200 },
         new RegionRevenue { Region = "Europe", Revenue = 2400 },
@@ -133,10 +133,9 @@ The `Template` property of `CircularChart3DDataLabelSettings` replaces the defau
 }
 ```
 
-![Blazor 3D Circular Chart - Label template](images/data-label/blazor-3d-circular-chart-label-template.webp)
+![3D circular chart with templated data labels](images/data-label/blazor-3d-circular-chart-label-template.webp)
 
-
-## Text Mapping
+## Text mapping
 
 The `Name` property of `CircularChart3DDataLabelSettings` maps a property from the data source that supplies the label text.
 

@@ -54,7 +54,7 @@ Set the `AllowMultiSelection` property to `true` to select more than one slice. 
 ```cshtml
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
-<SfCircularChart3D Depth="70" Tilt="-30" RotationAngle="30" EnableSelection="true" AllowMultiSelectio="true">
+<SfCircularChart3D Depth="70" Tilt="-30" RotationAngle="30" EnableSelection="true" AllowMultiSelection="true">
     <CircularChart3DLegendSettings Visible="true" Position="LegendPosition.Right"></CircularChart3DLegendSettings>
     <CircularChart3DSeriesCollection>
         <CircularChart3DSeries DataSource="@SalesData" XName="Category" YName="Sales" Name="Sales">

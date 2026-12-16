@@ -178,5 +178,5 @@ The fill color of each slice can be mapped from the data source by using the `Po
 ## See also
 
 * [Appearance](./appearance)
-* [Empty points](./empty-points)
+* [Empty points](./working-with-data#empty-points)
 * [Data label](./data-label)

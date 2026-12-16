@@ -194,7 +194,7 @@ N> If the interactivity location is set to `Per page/component` in the Web App, 
 @rendermode InteractiveAuto
 @using Syncfusion.Blazor.Chart3D
 
-<SfCircularChart3D Title="Browser Market Shares in November 2023" Tilt="-45">
+<SfCircularChart3D Title="Browser Market Share" Tilt="-45">
     <CircularChart3DSeriesCollection>
         <CircularChart3DSeries DataSource="@BrowserShareData" XName="X" YName="Y">
         </CircularChart3DSeries>
@@ -251,7 +251,7 @@ dotnet run
 
 {% endtabcontents %}
 
-![Blazor 3D Circular Chart](../images/getting-started/blazor-3d-circular-chart.webp)
+![3D pie chart of browser market share in a Blazor app](images/getting-started/blazor-3d-circular-chart.webp)
 
 ## Populate the 3D Circular Chart with data
 

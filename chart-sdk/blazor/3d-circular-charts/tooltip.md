@@ -13,7 +13,6 @@ appliesto: UI Component Suite, Chart SDK
 
 The tooltip of the Blazor 3D Circular Chart displays information about a slice when you hover over it. You can enable it, format its content and header, map custom text from the data source, customize its appearance and animation, or replace the content with a custom template.
 
-
 ## Default tooltip
 
 By default, tooltip is not visible. Set the `Enable` property of `CircularChart3DTooltipSettings` to `true` to display the tooltip when you hover over a slice.
@@ -88,7 +87,6 @@ The `Format` property customizes the tooltip content by using the following toke
 
 ![3D circular chart with a formatted tooltip](images/tooltip/blazor-3d-circular-chart-format.webp)
 
-
 ## Customize the appearance of tooltip
 
 The `Fill` and `Border` properties are used to customize the background color and the border of the tooltip respectively. The `CircularChart3DTooltipSettings` is used to customize the tooltip text.
@@ -125,8 +123,7 @@ The `Fill` and `Border` properties are used to customize the background color an
 
 ![3D circular chart with a customized tooltip appearance](images/tooltip/blazor-3d-circular-chart-appearance.webp)
 
-
-## Fixed Tooltip
+## Fixed tooltip
 
 The `CircularChart3DLocation` component is also accepted inside `CircularChart3DTooltipSettings`. The tooltip is then placed at the `X` and `Y` coordinates, which are specified in pixels. The default value of both properties is `0`.
 
@@ -205,6 +202,6 @@ The `Template` property of `CircularChart3DTooltipSettings` replaces the default
 
 * [Appearance](./appearance)
 * [Pie and doughnut](./pie-and-donut)
-* [Empty points](./empty-points)
+* [Empty points](./working-with-data#empty-points)
 * [Data label](./data-label)
 * [Legend](./legend)

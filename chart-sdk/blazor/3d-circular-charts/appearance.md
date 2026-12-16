@@ -117,7 +117,6 @@ The background color and border of the 3D chart can be customized using the `Bac
 
 ```cshtml
 @using Syncfusion.Blazor.Chart3D
-@using Syncfusion.Blazor.Chart3D
 <SfCircularChart3D Depth="50" Tilt="-30" RotationAngle="25" Background="#e6f2ff">
     <CircularChart3DBorder Color="#498fff" Width="2"></CircularChart3DBorder>
     <CircularChart3DMargin Left="30" Right="30" Top="20" Bottom="20"></CircularChart3DMargin>
@@ -144,7 +143,7 @@ The background color and border of the 3D chart can be customized using the `Bac
 }
 ```
 
-![Blazor 3D Circular Chart - Background color](images/appearance/blazor-3d-circular-chart-background-and-border-color.webp)
+![3D circular chart with a light blue chart background](images/appearance/blazor-3d-circular-chart-background-and-border-color.webp)
 
 ## Depth, tilt, and rotation angle
 
@@ -248,7 +247,7 @@ Slices can be moved outward from the center to emphasize them. Configure this be
 }
 ```
 
-![Blazor 3D Circular Chart - Slice explosion](images/appearance/blazor-3d-circular-chart-slice-explosion.webp)
+![3D circular chart with slice explosion](images/appearance/blazor-3d-circular-chart-slice-explosion.webp)
 
 ## Animation
 
@@ -350,4 +349,4 @@ Use the `CircularChart3DTitleStyle` and `CircularChart3DSubTitleStyle` child com
 ## See also
 
 * [Pie and Doughnut](./pie-and-donut)
-* [Empty points](./empty-points)
+* [Empty points](./working-with-data#empty-points)
