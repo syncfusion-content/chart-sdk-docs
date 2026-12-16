@@ -14,11 +14,11 @@ appliesto: UI Component Suite, Chart SDK
 
 WebGL Boost improves the rendering performance of large Cartesian chart datasets by using GPU-based rendering. Supported chart series are rendered on a WebGL canvas layered above the SVG elements, while axes, grid lines, legends, titles, and tooltips remain in SVG.
 
-To use WebGL Boost, configure [`e-chart-boostsettings`](https://help.syncfusion.com/cr/aspnetcore-js2/Syncfusion.EJ2.Charts.ChartBoostSettings.html) on the `<ejs-chart>` tag helper.
+To use WebGL Boost, configure the [boost settings tag helper](https://help.syncfusion.com/cr/aspnetcore-js2/Syncfusion.EJ2.Charts.ChartBoostSettings.html) on the `<ejs-chart>` tag helper.
 
 ## WebGL Boost Settings
 
-The [`e-chart-boostsettings`](https://help.syncfusion.com/cr/aspnetcore-js2/Syncfusion.EJ2.Charts.ChartBoostSettings.html) tag helper configures WebGL Boost rendering behavior at the chart level.
+The [boost settings tag helper](https://help.syncfusion.com/cr/aspnetcore-js2/Syncfusion.EJ2.Charts.ChartBoostSettings.html) configures WebGL Boost rendering behavior at the chart level.
 
 ### Enabling WebGL Boost
 

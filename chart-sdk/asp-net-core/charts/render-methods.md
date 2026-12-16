@@ -39,7 +39,7 @@ The canvas mode has limited accessibility support compared to the SVG mode. The 
 
 WebGL rendering draws large Cartesian chart series on the GPU using a WebGL canvas layered above the SVG elements, while axes, grid lines, legends, titles, and tooltips remain in SVG.
 
-To use WebGL rendering, configure [`e-chart-boostsettings`](https://help.syncfusion.com/cr/aspnetcore-js2/Syncfusion.EJ2.Charts.ChartBoostSettings.html) with `enable="true"`.
+To use WebGL rendering, configure the [boost settings tag helper](https://help.syncfusion.com/cr/aspnetcore-js2/Syncfusion.EJ2.Charts.ChartBoostSettings.html) with `enable="true"`.
 
 ```cshtml
 <ejs-chart id="container" title="WebGL Rendering">
