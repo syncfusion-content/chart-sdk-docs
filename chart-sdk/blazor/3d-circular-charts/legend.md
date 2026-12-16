@@ -13,13 +13,13 @@ appliesto: UI Component Suite, Chart SDK
 
 The legend of the Blazor 3D Circular Chart lists the slices of the series, each with a shape and the text of its point. It helps you identify the slices and interact with them. You can control its visibility, position, and alignment, enable interactions such as toggling and highlighting slices, and customize its title, shapes, text, and surrounding area.
 
-## Legend visibility and positioning
+## Show or hide the legend
 
-### Show or hide the legend
+Set the `Visible` property of `CircularChart3DLegendSettings` to `true` to display the legend, or to `false` to hide it. By default, `ToggleVisibility` is `true`, so selecting a legend item hides or shows its slice. Set `ToggleVisibility` to `false` to turn this behavior off.
 
-Set the `Visible` property of `CircularChart3DLegendSettings` to `true` to display the legend, or to `false` to hide it.
+{% tabs %}
+{% highlight razor tabtitle="Home.razor" %}
 
-```cshtml
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
 <SfCircularChart3D Depth="60" Tilt="-35" RotationAngle="20">
@@ -48,11 +48,13 @@ Set the `Visible` property of `CircularChart3DLegendSettings` to `true` to displ
         new HouseholdExpense { Category = "Others", Amount = 2 },
     };
 }
-```
 
-![3D circular chart with a legend](images/legend/blazor-3d-circular-chart-show-or-hide-the-legend.webp)
+{% endhighlight %}
+{% endtabs %}
 
-### Position and alignment
+![Blazor 3D circular chart with a legend](images/legend/blazor-3d-circular-chart-show-or-hide-the-legend.webp)
+
+## Position and alignment
 
 The `Position` property places the legend by using the `LegendPosition` enum. The available values are:
 
@@ -60,9 +62,11 @@ The `Position` property places the legend by using the `LegendPosition` enum. Th
 * `Top`, `Bottom`, `Left`, and `Right` - Places the legend at the specified side of the chart.
 * `Custom` - Places the legend at the coordinates given by the `CircularChart3DLocation` component.
 
-The legend can be aligned at near, far or center to the 3D circular chart using the `Alignment` property.
+Use the `Alignment` property to align the legend to the `Near`, `Center`, or `Far` side of the chart.
 
-```cshtml
+{% tabs %}
+{% highlight razor tabtitle="Home.razor" %}
+
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
 <SfCircularChart3D Depth="60" Tilt="-30" RotationAngle="0">
@@ -87,9 +91,11 @@ The legend can be aligned at near, far or center to the 3D circular chart using 
         new HouseholdExpense { Category = "Education", Amount = 8 },
     };
 }
-```
 
-![3D circular chart with the legend aligned to the far end](images/legend/blazor-3d-circular-chart-legend-alignment.webp)
+{% endhighlight %}
+{% endtabs %}
+
+![Blazor 3D circular chart with the legend aligned to the far end](images/legend/blazor-3d-circular-chart-legend-alignment.webp)
 
 ## Legend customization
 
@@ -97,7 +103,9 @@ The legend can be aligned at near, far or center to the 3D circular chart using 
 
 When the legend items do not fit in the available area, the legend is split into pages with navigation buttons. This behavior is controlled by the `AllowPaging` property, whose default value is `true`. Use the `Width` and `Height` properties to restrict the legend size. Set `AllowPaging` to `false` to disable paging.
 
-```cshtml
+{% tabs %}
+{% highlight razor tabtitle="Home.razor" %}
+
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
 <SfCircularChart3D Depth="50" Tilt="-30" RotationAngle="45">
@@ -126,9 +134,11 @@ When the legend items do not fit in the available area, the legend is split into
         new HouseholdExpense { Category = "Others", Amount = 2 },
     };
 }
-```
 
-![3D circular chart with a paged legend](images/legend/blazor-3d-circular-chart-legend-paging.webp)
+{% endhighlight %}
+{% endtabs %}
+
+![Blazor 3D circular chart with a paged legend](images/legend/blazor-3d-circular-chart-legend-paging.webp)
 
 ## Legend title, shapes, and styling
 
@@ -136,7 +146,9 @@ When the legend items do not fit in the available area, the legend is split into
 
 The `Title` property adds a title to the legend. The `TitlePosition` property places it at the `Top`, `Bottom`, `Right`, or `Left` of the legend by using the `Chart3DLegendTitlePosition` enum. The `MaximumTitleWidth` property restricts the title width in pixels, and the `CircularChart3DLegendTitleStyle` component customizes the title font through the `Size`, `Color`, `FontFamily`, `FontWeight`, `FontStyle`, and `Opacity` properties.
 
-```cshtml
+{% tabs %}
+{% highlight razor tabtitle="Home.razor" %}
+
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
 <SfCircularChart3D Depth="60" Tilt="-35" RotationAngle="10">
@@ -167,9 +179,11 @@ The `Title` property adds a title to the legend. The `TitlePosition` property pl
         new HouseholdExpense { Category = "Others", Amount = 2 },
     };
 }
-```
 
-![3D circular chart with a legend title](images/legend/blazor-3d-circular-chart-legend-title.webp)
+{% endhighlight %}
+{% endtabs %}
+
+![Blazor 3D circular chart with a legend title](images/legend/blazor-3d-circular-chart-legend-title.webp)
 
 ### Legend shape
 
@@ -182,8 +196,6 @@ The `LegendShape` property of `CircularChart3DSeries` changes the shape of the l
 * `Diamond` - Displays a diamond.
 * `Cross` - Displays a cross.
 * `Multiply` - Displays a multiplication sign.
-* `ActualRect` - Displays an actual rectangle shape.
-* `TargetRect` - Displays a target rectangle shape.
 * `HorizontalLine` - Displays a horizontal line.
 * `VerticalLine` - Displays a vertical line.
 * `Pentagon` - Displays a pentagon.
@@ -191,7 +203,9 @@ The `LegendShape` property of `CircularChart3DSeries` changes the shape of the l
 
 To use your own icon, set the `LegendImageUrl` property of the series to the URL of an image.
 
-```cshtml
+{% tabs %}
+{% highlight razor tabtitle="Home.razor" %}
+
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
 <SfCircularChart3D Depth="60" Tilt="-40" RotationAngle="60">
@@ -220,15 +234,19 @@ To use your own icon, set the `LegendImageUrl` property of the series to the URL
         new HouseholdExpense { Category = "Others", Amount = 2 },
     };
 }
-```
 
-![3D circular chart with custom legend shapes](images/legend/blazor-3d-circular-chart-legend-shape.webp)
+{% endhighlight %}
+{% endtabs %}
+
+![Blazor 3D circular chart with custom legend shapes](images/legend/blazor-3d-circular-chart-legend-shape.webp)
 
 ### Shape size
 
 The `ShapeWidth` and `ShapeHeight` properties set the size of the legend shape in pixels. The `ShapePadding` property sets the space between the shape and its text.
 
-```cshtml
+{% tabs %}
+{% highlight razor tabtitle="Home.razor" %}
+
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
 <SfCircularChart3D Depth="50" Tilt="-35" RotationAngle="35">
@@ -257,9 +275,11 @@ The `ShapeWidth` and `ShapeHeight` properties set the size of the legend shape i
         new HouseholdExpense { Category = "Others", Amount = 2 },
     };
 }
-```
 
-![3D circular chart with larger legend shapes](images/legend/blazor-3d-circular-chart-shape-size.webp)
+{% endhighlight %}
+{% endtabs %}
+
+![Blazor 3D circular chart with larger legend shapes](images/legend/blazor-3d-circular-chart-shape-size.webp)
 
 ### Legend text wrap
 
@@ -270,7 +290,9 @@ The `TextWrap` property wraps long legend text, and the `TextOverflow` property 
 
 Use the `MaxWidth` property to restrict the width of each legend label in pixels.
 
-```cshtml
+{% tabs %}
+{% highlight razor tabtitle="Home.razor" %}
+
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
 <SfCircularChart3D Depth="60" Tilt="-30" RotationAngle="15">
@@ -299,9 +321,11 @@ Use the `MaxWidth` property to restrict the width of each legend label in pixels
         new HouseholdExpense { Category = "Other expenses", Amount = 2 },
     };
 }
-```
 
-![3D circular chart with wrapped legend text](images/legend/blazor-3d-circular-chart-text-wrap-and-overflow.webp)
+{% endhighlight %}
+{% endtabs %}
+
+![Blazor 3D circular chart with wrapped legend text](images/legend/blazor-3d-circular-chart-text-wrap-and-overflow.webp)
 
 ### Background, border, and margin
 
@@ -309,7 +333,9 @@ The `Background` and `Opacity` properties set the fill of the legend area. The `
 
 N> The `CircularChart3DLegendBorder` component can also be used inside `CircularChart3DLegendSettings` instead of `CircularChart3DBorder`. It derives from `CircularChart3DBorder` and has the same `Color` (default is an empty string) and `Width` (default is `0`) properties.
 
-```cshtml
+{% tabs %}
+{% highlight razor tabtitle="Home.razor" %}
+
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
 <SfCircularChart3D Depth="70" Tilt="-35" RotationAngle="30">
@@ -342,15 +368,19 @@ N> The `CircularChart3DLegendBorder` component can also be used inside `Circular
         new HouseholdExpense { Category = "Others", Amount = 2 },
     };
 }
-```
 
-![3D circular chart with a legend that has a background, border, and margin](images/legend/blazor-3d-circular-chart-background-border-and-margin.webp)
+{% endhighlight %}
+{% endtabs %}
+
+![Blazor 3D circular chart with a legend that has a background, border, and margin](images/legend/blazor-3d-circular-chart-background-border-and-margin.webp)
 
 ### Legend item order
 
-The `Reverse` property reverses the order of the legend items, and the `IsInversed` property lays out the legend items in the inverse (right-to-left) direction. The default value of both properties is `false`.
+The `Reverse` property reverses the order of the legend items, and the `IsInversed` property mirrors the horizontal layout direction of the legend items, so they flow from right to left instead of left to right. The default value of both properties is `false`.
 
-```cshtml
+{% tabs %}
+{% highlight razor tabtitle="Home.razor" %}
+
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
 <SfCircularChart3D Depth="60" Tilt="-40" RotationAngle="50">
@@ -379,9 +409,11 @@ The `Reverse` property reverses the order of the legend items, and the `IsInvers
         new HouseholdExpense { Category = "Others", Amount = 2 },
     };
 }
-```
 
-![3D circular chart with the legend items in reverse order](images/legend/blazor-3d-circular-chart-legend-item-order.webp)
+{% endhighlight %}
+{% endtabs %}
+
+![Blazor 3D circular chart with the legend items in reverse order](images/legend/blazor-3d-circular-chart-legend-item-order.webp)
 
 ## See also
 
@@ -390,3 +422,4 @@ The `Reverse` property reverses the order of the legend items, and the `IsInvers
 * [Empty points](./working-with-data#empty-points)
 * [Data label](./data-label)
 * [Tooltip](./tooltip)
+* [Blazor 3D Chart legend](../3d-charts/legend)

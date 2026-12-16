@@ -11,7 +11,7 @@ appliesto: UI Component Suite, Chart SDK
 
 # Blazor 3D Circular Chart Working with Data
 
-The Blazor 3D Circular Chart accepts data as a list of objects through the `DataSource` property, or from a remote service through [SfDataManager](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Data.SfDataManager.html) and a `Query`. Each `CircularChart3DSeries` can supply its own data, and `SfCircularChart3D` can supply chart-level data.
+The Blazor 3D Circular Chart accepts data as a list of objects through the `DataSource` property, or from a remote service through [SfDataManager](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Data.SfDataManager.html) and a `Query`. The `DataSource`, `Query`, and `DataManager` properties are available on both `CircularChart3DSeries` and `SfCircularChart3D`. A series uses its own data when it is set. Otherwise, it uses the data of the chart. The samples on this page set `DataSource` on the series and the remote data on the chart.
 
 It supports the following data binding methods:
 
@@ -24,7 +24,9 @@ N> **Default values:** `DataSource`, `Query`, and `DataManager` are `null`.
 
 An `IEnumerable<object>` object can be assigned to the `DataSource` property of `CircularChart3DSeries`. The data fields should be mapped to the `XName` and `YName` properties of the series.
 
-```cshtml
+{% tabs %}
+{% highlight razor tabtitle="Home.razor" %}
+
 @using Syncfusion.Blazor.Chart3D
 <SfCircularChart3D Depth="60" Tilt="-35" RotationAngle="20">
     <CircularChart3DSeriesCollection>
@@ -47,15 +49,19 @@ An `IEnumerable<object>` object can be assigned to the `DataSource` property of 
         new LandUse { Type = "Wetland", Area = 8 },
     };
 }
-```
 
-![3D circular chart bound to a list of data](images/working-with-data/blazor-3d-circular-chart-list-binding.webp)
+{% endhighlight %}
+{% endtabs %}
+
+![Blazor 3D circular chart bound to a list of data](images/working-with-data/blazor-3d-circular-chart-list-binding.webp)
 
 ### ExpandoObject binding
 
-The Blazor 3D Circular Chart is a generic component that is strongly bound to a model type. When the model type is unknown at compile time, bind the data as a list of `ExpandoObject` by assigning it to the `DataSource` property.
+When the model type is unknown at compile time, bind the data as a list of `ExpandoObject` by assigning it to the `DataSource` property.
 
-```cshtml
+{% tabs %}
+{% highlight razor tabtitle="Home.razor" %}
+
 @using Syncfusion.Blazor.Chart3D
 @using System.Dynamic
 <SfCircularChart3D Depth="60" Tilt="-35" RotationAngle="20">
@@ -80,9 +86,11 @@ The Blazor 3D Circular Chart is a generic component that is strongly bound to a 
         }
     }
 }
-```
 
-![3D circular chart bound to ExpandoObject data](images/working-with-data/blazor-3d-circular-chart-expando-object.webp)
+{% endhighlight %}
+{% endtabs %}
+
+![Blazor 3D circular chart bound to ExpandoObject data](images/working-with-data/blazor-3d-circular-chart-expando-object.webp)
 
 ## Remote data
 
@@ -90,7 +98,9 @@ The remote data can be bound to the Blazor 3D Circular Chart by using [SfDataMan
 
 N> Remote data is loaded when the chart is rendered. Use the `Query` property of the chart to limit the number of slices, because a circular chart is easier to read with a few points.
 
-```cshtml
+{% tabs %}
+{% highlight razor tabtitle="Home.razor" %}
+
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Data
 @using Syncfusion.Blazor.Chart3D
@@ -103,15 +113,19 @@ N> Remote data is loaded when the chart is rendered. Use the `Query` property of
 @code {
     private Query ChartQuery = new Query().Take(5);
 }
-```
 
-![3D circular chart bound to remote data](images/working-with-data/blazor-3d-circular-chart-remote-data.webp)
+{% endhighlight %}
+{% endtabs %}
+
+![Blazor 3D circular chart bound to remote data](images/working-with-data/blazor-3d-circular-chart-remote-data.webp)
 
 ### Binding with OData v4 services
 
 The `SfDataManager` can retrieve and consume OData v4 services. Refer to the [OData documentation](https://docs.oasis-open.org/odata/odata/v4.0/errata03/os/complete/part1-protocol/odata-v4.0-errata03-os-part1-protocol-complete.html#_Toc453752197) for more information on OData v4 services. To bind an OData v4 service, use the `ODataV4Adaptor`.
 
-```cshtml
+{% tabs %}
+{% highlight razor tabtitle="Home.razor" %}
+
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Data
 @using Syncfusion.Blazor.Chart3D
@@ -126,9 +140,11 @@ The `SfDataManager` can retrieve and consume OData v4 services. Refer to the [OD
 @code {
     private Query ChartQuery = new Query().Take(5);
 }
-```
 
-![3D circular chart bound to an OData v4 service](images/working-with-data/blazor-3d-circular-chart-odata-binding.webp)
+{% endhighlight %}
+{% endtabs %}
+
+![Blazor 3D circular chart bound to an OData v4 service](images/working-with-data/blazor-3d-circular-chart-odata-binding.webp)
 
 ### Sending additional parameters to the server
 
@@ -136,7 +152,9 @@ To create a data request with custom parameters, add them to the `Query` object 
 
 The following sample takes the first ten orders whose freight is greater than 300.
 
-```cshtml
+{% tabs %}
+{% highlight razor tabtitle="Home.razor" %}
+
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Data
 @using Syncfusion.Blazor.Chart3D
@@ -151,9 +169,11 @@ The following sample takes the first ten orders whose freight is greater than 30
 @code {
     private Query ChartQuery = new Query().Take(10).Where("Freight", "greaterthan", 300, false);
 }
-```
 
-![3D circular chart showing the first ten orders with freight above 300](images/working-with-data/blazor-3d-circular-chart-additional-parameters.webp)
+{% endhighlight %}
+{% endtabs %}
+
+![Blazor 3D circular chart showing the first ten orders with freight above 300](images/working-with-data/blazor-3d-circular-chart-additional-parameters.webp)
 
 ## Empty points
 
@@ -168,7 +188,9 @@ Data points whose value is `null` or `double.NaN` are empty points. By default, 
 
 Use the `Fill` property of `CircularChart3DEmptyPointSettings` to set the color of an empty point.
 
-```cshtml
+{% tabs %}
+{% highlight razor tabtitle="Home.razor" %}
+
 @using Syncfusion.Blazor.Chart3D
 <SfCircularChart3D Depth="50" Tilt="-30" RotationAngle="60">
     <CircularChart3DSeriesCollection>
@@ -192,9 +214,11 @@ Use the `Fill` property of `CircularChart3DEmptyPointSettings` to set the color 
         new ProductSales { Category = "Wearables", Sales = 10 },
     };
 }
-```
 
-![3D circular chart with a custom fill for empty points](images/working-with-data/blazor-3d-circular-chart-empty-point-fill.webp)
+{% endhighlight %}
+{% endtabs %}
+
+![Blazor 3D circular chart with a custom fill for empty points](images/working-with-data/blazor-3d-circular-chart-empty-point-fill.webp)
 
 ## Refresh the chart
 
@@ -204,7 +228,9 @@ The `RefreshAsync` method re-measures the chart container, re-reads the data, re
 
 N> `RefreshAsync` re-reads and reprocesses the whole data source, so avoid calling it repeatedly for large data sources.
 
-```cshtml
+{% tabs %}
+{% highlight razor tabtitle="Home.razor" %}
+
 @using Syncfusion.Blazor.Chart3D
 @using Syncfusion.Blazor.Buttons
 <SfButton Content="Update" IsPrimary="true" CssClass="e-flat" @onclick="UpdateChart"></SfButton>
@@ -236,10 +262,13 @@ N> `RefreshAsync` re-reads and reprocesses the whole data source, so avoid calli
         await Chart.RefreshAsync(false);
     }
 }
-```
+
+{% endhighlight %}
+{% endtabs %}
 
 ## See also
 
 * [Pie and doughnut](./pie-and-donut)
 * [Data label](./data-label)
 * [Print and export](./print-and-export)
+* [Blazor 3D Chart working with data](../3d-charts/working-with-data)

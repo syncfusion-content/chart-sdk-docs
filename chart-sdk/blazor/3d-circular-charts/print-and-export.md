@@ -13,13 +13,17 @@ appliesto: UI Component Suite, Chart SDK
 
 The Blazor 3D Circular Chart can be printed directly from the browser and exported to image, document, and data formats. Both operations are available as methods on the `SfCircularChart3D` component, which you call through a component reference created with `@ref`.
 
+N> The samples on this page use the `SfButton` component, which requires the [Syncfusion.Blazor.Buttons](https://www.nuget.org/packages/Syncfusion.Blazor.Buttons) NuGet package. You can use a plain HTML `<button>` instead.
+
 N> **Default values:** The `fileName` parameter of `ExportAsync` is `CircularChart3D`, `orientation` is `null`, `allowDownload` is `true`, and `isBase64` is `false`.
 
 ## Print
 
 The `PrintAsync` method opens the browser print dialog for the rendered chart. Create a reference to the chart with `@ref` and call the method from an event handler such as a button click. The `PrintCompleted` event is raised after printing completes.
 
-```cshtml
+{% tabs %}
+{% highlight razor tabtitle="Home.razor" %}
+
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
 @using Syncfusion.Blazor.Buttons
@@ -50,7 +54,9 @@ The `PrintAsync` method opens the browser print dialog for the rendered chart. C
         new CommuteMode { Mode = "Walk", Share = 8 },
     };
 }
-```
+
+{% endhighlight %}
+{% endtabs %}
 
 ## Export
 
@@ -68,13 +74,15 @@ The `ExportAsync` method exports the rendered chart. It accepts the following pa
 * `allowDownload`: Set this parameter to `true` to show the browser download prompt, or to `false` to get the exported content without downloading it.
 * `isBase64`: Set this parameter to `true` to get the exported content as a Base64 string, or to `false` to get it as a data URL.
 
-N> The PDF and Excel exports require the `Syncfusion.PdfExport` and `Syncfusion.ExcelExport` namespaces to be referenced in the application.
+N> The PDF and Excel export libraries (`Syncfusion.PdfExport.Net.Core` and `Syncfusion.ExcelExport.Net.Core`) are dependencies of the `Syncfusion.Blazor.Chart3D` package, so you do not need to install them separately. Add `@using Syncfusion.PdfExport` to use `PdfPageOrientation`.
 
 ### Image formats
 
 Pass `ExportType.PNG`, `ExportType.JPEG`, or `ExportType.SVG` to export the chart as an image.
 
-```cshtml
+{% tabs %}
+{% highlight razor tabtitle="Home.razor" %}
+
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
 @using Syncfusion.Blazor.Buttons
@@ -105,13 +113,17 @@ Pass `ExportType.PNG`, `ExportType.JPEG`, or `ExportType.SVG` to export the char
         new CommuteMode { Mode = "Walk", Share = 8 },
     };
 }
-```
+
+{% endhighlight %}
+{% endtabs %}
 
 ### PDF
 
 Pass `ExportType.PDF` to export the chart to a PDF document. Use the `orientation` parameter to set the page orientation to `PdfPageOrientation.Landscape` or `PdfPageOrientation.Portrait`.
 
-```cshtml
+{% tabs %}
+{% highlight razor tabtitle="Home.razor" %}
+
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
 @using Syncfusion.Blazor.Buttons
@@ -143,13 +155,17 @@ Pass `ExportType.PDF` to export the chart to a PDF document. Use the `orientatio
         new CommuteMode { Mode = "Walk", Share = 8 },
     };
 }
-```
+
+{% endhighlight %}
+{% endtabs %}
 
 ### Excel and CSV
 
 Pass `ExportType.XLSX` or `ExportType.CSV` to export the data of the chart as a worksheet or a comma-separated file instead of an image.
 
-```cshtml
+{% tabs %}
+{% highlight razor tabtitle="Home.razor" %}
+
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
 @using Syncfusion.Blazor.Buttons
@@ -181,13 +197,17 @@ Pass `ExportType.XLSX` or `ExportType.CSV` to export the data of the chart as a 
         new CommuteMode { Mode = "Walk", Share = 8 },
     };
 }
-```
+
+{% endhighlight %}
+{% endtabs %}
 
 ### Allow download and Base64 output
 
 By default, the exported file is downloaded by the browser. Set `allowDownload` to `false` to skip the download prompt, and set `isBase64` to `true` to receive the content as a Base64 string. Handle the `ExportCompleted` event to read the result, which is available in the `DataUrl` and `Base64` properties of `CircularChart3DExportedEventArgs`.
 
-```cshtml
+{% tabs %}
+{% highlight razor tabtitle="Home.razor" %}
+
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
 @using Syncfusion.Blazor.Buttons
@@ -223,7 +243,9 @@ By default, the exported file is downloaded by the browser. Set `allowDownload` 
         new CommuteMode { Mode = "Walk", Share = 8 },
     };
 }
-```
+
+{% endhighlight %}
+{% endtabs %}
 
 N> The `ExportCompleted` and `PrintCompleted` events are described on the [Events](./events#interaction-and-export-events) page.
 
@@ -233,3 +255,4 @@ N> The `ExportCompleted` and `PrintCompleted` events are described on the [Event
 * [Legend](./legend)
 * [Events](./events)
 * [Accessibility](./accessibility)
+* [Blazor 3D Chart print and export](../3d-charts/print-export)

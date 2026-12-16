@@ -25,7 +25,10 @@ Event Name | Argument Type
 [PointClick](#pointclick) | `CircularChart3DPointClickEventArgs`
 [LegendClick](#legendclick) | `CircularChart3DLegendClickEventArgs`
 [SelectionChanged](#selectionchanged) | `CircularChart3DSelectionChangedEventArgs`
-[MouseClick, MouseDown, MouseUp, and MouseMove](#mouse-events) | `CircularChart3DMouseEventArgs`
+[MouseClick](#mouse-events) | `CircularChart3DMouseEventArgs`
+[MouseDown](#mouse-events) | `CircularChart3DMouseEventArgs`
+[MouseUp](#mouse-events) | `CircularChart3DMouseEventArgs`
+[MouseMove](#mouse-events) | `CircularChart3DMouseEventArgs`
 [ExportCompleted](#exportcompleted) | `CircularChart3DExportedEventArgs`
 [PrintCompleted](#printcompleted) | No arguments
 
@@ -33,11 +36,14 @@ Event Name | Argument Type
 
 ### Loaded
 
-The `Loaded` event is raised after the chart completes its initial rendering.
+The `Loaded` event is raised after the chart completes its initial rendering. The `CircularChart3DLoadedEventArgs` provides the `Name` property, which holds the name of the event.
 
-```cshtml
+{% tabs %}
+{% highlight razor tabtitle="Home.razor" %}
+
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
+<p>@Status</p>
 <SfCircularChart3D Depth="50" Tilt="-30" RotationAngle="20" Loaded="@OnLoaded">
     <CircularChart3DSeriesCollection>
         <CircularChart3DSeries DataSource="@OsShareData" XName="System" YName="Share" Name="Share">
@@ -45,9 +51,11 @@ The `Loaded` event is raised after the chart completes its initial rendering.
     </CircularChart3DSeriesCollection>
 </SfCircularChart3D>
 @code {
+    private string Status = "Rendering";
     public void OnLoaded(CircularChart3DLoadedEventArgs args)
     {
-        // The chart is rendered and ready to use.
+        Status = "Loaded: " + args.Name;
+        StateHasChanged();
     }
     public class OsShare
     {
@@ -64,7 +72,9 @@ The `Loaded` event is raised after the chart completes its initial rendering.
         new OsShare { System = "Others", Share = 10 },
     };
 }
-```
+
+{% endhighlight %}
+{% endtabs %}
 
 ### SizeChanged
 
@@ -76,9 +86,12 @@ The `CircularChart3DResizedEventArgs` provides the following properties:
 * `PreviousSize`: The size of the chart before the change.
 * `CurrentSize`: The size of the chart after the change.
 
-```cshtml
+{% tabs %}
+{% highlight razor tabtitle="Home.razor" %}
+
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
+<p>@SizeText</p>
 <SfCircularChart3D Depth="50" Tilt="-35" RotationAngle="40" SizeChanged="@OnSizeChanged">
     <CircularChart3DSeriesCollection>
         <CircularChart3DSeries DataSource="@OsShareData" XName="System" YName="Share" Name="Share">
@@ -86,9 +99,11 @@ The `CircularChart3DResizedEventArgs` provides the following properties:
     </CircularChart3DSeriesCollection>
 </SfCircularChart3D>
 @code {
+    private string SizeText = string.Empty;
     public void OnSizeChanged(CircularChart3DResizedEventArgs args)
     {
-        // Compare args.PreviousSize and args.CurrentSize to adapt the layout.
+        SizeText = $"From {args.PreviousSize.Width} x {args.PreviousSize.Height} to {args.CurrentSize.Width} x {args.CurrentSize.Height}";
+        StateHasChanged();
     }
     public class OsShare
     {
@@ -105,7 +120,9 @@ The `CircularChart3DResizedEventArgs` provides the following properties:
         new OsShare { System = "Others", Share = 10 },
     };
 }
-```
+
+{% endhighlight %}
+{% endtabs %}
 
 ## Rendering customization events
 
@@ -126,7 +143,9 @@ The `CircularChart3DSeriesRenderEventArgs` provides the following properties:
 * `Data`: The data of the series. This property is read-only.
 * `Cancel`: Set to `true` to render the series without any points.
 
-```cshtml
+{% tabs %}
+{% highlight razor tabtitle="Home.razor" %}
+
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
 <SfCircularChart3D Depth="60" Tilt="-30" RotationAngle="10" SeriesRendering="@OnSeriesRendering">
@@ -156,7 +175,9 @@ The `CircularChart3DSeriesRenderEventArgs` provides the following properties:
         new OsShare { System = "Others", Share = 10 },
     };
 }
-```
+
+{% endhighlight %}
+{% endtabs %}
 
 ### PointRendering
 
@@ -172,7 +193,9 @@ The `CircularChart3DPointRenderEventArgs` provides the following properties:
 * `BorderWidth`: The border width of the slice, which can be changed.
 * `Cancel`: Set to `true` to cancel the rendering of the slice.
 
-```cshtml
+{% tabs %}
+{% highlight razor tabtitle="Home.razor" %}
+
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
 <SfCircularChart3D Depth="60" Tilt="-40" RotationAngle="30" PointRendering="@OnPointRendering">
@@ -206,7 +229,9 @@ The `CircularChart3DPointRenderEventArgs` provides the following properties:
         new OsShare { System = "Others", Share = 10 },
     };
 }
-```
+
+{% endhighlight %}
+{% endtabs %}
 
 ### DataLabelRendering
 
@@ -224,7 +249,9 @@ The `CircularChart3DDataLabelRenderEventArgs` provides the following properties:
 * `HasTemplate`: Indicates whether the label is rendered by a template.
 * `Cancel`: Set to `true` to cancel the rendering of the label.
 
-```cshtml
+{% tabs %}
+{% highlight razor tabtitle="Home.razor" %}
+
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
 <SfCircularChart3D Depth="45" Tilt="-30" RotationAngle="50" DataLabelRendering="@OnDataLabelRendering">
@@ -255,7 +282,9 @@ The `CircularChart3DDataLabelRenderEventArgs` provides the following properties:
         new OsShare { System = "Others", Share = 10 },
     };
 }
-```
+
+{% endhighlight %}
+{% endtabs %}
 
 ### TooltipRendering
 
@@ -273,7 +302,9 @@ The `CircularChart3DTooltipRenderEventArgs` provides the following properties:
 * `Template`: The tooltip template.
 * `Cancel`: Set to `true` to prevent the tooltip from being shown.
 
-```cshtml
+{% tabs %}
+{% highlight razor tabtitle="Home.razor" %}
+
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
 <SfCircularChart3D Depth="70" Tilt="-35" RotationAngle="15" TooltipRendering="@OnTooltipRendering">
@@ -304,7 +335,9 @@ The `CircularChart3DTooltipRenderEventArgs` provides the following properties:
         new OsShare { System = "Others", Share = 10 },
     };
 }
-```
+
+{% endhighlight %}
+{% endtabs %}
 
 ### LegendItemRendering
 
@@ -319,7 +352,9 @@ The `CircularChart3DLegendRenderEventArgs` provides the following properties:
 * `Shape`: The shape of the legend item, which can be changed.
 * `Cancel`: Set to `true` to cancel the rendering of the legend item.
 
-```cshtml
+{% tabs %}
+{% highlight razor tabtitle="Home.razor" %}
+
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
 <SfCircularChart3D Depth="55" Tilt="-40" RotationAngle="25" LegendItemRendering="@OnLegendItemRendering">
@@ -356,7 +391,9 @@ The `CircularChart3DLegendRenderEventArgs` provides the following properties:
         new OsShare { System = "Others", Share = 10 },
     };
 }
-```
+
+{% endhighlight %}
+{% endtabs %}
 
 ## Interaction and export events
 
@@ -373,7 +410,9 @@ The `CircularChart3DPointClickEventArgs` provides the following properties:
 * `X and Y`: The coordinates of the pointer relative to the chart.
 * `PageX and PageY`: The coordinates of the pointer relative to the page.
 
-```cshtml
+{% tabs %}
+{% highlight razor tabtitle="Home.razor" %}
+
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
 <SfCircularChart3D Depth="50" Tilt="-30" RotationAngle="35" PointClick="@OnPointClick">
@@ -402,7 +441,9 @@ The `CircularChart3DPointClickEventArgs` provides the following properties:
         new OsShare { System = "Others", Share = 10 },
     };
 }
-```
+
+{% endhighlight %}
+{% endtabs %}
 
 ### LegendClick
 
@@ -419,7 +460,9 @@ The `CircularChart3DLegendClickEventArgs` provides the following properties:
 * `LegendShape`: The shape of the legend item.
 * `Cancel`: Set to `true` to cancel the default toggle of the slice.
 
-```cshtml
+{% tabs %}
+{% highlight razor tabtitle="Home.razor" %}
+
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
 <SfCircularChart3D Depth="65" Tilt="-35" RotationAngle="0" LegendClick="@OnLegendClick">
@@ -449,7 +492,9 @@ The `CircularChart3DLegendClickEventArgs` provides the following properties:
         new OsShare { System = "Others", Share = 10 },
     };
 }
-```
+
+{% endhighlight %}
+{% endtabs %}
 
 ### SelectionChanged
 
@@ -464,7 +509,9 @@ The `CircularChart3DSelectionChangedEventArgs` provides the following properties
     * `SeriesIndex`: The zero-based index of the series.
     * `PointIndex`: The zero-based index of the point.
 
-```cshtml
+{% tabs %}
+{% highlight razor tabtitle="Home.razor" %}
+
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
 <SfCircularChart3D Depth="60" Tilt="-30" RotationAngle="45" SelectionChanged="@OnSelectionChanged" EnableSelection="true">
@@ -493,7 +540,9 @@ The `CircularChart3DSelectionChangedEventArgs` provides the following properties
         new OsShare { System = "Others", Share = 10 },
     };
 }
-```
+
+{% endhighlight %}
+{% endtabs %}
 
 ### Mouse events
 
@@ -503,7 +552,9 @@ The `MouseClick`, `MouseDown`, `MouseUp`, and `MouseMove` events are raised when
 * `X` and `Y`: The coordinates of the pointer relative to the chart.
 * `Cancel`: Has no effect, because the event is raised after the pointer action.
 
-```cshtml
+{% tabs %}
+{% highlight razor tabtitle="Home.razor" %}
+
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
 <SfCircularChart3D Depth="50" Tilt="-40" RotationAngle="20" MouseClick="@OnMouseClick" MouseMove="@OnMouseMove">
@@ -536,13 +587,17 @@ The `MouseClick`, `MouseDown`, `MouseUp`, and `MouseMove` events are raised when
         new OsShare { System = "Others", Share = 10 },
     };
 }
-```
+
+{% endhighlight %}
+{% endtabs %}
 
 ### ExportCompleted
 
 The `ExportCompleted` event is raised after the chart is exported by the `ExportAsync` method. The `CircularChart3DExportedEventArgs` provides the `Type`, `FileName`, `DataUrl`, and `Base64` properties.
 
-```cshtml
+{% tabs %}
+{% highlight razor tabtitle="Home.razor" %}
+
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
 @using Syncfusion.Blazor.Buttons
@@ -578,13 +633,17 @@ The `ExportCompleted` event is raised after the chart is exported by the `Export
         new OsShare { System = "Others", Share = 10 },
     };
 }
-```
+
+{% endhighlight %}
+{% endtabs %}
 
 ### PrintCompleted
 
 The `PrintCompleted` event is raised after the chart is printed by the `PrintAsync` method. It has no arguments.
 
-```cshtml
+{% tabs %}
+{% highlight razor tabtitle="Home.razor" %}
+
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
 @using Syncfusion.Blazor.Buttons
@@ -620,7 +679,9 @@ The `PrintCompleted` event is raised after the chart is printed by the `PrintAsy
         new OsShare { System = "Others", Share = 10 },
     };
 }
-```
+
+{% endhighlight %}
+{% endtabs %}
 
 ## See also
 
