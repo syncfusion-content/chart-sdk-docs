@@ -162,36 +162,12 @@ N> If the interactivity location is set to `Per page/component`, define a render
 
 @rendermode InteractiveServer
 @using Syncfusion.Blazor.Chart3D
-<SfCircularChart3D Title="Browser Market Share" Tilt="-45">
-    <CircularChart3DSeriesCollection>
-        <CircularChart3DSeries DataSource="@BrowserShareData" XName="X" YName="Y">
-        </CircularChart3DSeries>
-    </CircularChart3DSeriesCollection>
-    <CircularChart3DLegendSettings Visible="true" Position="LegendPosition.Bottom" />
-</SfCircularChart3D>
-
-@code {
-    public class BrowserData
-    {
-        public string X { get; set; } = string.Empty;
-        public double Y { get; set; }
-    }
-
-    private List<BrowserData> BrowserShareData = new List<BrowserData>
-    {
-        new BrowserData { X = "Chrome", Y = 65.4 },
-        new BrowserData { X = "Safari", Y = 18.1 },
-        new BrowserData { X = "Edge", Y = 5.2 },
-        new BrowserData { X = "Firefox", Y = 2.5 },
-        new BrowserData { X = "Opera", Y = 2.1 },
-        new BrowserData { X = "Others", Y = 6.7 }
-    };
-}
+<SfCircularChart3D Depth="50" Tilt="-30" RotationAngle="30"></SfCircularChart3D>
 
 {% endhighlight %}
 {% endtabs %}
 
-### Run the application
+## Run the application
 
 {% tabcontents %}
 
@@ -231,17 +207,198 @@ dotnet run
 
 {% endtabcontents %}
 
-![3D pie chart of browser market share in a Blazor app](images/getting-started/blazor-3d-circular-chart.webp)
-
 ## Populate the 3D Circular Chart with data
 
-The Blazor 3D Circular Chart (`SfCircularChart3D`) shows categorical data as 3D pie or doughnut slices. The sample uses the following settings:
+To bind data, assign a collection to the `DataSource` property of `CircularChart3DSeries`. Map the property that holds the category names to `XName` and the numeric property to `YName`. Each slice size is its share of the total.
 
-* `DataSource` supplies the collection of data (`BrowserShareData`).
-* `XName` maps the property that holds the category names (`BrowserData.X`). The names appear in the legend and tooltip.
-* `YName` maps the numeric property (`BrowserData.Y`). Each slice size is its share of the total.
-* `CircularChart3DLegendSettings` shows the legend when `Visible` is `true`. `Position` places it at the `Left`, `Right`, `Top`, `Bottom`, or `Auto` position.
-* `Tilt` sets the viewing angle of the chart in degrees.
+{% tabs %}
+{% highlight razor tabtitle="Home.razor" %}
+
+@rendermode InteractiveServer
+@using Syncfusion.Blazor.Chart3D
+<SfCircularChart3D Depth="50" Tilt="-30" RotationAngle="30">
+    <CircularChart3DSeriesCollection>
+        <CircularChart3DSeries DataSource="@BrowserShareData" XName="X" YName="Y">
+        </CircularChart3DSeries>
+    </CircularChart3DSeriesCollection>
+</SfCircularChart3D>
+
+@code {
+    public class BrowserData
+    {
+        public string X { get; set; } = string.Empty;
+        public double Y { get; set; }
+    }
+
+    private List<BrowserData> BrowserShareData = new List<BrowserData>
+    {
+        new BrowserData { X = "Chrome", Y = 65.4 },
+        new BrowserData { X = "Safari", Y = 18.1 },
+        new BrowserData { X = "Edge", Y = 5.2 },
+        new BrowserData { X = "Firefox", Y = 2.5 },
+        new BrowserData { X = "Opera", Y = 2.1 },
+        new BrowserData { X = "Others", Y = 6.7 }
+    };
+}
+
+{% endhighlight %}
+{% endtabs %}
+
+## Add the 3D Circular Chart title
+
+Use the `Title` property to add a title that describes the plotted data.
+
+{% tabs %}
+{% highlight razor tabtitle="Home.razor" %}
+
+@rendermode InteractiveServer
+@using Syncfusion.Blazor.Chart3D
+<SfCircularChart3D Title="Browser Market Share" Depth="50" Tilt="-30" RotationAngle="30">
+    <CircularChart3DSeriesCollection>
+        <CircularChart3DSeries DataSource="@BrowserShareData" XName="X" YName="Y">
+        </CircularChart3DSeries>
+    </CircularChart3DSeriesCollection>
+</SfCircularChart3D>
+
+@code {
+    public class BrowserData
+    {
+        public string X { get; set; } = string.Empty;
+        public double Y { get; set; }
+    }
+
+    private List<BrowserData> BrowserShareData = new List<BrowserData>
+    {
+        new BrowserData { X = "Chrome", Y = 65.4 },
+        new BrowserData { X = "Safari", Y = 18.1 },
+        new BrowserData { X = "Edge", Y = 5.2 },
+        new BrowserData { X = "Firefox", Y = 2.5 },
+        new BrowserData { X = "Opera", Y = 2.1 },
+        new BrowserData { X = "Others", Y = 6.7 }
+    };
+}
+
+{% endhighlight %}
+{% endtabs %}
+
+## Enable legend
+
+Set the `Visible` property of `CircularChart3DLegendSettings` to **true** to show the legend. Use `Position` to place it at the `Left`, `Right`, `Top`, `Bottom`, or `Auto` position.
+
+{% tabs %}
+{% highlight razor tabtitle="Home.razor" %}
+
+@rendermode InteractiveServer
+@using Syncfusion.Blazor.Chart3D
+<SfCircularChart3D Title="Browser Market Share" Depth="50" Tilt="-30" RotationAngle="30">
+    <CircularChart3DSeriesCollection>
+        <CircularChart3DSeries DataSource="@BrowserShareData" XName="X" YName="Y">
+        </CircularChart3DSeries>
+    </CircularChart3DSeriesCollection>
+    <CircularChart3DLegendSettings Visible="true" Position="LegendPosition.Bottom"></CircularChart3DLegendSettings>
+</SfCircularChart3D>
+
+@code {
+    public class BrowserData
+    {
+        public string X { get; set; } = string.Empty;
+        public double Y { get; set; }
+    }
+
+    private List<BrowserData> BrowserShareData = new List<BrowserData>
+    {
+        new BrowserData { X = "Chrome", Y = 65.4 },
+        new BrowserData { X = "Safari", Y = 18.1 },
+        new BrowserData { X = "Edge", Y = 5.2 },
+        new BrowserData { X = "Firefox", Y = 2.5 },
+        new BrowserData { X = "Opera", Y = 2.1 },
+        new BrowserData { X = "Others", Y = 6.7 }
+    };
+}
+
+{% endhighlight %}
+{% endtabs %}
+
+## Add data label
+
+Set the `Visible` property of `CircularChart3DDataLabelSettings` to **true** to show the value of each slice.
+
+{% tabs %}
+{% highlight razor tabtitle="Home.razor" %}
+
+@rendermode InteractiveServer
+@using Syncfusion.Blazor.Chart3D
+<SfCircularChart3D Title="Browser Market Share" Depth="50" Tilt="-30" RotationAngle="30">
+    <CircularChart3DSeriesCollection>
+        <CircularChart3DSeries DataSource="@BrowserShareData" XName="X" YName="Y">
+            <CircularChart3DDataLabelSettings Visible="true"></CircularChart3DDataLabelSettings>
+        </CircularChart3DSeries>
+    </CircularChart3DSeriesCollection>
+    <CircularChart3DLegendSettings Visible="true" Position="LegendPosition.Bottom"></CircularChart3DLegendSettings>
+</SfCircularChart3D>
+
+@code {
+    public class BrowserData
+    {
+        public string X { get; set; } = string.Empty;
+        public double Y { get; set; }
+    }
+
+    private List<BrowserData> BrowserShareData = new List<BrowserData>
+    {
+        new BrowserData { X = "Chrome", Y = 65.4 },
+        new BrowserData { X = "Safari", Y = 18.1 },
+        new BrowserData { X = "Edge", Y = 5.2 },
+        new BrowserData { X = "Firefox", Y = 2.5 },
+        new BrowserData { X = "Opera", Y = 2.1 },
+        new BrowserData { X = "Others", Y = 6.7 }
+    };
+}
+
+{% endhighlight %}
+{% endtabs %}
+
+## Enable tooltip
+
+Set the `Enable` property of `CircularChart3DTooltipSettings` to **true** to show the details of a slice when you hover over it.
+
+{% tabs %}
+{% highlight razor tabtitle="Home.razor" %}
+
+@rendermode InteractiveServer
+@using Syncfusion.Blazor.Chart3D
+<SfCircularChart3D Title="Browser Market Share" Depth="50" Tilt="-30" RotationAngle="30">
+    <CircularChart3DSeriesCollection>
+        <CircularChart3DSeries DataSource="@BrowserShareData" XName="X" YName="Y">
+            <CircularChart3DDataLabelSettings Visible="true"></CircularChart3DDataLabelSettings>
+        </CircularChart3DSeries>
+    </CircularChart3DSeriesCollection>
+    <CircularChart3DLegendSettings Visible="true" Position="LegendPosition.Bottom"></CircularChart3DLegendSettings>
+    <CircularChart3DTooltipSettings Enable="true"></CircularChart3DTooltipSettings>
+</SfCircularChart3D>
+
+@code {
+    public class BrowserData
+    {
+        public string X { get; set; } = string.Empty;
+        public double Y { get; set; }
+    }
+
+    private List<BrowserData> BrowserShareData = new List<BrowserData>
+    {
+        new BrowserData { X = "Chrome", Y = 65.4 },
+        new BrowserData { X = "Safari", Y = 18.1 },
+        new BrowserData { X = "Edge", Y = 5.2 },
+        new BrowserData { X = "Firefox", Y = 2.5 },
+        new BrowserData { X = "Opera", Y = 2.1 },
+        new BrowserData { X = "Others", Y = 6.7 }
+    };
+}
+
+{% endhighlight %}
+{% endtabs %}
+
+![3D circular chart of browser market share with a title, data labels, and the legend at the bottom](images/getting-started/blazor-3d-circular-chart.webp)
 
 ## See also
 
