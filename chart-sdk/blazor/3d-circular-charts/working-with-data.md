@@ -11,14 +11,12 @@ appliesto: UI Component Suite, Chart SDK
 
 # Blazor 3D Circular Chart Working with Data
 
-The Blazor 3D Circular Chart accepts data as a list of objects through the `DataSource` property, or from a remote service through [SfDataManager](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Data.SfDataManager.html) and a `Query`. The `DataSource`, `Query`, and `DataManager` properties are available on both `CircularChart3DSeries` and `SfCircularChart3D`. A series uses its own data when it is set. Otherwise, it uses the data of the chart. The samples on this page set `DataSource` on the series and the remote data on the chart.
+The Blazor 3D Circular Chart uses [SfDataManager](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Data.SfDataManager.html) to support both RESTful JSON data services and IEnumerable data binding. The `DataSource` property accepts either an SfDataManager instance or a collection of business objects.
 
 It supports the following data binding methods:
 
 * List binding
 * Remote data
-
-N> **Default values:** `DataSource`, `Query`, and `DataManager` are `null`.
 
 ## List binding
 

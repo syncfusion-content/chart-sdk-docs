@@ -124,7 +124,6 @@ Pass `ExportType.PDF` to export the chart to a PDF document. Use the `orientatio
 {% tabs %}
 {% highlight razor tabtitle="Home.razor" %}
 
-@using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
 @using Syncfusion.Blazor.Buttons
 @using Syncfusion.PdfExport
@@ -166,10 +165,8 @@ Pass `ExportType.XLSX` or `ExportType.CSV` to export the data of the chart as a 
 {% tabs %}
 {% highlight razor tabtitle="Home.razor" %}
 
-@using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
 @using Syncfusion.Blazor.Buttons
-@using Syncfusion.ExcelExport
 <SfCircularChart3D @ref="Chart" Depth="70" Tilt="-35" RotationAngle="15">
     <CircularChart3DSeriesCollection>
         <CircularChart3DSeries DataSource="@CommuteData" XName="Mode" YName="Share" Name="Commute">
