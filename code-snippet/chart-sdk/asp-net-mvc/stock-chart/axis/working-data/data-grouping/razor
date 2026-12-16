@@ -1,0 +1,254 @@
+@using Syncfusion.EJ2;
+
+<div class="control-section">
+    <div id="controls">
+        <label>
+            Data Count:
+            <select id="dataCount">
+                <option value="12">12 Points</option>
+                <option value="720" selected>720 Points</option>
+            </select>
+        </label>
+        <label><input type="checkbox" id="dgEnabled" checked /> Enabled</label>
+        <label><input type="checkbox" id="dgForced" checked /> Forced</label>
+        <label><input type="checkbox" id="dgGroupAll" /> Group All</label>
+        <label>
+            Group Pixel Width:
+            <select id="dgPixelWidth">
+                <option value="5">5 px</option>
+                <option value="20">20 px</option>
+                <option value="50">50 px</option>
+                <option value="80" selected>80 px</option>
+                <option value="120">120 px</option>
+            </select>
+        </label>
+        <label>
+            Approximation:
+            <select id="dgApproximation">
+                <option value="Average" selected>Average</option>
+                <option value="Open">Open</option>
+                <option value="High">High</option>
+                <option value="Low">Low</option>
+                <option value="Close">Close</option>
+                <option value="Sum">Sum</option>
+            </select>
+        </label>
+        <label>
+            Units:
+            <select id="dgUnits">
+                <option value="fiveMinutes">5 Minutes</option>
+                <option value="fifteenMinutes">15 Minutes</option>
+                <option value="thirtyMinutes" selected>30 Minutes</option>
+                <option value="oneHour">1 Hour</option>
+            </select>
+        </label>
+        <label>
+            Anchor:
+            <select id="dgAnchor">
+                <option value="Start" selected>Start</option>
+                <option value="Middle">Middle</option>
+                <option value="End">End</option>
+            </select>
+        </label>
+        <label>
+            First Anchor:
+            <select id="dgFirstAnchor">
+                <option value="" selected>Inherit</option>
+                <option value="Start">Start</option>
+                <option value="Middle">Middle</option>
+                <option value="End">End</option>
+                <option value="FirstPoint">First Point</option>
+            </select>
+        </label>
+        <label>
+            Last Anchor:
+            <select id="dgLastAnchor">
+                <option value="" selected>Inherit</option>
+                <option value="Start">Start</option>
+                <option value="Middle">Middle</option>
+                <option value="End">End</option>
+                <option value="LastPoint">Last Point</option>
+            </select>
+        </label>
+    </div>
+
+    @(
+        Html.EJS()
+            .StockChart("container")
+            .Width("100%")
+            .Height("455px")
+            .Title("Data Grouping - 720 Raw Points")
+            .Load("stockLoad")
+            .Series(series =>
+            {
+                series
+                    .DataSource("stockData")
+                    .Type(Syncfusion.EJ2.Charts.ChartSeriesType.Line)
+                    .Name("Price")
+                    .XName("x")
+                    .YName("close")
+                    .Width(2)
+                    .Add();
+            })
+            .EnableSelector(false)
+            .EnablePeriodSelector(false)
+            .ChartArea(area => area.Border(br => br.Width(0)))
+            .Render()
+    )
+</div>
+
+<script>
+    /*
+     * One minute in milliseconds. Each raw point is one minute apart.
+     */
+    var ONE_MINUTE_MS = 60 * 1000;
+
+    /*
+     * Maps the Units list to the grouping intervals.
+     */
+    var unitMap = {
+        fiveMinutes: [{ intervalType: 'Minutes', intervals: [5] }],
+        fifteenMinutes: [{ intervalType: 'Minutes', intervals: [15] }],
+        thirtyMinutes: [{ intervalType: 'Minutes', intervals: [30] }],
+        oneHour: [{ intervalType: 'Hours', intervals: [1] }]
+    };
+
+    var stockChart = null;
+    var stockData = [];
+
+    /**
+     * Returns the value of the element with the given id.
+     */
+    function getValue(id) {
+        var el = document.getElementById(id);
+        return el ? el.value : '';
+    }
+
+    /**
+     * Returns true when the checkbox with the given id is checked.
+     */
+    function getChecked(id) {
+        var el = document.getElementById(id);
+        return el ? el.checked : false;
+    }
+
+    /**
+     * Returns the number of raw points selected in the Data Count list.
+     */
+    function getPointCount() {
+        return Number(getValue('dataCount')) || 720;
+    }
+
+    /**
+     * Generates one-minute close prices from 2024-01-01 10:00.
+     */
+    function generateData(pointCount) {
+        var data = [];
+        var startDate = new Date(2024, 0, 1, 10, 0, 0).getTime();
+
+        for (var i = 0; i < pointCount; i++) {
+            var trend = i * 0.02;
+            var wave = Math.sin(i / 3) * 8;
+            var shortWave = Math.cos(i / 2) * 4;
+            var spike = 0;
+
+            if (i % 11 === 0) {
+                spike = 12;
+            } else if (i % 7 === 0) {
+                spike = -8;
+            }
+
+            data.push({
+                x: new Date(startDate + i * ONE_MINUTE_MS),
+                close: Number((100 + trend + wave + shortWave + spike).toFixed(2))
+            });
+        }
+
+        return data;
+    }
+
+    /**
+     * Reads the data grouping controls and returns the settings object.
+     */
+    function getDataGroupingSettings() {
+        return {
+            enabled: getChecked('dgEnabled'),
+            forced: getChecked('dgForced'),
+            groupAll: getChecked('dgGroupAll'),
+            groupPixelWidth: Number(getValue('dgPixelWidth')) || 80,
+            approximation: getValue('dgApproximation') || 'Average',
+            units: unitMap[getValue('dgUnits')] || unitMap.thirtyMinutes,
+            anchor: getValue('dgAnchor') || 'Start',
+            firstAnchor: getValue('dgFirstAnchor') || null,
+            lastAnchor: getValue('dgLastAnchor') || null
+        };
+    }
+
+    /**
+     * Applies the selected data and grouping settings, then redraws the chart.
+     */
+    function updateChart() {
+        if (!stockChart) {
+            return;
+        }
+
+        var pointCount = getPointCount();
+        var series = stockChart.series[0];
+
+        series.dataSource = generateData(pointCount);
+        series.dataGrouping = getDataGroupingSettings();
+        stockChart.title = 'Data Grouping - ' + pointCount + ' Raw Points';
+        stockChart.refresh();
+    }
+
+    /**
+     * Configures the Stock Chart before rendering.
+     */
+    function stockLoad(args) {
+        stockChart = args.stockChart;
+
+        stockChart.primaryXAxis = {
+            valueType: 'DateTime',
+            majorGridLines: { width: 0 }
+        };
+
+        stockChart.primaryYAxis = {
+            lineStyle: { width: 0 },
+            majorTickLines: { width: 0 }
+        };
+
+        stockChart.tooltip = {
+            enable: true,
+            shared: false,
+            format: '${point.x} : <b>${point.y}</b>'
+        };
+
+        stockChart.crosshair = {
+            enable: true,
+            lineType: 'Both'
+        };
+
+        stockChart.series[0].dataSource = generateData(getPointCount());
+        stockChart.series[0].dataGrouping = getDataGroupingSettings();
+    }
+
+    var controlIds = [
+        'dataCount',
+        'dgEnabled',
+        'dgForced',
+        'dgGroupAll',
+        'dgPixelWidth',
+        'dgApproximation',
+        'dgUnits',
+        'dgAnchor',
+        'dgFirstAnchor',
+        'dgLastAnchor'
+    ];
+
+    controlIds.forEach(function (id) {
+        var el = document.getElementById(id);
+        if (el) {
+            el.addEventListener('change', updateChart);
+        }
+    });
+</script>

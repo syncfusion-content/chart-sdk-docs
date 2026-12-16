@@ -68,6 +68,84 @@ In the following example, simulated one-minute OHLC data is generated locally an
 {% endhighlight %}
 {% endtabs %}
 
+## Data Grouping
+
+Data grouping combines dense time-series points into larger time intervals (such as 5 minutes, 30 minutes, or 1 hour) so the chart stays readable and responsive. Set the grouping options in the [`dataGrouping`](https://help.syncfusion.com/cr/aspnetcore-js2/Syncfusion.EJ2.Charts.StockChartDataGroupingSettings.html) settings of the series. The sample sets them in the `load` event, because the grouping settings are applied on the client.
+
+{% tabs %}
+{% highlight cshtml tabtitle="CSHTML" %}
+{% include code-snippet/chart-sdk/asp-net-core/stock-chart/axis/working-data/data-grouping/tagHelper %}
+{% endhighlight %}
+{% highlight c# tabtitle="Data-grouping.cs" %}
+{% include code-snippet/chart-sdk/asp-net-core/stock-chart/axis/working-data/data-grouping/data-grouping.cs %}
+{% endhighlight %}
+{% endtabs %}
+
+### Forced Grouping
+
+By default, the chart groups data only when the visible points would crowd the plot area. Set [`forced`](https://help.syncfusion.com/cr/aspnetcore-js2/Syncfusion.EJ2.Charts.StockChartDataGroupingSettings.html#Syncfusion_EJ2_Charts_StockChartDataGroupingSettings_Forced) to `true` to group data points even when all visible points already fit in the plot area.
+
+{% tabs %}
+{% highlight cshtml tabtitle="CSHTML" %}
+{% include code-snippet/chart-sdk/asp-net-core/stock-chart/axis/working-data/data-grouping-forced/tagHelper %}
+{% endhighlight %}
+{% highlight c# tabtitle="Data-grouping.cs" %}
+{% include code-snippet/chart-sdk/asp-net-core/stock-chart/axis/working-data/data-grouping-forced/data-grouping.cs %}
+{% endhighlight %}
+{% endtabs %}
+
+### Group All
+
+By default, the chart crops the series to the visible range first and then groups the visible points, which means group boundaries can shift as you pan or zoom. Set [`groupAll`](https://help.syncfusion.com/cr/aspnetcore-js2/Syncfusion.EJ2.Charts.StockChartDataGroupingSettings.html#Syncfusion_EJ2_Charts_StockChartDataGroupingSettings_GroupAll) to `true` to group the complete series first and then crop the grouped result to the visible range, keeping the groups consistent while zooming or panning.
+
+{% tabs %}
+{% highlight cshtml tabtitle="CSHTML" %}
+{% include code-snippet/chart-sdk/asp-net-core/stock-chart/axis/working-data/data-grouping-group-all/tagHelper %}
+{% endhighlight %}
+{% highlight c# tabtitle="Data-grouping.cs" %}
+{% include code-snippet/chart-sdk/asp-net-core/stock-chart/axis/working-data/data-grouping-group-all/data-grouping.cs %}
+{% endhighlight %}
+{% endtabs %}
+
+### Units and Group Pixel Width
+
+[`units`](https://help.syncfusion.com/cr/aspnetcore-js2/Syncfusion.EJ2.Charts.StockChartDataGroupingSettings.html#Syncfusion_EJ2_Charts_StockChartDataGroupingSettings_Units) sets the group lengths the chart may use. Each entry has an `intervalType` and an `intervals` list of multiples:
+
+```js
+units: [
+    { intervalType: 'Minutes', intervals: [5, 15, 30] },
+    { intervalType: 'Hours', intervals: [1] }
+]
+```
+
+[`groupPixelWidth`](https://help.syncfusion.com/cr/aspnetcore-js2/Syncfusion.EJ2.Charts.StockChartDataGroupingSettings.html#Syncfusion_EJ2_Charts_StockChartDataGroupingSettings_GroupPixelWidth) sets the target width, in pixels, of each grouped point. The chart picks the shortest length from `units` that fits this width. A lower value gives shorter groups, and a higher value gives longer groups.
+
+### Approximation
+
+Use [`approximation`](https://help.syncfusion.com/cr/aspnetcore-js2/Syncfusion.EJ2.Charts.StockChartDataGroupingSettings.html#Syncfusion_EJ2_Charts_StockChartDataGroupingSettings_Approximation) to control how raw values in each interval combine into a single point:
+
+| Approximation | Behavior |
+|---|---|
+| `Average` | Calculates the mean of all values in the group (default). |
+| `Open` | Uses the first value in the group. |
+| `Close` | Uses the last value in the group. |
+| `High` | Uses the maximum value in the group. |
+| `Low` | Uses the minimum value in the group. |
+| `Sum` | Adds all values in the group together. |
+
+### Anchors
+
+Use [`anchor`](https://help.syncfusion.com/cr/aspnetcore-js2/Syncfusion.EJ2.Charts.StockChartDataGroupingSettings.html#Syncfusion_EJ2_Charts_StockChartDataGroupingSettings_Anchor) to position each grouped point within its time interval:
+
+* `Start` places the point at the beginning of its interval (matching the first raw point's time).
+* `Middle` places the point at the center of its interval.
+* `End` places the point at the end of its interval.
+
+To align the boundary points of the entire dataset independently of `anchor`:
+
+* [`firstAnchor`](https://help.syncfusion.com/cr/aspnetcore-js2/Syncfusion.EJ2.Charts.StockChartDataGroupingSettings.html#Syncfusion_EJ2_Charts_StockChartDataGroupingSettings_FirstAnchor): Set to `FirstPoint` to place the first grouped point exactly on the first raw point, or `Inherit` to use the `anchor` setting.
+* [`lastAnchor`](https://help.syncfusion.com/cr/aspnetcore-js2/Syncfusion.EJ2.Charts.StockChartDataGroupingSettings.html#Syncfusion_EJ2_Charts_StockChartDataGroupingSettings_LastAnchor): Set to `LastPoint` to place the last grouped point exactly on the last raw point, or `Inherit` to use the `anchor` setting.
+
 ## See Also
 
 * [Series Types](./series-types)
