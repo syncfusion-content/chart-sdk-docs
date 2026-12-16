@@ -1,0 +1,16 @@
+import { Component } from '@angular/core';
+import { DotCodeGeneratorAllModule } from '@syncfusion/ej2-angular-barcode-generator';
+
+@Component({
+    imports: [DotCodeGeneratorAllModule],
+    standalone: true,
+    selector: 'app-container',
+    template: `<ejs-dotcodegenerator style="display:block;" width="400px" height="200px" value="Product Serialization"></ejs-dotcodegenerator>`
+})
+export class AppComponent {
+    public errorMessage: string = '';
+
+    public onInvalid(args: { message: string }): void {
+        this.errorMessage = args.message;
+    }
+}
