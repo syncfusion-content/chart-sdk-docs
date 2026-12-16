@@ -30,6 +30,7 @@ For a full list of supported Angular and Syncfusion package versions, see the [G
 | Selection and Drag | `dragComplete`, `selectionComplete` |
 | Mouse Events | `chartMouseDown`, `chartMouseMove`, `chartMouseUp`, `chartMouseLeave`, `chartMouseClick`, `chartDoubleClick` |
 | Life cycle and Layout | `load`, `loaded`, `beforeResize`, `resized`, `beforePrint`, `beforeExport`, `afterExport` |
+| WebGL Boost | `boostStateChanged`, `boostFallback` |
 
 
 ## Animation
@@ -657,6 +658,39 @@ Triggered after a chart export operation completes. Use this event to perform po
 {% endtabs %}
 
 {% previewsample "https://help.syncfusion.com/samples/chart-sdk/angular/charts/chart-events/afterExport" %}
+
+## WebGL Boost
+
+### boostStateChanged
+Triggered when a series enters or leaves WebGL Boost mode, or when its boost reason changes. To know more about the arguments of this event, refer [`here`](https://ej2.syncfusion.com/angular/documentation/api/chart/chartmodel).
+
+| Property | Type | Description |
+|---|---|---|
+| `name` | `string` | Defines the name of the event. |
+| `series` | `Series` | The series that changed state. |
+| `isBoosted` | `boolean` | Whether the series is drawn with WebGL. |
+| `reason` | `BoostReason` | Reason of the state (`'Threshold'`, `'SeriesThreshold'`, `'BelowThreshold'`, `'UnsupportedFeature'`, `'NoWebGL'`, `'ContextLost'`, `'Disabled'`, or `'GPUMemory'`). |
+
+### boostFallback
+Triggered when WebGL rendering is not possible and the chart falls back to SVG rendering. To know more about the arguments of this event, refer [`here`](https://ej2.syncfusion.com/angular/documentation/api/chart/chartmodel).
+
+| Property | Type | Description |
+|---|---|---|
+| `name` | `string` | Defines the name of the event. |
+| `reason` | `'NoWebGL' \| 'ContextLost'` | Reason of the fallback. |
+| `message` | `string` | Description of the fallback. |
+
+{% tabs %}
+{% highlight ts tabtitle="app.component.ts" %}
+{% include code-snippet/chart-sdk/angular/charts/chart-events/boostEvents/src/app.component.ts %}
+{% endhighlight %}
+
+{% highlight ts tabtitle="main.ts" %}
+{% include code-snippet/chart-sdk/angular/charts/chart-events/boostEvents/src/main.ts %}
+{% endhighlight %}
+{% endtabs %}
+
+{% previewsample "https://help.syncfusion.com/samples/chart-sdk/angular/charts/chart-events/boostEvents" %}
 
 ## Common event arguments
 
