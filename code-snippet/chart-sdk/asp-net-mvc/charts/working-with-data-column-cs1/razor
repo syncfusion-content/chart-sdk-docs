@@ -1,0 +1,41 @@
+<script>
+    var count = 100000;
+    var x = new Float64Array(count);
+    var y = new Float64Array(count);
+
+    for (var i = 0; i < count; i++) {
+        x[i] = i;
+        y[i] = Math.random() * 100;
+    }
+
+    var startTime = performance.now();
+
+    function load(args) {
+        args.chart.series[0].dataSource = { x: x, y: y };
+    }
+
+    function loaded(args) {
+        var renderTime = (performance.now() - startTime).toFixed(2);
+        var timeElement = document.getElementById('render-time');
+        if (timeElement) {
+            timeElement.textContent = 'Rendering time of 100000 points using WebGL is: ' + renderTime + ' ms';
+        }
+    }
+</script>
+
+@(Html.EJS().Chart("container")
+    .BoostSettings(bs => bs.Enable(true))
+    .PrimaryXAxis(px => px.ValueType(Syncfusion.EJ2.Charts.ValueType.Double))
+    .PrimaryYAxis(py => py.ValueType(Syncfusion.EJ2.Charts.ValueType.Double))
+    .Series(series =>
+    {
+        series.Type(Syncfusion.EJ2.Charts.ChartSeriesType.Line)
+            .XName("x")
+            .YName("y")
+            .Add();
+    })
+    .Load("load")
+    .Loaded("loaded")
+    .Render())
+
+<div id="render-time"></div>

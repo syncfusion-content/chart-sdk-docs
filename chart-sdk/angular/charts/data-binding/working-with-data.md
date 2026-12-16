@@ -27,6 +27,8 @@ The Angular Chart component supports multiple data binding approaches to suit di
 
 ## Local data
 
+### JSON Data Binding
+
 Bind simple JSON data to the chart using the [`dataSource`](https://ej2.syncfusion.com/angular/documentation/api/chart/seriesDirective#datasource) property in the series configuration. Map the JSON fields to the [`xName`](https://ej2.syncfusion.com/angular/documentation/api/chart/seriesDirective#xname) and [`yName`](https://ej2.syncfusion.com/angular/documentation/api/chart/seriesDirective#yname) properties to specify which data fields represent the x and y axis values.
 
 {% tabs %}
@@ -40,6 +42,36 @@ Bind simple JSON data to the chart using the [`dataSource`](https://ej2.syncfusi
 {% endtabs %}
   
 {% previewsample "https://help.syncfusion.com/samples/chart-sdk/angular/charts/series/column-cs25" %}
+
+### Column-Based Data Binding
+
+The Chart component supports column-based data sources through the [`dataSource`](https://ej2.syncfusion.com/angular/documentation/api/chart/seriesDirective#datasource) property. A column data source is a plain object in which each property contains an array or typed array, such as `{ x: Float64Array, y: Float64Array }`. Column-based data sources work with both SVG and WebGL rendering.
+
+This approach eliminates the need to create individual objects for each data point, reducing memory overhead and improving performance when rendering large datasets, particularly with WebGL Boost.
+
+Use the [`xName`](https://ej2.syncfusion.com/angular/documentation/api/chart/seriesDirective#xname), [`yName`](https://ej2.syncfusion.com/angular/documentation/api/chart/seriesDirective#yname), [`high`](https://ej2.syncfusion.com/angular/documentation/api/chart/seriesDirective#high), [`low`](https://ej2.syncfusion.com/angular/documentation/api/chart/seriesDirective#low), [`open`](https://ej2.syncfusion.com/angular/documentation/api/chart/seriesDirective#open), [`close`](https://ej2.syncfusion.com/angular/documentation/api/chart/seriesDirective#close), and [`size`](https://ej2.syncfusion.com/angular/documentation/api/chart/seriesDirective#size) series properties to map the corresponding data columns.
+
+The following data types are supported:
+
+- `Float64Array` (recommended)
+- `Float32Array`
+- `Int32Array`
+- `Uint32Array`
+- `number[]`
+
+Use `NaN` to represent empty data points.
+
+{% tabs %}
+{% highlight ts tabtitle="app.component.ts" %}
+{% include code-snippet/chart-sdk/angular/charts/working-with-data-column-cs1/src/app.component.ts %}
+{% endhighlight %}
+
+{% highlight ts tabtitle="main.ts" %}
+{% include code-snippet/chart-sdk/angular/charts/working-with-data-column-cs1/src/main.ts %}
+{% endhighlight %}
+{% endtabs %}
+
+{% previewsample "https://help.syncfusion.com/samples/chart-sdk/angular/charts/working-with-data-column-cs1" %}
 
 ## Common datasource
 
