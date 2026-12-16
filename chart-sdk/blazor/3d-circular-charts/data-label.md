@@ -120,7 +120,7 @@ The `Template` property of `CircularChart3DDataLabelSettings` replaces the defau
                     <td align="center" style="background-color: #C1272D; font-size: 16px; color: whitesmoke; font-weight: bold; padding: 5px"> @context.Percentage.ToString("F1")</td>
                 </Template>
                 <ChildContent>
-                    <CircularChart3DConnector Width="0"></CircularChart3DConnector>
+                    <CircularChart3DConnector Width="2" Color="#C1272D" DashArray="4,2"></CircularChart3DConnector>
                 </ChildContent>
             </CircularChart3DDataLabelSettings>
         </CircularChart3DSeries>
@@ -129,10 +129,10 @@ The `Template` property of `CircularChart3DDataLabelSettings` replaces the defau
 @code {
     public class RegionRevenue
     {
-        public string Region { get; set; } = string.Empty;
+        public string Region { get; set; }
         public double Revenue { get; set; }
     }
-    private List<RegionRevenue> RevenueData = new List<RegionRevenue>
+    public List<RegionRevenue> RevenueData = new List<RegionRevenue>
     {
         new RegionRevenue { Region = "North America", Revenue = 3200 },
         new RegionRevenue { Region = "Europe", Revenue = 2400 },

@@ -74,7 +74,7 @@ The `ExportAsync` method exports the rendered chart. It accepts the following pa
 * `allowDownload`: Set this parameter to `true` to show the browser download prompt, or to `false` to get the exported content without downloading it.
 * `isBase64`: Set this parameter to `true` to get the exported content as a Base64 string, or to `false` to get it as a data URL.
 
-N> The PDF and Excel export libraries (`Syncfusion.PdfExport.Net.Core` and `Syncfusion.ExcelExport.Net.Core`) are dependencies of the `Syncfusion.Blazor.Chart3D` package, so you do not need to install them separately. Add `@using Syncfusion.PdfExport` to use `PdfPageOrientation`.
+N> Add `@using Syncfusion.PdfExport` to use `PdfPageOrientation`.
 
 ### Image formats
 

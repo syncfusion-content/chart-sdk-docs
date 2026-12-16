@@ -97,14 +97,14 @@ Use the `CircularChart3DSelectedDataIndexes` component to select slices when the
 
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
-<SfCircularChart3D Depth="70" Tilt="-30" RotationAngle="30" EnableSelection="true">
+<SfCircularChart3D Depth="70" Tilt="-45" EnableSelection="true" SelectionPattern="SelectionPattern.Grid">
     <CircularChart3DLegendSettings Visible="true" Position="LegendPosition.Right"></CircularChart3DLegendSettings>
     <CircularChart3DSeriesCollection>
         <CircularChart3DSeries DataSource="@SalesData" XName="Category" YName="Sales" Name="Sales">
         </CircularChart3DSeries>
     </CircularChart3DSeriesCollection>
     <CircularChart3DSelectedDataIndexes>
-        <CircularChart3DSelectedDataIndex Series="0" Point="2"></CircularChart3DSelectedDataIndex>
+        <CircularChart3DSelectedDataIndex Series="0" Point="1"></CircularChart3DSelectedDataIndex>
     </CircularChart3DSelectedDataIndexes>
 </SfCircularChart3D>
 @code {
@@ -132,15 +132,13 @@ Use the `CircularChart3DSelectedDataIndexes` component to select slices when the
 
 Set the `EnableHighlight` property to `true` to emphasize the slice under the pointer. Use the `HighlightColor` property to change the fill color of the highlighted slice, or the `HighlightPattern` property to fill it with a pattern. When neither is set, the highlighted slice keeps its own color and the other slices fade.
 
-### Highlight pattern and color
-
 {% tabs %}
 {% highlight razor tabtitle="Home.razor" %}
 
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
-<SfCircularChart3D Depth="50" Tilt="-40" RotationAngle="20" EnableHighlight="true" HighlightColor="#ff6b6b" HighlightPattern="SelectionPattern.Crosshatch">
-<CircularChart3DLegendSettings Visible="true" Position="LegendPosition.Right"></CircularChart3DLegendSettings>
+<SfCircularChart3D Depth="50" Tilt="-40" RotationAngle="20" EnableHighlight="true" HighlightColor="green">
+    <CircularChart3DLegendSettings Visible="true" Position="LegendPosition.Right"></CircularChart3DLegendSettings>
     <CircularChart3DSeriesCollection>
         <CircularChart3DSeries DataSource="@SalesData" XName="Category" YName="Sales" Name="Sales">
         </CircularChart3DSeries>

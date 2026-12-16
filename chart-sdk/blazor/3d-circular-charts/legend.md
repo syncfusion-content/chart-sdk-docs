@@ -70,7 +70,9 @@ Use the `Alignment` property to align the legend to the `Near`, `Center`, or `Fa
 @using Syncfusion.Blazor
 @using Syncfusion.Blazor.Chart3D
 <SfCircularChart3D Depth="60" Tilt="-30" RotationAngle="0">
-    <CircularChart3DLegendSettings Visible="true" Position="LegendPosition.Bottom" Alignment="Alignment.Far"></CircularChart3DLegendSettings>
+    <CircularChart3DLegendSettings Visible="true" Position="LegendPosition.Bottom" Alignment="Alignment.Far">
+        <CircularChart3DLegendTextStyle Size="14px"></CircularChart3DLegendTextStyle>
+    </CircularChart3DLegendSettings>
     <CircularChart3DSeriesCollection>
         <CircularChart3DSeries DataSource="@ExpenseData" XName="Category" YName="Amount" Name="Expense">
         </CircularChart3DSeries>
