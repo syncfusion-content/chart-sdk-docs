@@ -1,6 +1,6 @@
 <template>
   <div id="app">
-    <ejs-chart id="container" :title='title' :primaryXAxis='primaryXAxis'>
+    <ejs-chart id="container" :title='title' :primaryXAxis='primaryXAxis' :tooltip='tooltip'>
       <e-series-collection>
         <e-series :dataSource='seriesData' type='Column' xName='month' yName='sales' name='Sales'
           :emptyPointSettings='emptyPointSettings'></e-series>
@@ -10,7 +10,7 @@
 </template>
 <script setup>
 import { provide } from "vue";
-import { ChartComponent as EjsChart, ColumnSeries, SeriesCollectionDirective as ESeriesCollection, SeriesDirective as ESeries, Category } from "@syncfusion/ej2-vue-charts";
+import { ChartComponent as EjsChart, ColumnSeries, Tooltip, SeriesCollectionDirective as ESeriesCollection, SeriesDirective as ESeries, Category } from "@syncfusion/ej2-vue-charts";
 
 const seriesData = [
   { month: 'Jan', sales: 35 }, { month: 'Feb', sales: 28 },
@@ -27,8 +27,9 @@ const emptyPointSettings = {
   xValueMode: 'Gap'
 };
 const title = "Monthly Sales";
+const tooltip = { enable: true };
 
-provide('chart', [ColumnSeries, Category]);
+provide('chart', [ColumnSeries, Category, Tooltip]);
 
 </script>
 <style>

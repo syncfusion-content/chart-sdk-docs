@@ -1,6 +1,6 @@
 <template>
   <div id="app">
-    <ejs-chart id="container" :title='title' :primaryXAxis='primaryXAxis'>
+    <ejs-chart id="container" :title='title' :primaryXAxis='primaryXAxis' :tooltip='tooltip'>
       <e-series-collection>
         <e-series :dataSource='seriesData' type='Column' xName='month' yName='sales' name='Sales'
           :emptyPointSettings='emptyPointSettings'></e-series>
@@ -9,7 +9,7 @@
   </div>
 </template>
 <script>
-import { ChartComponent, SeriesCollectionDirective, SeriesDirective, ColumnSeries, Category } from "@syncfusion/ej2-vue-charts";
+import { ChartComponent, SeriesCollectionDirective, SeriesDirective, ColumnSeries, Category, Tooltip } from "@syncfusion/ej2-vue-charts";
 
 export default {
   name: "App",
@@ -35,11 +35,12 @@ export default {
         xValueMode: 'Show',
         xValueText: 'Unknown'
       },
-      title: "Monthly Sales"
+      title: "Monthly Sales",
+      tooltip: { enable: true }
     };
   },
   provide: {
-    chart: [ColumnSeries, Category]
+    chart: [ColumnSeries, Category, Tooltip]
   }
 };
 </script>

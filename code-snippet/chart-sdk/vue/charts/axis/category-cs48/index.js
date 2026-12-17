@@ -1,6 +1,6 @@
 
 import Vue from "vue";
-import { ChartPlugin, ColumnSeries, Category } from "@syncfusion/ej2-vue-charts";
+import { ChartPlugin, ColumnSeries, Category, Tooltip } from "@syncfusion/ej2-vue-charts";
 
 Vue.use(ChartPlugin);
 
@@ -9,7 +9,7 @@ new Vue({
 	el: '#app',
 	template: `
     <div id="app">
-         <ejs-chart id="container" :title='title' :primaryXAxis='primaryXAxis'>
+         <ejs-chart id="container" :title='title' :primaryXAxis='primaryXAxis' :tooltip='tooltip'>
             <e-series-collection>
                 <e-series :dataSource='seriesData' type='Column' xName='month' yName='sales' name='Sales' :emptyPointSettings='emptyPointSettings'></e-series>
             </e-series-collection>
@@ -34,11 +34,12 @@ new Vue({
         xValueMode: 'Show',
         xValueText: 'Unknown'
       },
-      title: "Monthly Sales"
+      title: "Monthly Sales",
+      tooltip: { enable: true }
     };
   },
   provide: {
-    chart: [ColumnSeries, Category]
+    chart: [ColumnSeries, Category, Tooltip]
   }
 
 });

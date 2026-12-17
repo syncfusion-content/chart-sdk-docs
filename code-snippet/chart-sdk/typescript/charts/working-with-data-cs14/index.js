@@ -7,6 +7,8 @@ var chartData = [
       { month: 'Nov', sales: 25 }, { month: 'Dec', sales: 32 }
 ];
 var chart = new ej.charts.Chart({
+    title: 'Monthly Sales',
+    tooltip: { enable: true },
     primaryXAxis: {
         valueType: 'Category'
     },

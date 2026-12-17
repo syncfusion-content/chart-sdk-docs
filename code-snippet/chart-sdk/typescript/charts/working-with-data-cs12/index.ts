@@ -1,5 +1,5 @@
-import { Chart, ColumnSeries, Category } from '@syncfusion/ej2-charts';
-Chart.Inject(ColumnSeries, Category);
+import { Chart, ColumnSeries, Category, Tooltip } from '@syncfusion/ej2-charts';
+Chart.Inject(ColumnSeries, Category, Tooltip);
 let chartData: Object[] = [
       { month: 'Jan', sales: 35 }, { month: 'Feb', sales: 28 },
       { month: 'Mar', sales: 38 }, { month: 'Apr', sales: 32 },
@@ -9,6 +9,8 @@ let chartData: Object[] = [
       { month: 'Nov', sales: 25 }, { month: 'Dec', sales: 32 }
 ];
 let chart: Chart = new Chart({
+    title: 'Monthly Sales',
+    tooltip: { enable: true },
     primaryXAxis: {
         valueType: 'Category'
     },

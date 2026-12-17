@@ -1,4 +1,4 @@
-import { ChartModule, CategoryService, ColumnSeriesService } from '@syncfusion/ej2-angular-charts'
+import { ChartModule, CategoryService, ColumnSeriesService, TooltipService } from '@syncfusion/ej2-angular-charts'
 import { Component, OnInit } from '@angular/core';
 
 @Component({
@@ -6,10 +6,10 @@ imports: [
          ChartModule
     ],
 
-providers: [ CategoryService, ColumnSeriesService ],
+providers: [ CategoryService, ColumnSeriesService, TooltipService ],
 standalone: true,
     selector: 'app-container',
-    template: `<ejs-chart id="chart-container" [primaryXAxis]='primaryXAxis'>
+    template: `<ejs-chart id="chart-container" [primaryXAxis]='primaryXAxis' title='Monthly Sales' [tooltip]='tooltip'>
         <e-series-collection>
             <e-series [dataSource]='chartData' type='Column' xName='month' yName='sales' name='Sales' [emptyPointSettings]='emptyPointSettings'></e-series>
         </e-series-collection>
@@ -17,6 +17,7 @@ standalone: true,
 })
 export class AppComponent implements OnInit {
     public primaryXAxis?: Object;
+    public tooltip: Object = { enable: true };
     public chartData?: Object[];
     public emptyPointSettings?: Object;
     ngOnInit(): void {

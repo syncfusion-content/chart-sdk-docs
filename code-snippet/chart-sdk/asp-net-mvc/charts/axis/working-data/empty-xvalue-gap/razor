@@ -11,5 +11,6 @@
     })
     .PrimaryXAxis(xaxis => xaxis.ValueType(Syncfusion.EJ2.Charts.ValueType.Category))
     .Tooltip(tp => tp.Enable(true))
+    .Title("Monthly Sales")
     .Render()
 )

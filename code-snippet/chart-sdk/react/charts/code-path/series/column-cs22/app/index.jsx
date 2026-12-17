@@ -7,8 +7,8 @@ import { data } from './datasource';
 function App() {
     const primaryxAxis = { valueType: 'Category' };
     const emptyPointSettings = { xValueMode: 'Drop' };
-    return <ChartComponent id='charts' primaryXAxis={primaryxAxis}>
-      <Inject services={[ColumnSeries, Category]}/>
+    return <ChartComponent id='charts' primaryXAxis={primaryxAxis} title='Monthly Sales' tooltip={{ enable: true }}>
+      <Inject services={[ColumnSeries, Category, Tooltip]}/>
       <SeriesCollectionDirective>
         <SeriesDirective dataSource={data} xName='month' type='Column' yName='sales' name='Sales' emptyPointSettings={emptyPointSettings}/>
       </SeriesCollectionDirective>
