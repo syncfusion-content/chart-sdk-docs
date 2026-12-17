@@ -177,7 +177,13 @@ When using remote data binding, all chart actions will be processed on the serve
 
 ## Empty points
 
-The Data points that uses the `null` or `undefined` as value are considered as empty points. Empty data points are ignored and not plotted in the Chart. When the data is provided by using the points property, By using `EmptyPointSettings` property in series, you can customize the empty point. Default `Mode` of the empty point is `Gap`.
+The Data points that uses the `null` or `undefined` as value are considered as empty points. By default, empty points are not plotted, but their rendering can be customized. When the data is provided by using the points property, By using [EmptyPointSettings](https://help.syncfusion.com/cr/aspnetmvc-js2/Syncfusion.EJ2.Charts.ChartSeries.html#Syncfusion_EJ2_Charts_ChartSeries_EmptyPointSettings) property in series, you can customize the empty point. Default `Mode` of the empty point is `Gap`. Use [Mode](https://help.syncfusion.com/cr/aspnetmvc-js2/Syncfusion.EJ2.Charts.ChartEmptyPointSettings.html#Syncfusion_EJ2_Charts_ChartEmptyPointSettings_Mode) to handle null or undefined y-values and [XValueMode](https://help.syncfusion.com/cr/aspnetmvc-js2/Syncfusion.EJ2.Charts.ChartEmptyPointSettings.html#Syncfusion_EJ2_Charts_ChartEmptyPointSettings_XValueMode) to handle null or undefined x-values.
+
+### Handling null or undefined y-values
+
+Use the [Mode](https://help.syncfusion.com/cr/aspnetmvc-js2/Syncfusion.EJ2.Charts.ChartEmptyPointSettings.html#Syncfusion_EJ2_Charts_ChartEmptyPointSettings_Mode) property in [EmptyPointSettings](https://help.syncfusion.com/cr/aspnetmvc-js2/Syncfusion.EJ2.Charts.ChartSeries.html#Syncfusion_EJ2_Charts_ChartSeries_EmptyPointSettings) to control how data points with `null` or `undefined` y-values are rendered.
+
+
 
 {% tabs %}
 {% highlight razor tabtitle="CSHTML" %}
@@ -188,7 +194,61 @@ The Data points that uses the `null` or `undefined` as value are considered as e
 {% endhighlight %}
 {% endtabs %}
 
+### Handling null or undefined x-values
 
+Use the [XValueMode](https://help.syncfusion.com/cr/aspnetmvc-js2/Syncfusion.EJ2.Charts.ChartEmptyPointSettings.html#Syncfusion_EJ2_Charts_ChartEmptyPointSettings_XValueMode) property in the series [EmptyPointSettings](https://help.syncfusion.com/cr/aspnetmvc-js2/Syncfusion.EJ2.Charts.ChartSeries.html#Syncfusion_EJ2_Charts_ChartSeries_EmptyPointSettings) to control how the chart handles data points whose x-value is `null` or `undefined`. The [XValueMode](https://help.syncfusion.com/cr/aspnetmvc-js2/Syncfusion.EJ2.Charts.ChartEmptyPointSettings.html#Syncfusion_EJ2_Charts_ChartEmptyPointSettings_XValueMode) property supports three values: `Drop`, `Gap` and `Show`. The following sections describe each value.
+
+> **Note:** The [Mode](https://help.syncfusion.com/cr/aspnetmvc-js2/Syncfusion.EJ2.Charts.ChartEmptyPointSettings.html#Syncfusion_EJ2_Charts_ChartEmptyPointSettings_Mode) property handles null or undefined y-values, while [XValueMode](https://help.syncfusion.com/cr/aspnetmvc-js2/Syncfusion.EJ2.Charts.ChartEmptyPointSettings.html#Syncfusion_EJ2_Charts_ChartEmptyPointSettings_XValueMode) and [XValueText](https://help.syncfusion.com/cr/aspnetmvc-js2/Syncfusion.EJ2.Charts.ChartEmptyPointSettings.html#Syncfusion_EJ2_Charts_ChartEmptyPointSettings_XValueText) handle null or undefined x-values.
+
+#### Drop
+
+Set [XValueMode](https://help.syncfusion.com/cr/aspnetmvc-js2/Syncfusion.EJ2.Charts.ChartEmptyPointSettings.html#Syncfusion_EJ2_Charts_ChartEmptyPointSettings_XValueMode) to `Drop` to exclude data points whose x-value is `null` or `undefined`. The chart renders the remaining valid points continuously, as though the dropped points do not exist, so the category axis has no slot for them.
+
+In the following example, the September data point has no x-value. The chart drops it, and the axis goes straight from `Aug` to `Oct`.
+
+{% tabs %}
+{% highlight razor tabtitle="CSHTML" %}
+{% include code-snippet/chart-sdk/asp-net-mvc/charts/axis/working-data/empty-xvalue-drop/razor %}
+{% endhighlight %}
+{% highlight c# tabtitle="Empty-points.cs" %}
+{% include code-snippet/chart-sdk/asp-net-mvc/charts/axis/working-data/empty-xvalue-drop/empty-points.cs %}
+{% endhighlight %}
+{% endtabs %}
+
+#### Gap
+
+Set [XValueMode](https://help.syncfusion.com/cr/aspnetmvc-js2/Syncfusion.EJ2.Charts.ChartEmptyPointSettings.html#Syncfusion_EJ2_Charts_ChartEmptyPointSettings_XValueMode) to `Gap` to keep the position of data points whose x-value is `null` or `undefined` without rendering them. The chart leaves a gap between the preceding and following valid points.
+
+In the following example, the chart keeps the position of the September data point but does not draw it, leaving a gap between `Aug` and `Oct`.
+
+{% tabs %}
+{% highlight razor tabtitle="CSHTML" %}
+{% include code-snippet/chart-sdk/asp-net-mvc/charts/axis/working-data/empty-xvalue-gap/razor %}
+{% endhighlight %}
+{% highlight c# tabtitle="Empty-points.cs" %}
+{% include code-snippet/chart-sdk/asp-net-mvc/charts/axis/working-data/empty-xvalue-gap/empty-points.cs %}
+{% endhighlight %}
+{% endtabs %}
+
+#### Show
+
+Set [XValueMode](https://help.syncfusion.com/cr/aspnetmvc-js2/Syncfusion.EJ2.Charts.ChartEmptyPointSettings.html#Syncfusion_EJ2_Charts_ChartEmptyPointSettings_XValueMode) to `Show` to render data points whose x-value is `null` or `undefined` under a common category on the category axis. Use the [XValueText](https://help.syncfusion.com/cr/aspnetmvc-js2/Syncfusion.EJ2.Charts.ChartEmptyPointSettings.html#Syncfusion_EJ2_Charts_ChartEmptyPointSettings_XValueText) property to set the text of that category. The [XValueText](https://help.syncfusion.com/cr/aspnetmvc-js2/Syncfusion.EJ2.Charts.ChartEmptyPointSettings.html#Syncfusion_EJ2_Charts_ChartEmptyPointSettings_XValueText) property applies only in `Show` mode. `Drop` and `Gap` ignore it.
+
+The category axis places null or undefined x-values as follows:
+
+- **Multiple null or undefined x-values:** The chart combines them into one category slot. The slot takes its position from the order in which these points appear in the data source. Each point is still rendered and can be interacted with, so the points in the combined slot overlap.
+- **A real category with the same text as [XValueText](https://help.syncfusion.com/cr/aspnetmvc-js2/Syncfusion.EJ2.Charts.ChartEmptyPointSettings.html#Syncfusion_EJ2_Charts_ChartEmptyPointSettings_XValueText):** The chart does not merge them. The real category and the null x-value category appear as two separate slots, each at its own position in the data source.
+
+In the following example, the September data point has no x-value, so the chart shows it under the `Unknown` category.
+
+{% tabs %}
+{% highlight razor tabtitle="CSHTML" %}
+{% include code-snippet/chart-sdk/asp-net-mvc/charts/axis/working-data/empty-xvalue-points/razor %}
+{% endhighlight %}
+{% highlight c# tabtitle="Empty-points.cs" %}
+{% include code-snippet/chart-sdk/asp-net-mvc/charts/axis/working-data/empty-xvalue-points/empty-points.cs %}
+{% endhighlight %}
+{% endtabs %}
 
 ## Lazy loading
 

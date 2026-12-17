@@ -1,0 +1,8 @@
+@(Html.EJS().AccumulationChart("container")
+    .Title("IT Department Budget Allocation").EnableSmartLabels(true)
+    .LegendSettings(l => l.Visible(false))
+    .Series(s => s.DataSource(ViewBag.dataSource).XName("x").YName("y").Radius("65%")
+        .DataLabel(d => d.Visible(true).Name("x")
+        .Position(Syncfusion.EJ2.Charts.AccumulationLabelPosition.Outside)
+        .MaxWidth(70).TextWrap(Syncfusion.EJ2.Charts.TextWrap.AnyWhere)).Add()
+    ).Render())
