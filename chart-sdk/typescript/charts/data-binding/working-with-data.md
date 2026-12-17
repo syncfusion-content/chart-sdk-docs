@@ -210,11 +210,11 @@ When using remote data binding, filtering, sorting, and pagination can be perfor
 
 ## Empty points
 
-Data points with `null` or `undefined` X-values or Y-values are treated as empty points. Configure [emptyPointSettings](https://ej2.syncfusion.com/documentation/api/chart/seriesmodel#emptypointsettings) in the series regardless of whether the data comes from `dataSource` or individual points. The visual result depends on the series type and selected settings. Use [mode](https://ej2.syncfusion.com/documentation/api/chart/emptyPointSettings#mode) to handle null or undefined Y-values and [xValueMode](https://ej2.syncfusion.com/documentation/api/chart/emptyPointSettings#xvaluemode) to handle null or undefined X-values.
+Data points with `null` or `undefined` x-values or y-values are treated as empty points. Configure [emptyPointSettings](https://ej2.syncfusion.com/documentation/api/chart/seriesmodel#emptypointsettings) in the series regardless of whether the data comes from `dataSource` or individual points. The visual result depends on the series type and selected settings. Use [mode](https://ej2.syncfusion.com/documentation/api/chart/emptyPointSettings#mode) to handle null or undefined y-values and [xValueMode](https://ej2.syncfusion.com/documentation/api/chart/emptyPointSettings#xvaluemode) to handle null or undefined x-values.
 
-### Handling null or undefined Y-values
+### Handling null or undefined y-values
 
-Use the [mode](https://ej2.syncfusion.com/documentation/api/chart/emptyPointSettings#mode) property in [emptyPointSettings](https://ej2.syncfusion.com/documentation/api/chart/seriesmodel#emptypointsettings) to control how data points with `null` or `undefined` Y-values are rendered.
+Use the [mode](https://ej2.syncfusion.com/documentation/api/chart/emptyPointSettings#mode) property in [emptyPointSettings](https://ej2.syncfusion.com/documentation/api/chart/seriesmodel#emptypointsettings) to control how data points with `null` or `undefined` y-values are rendered.
 
 #### Empty-point modes
 
@@ -254,7 +254,7 @@ Set a renderable empty-point [mode](https://ej2.syncfusion.com/documentation/api
 
 Use the [xValueMode](https://ej2.syncfusion.com/documentation/api/chart/emptyPointSettings#xvaluemode) property in the series [emptyPointSettings](https://ej2.syncfusion.com/documentation/api/chart/seriesmodel#emptypointsettings) to control how the chart handles data points whose x-value is `null` or `undefined`. The [xValueMode](https://ej2.syncfusion.com/documentation/api/chart/emptyPointSettings#xvaluemode) property supports three values: `Drop`, `Gap` and `Show`. The following sections describe each value.
 
-> **Note:** The [mode](https://ej2.syncfusion.com/documentation/api/chart/emptyPointSettings#mode) property handles null or undefined Y-values, while [xValueMode](https://ej2.syncfusion.com/documentation/api/chart/emptyPointSettings#xvaluemode) and [xValueText](https://ej2.syncfusion.com/documentation/api/chart/emptyPointSettings#xvaluetext) handle null or undefined X-values.
+> **Note:** The [mode](https://ej2.syncfusion.com/documentation/api/chart/emptyPointSettings#mode) property handles null or undefined y-values, while [xValueMode](https://ej2.syncfusion.com/documentation/api/chart/emptyPointSettings#xvaluemode) and [xValueText](https://ej2.syncfusion.com/documentation/api/chart/emptyPointSettings#xvaluetext) handle null or undefined x-values.
 
 #### Drop
 

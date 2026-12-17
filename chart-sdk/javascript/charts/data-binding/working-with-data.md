@@ -207,11 +207,11 @@ When using remote data binding, filtering, sorting, and pagination can be perfor
 
 ## Empty points
 
-Data points with `null` or `undefined` X-values or Y-values are treated as empty points. Configure [emptyPointSettings](https://ej2.syncfusion.com/javascript/documentation/api/chart/seriesmodel#emptypointsettings) in the series regardless of whether the data comes from `dataSource` or individual points. The visual result depends on the series type and selected settings. Use [mode](https://ej2.syncfusion.com/javascript/documentation/api/chart/emptyPointSettings#mode) for empty Y-values and [xValueMode](https://ej2.syncfusion.com/javascript/documentation/api/chart/emptyPointSettings#xvaluemode) for empty X-values.
+Data points with `null` or `undefined` x-values or y-values are treated as empty points. Configure [emptyPointSettings](https://ej2.syncfusion.com/javascript/documentation/api/chart/seriesmodel#emptypointsettings) in the series regardless of whether the data comes from `dataSource` or individual points. The visual result depends on the series type and selected settings. Use [mode](https://ej2.syncfusion.com/javascript/documentation/api/chart/emptyPointSettings#mode) for empty y-values and [xValueMode](https://ej2.syncfusion.com/javascript/documentation/api/chart/emptyPointSettings#xvaluemode) for empty x-values.
 
-### Handling null or undefined Y-values
+### Handling null or undefined y-values
 
-Use the [mode](https://ej2.syncfusion.com/javascript/documentation/api/chart/emptyPointSettings#mode) property in [emptyPointSettings](https://ej2.syncfusion.com/javascript/documentation/api/chart/seriesmodel#emptypointsettings) to control how data points with `null` or `undefined` Y-values are rendered.
+Use the [mode](https://ej2.syncfusion.com/javascript/documentation/api/chart/emptyPointSettings#mode) property in [emptyPointSettings](https://ej2.syncfusion.com/javascript/documentation/api/chart/seriesmodel#emptypointsettings) to control how data points with `null` or `undefined` y-values are rendered.
 
 #### Empty-point modes
 
@@ -253,7 +253,7 @@ Set a renderable empty-point [mode](https://ej2.syncfusion.com/javascript/docume
 
 Use the [xValueMode](https://ej2.syncfusion.com/javascript/documentation/api/chart/emptyPointSettings#xvaluemode) property in the series [emptyPointSettings](https://ej2.syncfusion.com/javascript/documentation/api/chart/seriesmodel#emptypointsettings) to control how the chart handles data points whose x-value is `null` or `undefined`. The [xValueMode](https://ej2.syncfusion.com/javascript/documentation/api/chart/emptyPointSettings#xvaluemode) property supports three values: `Drop`, `Gap` and `Show`. The following sections describe each value.
 
-> **Note:** The [mode](https://ej2.syncfusion.com/javascript/documentation/api/chart/emptyPointSettings#mode) property handles null or undefined Y-values, while [xValueMode](https://ej2.syncfusion.com/javascript/documentation/api/chart/emptyPointSettings#xvaluemode) and [xValueText](https://ej2.syncfusion.com/javascript/documentation/api/chart/emptyPointSettings#xvaluetext) handle null or undefined X-values.
+> **Note:** The [mode](https://ej2.syncfusion.com/javascript/documentation/api/chart/emptyPointSettings#mode) property handles null or undefined y-values, while [xValueMode](https://ej2.syncfusion.com/javascript/documentation/api/chart/emptyPointSettings#xvaluemode) and [xValueText](https://ej2.syncfusion.com/javascript/documentation/api/chart/emptyPointSettings#xvaluetext) handle null or undefined x-values.
 
 #### Drop
 
@@ -262,8 +262,8 @@ Set [xValueMode](https://ej2.syncfusion.com/javascript/documentation/api/chart/e
 In the following example, the September data point has no x-value. The chart drops it, and the axis goes straight from `Aug` to `Oct`.
 
 {% tabs %}
-{% highlight ts tabtitle="index.ts" %}
-{% include code-snippet/chart-sdk/javascript/charts/working-with-data-cs13/index.ts %}
+{% highlight js tabtitle="index.js" %}
+{% include code-snippet/chart-sdk/javascript/charts/working-with-data-cs13/index.js %}
 {% endhighlight %}
 {% highlight html tabtitle="index.html" %}
 {% include code-snippet/chart-sdk/javascript/charts/working-with-data-cs13/index.html %}
@@ -279,8 +279,8 @@ Set [xValueMode](https://ej2.syncfusion.com/javascript/documentation/api/chart/e
 In the following example, the chart keeps the position of the September data point but does not draw it, leaving a gap between `Aug` and `Oct`.
 
 {% tabs %}
-{% highlight ts tabtitle="index.ts" %}
-{% include code-snippet/chart-sdk/javascript/charts/working-with-data-cs14/index.ts %}
+{% highlight js tabtitle="index.js" %}
+{% include code-snippet/chart-sdk/javascript/charts/working-with-data-cs14/index.js %}
 {% endhighlight %}
 {% highlight html tabtitle="index.html" %}
 {% include code-snippet/chart-sdk/javascript/charts/working-with-data-cs14/index.html %}
@@ -301,8 +301,8 @@ The category axis places null or undefined x-values as follows:
 In the following example, the September data point has no x-value, so the chart shows it under the `Unknown` category.
 
 {% tabs %}
-{% highlight ts tabtitle="index.ts" %}
-{% include code-snippet/chart-sdk/javascript/charts/working-with-data-cs12/index.ts %}
+{% highlight js tabtitle="index.js" %}
+{% include code-snippet/chart-sdk/javascript/charts/working-with-data-cs12/index.js %}
 {% endhighlight %}
 {% highlight html tabtitle="index.html" %}
 {% include code-snippet/chart-sdk/javascript/charts/working-with-data-cs12/index.html %}

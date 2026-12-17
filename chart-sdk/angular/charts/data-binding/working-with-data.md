@@ -257,17 +257,17 @@ When using remote data binding, all filtering, sorting, and pagination normally 
 
 ## Empty points
 
-Data points with `null` or `undefined` values are treated as empty points. By default, empty points are not rendered as data — they create a gap in the series line, bar, or column. You can customize this behavior with the [`emptyPointSettings`](https://ej2.syncfusion.com/angular/documentation/api/chart/seriesDirective#emptypointsettings) property in the series configuration. Use [mode](https://ej2.syncfusion.com/angular/documentation/api/chart/emptyPointSettings#mode) to handle null or undefined Y-values and [xValueMode](https://ej2.syncfusion.com/angular/documentation/api/chart/emptyPointSettings#xvaluemode) to handle null or undefined X-values.
+Data points with `null` or `undefined` values are treated as empty points. By default, empty points are not rendered as data — they create a gap in the series line, bar, or column. You can customize this behavior with the [`emptyPointSettings`](https://ej2.syncfusion.com/angular/documentation/api/chart/seriesDirective#emptypointsettings) property in the series configuration. Use [mode](https://ej2.syncfusion.com/angular/documentation/api/chart/emptyPointSettings#mode) to handle null or undefined y-values and [xValueMode](https://ej2.syncfusion.com/angular/documentation/api/chart/emptyPointSettings#xvaluemode) to handle null or undefined x-values.
 
-### Handling null or undefined Y-values
+### Handling null or undefined y-values
 
-Use the [mode](https://ej2.syncfusion.com/angular/documentation/api/chart/emptyPointSettings#mode) property in [emptyPointSettings](https://ej2.syncfusion.com/angular/documentation/api/chart/seriesDirective#emptypointsettings) to control how data points with `null` or `undefined` Y-values are rendered.
+Use the [mode](https://ej2.syncfusion.com/angular/documentation/api/chart/emptyPointSettings#mode) property in [emptyPointSettings](https://ej2.syncfusion.com/angular/documentation/api/chart/seriesDirective#emptypointsettings) to control how data points with `null` or `undefined` y-values are rendered.
 
 
 
 **Default behavior:** Empty points use the `Gap` mode, which leaves a blank space in the chart visualization.
 
-**Available `emptyPointSettings.mode` values for Y-values:**
+**Available `emptyPointSettings.mode` values for y-values:**
 
 | Mode     | Description                                                                 |
 |----------|-----------------------------------------------------------------------------|
@@ -308,7 +308,7 @@ Assign a specific color to empty points by setting the [`fill`](https://ej2.sync
 
 Use the [xValueMode](https://ej2.syncfusion.com/angular/documentation/api/chart/emptyPointSettings#xvaluemode) property in the series [emptyPointSettings](https://ej2.syncfusion.com/angular/documentation/api/chart/seriesDirective#emptypointsettings) to control how the chart handles data points whose x-value is `null` or `undefined`. The [xValueMode](https://ej2.syncfusion.com/angular/documentation/api/chart/emptyPointSettings#xvaluemode) property supports three values: `Drop`, `Gap` and `Show`. The following sections describe each value.
 
-> **Note:** The [mode](https://ej2.syncfusion.com/angular/documentation/api/chart/emptyPointSettings#mode) property handles null or undefined Y-values, while [xValueMode](https://ej2.syncfusion.com/angular/documentation/api/chart/emptyPointSettings#xvaluemode) and [xValueText](https://ej2.syncfusion.com/angular/documentation/api/chart/emptyPointSettings#xvaluetext) handle null or undefined X-values.
+> **Note:** The [mode](https://ej2.syncfusion.com/angular/documentation/api/chart/emptyPointSettings#mode) property handles null or undefined y-values, while [xValueMode](https://ej2.syncfusion.com/angular/documentation/api/chart/emptyPointSettings#xvaluemode) and [xValueText](https://ej2.syncfusion.com/angular/documentation/api/chart/emptyPointSettings#xvaluetext) handle null or undefined x-values.
 
 #### Drop
 
