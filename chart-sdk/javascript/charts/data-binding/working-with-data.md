@@ -238,9 +238,15 @@ When using remote data binding, filtering, sorting, and pagination can be perfor
 
 ## Empty points
 
-A point whose mapped Y value is `null` or `undefined` is treated as an empty point. Configure `emptyPointSettings` in the series regardless of whether the data comes from `dataSource` or individual points. The visual result depends on the series type and selected mode.
+Data points with `null` or `undefined` x-values or y-values are treated as empty points. Configure [emptyPointSettings](https://ej2.syncfusion.com/javascript/documentation/api/chart/seriesmodel#emptypointsettings) in the series regardless of whether the data comes from `dataSource` or individual points. The visual result depends on the series type and selected settings. Use [mode](https://ej2.syncfusion.com/javascript/documentation/api/chart/emptyPointSettings#mode) for empty y-values and [xValueMode](https://ej2.syncfusion.com/javascript/documentation/api/chart/emptyPointSettings#xvaluemode) for empty x-values.
 
-### Empty-point modes
+### Handling null or undefined y-values
+
+Use the [mode](https://ej2.syncfusion.com/javascript/documentation/api/chart/emptyPointSettings#mode) property in [emptyPointSettings](https://ej2.syncfusion.com/javascript/documentation/api/chart/seriesmodel#emptypointsettings) to control how data points with `null` or `undefined` y-values are rendered.
+
+#### Empty-point modes
+
+**Default behavior:** The `Gap` mode leaves a blank space where the Y-value is `null` or `undefined`.
 
 - `Gap`: Leaves a break in line-like series and omits the empty category value in discrete series.
 - `Zero`: Replaces the missing Y value with zero.
@@ -259,9 +265,9 @@ Verify any additional modes against the installed Chart version.
 
 {% previewsample "https://help.syncfusion.com/code-snippet/chart-sdk/javascript/charts/working-with-data-cs5" %}
 
-### Customize empty points
+#### Customize empty points
 
-Set a renderable empty-point `mode`, and then use `emptyPointSettings.fill` to apply a color to the substituted point. A `Gap` does not render a point that can receive a fill.
+Set a renderable empty-point [mode](https://ej2.syncfusion.com/javascript/documentation/api/chart/emptyPointSettings#mode), and then use [emptyPointSettings.fill](https://ej2.syncfusion.com/javascript/documentation/api/chart/emptyPointSettings#fill) to apply a color to the substituted point. A `Gap` does not render a point that can receive a fill.
 
 {% tabs %}
 {% highlight js tabtitle="index.js" %}
@@ -273,6 +279,68 @@ Set a renderable empty-point `mode`, and then use `emptyPointSettings.fill` to a
 {% endtabs %}
 
 {% previewsample "https://help.syncfusion.com/code-snippet/chart-sdk/javascript/charts/working-with-data-cs6" %}
+
+### Handling null or undefined x-values
+
+Use the [xValueMode](https://ej2.syncfusion.com/javascript/documentation/api/chart/emptyPointSettings#xvaluemode) property in the series [emptyPointSettings](https://ej2.syncfusion.com/javascript/documentation/api/chart/seriesmodel#emptypointsettings) to control how the chart handles data points whose x-value is `null` or `undefined`. The [xValueMode](https://ej2.syncfusion.com/javascript/documentation/api/chart/emptyPointSettings#xvaluemode) property supports three values: `Drop`, `Gap` and `Show`. The following sections describe each value.
+
+> **Note:** The [mode](https://ej2.syncfusion.com/javascript/documentation/api/chart/emptyPointSettings#mode) property handles null or undefined y-values, while [xValueMode](https://ej2.syncfusion.com/javascript/documentation/api/chart/emptyPointSettings#xvaluemode) and [xValueText](https://ej2.syncfusion.com/javascript/documentation/api/chart/emptyPointSettings#xvaluetext) handle null or undefined x-values.
+
+#### Drop
+
+Set [xValueMode](https://ej2.syncfusion.com/javascript/documentation/api/chart/emptyPointSettings#xvaluemode) to `Drop` to exclude data points whose x-value is `null` or `undefined`. The chart renders the remaining valid points continuously, as though the dropped points do not exist, so the category axis has no slot for them.
+
+In the following example, the September data point has no x-value. The chart drops it, and the axis goes straight from `Aug` to `Oct`.
+
+{% tabs %}
+{% highlight js tabtitle="index.js" %}
+{% include code-snippet/chart-sdk/javascript/charts/working-with-data-cs13/index.js %}
+{% endhighlight %}
+{% highlight html tabtitle="index.html" %}
+{% include code-snippet/chart-sdk/javascript/charts/working-with-data-cs13/index.html %}
+{% endhighlight %}
+{% endtabs %}
+
+{% previewsample "https://help.syncfusion.com/code-snippet/chart-sdk/javascript/charts/working-with-data-cs13" %}
+
+#### Gap
+
+Set [xValueMode](https://ej2.syncfusion.com/javascript/documentation/api/chart/emptyPointSettings#xvaluemode) to `Gap` to keep the position of data points whose x-value is `null` or `undefined` without rendering them. The chart leaves a gap between the preceding and following valid points.
+
+In the following example, the chart keeps the position of the September data point but does not draw it, leaving a gap between `Aug` and `Oct`.
+
+{% tabs %}
+{% highlight js tabtitle="index.js" %}
+{% include code-snippet/chart-sdk/javascript/charts/working-with-data-cs14/index.js %}
+{% endhighlight %}
+{% highlight html tabtitle="index.html" %}
+{% include code-snippet/chart-sdk/javascript/charts/working-with-data-cs14/index.html %}
+{% endhighlight %}
+{% endtabs %}
+
+{% previewsample "https://help.syncfusion.com/code-snippet/chart-sdk/javascript/charts/working-with-data-cs14" %}
+
+#### Show
+
+Set [xValueMode](https://ej2.syncfusion.com/javascript/documentation/api/chart/emptyPointSettings#xvaluemode) to `Show` to render data points whose x-value is `null` or `undefined` under a common category on the category axis. Use the [xValueText](https://ej2.syncfusion.com/javascript/documentation/api/chart/emptyPointSettings#xvaluetext) property to set the text of that category. The [xValueText](https://ej2.syncfusion.com/javascript/documentation/api/chart/emptyPointSettings#xvaluetext) property applies only in `Show` mode. `Drop` and `Gap` ignore it.
+
+The category axis places null or undefined x-values as follows:
+
+- **Multiple null or undefined x-values:** The chart combines them into one category slot. The slot takes its position from the order in which these points appear in the data source. Each point is still rendered and can be interacted with, so the points in the combined slot overlap.
+- **A real category with the same text as [xValueText](https://ej2.syncfusion.com/javascript/documentation/api/chart/emptyPointSettings#xvaluetext):** The chart does not merge them. The real category and the null x-value category appear as two separate slots, each at its own position in the data source.
+
+In the following example, the September data point has no x-value, so the chart shows it under the `Unknown` category.
+
+{% tabs %}
+{% highlight js tabtitle="index.js" %}
+{% include code-snippet/chart-sdk/javascript/charts/working-with-data-cs12/index.js %}
+{% endhighlight %}
+{% highlight html tabtitle="index.html" %}
+{% include code-snippet/chart-sdk/javascript/charts/working-with-data-cs12/index.html %}
+{% endhighlight %}
+{% endtabs %}
+
+{% previewsample "https://help.syncfusion.com/code-snippet/chart-sdk/javascript/charts/working-with-data-cs12" %}
 
 ## Handling no data
 
