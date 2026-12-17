@@ -16,6 +16,8 @@ The chart can visualize data bound from local or remote sources.
 
 ## Local data
 
+### JSON Data Binding
+
 You can bind a simple JSON data to the chart using [`dataSource`](https://help.syncfusion.com/cr/aspnetcore-js2/Syncfusion.EJ2.Charts.ChartSeries.html#Syncfusion_EJ2_Charts_ChartSeries_DataSource) property in series. Now, map the fields in JSON to [`xName`](https://help.syncfusion.com/cr/aspnetcore-js2/Syncfusion.EJ2.Charts.ChartSeries.html#Syncfusion_EJ2_Charts_ChartSeries_XName) and [`yName`](https://help.syncfusion.com/cr/aspnetcore-js2/Syncfusion.EJ2.Charts.ChartSeries.html#Syncfusion_EJ2_Charts_ChartSeries_YName) properties.
 
 {% tabs %}
@@ -24,6 +26,33 @@ You can bind a simple JSON data to the chart using [`dataSource`](https://help.s
 {% endhighlight %}
 {% highlight c# tabtitle="Local-data.cs" %}
 {% include code-snippet/chart-sdk/asp-net-core/charts/axis/working-data/local-data/local-data.cs %}
+{% endhighlight %}
+{% endtabs %}
+
+### Column-Based Data Binding
+
+The Chart component supports column-based data sources through the [`dataSource`](https://help.syncfusion.com/cr/aspnetcore-js2/Syncfusion.EJ2.Charts.ChartSeries.html#Syncfusion_EJ2_Charts_ChartSeries_DataSource) property. A column data source is a plain object in which each property contains an array or typed array, such as `{ x: Float64Array, y: Float64Array }`. Column-based data sources work with both SVG and WebGL rendering.
+
+This approach eliminates the need to create individual objects for each data point, reducing memory overhead and improving performance when rendering large datasets, particularly with WebGL Boost.
+
+Use the [`xName`](https://help.syncfusion.com/cr/aspnetcore-js2/Syncfusion.EJ2.Charts.ChartSeries.html#Syncfusion_EJ2_Charts_ChartSeries_XName), [`yName`](https://help.syncfusion.com/cr/aspnetcore-js2/Syncfusion.EJ2.Charts.ChartSeries.html#Syncfusion_EJ2_Charts_ChartSeries_YName), [`high`](https://help.syncfusion.com/cr/aspnetcore-js2/Syncfusion.EJ2.Charts.ChartSeries.html#Syncfusion_EJ2_Charts_ChartSeries_High), [`low`](https://help.syncfusion.com/cr/aspnetcore-js2/Syncfusion.EJ2.Charts.ChartSeries.html#Syncfusion_EJ2_Charts_ChartSeries_Low), [`open`](https://help.syncfusion.com/cr/aspnetcore-js2/Syncfusion.EJ2.Charts.ChartSeries.html#Syncfusion_EJ2_Charts_ChartSeries_Open), [`close`](https://help.syncfusion.com/cr/aspnetcore-js2/Syncfusion.EJ2.Charts.ChartSeries.html#Syncfusion_EJ2_Charts_ChartSeries_Close), and [`size`](https://help.syncfusion.com/cr/aspnetcore-js2/Syncfusion.EJ2.Charts.ChartSeries.html#Syncfusion_EJ2_Charts_ChartSeries_Size) series properties to map the corresponding data columns.
+
+The following data types are supported:
+
+- `Float64Array` (recommended)
+- `Float32Array`
+- `Int32Array`
+- `Uint32Array`
+- `number[]`
+
+Use `NaN` to represent empty data points.
+
+{% tabs %}
+{% highlight cshtml tabtitle="CSHTML" %}
+{% include code-snippet/chart-sdk/asp-net-core/charts/working-with-data-column-cs1/tagHelper %}
+{% endhighlight %}
+{% highlight c# tabtitle="Working-with-data-column.cs" %}
+{% include code-snippet/chart-sdk/asp-net-core/charts/working-with-data-column-cs1/working-with-data-column.cs %}
 {% endhighlight %}
 {% endtabs %}
 

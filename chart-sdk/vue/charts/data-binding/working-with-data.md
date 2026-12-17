@@ -23,6 +23,8 @@ The [Vue Charts](https://www.syncfusion.com/vue-components/vue-charts) component
 
 ## Local data
 
+### JSON Data Binding
+
 Bind simple JSON data to the chart using the [`dataSource`](https://ej2.syncfusion.com/vue/documentation/api/chart/series#datasource) property in the series configuration. Map the JSON fields to the [`xName`](https://ej2.syncfusion.com/vue/documentation/api/chart/series#xname) and [`yName`](https://ej2.syncfusion.com/vue/documentation/api/chart/series#yname) properties to specify which data fields represent the x and y axis values.
 
 {% tabs %}
@@ -35,6 +37,35 @@ Bind simple JSON data to the chart using the [`dataSource`](https://ej2.syncfusi
 {% endtabs %}
         
 {% previewsample "https://help.syncfusion.com/code-snippet/chart-sdk/vue/charts/series/column-cs19" %}
+
+### Column-Based Data Binding
+
+The Chart component supports column-based data sources through the [`dataSource`](https://ej2.syncfusion.com/vue/documentation/api/chart/series#datasource) property. A column data source is a plain object in which each property contains an array or typed array, such as `{ x: Float64Array, y: Float64Array }`. Column-based data sources work with both SVG and WebGL rendering.
+
+This approach eliminates the need to create individual objects for each data point, reducing memory overhead and improving performance when rendering large datasets, particularly with WebGL Boost.
+
+Use the [`xName`](https://ej2.syncfusion.com/vue/documentation/api/chart/series#xname), [`yName`](https://ej2.syncfusion.com/vue/documentation/api/chart/series#yname), [`high`](https://ej2.syncfusion.com/vue/documentation/api/chart/series#high), [`low`](https://ej2.syncfusion.com/vue/documentation/api/chart/series#low), [`open`](https://ej2.syncfusion.com/vue/documentation/api/chart/series#open), [`close`](https://ej2.syncfusion.com/vue/documentation/api/chart/series#close), and [`size`](https://ej2.syncfusion.com/vue/documentation/api/chart/series#size) series properties to map the corresponding data columns.
+
+The following data types are supported:
+
+- `Float64Array` (recommended)
+- `Float32Array`
+- `Int32Array`
+- `Uint32Array`
+- `number[]`
+
+Use `NaN` to represent empty data points.
+
+{% tabs %}
+{% highlight html tabtitle="Composition API (~/src/App.vue)" %}
+{% include code-snippet/chart-sdk/vue/charts/working-with-data-column-cs1/app-composition.vue %}
+{% endhighlight %}
+{% highlight html tabtitle="Options API (~/src/App.vue)" %}
+{% include code-snippet/chart-sdk/vue/charts/working-with-data-column-cs1/app.vue %}
+{% endhighlight %}
+{% endtabs %}
+
+{% previewsample "https://help.syncfusion.com/code-snippet/chart-sdk/vue/charts/working-with-data-column-cs1" %}
 
 ## Common datasource
 
