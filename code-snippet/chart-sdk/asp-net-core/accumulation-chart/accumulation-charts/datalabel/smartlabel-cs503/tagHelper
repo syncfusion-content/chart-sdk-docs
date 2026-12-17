@@ -2,7 +2,7 @@
     <e-accumulationchart-legendsettings visible="false"></e-accumulationchart-legendsettings>
     <e-accumulation-series-collection>
         <e-accumulation-series dataSource="ViewBag.dataSource" xName="x" yName="y" innerRadius="40%">
-            <e-accumulationseries-datalabel visible="true" name="x" position="Inside" text-wrap="Normal" text-overflow="Ellipsis">
+            <e-accumulationseries-datalabel visible="true" name="x" position="Inside" textWrap="Normal" textOverflow="Ellipsis">
             </e-accumulationseries-datalabel>
         </e-accumulation-series>
     </e-accumulation-series-collection>
