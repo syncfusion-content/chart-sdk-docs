@@ -30,6 +30,9 @@ Add the `SfPdf417Generator` component to a Razor page and set the `Value` proper
 
 <SfPdf417Generator Width="400px" Height="200px" Value="SYNCFUSION"></SfPdf417Generator>
 ```
+
+A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Barcode/BarcodeSamples/BarcodeSamples.Client/Pages/PDF417Generator/PDF417GettingStarted.razor)
+
 {% previewsample "https://blazorplayground.syncfusion.com/embed/PDF417_DUMMY_1?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[PDF417 Generator in Blazor Barcode](images/standard-pdf417.png)" %}
 
 ## PDF417 Types
@@ -47,6 +50,9 @@ The type determines the structure, capacity, and layout of the generated barcode
     <Pdf417DisplayText Visibility="true" Text="Shipping Label"></Pdf417DisplayText>
 </SfPdf417Generator>
 ```
+
+A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Barcode/BarcodeSamples/BarcodeSamples.Client/Pages/PDF417Generator/PDF417Standard.razor)
+
 {% previewsample "https://blazorplayground.syncfusion.com/embed/PDF417_DUMMY_2?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[PDF417 Generator in Blazor Barcode](images/standard-pdf417.png)" %}
 
 ### Compact PDF417
@@ -62,6 +68,9 @@ The type determines the structure, capacity, and layout of the generated barcode
     <Pdf417DisplayText Visibility="true" Text="Package ID"></Pdf417DisplayText>
 </SfPdf417Generator>
 ```
+
+A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Barcode/BarcodeSamples/BarcodeSamples.Client/Pages/PDF417Generator/PDF417Compact.razor)
+
 {% previewsample "https://blazorplayground.syncfusion.com/embed/PDF417_DUMMY_3?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[PDF417 Generator in Blazor Barcode](images/compact-pdf417.png)" %}
 
 ### Micro PDF417
@@ -92,6 +101,9 @@ When both `Rows` and `Columns` are **0**, the component selects a combination fr
     <Pdf417DisplayText Visibility="true" Text="Asset Tag" FontSize="22"></Pdf417DisplayText>
 </SfPdf417Generator>
 ```
+
+A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Barcode/BarcodeSamples/BarcodeSamples.Client/Pages/PDF417Generator/PDF417Micro.razor)
+
 {% previewsample "https://blazorplayground.syncfusion.com/embed/PDF417_DUMMY_4?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[PDF417 Generator in Blazor Barcode](images/micro-pdf417.png)" %}
 
 ### Macro PDF417
@@ -113,6 +125,9 @@ In the following example, each `Pdf417MacroSettings` component represents one sy
     <Pdf417DisplayText Visibility="true" Text="Financial Report Archive"></Pdf417DisplayText>
 </SfPdf417Generator>
 ```
+
+A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Barcode/BarcodeSamples/BarcodeSamples.Client/Pages/PDF417Generator/PDF417Macro.razor)
+
 {% previewsample "https://blazorplayground.syncfusion.com/embed/PDF417_DUMMY_5?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[PDF417 Generator in Blazor Barcode](images/macro-pdf417.png)" %}
 
 #### Macro PDF417 Settings
@@ -149,6 +164,9 @@ The [CompactionMode](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Bar
     <Pdf417DisplayText Visibility="true" Text="Tracking Number"></Pdf417DisplayText>
 </SfPdf417Generator>
 ```
+
+A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Barcode/BarcodeSamples/BarcodeSamples.Client/Pages/PDF417Generator/PDF417CompactionMode.razor)
+
 {% previewsample "https://blazorplayground.syncfusion.com/embed/PDF417_DUMMY_6?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 ## Error Correction Level
@@ -174,6 +192,9 @@ The property applies to **Standard**, **Compact**, and **Macro** PDF417. **Micro
     <Pdf417DisplayText Visibility="true" Text="Employee Record"></Pdf417DisplayText>
 </SfPdf417Generator>
 ```
+
+A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Barcode/BarcodeSamples/BarcodeSamples.Client/Pages/PDF417Generator/PDF417ErrorCorrectionLevel.razor)
+
 {% previewsample "https://blazorplayground.syncfusion.com/embed/PDF417_DUMMY_8?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 ## Rows and Columns
@@ -197,6 +218,9 @@ Set either property to `0` to allow the component to choose the value automatica
     <Pdf417DisplayText Visibility="true" Text="Inventory Record"></Pdf417DisplayText>
 </SfPdf417Generator>
 ```
+
+A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Barcode/BarcodeSamples/BarcodeSamples.Client/Pages/PDF417Generator/PDF417RowsAndColumns.razor)
+
 {% previewsample "https://blazorplayground.syncfusion.com/embed/PDF417_DUMMY_9?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 ## Validation and Error Handling
@@ -237,6 +261,9 @@ Validation can fail in the following cases:
     }
 }
 ```
+
+A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Barcode/BarcodeSamples/BarcodeSamples.Client/Pages/PDF417Generator/PDF417ValidationErrors.razor)
+
 {% previewsample "https://blazorplayground.syncfusion.com/embed/PDF417_DUMMY_10?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 ## PDF417 Customizations
@@ -250,6 +277,9 @@ The [ForeColor](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeG
 
 <SfPdf417Generator Width="400px" Height="200px" ForeColor="#003366" BackgroundColor="#FFF9C4" Value="SYNCFUSION"></SfPdf417Generator>
 ```
+
+A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Barcode/BarcodeSamples/BarcodeSamples.Client/Pages/PDF417Generator/PDF417ColorCustomization.razor)
+
 {% previewsample "https://blazorplayground.syncfusion.com/embed/PDF417_DUMMY_11?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 ### Dimension Customization
@@ -261,6 +291,9 @@ The [Height](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGene
 
 <SfPdf417Generator Width="450px" Height="200px" Value="SYNCFUSION"></SfPdf417Generator>
 ```
+
+A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Barcode/BarcodeSamples/BarcodeSamples.Client/Pages/PDF417Generator/PDF417DimensionCustomization.razor)
+
 {% previewsample "https://blazorplayground.syncfusion.com/embed/PDF417_DUMMY_12?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 ### Module Width (XDimension)
@@ -275,6 +308,9 @@ The [XDimension](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Barcode
 
 <SfPdf417Generator Width="500px" Height="250px" XDimension="2" Value="Fixed module width"></SfPdf417Generator>
 ```
+
+A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Barcode/BarcodeSamples/BarcodeSamples.Client/Pages/PDF417Generator/PDF417ModuleWidth.razor)
+
 {% previewsample "https://blazorplayground.syncfusion.com/embed/PDF417_DUMMY_13?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 ### Row Height
@@ -286,6 +322,9 @@ The [RowHeight](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeG
 
 <SfPdf417Generator Width="500px" Height="250px" XDimension="2" RowHeight="5" Value="Taller rows"></SfPdf417Generator>
 ```
+
+A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Barcode/BarcodeSamples/BarcodeSamples.Client/Pages/PDF417Generator/PDF417RowHeight.razor)
+
 {% previewsample "https://blazorplayground.syncfusion.com/embed/PDF417_DUMMY_14?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 ### Quiet Zone
@@ -297,6 +336,9 @@ The [QuietZone](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeG
 
 <SfPdf417Generator Width="500px" Height="250px" XDimension="2" QuietZone="10" Value="SYNCFUSION"></SfPdf417Generator>
 ```
+
+A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Barcode/BarcodeSamples/BarcodeSamples.Client/Pages/PDF417Generator/PDF417QuietZone.razor)
+
 {% previewsample "https://blazorplayground.syncfusion.com/embed/PDF417_DUMMY_15?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 ### Margin Customization
@@ -319,6 +361,9 @@ All properties accept double values that represent pixels.
     <Pdf417Margin Left="20" Top="20" Right="20" Bottom="20"></Pdf417Margin>
 </SfPdf417Generator>
 ```
+
+A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Barcode/BarcodeSamples/BarcodeSamples.Client/Pages/PDF417Generator/PDF417MarginCustomization.razor)
+
 {% previewsample "https://blazorplayground.syncfusion.com/embed/PDF417_DUMMY_16?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 ### Display Text Customization
@@ -336,6 +381,9 @@ The `Text` property sets the text to display. When `Text` is not specified, the 
     <Pdf417DisplayText Visibility="true" Text="Shipping Label"></Pdf417DisplayText>
 </SfPdf417Generator>
 ```
+
+A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Barcode/BarcodeSamples/BarcodeSamples.Client/Pages/PDF417Generator/PDF417TextContent.razor)
+
 {% previewsample "https://blazorplayground.syncfusion.com/embed/PDF417_DUMMY_17?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 #### Text Visibility
@@ -353,6 +401,9 @@ The [FontFamily](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Barcode
     <Pdf417DisplayText Visibility="true" Text="Shipping Label" FontFamily="Arial" FontSize="18"></Pdf417DisplayText>
 </SfPdf417Generator>
 ```
+
+A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Barcode/BarcodeSamples/BarcodeSamples.Client/Pages/PDF417Generator/PDF417FontConfiguration.razor)
+
 {% previewsample "https://blazorplayground.syncfusion.com/embed/PDF417_DUMMY_18?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 #### Text Alignment
@@ -366,6 +417,9 @@ The [Alignment](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeG
     <Pdf417DisplayText Visibility="true" Text="Shipping Label" Alignment="Alignment.Left"></Pdf417DisplayText>
 </SfPdf417Generator>
 ```
+
+A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Barcode/BarcodeSamples/BarcodeSamples.Client/Pages/PDF417Generator/PDF417TextAlignment.razor)
+
 {% previewsample "https://blazorplayground.syncfusion.com/embed/PDF417_DUMMY_19?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 #### Text Position
@@ -379,6 +433,9 @@ The [Position](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGe
     <Pdf417DisplayText Visibility="true" Text="Shipping Label" Position="TextPosition.Top"></Pdf417DisplayText>
 </SfPdf417Generator>
 ```
+
+A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Barcode/BarcodeSamples/BarcodeSamples.Client/Pages/PDF417Generator/PDF417TextPosition.razor)
+
 {% previewsample "https://blazorplayground.syncfusion.com/embed/PDF417_DUMMY_20?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 #### Text Margin
@@ -401,6 +458,9 @@ The `Margin` property sets the space around the text. It accepts a [Pdf417TextMa
     </Pdf417DisplayText>
 </SfPdf417Generator>
 ```
+
+A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Barcode/BarcodeSamples/BarcodeSamples.Client/Pages/PDF417Generator/PDF417TextMargin.razor)
+
 {% previewsample "https://blazorplayground.syncfusion.com/embed/PDF417_DUMMY_21?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 ## Export
@@ -423,6 +483,9 @@ The `SfPdf417Generator` component supports the same export methods as the other 
     }
 }
 ```
+
+A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Barcode/BarcodeSamples/BarcodeSamples.Client/Pages/PDF417Generator/PDF417Export.razor)
+
 {% previewsample "https://blazorplayground.syncfusion.com/embed/PDF417_DUMMY_22?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 ## Dynamic Property Updates
@@ -465,4 +528,7 @@ The barcode refreshes automatically when a bound property changes at runtime, wh
     private Pdf417Type[] Types = { Pdf417Type.Standard, Pdf417Type.Compact, Pdf417Type.Micro };
 }
 ```
+
+A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Barcode/BarcodeSamples/BarcodeSamples.Client/Pages/PDF417Generator/PDF417UpdateProperties.razor)
+
 {% previewsample "https://blazorplayground.syncfusion.com/embed/PDF417_DUMMY_23?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}

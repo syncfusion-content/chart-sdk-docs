@@ -32,6 +32,8 @@ Common use cases for Aztec Barcode include:
 </SfAztecGenerator>
 ```
 
+A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Barcode/BarcodeSamples/BarcodeSamples.Client/Pages/AztecGenerator/AztecBarcode.razor)
+
 ## Aztec Barcode Customizations
 
 The Aztec Barcode component provides comprehensive customization options to modify the appearance and behavior of generated barcodes. This section covers all available properties that can be used to customize Aztec Code symbols.
@@ -45,6 +47,8 @@ The dimensions of the Aztec barcode can be adjusted using the [Height](https://h
 
 <SfAztecGenerator Width="250px" Height="250px" Value="AZTEC-TICKET-2026"></SfAztecGenerator>
 ```
+
+A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Barcode/BarcodeSamples/BarcodeSamples.Client/Pages/AztecGenerator/AztecDimensions.razor)
 
 ### Color Customization
 
@@ -60,6 +64,8 @@ The [ForeColor](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeG
 <SfAztecGenerator Width="200px" Height="200px" ForeColor="darkblue" Value="BP-2026-000123"></SfAztecGenerator>
 ```
 
+A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Barcode/BarcodeSamples/BarcodeSamples.Client/Pages/AztecGenerator/AztecForeColor.razor)
+
 #### Background Color
 
 The [BackgroundColor](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGenerator.SfAztecGenerator.html#Syncfusion_Blazor_BarcodeGenerator_SfAztecGenerator_BackgroundColor) property specifies the background color of the Aztec barcode (light modules). By default, it is set to **white**. This is useful when you need to match the barcode with the surrounding environment or create custom designs.
@@ -69,6 +75,8 @@ The [BackgroundColor](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Ba
 
 <SfAztecGenerator Width="200px" Height="200px" BackgroundColor="lightyellow" ForeColor="darkblue" Value="PATIENT-45821"></SfAztecGenerator>
 ```
+
+A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Barcode/BarcodeSamples/BarcodeSamples.Client/Pages/AztecGenerator/AztecBackgroundColor.razor)
 
 >**Note:** Maintain sufficient contrast between the foreground color and the background color to ensure reliable and fast scanning across different scanning devices and lighting conditions.
 
@@ -104,6 +112,8 @@ In `Auto` mode, the generator determines whether the data can fit into a Compact
 </SfAztecGenerator>
 ```
 
+A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Barcode/BarcodeSamples/BarcodeSamples.Client/Pages/AztecGenerator/AztecAutomaticSymbolForm.razor)
+
 ### Compact Symbol Form
 
 Use `AztecSymbolForm.Compact` when space is strictly constrained and you want to enforce a compact symbol format with a smaller central finder pattern.
@@ -118,6 +128,8 @@ Use `AztecSymbolForm.Compact` when space is strictly constrained and you want to
 </SfAztecGenerator>
 ```
 
+A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Barcode/BarcodeSamples/BarcodeSamples.Client/Pages/AztecGenerator/AztecCompactSymbolForm.razor)
+
 ### Full-Range Symbol Form
 
 Use `AztecSymbolForm.FullRange` when encoding large amounts of information or when higher layer capacity is required.
@@ -131,6 +143,8 @@ Use `AztecSymbolForm.FullRange` when encoding large amounts of information or wh
                   SymbolForm="AztecSymbolForm.FullRange">
 </SfAztecGenerator>
 ```
+
+A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Barcode/BarcodeSamples/BarcodeSamples.Client/Pages/AztecGenerator/AztecFullRangeSymbolForm.razor)
 
 ## Layer Configuration
 
@@ -153,6 +167,8 @@ The [Layers](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGene
 <!-- Full-range Aztec with 8 layers -->
 <SfAztecGenerator Width="250px" Height="250px" Value="AZTEC-FULLRANGE-DATA" SymbolForm="AztecSymbolForm.FullRange" Layers="8"></SfAztecGenerator>
 ```
+
+A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Barcode/BarcodeSamples/BarcodeSamples.Client/Pages/AztecGenerator/AztecLayerConfiguration.razor)
 
 >**Note:** If an explicit layer count is specified that cannot accommodate the data and required error correction percentage, or if an out-of-range layer value is assigned (e.g., specifying more than 4 layers for `Compact` form or more than 32 layers for `Full-range` form), the `OnValidationFailed` event will be triggered.
 
@@ -186,6 +202,8 @@ The [ErrorCorrectionPercentage](https://help.syncfusion.com/cr/blazor/Syncfusion
 <SfAztecGenerator Width="200px" Height="200px" Value="AZTEC-TICKET-2026" ErrorCorrectionPercentage="50"></SfAztecGenerator>
 ```
 
+A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Barcode/BarcodeSamples/BarcodeSamples.Client/Pages/AztecGenerator/AztecErrorCorrectionBehavior.razor)
+
 ## XDimension
 
 The [XDimension](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGenerator.SfAztecGenerator.html#Syncfusion_Blazor_BarcodeGenerator_SfAztecGenerator_XDimension) property specifies the size of each barcode module. When set to 0, the barcode automatically scales to fit within the available Width and Height. When a value greater than 0 is specified, the component renders the barcode using the specified module size. If the resulting barcode cannot fit within the configured dimensions, the barcode is not rendered, and the OnValidationFailed event is triggered.
@@ -202,6 +220,8 @@ The [XDimension](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Barcode
 <!-- Custom module size -->
 <SfAztecGenerator Width="250px" Height="250px" Value="AZTEC-TICKET-2026" XDimension="4"></SfAztecGenerator>
 ```
+
+A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Barcode/BarcodeSamples/BarcodeSamples.Client/Pages/AztecGenerator/AztecXDimension.razor)
 
 ## Margin Customization
 
@@ -224,6 +244,8 @@ All properties accept double values representing pixels.
 </SfAztecGenerator>
 ```
 
+A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Barcode/BarcodeSamples/BarcodeSamples.Client/Pages/AztecGenerator/AztecMarginCustomization.razor)
+
 ## Display Text Customization
 
 The barcode display text can be fully customized using the [DisplayText](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGenerator.SfAztecGenerator.html#Syncfusion_Blazor_BarcodeGenerator_SfAztecGenerator_DisplayText) property. The `AztecGeneratorDisplayText` component provides comprehensive text customization options.
@@ -240,6 +262,8 @@ The [Text](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGenera
 </SfAztecGenerator>
 ```
 
+A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Barcode/BarcodeSamples/BarcodeSamples.Client/Pages/AztecGenerator/AztecText.razor)
+
 ### FontFamily
 
 The [FontFamily](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGenerator.AztecGeneratorDisplayText.html#Syncfusion_Blazor_BarcodeGenerator_AztecGeneratorDisplayText_FontFamily) property specifies the font style of the display text. By default, it is set to **monospace**.
@@ -251,6 +275,8 @@ The [FontFamily](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Barcode
     <AztecGeneratorDisplayText Text="Ticket ID: 000123" FontFamily="Arial"></AztecGeneratorDisplayText>
 </SfAztecGenerator>
 ```
+
+A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Barcode/BarcodeSamples/BarcodeSamples.Client/Pages/AztecGenerator/AztecFontFamily.razor)
 
 ### FontSize
 
@@ -264,6 +290,8 @@ The [FontSize](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGe
 </SfAztecGenerator>
 ```
 
+A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Barcode/BarcodeSamples/BarcodeSamples.Client/Pages/AztecGenerator/AztecFontSize.razor)
+
 ### Position
 
 The [Position](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGenerator.AztecGeneratorDisplayText.html#Syncfusion_Blazor_BarcodeGenerator_AztecGeneratorDisplayText_Position) property specifies the vertical position of the text relative to the Aztec barcode. It accepts `Top` or `Bottom`. By default, it is set to `Bottom`.
@@ -275,6 +303,8 @@ The [Position](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGe
     <AztecGeneratorDisplayText Text="Ticket ID: 000123" Position="TextPosition.Top"></AztecGeneratorDisplayText>
 </SfAztecGenerator>
 ```
+
+A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Barcode/BarcodeSamples/BarcodeSamples.Client/Pages/AztecGenerator/AztecPosition.razor)
 
 ### Alignment
 
@@ -288,6 +318,8 @@ The [Alignment](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeG
 </SfAztecGenerator>
 ```
 
+A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Barcode/BarcodeSamples/BarcodeSamples.Client/Pages/AztecGenerator/AztecAlignment.razor)
+
 ### Visibility
 
 The [Visibility](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGenerator.AztecGeneratorDisplayText.html#Syncfusion_Blazor_BarcodeGenerator_AztecGeneratorDisplayText_Visibility) property controls the visibility of the display text. By default, it is set to `true`. Set it to `false` to hide the text.
@@ -299,6 +331,8 @@ The [Visibility](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Barcode
     <AztecGeneratorDisplayText Visibility="false"></AztecGeneratorDisplayText>
 </SfAztecGenerator>
 ```
+
+A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Barcode/BarcodeSamples/BarcodeSamples.Client/Pages/AztecGenerator/AztecVisibility.razor)
 
 ### Text Margin
 
@@ -320,6 +354,8 @@ The [Margin](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGene
     </AztecGeneratorDisplayText>
 </SfAztecGenerator>
 ```
+
+A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Barcode/BarcodeSamples/BarcodeSamples.Client/Pages/AztecGenerator/AztecTextMargin.razor)
 
 ## Dynamic Property Updates
 
@@ -414,6 +450,8 @@ Here is an example showing how to dynamically update Aztec barcode properties us
 }
 ```
 
+A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Barcode/BarcodeSamples/BarcodeSamples.Client/Pages/AztecGenerator/AztecUpdateProperties.razor)
+
 ## Validation Event
 
 The [OnValidationFailed](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGenerator.SfAztecGenerator.html#Syncfusion_Blazor_BarcodeGenerator_SfAztecGenerator_OnValidationFailed) event in the [SfAztecGenerator](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGenerator.SfAztecGenerator.html) is triggered when invalid data or configuration settings are provided.
@@ -444,6 +482,8 @@ The `OnValidationFailed` event is raised in the following circumstances:
 }
 ```
 
+A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Barcode/BarcodeSamples/BarcodeSamples.Client/Pages/AztecGenerator/AztecTriggerScenarios.razor)
+
 ## Export
 
 The Aztec Barcode component provides support to export its content as an image in the specified image format and download it in the browser using the [Export](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGenerator.SfAztecGenerator.html#Syncfusion_Blazor_BarcodeGenerator_SfAztecGenerator_Export_System_String_Syncfusion_Blazor_BarcodeGenerator_BarcodeExportType_) method.
@@ -469,6 +509,8 @@ The following example demonstrates how to export the Aztec Barcode as a JPG imag
     }
 }
 ```
+
+A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Barcode/BarcodeSamples/BarcodeSamples.Client/Pages/AztecGenerator/AztecExport.razor)
 
 >**Note:** The supported export file formats are:
 >* **JPG**
