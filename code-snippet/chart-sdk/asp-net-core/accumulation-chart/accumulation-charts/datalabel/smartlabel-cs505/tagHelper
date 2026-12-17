@@ -1,0 +1,10 @@
+<ejs-accumulationchart id="container" title="Website Traffic by Marketing Channel" enableSmartLabels="true">
+    <e-accumulationchart-legendsettings visible="false"></e-accumulationchart-legendsettings>
+    <e-accumulation-series-collection>
+        <e-accumulation-series dataSource="ViewBag.dataSource" xName="x" yName="y" radius="70%">
+            <e-accumulationseries-datalabel visible="true" name="x" position="Outside">
+            <e-accumulationchart-datalabel-connectorstyle type="Line" color="#5c5c5c" width="1.5" length="30px" dash-array="4,2"></e-accumulationchart-datalabel-connectorstyle>
+            </e-accumulationseries-datalabel>
+        </e-accumulation-series>
+    </e-accumulation-series-collection>
+</ejs-accumulationchart>
