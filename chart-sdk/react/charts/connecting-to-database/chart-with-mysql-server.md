@@ -370,7 +370,6 @@ npm install @syncfusion/ej2-base
 
 Open `src/App.js` and replace the contents with the following:
 
-{% raw %}
 ```
 import React, { useEffect, useState } from 'react';
 
@@ -438,7 +437,6 @@ function App() {
 
 export default App;
 ```
-{% endraw %}
 
 > Replace `https://localhost:xxxx/api/chart` with your actual ASP.NET Core API URL.
 

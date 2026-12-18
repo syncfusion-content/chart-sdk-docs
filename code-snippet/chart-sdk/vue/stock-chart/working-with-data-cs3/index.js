@@ -8,7 +8,7 @@ Vue.use(StockChartPlugin);
 /**
  * Creates one-minute points from 10:00 on 2024-01-01.
  * @param {number} pointCount Number of points to create.
- * @returns {Array<{x: Date, close: number}>} The generated points.
+ * @returns {{x: Date, close: number}[]} The generated points.
  */
 function generateData(pointCount) {
   const data = [];

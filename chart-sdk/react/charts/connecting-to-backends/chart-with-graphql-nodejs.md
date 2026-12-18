@@ -367,7 +367,6 @@ export default App;
 
 **`Client/src/ChartGraphQL.tsx`** — wires the `DataManager` + `GraphQLAdaptor` to the Chart. The query runs once on mount; the response is parsed by the adaptor's `response.result` / `response.count` mapping, and the data is assigned to both series via `chartRef` followed by `refresh()`:
 
-{% raw %}
 ```
 import React, { useEffect, useRef } from 'react';
 
@@ -498,7 +497,6 @@ const ChartGraphQL: React.FC = () => {
 
 export default ChartGraphQL;
 ```
-{% endraw %}
 
 > The `ref={chartRef as any}` cast is required because the React `Ref<Chart>` type does not exactly match the imperative ref type expected by `ChartComponent`.
 

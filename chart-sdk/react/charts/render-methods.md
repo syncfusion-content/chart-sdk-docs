@@ -58,7 +58,6 @@ WebGL rendering draws large Cartesian chart series on the GPU using a WebGL canv
 
 To use WebGL rendering, inject the `Boost` module and set [`boostSettings.enable`](https://ej2.syncfusion.com/react/documentation/api/chart/chartmodel#boostsettings) to `true`.
 
-{% raw %}
 ```ts
 import { ChartComponent, SeriesCollectionDirective, SeriesDirective, Inject, LineSeries, Boost } from '@syncfusion/ej2-react-charts';
 
@@ -80,7 +79,6 @@ for (let i = 0; i < 100000; i++) {
   </SeriesCollectionDirective>
 </ChartComponent>
 ```
-{% endraw %}
 
 For full configuration options, see [WebGL Boost in React Charts](./webgl-boost).
 

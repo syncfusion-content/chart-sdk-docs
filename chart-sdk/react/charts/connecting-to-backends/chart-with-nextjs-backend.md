@@ -259,7 +259,6 @@ Add a file named `SalesChart.tsx`:
 
 **File: `src/components/SalesChart.tsx`**
 
-{% raw %}
 ```
 'use client';
 
@@ -339,7 +338,6 @@ export default function ChartPage() {
   );
 }
 ```
-{% endraw %}
 
 **How the chart is bound to the API**
 

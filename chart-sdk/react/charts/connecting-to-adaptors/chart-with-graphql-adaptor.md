@@ -91,7 +91,6 @@ Key options:
 
 The `DataManager` is then passed to the series `dataSource`. The Chart issues the query and re-renders when the response arrives — no `useState` or `useEffect` is required:
 
-{% raw %}
 ```
 <ChartComponent
   id="sales-chart"
@@ -114,7 +113,6 @@ The `DataManager` is then passed to the series `dataSource`. The Chart issues th
   </SeriesCollectionDirective>
 </ChartComponent>
 ```
-{% endraw %}
 
 `primaryXAxis.valueType: 'Category'` tells the Chart to treat each `month` value as a discrete label rather than a continuous numeric value. The series-level `xName` and `yName` map the GraphQL response fields to the X and Y axes.
 
@@ -222,7 +220,6 @@ app.listen(4000, () => {
 
 ### Client (`chart-client/src/App.js`)
 
-{% raw %}
 ```
 import React, { useEffect, useState } from 'react';
 
@@ -305,7 +302,6 @@ function App() {
 
 export default App;
 ```
-{% endraw %}
 
 ### Running the sample
 
