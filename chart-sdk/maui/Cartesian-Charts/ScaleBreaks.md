@@ -15,7 +15,7 @@ A scale break is a band drawn across the chart that skips a range of axis values
 
 A scale break removes the skipped range from the axis and splits the remaining values into segments. Each segment gets its own labels and tick lines, so every data point stays readable.
 
-N> **Prerequisite:** Ensure that the required NuGet package is installed, the necessary namespaces are imported, and the **Cartesian Chart** control is properly configured in your application. For detailed setup and configuration instructions, refer to the **[Getting Started](https://help.syncfusion.com/maui/cartesian-charts/getting-started)** guide.
+N> **Prerequisite:** Ensure that the required NuGet package is installed, the necessary namespaces are imported, and the **Cartesian Chart** control is properly configured in your application. For detailed setup and configuration instructions, refer to the **[Getting Started](https://help.syncfusion.com/chart-sdk/maui/cartesian-charts/getting-started)** guide.
 
 The examples on this page use the following data. Apple, Microsoft, and NVIDIA are far larger than the other companies.
 
@@ -63,7 +63,7 @@ public class ViewModel
 
 ## Define a scale break
 
-Add a [ChartAxisScaleBreak]() to the [ScaleBreaks]() collection of the vertical `NumericalAxis`. Set the [Start]() and [End]() properties to the axis values that you want to skip.
+Add a [ChartAxisScaleBreak](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.ChartAxisScaleBreak.html) to the [ScaleBreaks](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.NumericalAxis.html#Syncfusion_Maui_Charts_NumericalAxis_ScaleBreaks) collection of the vertical `NumericalAxis`. Set the [Start](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.ChartAxisScaleBreak.html#Syncfusion_Maui_Charts_ChartAxisScaleBreak_Start) and [End](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.ChartAxisScaleBreak.html#Syncfusion_Maui_Charts_ChartAxisScaleBreak_End) properties to the axis values that you want to skip.
 
 In the following example, the axis skips the values from 1000 to 2500. No company falls in that range, so the chart does not waste space on it.
 
@@ -132,7 +132,7 @@ this.Content = chart;
 
 ## Break position
 
-The skipped ranges split the axis into segments. The [BreakPosition]() property of the axis decides how much of the axis length each segment gets. The [ScaleBreakPosition]() enum provides the following values:
+The skipped ranges split the axis into segments. The [BreakPosition](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.NumericalAxis.html#Syncfusion_Maui_Charts_NumericalAxis_BreakPosition) property of the axis decides how much of the axis length each segment gets. The [ScaleBreakPosition](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.ScaleBreakPosition.html) enum provides the following values:
 
 | Value | Space for each segment depends on |
 |---|---|
@@ -232,7 +232,7 @@ this.Content = chart;
 
 ### Percent
 
-With `Percent`, you set the space of each segment with the [BreakPercent]() property of the break that follows the segment. The default value is 50. The value must be between 0 and 100.
+With `Percent`, you set the space of each segment with the [BreakPercent](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.ChartAxisScaleBreak.html#Syncfusion_Maui_Charts_ChartAxisScaleBreak_BreakPercent) property of the break that follows the segment. The default value is 50. The value must be between 0 and 100.
 
 The chart applies the percentages in axis order, from the first segment to the last:
 
@@ -339,11 +339,11 @@ this.Content = chart;
 
 You can change how the break looks with the following properties of `ChartAxisScaleBreak`:
 
-* [LineType]() - Draws the edges of the break as a `StraightLine` (default) or a `Wave`. The [ScaleBreakLineType]() enum defines these values.
-* [Fill]() - Gets or sets the color of the band between the edges. The default is white.
-* [Stroke]() - Gets or sets the color of the edge lines. The default is black.
-* [StrokeWidth]() - Gets or sets the thickness of the edge lines. The default is 1.
-* [BreakSpacing]() - Gets or sets the space that the break band takes on the axis. The default is 5.
+* [LineType](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.ChartAxisScaleBreak.html#Syncfusion_Maui_Charts_ChartAxisScaleBreak_LineType) - Draws the edges of the break as a `StraightLine` (default) or a `Wave`. The [ScaleBreakLineType](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.ScaleBreakLineType.html) enum defines these values.
+* [Fill](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.ChartAxisScaleBreak.html#Syncfusion_Maui_Charts_ChartAxisScaleBreak_Fill) - Gets or sets the color of the band between the edges. The default is white.
+* [Stroke](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.ChartAxisScaleBreak.html#Syncfusion_Maui_Charts_ChartAxisScaleBreak_Stroke) - Gets or sets the color of the edge lines. The default is black.
+* [StrokeWidth](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.ChartAxisScaleBreak.html#Syncfusion_Maui_Charts_ChartAxisScaleBreak_StrokeWidth) - Gets or sets the thickness of the edge lines. The default is 1.
+* [BreakSpacing](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Charts.ChartAxisScaleBreak.html#Syncfusion_Maui_Charts_ChartAxisScaleBreak_BreakSpacing) - Gets or sets the space that the break band takes on the axis. The default is 5.
 
 {% tabs %}
 
