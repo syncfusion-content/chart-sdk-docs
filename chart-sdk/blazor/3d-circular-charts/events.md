@@ -11,32 +11,32 @@ appliesto: UI Component Suite, Chart SDK
 
 # Blazor 3D Circular Chart Events
 
-This section lists the events of the Blazor 3D Circular Chart and shows how to handle them. The events are available as parameters of the `SfCircularChart3D` component, and each handler receives an argument object that describes the action.
+This section lists the events of the Blazor 3D Circular Chart and shows how to handle them. The events are available as parameters of the [SfCircularChart3D](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.SfCircularChart3D.html) component, and each handler receives an argument object that describes the action.
 
 Event Name | Argument Type
 -----|-----
-[Loaded](#loaded) | `CircularChart3DLoadedEventArgs`
-[SizeChanged](#sizechanged) | `CircularChart3DResizedEventArgs`
-[SeriesRendering](#seriesrendering) | `CircularChart3DSeriesRenderEventArgs`
-[PointRendering](#pointrendering) | `CircularChart3DPointRenderEventArgs`
-[DataLabelRendering](#datalabelrendering) | `CircularChart3DDataLabelRenderEventArgs`
-[TooltipRendering](#tooltiprendering) | `CircularChart3DTooltipRenderEventArgs`
-[LegendItemRendering](#legenditemrendering) | `CircularChart3DLegendRenderEventArgs`
-[PointClick](#pointclick) | `CircularChart3DPointClickEventArgs`
-[LegendClick](#legendclick) | `CircularChart3DLegendClickEventArgs`
-[SelectionChanged](#selectionchanged) | `CircularChart3DSelectionChangedEventArgs`
-[MouseClick](#mouse-events) | `CircularChart3DMouseEventArgs`
-[MouseDown](#mouse-events) | `CircularChart3DMouseEventArgs`
-[MouseUp](#mouse-events) | `CircularChart3DMouseEventArgs`
-[MouseMove](#mouse-events) | `CircularChart3DMouseEventArgs`
-[ExportCompleted](#exportcompleted) | `CircularChart3DExportedEventArgs`
+[Loaded](#loaded) | [CircularChart3DLoadedEventArgs](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DLoadedEventArgs.html)
+[SizeChanged](#sizechanged) | [CircularChart3DResizedEventArgs](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DResizedEventArgs.html)
+[SeriesRendering](#seriesrendering) | [CircularChart3DSeriesRenderEventArgs](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DSeriesRenderEventArgs.html)
+[PointRendering](#pointrendering) | [CircularChart3DPointRenderEventArgs](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DPointRenderEventArgs.html)
+[DataLabelRendering](#datalabelrendering) | [CircularChart3DDataLabelRenderEventArgs](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DDataLabelRenderEventArgs.html)
+[TooltipRendering](#tooltiprendering) | [CircularChart3DTooltipRenderEventArgs](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DTooltipRenderEventArgs.html)
+[LegendItemRendering](#legenditemrendering) | [CircularChart3DLegendRenderEventArgs](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DLegendRenderEventArgs.html)
+[PointClick](#pointclick) | [CircularChart3DPointClickEventArgs](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DPointClickEventArgs.html)
+[LegendClick](#legendclick) | [CircularChart3DLegendClickEventArgs](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DLegendClickEventArgs.html)
+[SelectionChanged](#selectionchanged) | [CircularChart3DSelectionChangedEventArgs](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DSelectionChangedEventArgs.html)
+[MouseClick](#mouse-events) | [CircularChart3DMouseEventArgs](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DMouseEventArgs.html)
+[MouseDown](#mouse-events) | [CircularChart3DMouseEventArgs](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DMouseEventArgs.html)
+[MouseUp](#mouse-events) | [CircularChart3DMouseEventArgs](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DMouseEventArgs.html)
+[MouseMove](#mouse-events) | [CircularChart3DMouseEventArgs](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DMouseEventArgs.html)
+[ExportCompleted](#exportcompleted) | [CircularChart3DExportedEventArgs](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DExportedEventArgs.html)
 [PrintCompleted](#printcompleted) | No arguments
 
 ## Lifecycle and layout events
 
 ### Loaded
 
-The `Loaded` event is raised after the chart completes its initial rendering. The `CircularChart3DLoadedEventArgs` provides the `Name` property, which holds the name of the event.
+The [Loaded](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.SfCircularChart3D.html#Syncfusion_Blazor_Chart3D_SfCircularChart3D_Loaded) event is raised after the chart completes its initial rendering. The [CircularChart3DLoadedEventArgs](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DLoadedEventArgs.html) provides the `Name` property, which holds the name of the event.
 
 {% tabs %}
 {% highlight razor tabtitle="Home.razor" %}
@@ -78,13 +78,13 @@ The `Loaded` event is raised after the chart completes its initial rendering. Th
 
 ### SizeChanged
 
-The `SizeChanged` event is raised when the size of the chart element changes, for example when the browser window is resized.
+The [SizeChanged](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.SfCircularChart3D.html#Syncfusion_Blazor_Chart3D_SfCircularChart3D_SizeChanged) event is raised when the size of the chart element changes, for example when the browser window is resized.
 
-The `CircularChart3DResizedEventArgs` provides the following properties:
+The [CircularChart3DResizedEventArgs](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DResizedEventArgs.html) provides the following properties:
 
-* `Chart`: The `SfCircularChart3D` instance.
-* `PreviousSize`: The size of the chart before the change.
-* `CurrentSize`: The size of the chart after the change.
+* `Chart` : The [SfCircularChart3D](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.SfCircularChart3D.html) instance.
+* [PreviousSize](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DResizedEventArgs.html#Syncfusion_Blazor_Chart3D_CircularChart3DResizedEventArgs_PreviousSize): The size of the chart before the change.
+* [CurrentSize](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DResizedEventArgs.html#Syncfusion_Blazor_Chart3D_CircularChart3DResizedEventArgs_CurrentSize): The size of the chart after the change.
 
 {% tabs %}
 {% highlight razor tabtitle="Home.razor" %}
@@ -126,22 +126,22 @@ The `CircularChart3DResizedEventArgs` provides the following properties:
 
 ## Rendering customization events
 
-The rendering events are raised before an element is drawn. Their argument types derive from the `CircularChart3DCancelEventArgs` class, so each one provides a `Cancel` property. Set `Cancel` to `true` to skip the default rendering of that element, or change the style properties of the argument to override how it is drawn.
+The rendering events are raised before an element is drawn. Their argument types derive from the [CircularChart3DCancelEventArgs](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DCancelEventArgs.html) class, so each one provides a [Cancel](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DCancelEventArgs.html#Syncfusion_Blazor_Chart3D_CircularChart3DCancelEventArgs_Cancel) property. Set `Cancel` to `true` to skip the default rendering of that element, or change the style properties of the argument to override how it is drawn.
 
-The `CircularChart3DCancelEventArgs` class derives from `EventArgs` and is also the base class of `CircularChart3DLegendClickEventArgs` and `CircularChart3DMouseEventArgs`. It provides the following properties:
+The [CircularChart3DCancelEventArgs](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DCancelEventArgs.html) class derives from `EventArgs` and is also the base class of [CircularChart3DLegendClickEventArgs](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DLegendClickEventArgs.html) and [CircularChart3DMouseEventArgs](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DMouseEventArgs.html). It provides the following properties:
 
-* `Name`: The name of the event, for example `PointRendering` or `LegendClick`. For `SeriesRendering`, it is the name of the series.
-* `Cancel`: Set to `true` to cancel the default action of the event. The default value is `false`. Whether `Cancel` has an effect depends on the event.
+* [Name](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DCancelEventArgs.html#Syncfusion_Blazor_Chart3D_CircularChart3DCancelEventArgs_Name): The name of the event, for example `PointRendering` or `LegendClick`. For `SeriesRendering`, it is the name of the series.
+* [Cancel](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DCancelEventArgs.html#Syncfusion_Blazor_Chart3D_CircularChart3DCancelEventArgs_Cancel): Set to `true` to cancel the default action of the event. The default value is `false`. Whether `Cancel` has an effect depends on the event.
 
 ### SeriesRendering
 
-The `SeriesRendering` event is raised before a series is rendered. Use it to inspect the data, or to cancel the rendering of the series.
+The [SeriesRendering](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.SfCircularChart3D.html#Syncfusion_Blazor_Chart3D_SfCircularChart3D_SeriesRendering) event is raised before a series is rendered. Use it to inspect the data, or to cancel the rendering of the series.
 
-The `CircularChart3DSeriesRenderEventArgs` provides the following properties:
+The [CircularChart3DSeriesRenderEventArgs](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DSeriesRenderEventArgs.html) provides the following properties:
 
-* `Series`: The series that is being rendered.
-* `Data`: The data of the series. This property is read-only.
-* `Cancel`: Set to `true` to render the series without any points.
+* [Series](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DSeriesRenderEventArgs.html#Syncfusion_Blazor_Chart3D_CircularChart3DSeriesRenderEventArgs_Series): The series that is being rendered.
+* [Data](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DSeriesRenderEventArgs.html#Syncfusion_Blazor_Chart3D_CircularChart3DSeriesRenderEventArgs_Data): The data of the series. This property is read-only.
+* [Cancel](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DCancelEventArgs.html#Syncfusion_Blazor_Chart3D_CircularChart3DCancelEventArgs_Cancel): Set to `true` to render the series without any points.
 
 {% tabs %}
 {% highlight razor tabtitle="Home.razor" %}
@@ -181,17 +181,17 @@ The `CircularChart3DSeriesRenderEventArgs` provides the following properties:
 
 ### PointRendering
 
-The `PointRendering` event is raised before each slice is rendered. Use it to apply conditional styling to individual points.
+The [PointRendering](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.SfCircularChart3D.html#Syncfusion_Blazor_Chart3D_SfCircularChart3D_PointRendering) event is raised before each slice is rendered. Use it to apply conditional styling to individual points.
 
-The `CircularChart3DPointRenderEventArgs` provides the following properties:
+The [CircularChart3DPointRenderEventArgs](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DPointRenderEventArgs.html) provides the following properties:
 
-* `Point`: The point that is being rendered.
-* `Series`: The series the point belongs to.
-* `SeriesIndex`: The index of the series.
-* `Fill`: The fill color of the slice, which can be changed.
-* `BorderColor`: The border color of the slice, which can be changed.
-* `BorderWidth`: The border width of the slice, which can be changed.
-* `Cancel`: Set to `true` to cancel the rendering of the slice.
+* [Point](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DPointRenderEventArgs.html#Syncfusion_Blazor_Chart3D_CircularChart3DPointRenderEventArgs_Point): The point that is being rendered.
+* [Series](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DPointRenderEventArgs.html#Syncfusion_Blazor_Chart3D_CircularChart3DPointRenderEventArgs_Series): The series the point belongs to.
+* [SeriesIndex](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DPointRenderEventArgs.html#Syncfusion_Blazor_Chart3D_CircularChart3DPointRenderEventArgs_SeriesIndex): The index of the series.
+* [Fill](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DPointRenderEventArgs.html#Syncfusion_Blazor_Chart3D_CircularChart3DPointRenderEventArgs_Fill): The fill color of the slice, which can be changed.
+* [BorderColor](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DPointRenderEventArgs.html#Syncfusion_Blazor_Chart3D_CircularChart3DPointRenderEventArgs_BorderColor): The border color of the slice, which can be changed.
+* [BorderWidth](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DPointRenderEventArgs.html#Syncfusion_Blazor_Chart3D_CircularChart3DPointRenderEventArgs_BorderWidth): The border width of the slice, which can be changed.
+* [Cancel](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DCancelEventArgs.html#Syncfusion_Blazor_Chart3D_CircularChart3DCancelEventArgs_Cancel): Set to `true` to cancel the rendering of the slice.
 
 {% tabs %}
 {% highlight razor tabtitle="Home.razor" %}
@@ -235,19 +235,18 @@ The `CircularChart3DPointRenderEventArgs` provides the following properties:
 
 ### DataLabelRendering
 
-The `DataLabelRendering` event is raised before each data label is rendered. Use it to change the label text and its style, or to cancel the label.
+The [DataLabelRendering](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.SfCircularChart3D.html#Syncfusion_Blazor_Chart3D_SfCircularChart3D_DataLabelRendering) event is raised before each data label is rendered. Use it to change the label text and its style, or to cancel the label.
 
-The `CircularChart3DDataLabelRenderEventArgs` provides the following properties:
+The [CircularChart3DDataLabelRenderEventArgs](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DDataLabelRenderEventArgs.html) provides the following properties:
 
-* `Point`: The point of the data label.
-* `Series`: The series the point belongs to.
-* `SeriesIndex`: The index of the series.
-* `Text`: The text of the label, which can be changed.
-* `Color`: The text color, which can be changed.
-* `BorderColor and BorderWidth`: The border of the label, which can be changed.
-* `FontSize, FontFamily, FontWeight, and FontStyle`: The font of the label, which can be changed.
-* `HasTemplate`: Indicates whether the label is rendered by a template.
-* `Cancel`: Set to `true` to cancel the rendering of the label.
+* [Point](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DDataLabelRenderEventArgs.html#Syncfusion_Blazor_Chart3D_CircularChart3DDataLabelRenderEventArgs_Point): The point of the data label.
+* [Series](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DDataLabelRenderEventArgs.html#Syncfusion_Blazor_Chart3D_CircularChart3DDataLabelRenderEventArgs_Series): The series the point belongs to.
+* [SeriesIndex](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DDataLabelRenderEventArgs.html#Syncfusion_Blazor_Chart3D_CircularChart3DDataLabelRenderEventArgs_SeriesIndex): The index of the series.
+* [Text](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DDataLabelRenderEventArgs.html#Syncfusion_Blazor_Chart3D_CircularChart3DDataLabelRenderEventArgs_Text): The text of the label, which can be changed.
+* [Color](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DDataLabelRenderEventArgs.html#Syncfusion_Blazor_Chart3D_CircularChart3DDataLabelRenderEventArgs_Color): The text color, which can be changed.
+* [BorderColor](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DDataLabelRenderEventArgs.html#Syncfusion_Blazor_Chart3D_CircularChart3DDataLabelRenderEventArgs_BorderColor) and [BorderWidth](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DDataLabelRenderEventArgs.html#Syncfusion_Blazor_Chart3D_CircularChart3DDataLabelRenderEventArgs_BorderWidth): The border of the label, which can be changed.
+* [FontSize](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DDataLabelRenderEventArgs.html#Syncfusion_Blazor_Chart3D_CircularChart3DDataLabelRenderEventArgs_FontSize), [FontFamily](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DDataLabelRenderEventArgs.html#Syncfusion_Blazor_Chart3D_CircularChart3DDataLabelRenderEventArgs_FontFamily), [FontWeight](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DDataLabelRenderEventArgs.html#Syncfusion_Blazor_Chart3D_CircularChart3DDataLabelRenderEventArgs_FontWeight), and [FontStyle](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DDataLabelRenderEventArgs.html#Syncfusion_Blazor_Chart3D_CircularChart3DDataLabelRenderEventArgs_FontStyle): The font of the label, which can be changed.
+* [Cancel](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DCancelEventArgs.html#Syncfusion_Blazor_Chart3D_CircularChart3DCancelEventArgs_Cancel): Set to `true` to cancel the rendering of the label.
 
 {% tabs %}
 {% highlight razor tabtitle="Home.razor" %}
@@ -288,19 +287,18 @@ The `CircularChart3DDataLabelRenderEventArgs` provides the following properties:
 
 ### TooltipRendering
 
-The `TooltipRendering` event is raised before the tooltip is displayed. Use it to change the header and text of the tooltip or its text style.
+The [TooltipRendering](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.SfCircularChart3D.html#Syncfusion_Blazor_Chart3D_SfCircularChart3D_TooltipRendering) event is raised before the tooltip is displayed. Use it to change the header and text of the tooltip or its text style.
 
-The `CircularChart3DTooltipRenderEventArgs` provides the following properties:
+The [CircularChart3DTooltipRenderEventArgs](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DTooltipRenderEventArgs.html) provides the following properties:
 
-* `Point`: The point for which the tooltip is shown.
-* `Series`: The series the point belongs to.
-* `SeriesIndex`: The index of the series.
-* `HeaderText`: The header of the tooltip, which can be changed.
-* `Text`: The text of the tooltip, which can be changed.
-* `Data`: The data object of the point.
-* `TextStyle`: The text style of the tooltip.
-* `Template`: The tooltip template.
-* `Cancel`: Set to `true` to prevent the tooltip from being shown.
+* [Point](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DTooltipRenderEventArgs.html#Syncfusion_Blazor_Chart3D_CircularChart3DTooltipRenderEventArgs_Point): The point for which the tooltip is shown.
+* [Series](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DTooltipRenderEventArgs.html#Syncfusion_Blazor_Chart3D_CircularChart3DTooltipRenderEventArgs_Series): The series the point belongs to.
+* [SeriesIndex](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DTooltipRenderEventArgs.html#Syncfusion_Blazor_Chart3D_CircularChart3DTooltipRenderEventArgs_SeriesIndex): The index of the series.
+* [HeaderText](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DTooltipRenderEventArgs.html#Syncfusion_Blazor_Chart3D_CircularChart3DTooltipRenderEventArgs_HeaderText): The header of the tooltip, which can be changed.
+* [Text](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DTooltipRenderEventArgs.html#Syncfusion_Blazor_Chart3D_CircularChart3DTooltipRenderEventArgs_Text): The text of the tooltip, which can be changed.
+* [Data](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DTooltipRenderEventArgs.html#Syncfusion_Blazor_Chart3D_CircularChart3DTooltipRenderEventArgs_Data): The data object of the point.
+* [TextStyle](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DTooltipRenderEventArgs.html#Syncfusion_Blazor_Chart3D_CircularChart3DTooltipRenderEventArgs_TextStyle): The text style of the tooltip.
+* [Cancel](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DCancelEventArgs.html#Syncfusion_Blazor_Chart3D_CircularChart3DCancelEventArgs_Cancel): Set to `true` to prevent the tooltip from being shown.
 
 {% tabs %}
 {% highlight razor tabtitle="Home.razor" %}
@@ -341,16 +339,16 @@ The `CircularChart3DTooltipRenderEventArgs` provides the following properties:
 
 ### LegendItemRendering
 
-The `LegendItemRendering` event is raised before each legend item is rendered. Use it to change the text, color, or shape of a legend item, or to cancel it.
+The [LegendItemRendering](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.SfCircularChart3D.html#Syncfusion_Blazor_Chart3D_SfCircularChart3D_LegendItemRendering) event is raised before each legend item is rendered. Use it to change the text, color, or shape of a legend item, or to cancel it.
 
-The `CircularChart3DLegendRenderEventArgs` provides the following properties:
+The [CircularChart3DLegendRenderEventArgs](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DLegendRenderEventArgs.html) provides the following properties:
 
-* `Series`: The series of the legend item.
-* `PointIndex`: The index of the point that the legend item represents.
-* `Text`: The text of the legend item, which can be changed.
-* `Fill`: The color of the legend shape, which can be changed.
-* `Shape`: The shape of the legend item, which can be changed.
-* `Cancel`: Set to `true` to cancel the rendering of the legend item.
+* [Series](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DLegendRenderEventArgs.html#Syncfusion_Blazor_Chart3D_CircularChart3DLegendRenderEventArgs_Series): The series of the legend item.
+* [PointIndex](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DLegendRenderEventArgs.html#Syncfusion_Blazor_Chart3D_CircularChart3DLegendRenderEventArgs_PointIndex): The index of the point that the legend item represents.
+* [Text](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DLegendRenderEventArgs.html#Syncfusion_Blazor_Chart3D_CircularChart3DLegendRenderEventArgs_Text): The text of the legend item, which can be changed.
+* [Fill](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DLegendRenderEventArgs.html#Syncfusion_Blazor_Chart3D_CircularChart3DLegendRenderEventArgs_Fill): The color of the legend shape, which can be changed.
+* [Shape](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DLegendRenderEventArgs.html#Syncfusion_Blazor_Chart3D_CircularChart3DLegendRenderEventArgs_Shape): The shape of the legend item, which can be changed.
+* [Cancel](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DCancelEventArgs.html#Syncfusion_Blazor_Chart3D_CircularChart3DCancelEventArgs_Cancel): Set to `true` to cancel the rendering of the legend item.
 
 {% tabs %}
 {% highlight razor tabtitle="Home.razor" %}
@@ -399,16 +397,16 @@ The `CircularChart3DLegendRenderEventArgs` provides the following properties:
 
 ### PointClick
 
-The `PointClick` event is raised when a slice is clicked.
+The [PointClick](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.SfCircularChart3D.html#Syncfusion_Blazor_Chart3D_SfCircularChart3D_PointClick) event is raised when a slice is clicked.
 
-The `CircularChart3DPointClickEventArgs` provides the following properties:
+The [CircularChart3DPointClickEventArgs](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DPointClickEventArgs.html) provides the following properties:
 
-* `Point`: The clicked point.
-* `Series`: The series the point belongs to.
-* `Chart`: The `SfCircularChart3D` instance.
-* `SeriesIndex and PointIndex`: The indexes of the series and the point.
-* `X and Y`: The coordinates of the pointer relative to the chart.
-* `PageX and PageY`: The coordinates of the pointer relative to the page.
+* [Point](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DPointClickEventArgs.html#Syncfusion_Blazor_Chart3D_CircularChart3DPointClickEventArgs_Point): The clicked point.
+* [Series](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DPointClickEventArgs.html#Syncfusion_Blazor_Chart3D_CircularChart3DPointClickEventArgs_Series): The series the point belongs to.
+* `Chart`: The [SfCircularChart3D](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.SfCircularChart3D.html) instance.
+* [SeriesIndex](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DPointClickEventArgs.html#Syncfusion_Blazor_Chart3D_CircularChart3DPointClickEventArgs_SeriesIndex) and [PointIndex](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DPointClickEventArgs.html#Syncfusion_Blazor_Chart3D_CircularChart3DPointClickEventArgs_PointIndex): The indexes of the series and the point.
+* [X](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DPointClickEventArgs.html#Syncfusion_Blazor_Chart3D_CircularChart3DPointClickEventArgs_X) and [Y](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DPointClickEventArgs.html#Syncfusion_Blazor_Chart3D_CircularChart3DPointClickEventArgs_Y): The coordinates of the pointer relative to the chart.
+* [PageX](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DPointClickEventArgs.html#Syncfusion_Blazor_Chart3D_CircularChart3DPointClickEventArgs_PageX) and [PageY](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DPointClickEventArgs.html#Syncfusion_Blazor_Chart3D_CircularChart3DPointClickEventArgs_PageY): The coordinates of the pointer relative to the page.
 
 {% tabs %}
 {% highlight razor tabtitle="Home.razor" %}
@@ -447,18 +445,18 @@ The `CircularChart3DPointClickEventArgs` provides the following properties:
 
 ### LegendClick
 
-The `LegendClick` event is raised when a legend item is clicked.
+The [LegendClick](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.SfCircularChart3D.html#Syncfusion_Blazor_Chart3D_SfCircularChart3D_LegendClick) event is raised when a legend item is clicked.
 
-The `CircularChart3DLegendClickEventArgs` provides the following properties:
+The [CircularChart3DLegendClickEventArgs](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DLegendClickEventArgs.html) provides the following properties:
 
-* `Chart`: The `SfCircularChart3D` instance.
-* `Series`: The series of the legend item.
-* `Point`: The point that the legend item represents.
-* `PointIndex`: The index of the point.
-* `Text`: The text of the legend item.
-* `IsPointVisible`: Indicates whether the point is visible.
-* `LegendShape`: The shape of the legend item.
-* `Cancel`: Set to `true` to cancel the default toggle of the slice.
+* `Chart`: The [SfCircularChart3D](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.SfCircularChart3D.html) instance.
+* [Series](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DLegendClickEventArgs.html#Syncfusion_Blazor_Chart3D_CircularChart3DLegendClickEventArgs_Series): The series of the legend item.
+* [Point](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DLegendClickEventArgs.html#Syncfusion_Blazor_Chart3D_CircularChart3DLegendClickEventArgs_Point): The point that the legend item represents.
+* [PointIndex](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DLegendClickEventArgs.html#Syncfusion_Blazor_Chart3D_CircularChart3DLegendClickEventArgs_PointIndex): The index of the point.
+* [Text](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DLegendClickEventArgs.html#Syncfusion_Blazor_Chart3D_CircularChart3DLegendClickEventArgs_Text): The text of the legend item.
+* [IsPointVisible](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DLegendClickEventArgs.html#Syncfusion_Blazor_Chart3D_CircularChart3DLegendClickEventArgs_IsPointVisible): Indicates whether the point is visible.
+* [LegendShape](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DLegendClickEventArgs.html#Syncfusion_Blazor_Chart3D_CircularChart3DLegendClickEventArgs_LegendShape): The shape of the legend item.
+* [Cancel](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DCancelEventArgs.html#Syncfusion_Blazor_Chart3D_CircularChart3DCancelEventArgs_Cancel): Set to `true` to cancel the default toggle of the slice.
 
 {% tabs %}
 {% highlight razor tabtitle="Home.razor" %}
@@ -498,16 +496,16 @@ The `CircularChart3DLegendClickEventArgs` provides the following properties:
 
 ### SelectionChanged
 
-The `SelectionChanged` event is raised after the selection of slices changes.
+The [SelectionChanged](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.SfCircularChart3D.html#Syncfusion_Blazor_Chart3D_SfCircularChart3D_SelectionChanged) event is raised after the selection of slices changes.
 
-The `CircularChart3DSelectionChangedEventArgs` provides the following properties:
+The [CircularChart3DSelectionChangedEventArgs](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DSelectionChangedEventArgs.html) provides the following properties:
 
-* `SelectedDataIndexes`: The series and point indexes of the selected slices. Each item is a `CircularChart3DSelectedDataIndex` with the `Series` and `Point` properties, which are the zero-based indexes of the series and the point.
-* `SelectedDataValues`: The values of the selected slices. Each item is a `CircularChart3DSelectedDataValue`, which provides the following properties:
-    * `X`: The x value (category) of the selected point.
-    * `Y`: The y value of the selected point.
-    * `SeriesIndex`: The zero-based index of the series.
-    * `PointIndex`: The zero-based index of the point.
+* [SelectedDataIndexes](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DSelectionChangedEventArgs.html#Syncfusion_Blazor_Chart3D_CircularChart3DSelectionChangedEventArgs_SelectedDataIndexes): The series and point indexes of the selected slices. Each item is a [CircularChart3DSelectedDataIndex](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DSelectedDataIndex.html) with the [Series](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DSelectedDataIndex.html#Syncfusion_Blazor_Chart3D_CircularChart3DSelectedDataIndex_Series) and [Point](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DSelectedDataIndex.html#Syncfusion_Blazor_Chart3D_CircularChart3DSelectedDataIndex_Point) properties, which are the zero-based indexes of the series and the point.
+* [SelectedDataValues](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DSelectionChangedEventArgs.html#Syncfusion_Blazor_Chart3D_CircularChart3DSelectionChangedEventArgs_SelectedDataValues): The values of the selected slices. Each item is a [CircularChart3DSelectedDataValue](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DSelectedDataValue.html), which provides the following properties:
+    * [X](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DSelectedDataValue.html#Syncfusion_Blazor_Chart3D_CircularChart3DSelectedDataValue_X): The x value (category) of the selected point.
+    * [Y](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DSelectedDataValue.html#Syncfusion_Blazor_Chart3D_CircularChart3DSelectedDataValue_Y): The y value of the selected point.
+    * [SeriesIndex](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DSelectedDataValue.html#Syncfusion_Blazor_Chart3D_CircularChart3DSelectedDataValue_SeriesIndex): The zero-based index of the series.
+    * [PointIndex](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DSelectedDataValue.html#Syncfusion_Blazor_Chart3D_CircularChart3DSelectedDataValue_PointIndex): The zero-based index of the point.
 
 {% tabs %}
 {% highlight razor tabtitle="Home.razor" %}
@@ -546,11 +544,11 @@ The `CircularChart3DSelectionChangedEventArgs` provides the following properties
 
 ### Mouse events
 
-The `MouseClick`, `MouseDown`, `MouseUp`, and `MouseMove` events are raised when the pointer interacts with the chart surface. They share the `CircularChart3DMouseEventArgs` argument type, which provides the following properties:
+The [MouseClick](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.SfCircularChart3D.html#Syncfusion_Blazor_Chart3D_SfCircularChart3D_MouseClick), [MouseDown](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.SfCircularChart3D.html#Syncfusion_Blazor_Chart3D_SfCircularChart3D_MouseDown), [MouseUp](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.SfCircularChart3D.html#Syncfusion_Blazor_Chart3D_SfCircularChart3D_MouseUp), and [MouseMove](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.SfCircularChart3D.html#Syncfusion_Blazor_Chart3D_SfCircularChart3D_MouseMove) events are raised when the pointer interacts with the chart surface. They share the [CircularChart3DMouseEventArgs](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DMouseEventArgs.html) argument type, which provides the following properties:
 
-* `Target`: The id of the element under the pointer.
-* `X` and `Y`: The coordinates of the pointer relative to the chart.
-* `Cancel`: Has no effect, because the event is raised after the pointer action.
+* [Target](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DMouseEventArgs.html#Syncfusion_Blazor_Chart3D_CircularChart3DMouseEventArgs_Target): The id of the element under the pointer.
+* [X](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DMouseEventArgs.html#Syncfusion_Blazor_Chart3D_CircularChart3DMouseEventArgs_X) and [Y](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DMouseEventArgs.html#Syncfusion_Blazor_Chart3D_CircularChart3DMouseEventArgs_Y): The coordinates of the pointer relative to the chart.
+* [Cancel](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DCancelEventArgs.html#Syncfusion_Blazor_Chart3D_CircularChart3DCancelEventArgs_Cancel): Has no effect, because the event is raised after the pointer action.
 
 {% tabs %}
 {% highlight razor tabtitle="Home.razor" %}
@@ -593,7 +591,7 @@ The `MouseClick`, `MouseDown`, `MouseUp`, and `MouseMove` events are raised when
 
 ### ExportCompleted
 
-The `ExportCompleted` event is raised after the chart is exported by the `ExportAsync` method. The `CircularChart3DExportedEventArgs` provides the `Type`, `FileName`, `DataUrl`, and `Base64` properties.
+The [ExportCompleted](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.SfCircularChart3D.html#Syncfusion_Blazor_Chart3D_SfCircularChart3D_ExportCompleted) event is raised after the chart is exported by the [ExportAsync](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.SfCircularChart3D.html#Syncfusion_Blazor_Chart3D_SfCircularChart3D_ExportAsync_Syncfusion_Blazor_Chart3D_ExportType_System_String_System_Nullable_Syncfusion_PdfExport_PdfPageOrientation__System_Boolean_System_Boolean_) method. The [CircularChart3DExportedEventArgs](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DExportedEventArgs.html) provides the [Type](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DExportedEventArgs.html#Syncfusion_Blazor_Chart3D_CircularChart3DExportedEventArgs_Type), [FileName](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DExportedEventArgs.html#Syncfusion_Blazor_Chart3D_CircularChart3DExportedEventArgs_FileName), [DataUrl](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DExportedEventArgs.html#Syncfusion_Blazor_Chart3D_CircularChart3DExportedEventArgs_DataUrl), and [Base64](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DExportedEventArgs.html#Syncfusion_Blazor_Chart3D_CircularChart3DExportedEventArgs_Base64) properties.
 
 {% tabs %}
 {% highlight razor tabtitle="Home.razor" %}
@@ -639,7 +637,7 @@ The `ExportCompleted` event is raised after the chart is exported by the `Export
 
 ### PrintCompleted
 
-The `PrintCompleted` event is raised after the chart is printed by the `PrintAsync` method. It has no arguments.
+The [PrintCompleted](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.SfCircularChart3D.html#Syncfusion_Blazor_Chart3D_SfCircularChart3D_PrintCompleted) event is raised after the chart is printed by the [PrintAsync](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.SfCircularChart3D.html#Syncfusion_Blazor_Chart3D_SfCircularChart3D_PrintAsync_Microsoft_AspNetCore_Components_ElementReference_) method. It has no arguments.
 
 {% tabs %}
 {% highlight razor tabtitle="Home.razor" %}
