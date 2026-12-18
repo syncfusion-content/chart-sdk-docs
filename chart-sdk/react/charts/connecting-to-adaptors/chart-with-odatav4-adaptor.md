@@ -285,6 +285,7 @@ Open `src/App.js` and replace its content with the following code.
 
 **src/App.js**
 
+{% raw %}
 ```
 import React from 'react';
 import { DataManager, ODataV4Adaptor, Query } from '@syncfusion/ej2-data';
@@ -344,6 +345,7 @@ function App() {
 
 export default App;
 ```
+{% endraw %}
 
 The `DataManager` acts as the communication layer between the Chart and the OData endpoint. The `ODataV4Adaptor` handles the OData request and response processing. The `query` property limits the records and sorts the result before binding it to the Chart series.
 
@@ -371,6 +373,7 @@ http://localhost:3000
 
 You can also fetch data manually and pass the result array to the Chart. The `DataManager` configuration is the same as in the main example; only the binding changes.
 
+{% raw %}
 ```
 import React, { useEffect, useState } from 'react';
 import { DataManager, ODataV4Adaptor, Query } from '@syncfusion/ej2-data';
@@ -407,6 +410,7 @@ function App() {
   );
 }
 ```
+{% endraw %}
 
 Use this approach when you want to preprocess the response before binding it to the Chart.
 

@@ -251,6 +251,7 @@ createRoot(document.getElementById('root')).render(
 
 **Replace `Client/src/App.jsx` — the chart with `DataManager` + `GraphQLAdaptor`.** The component creates a `DataManager` pointing at the Apollo endpoint, runs a `Query` through the `GraphQLAdaptor`, then assigns the returned array to each series' `dataSource` and calls `refresh()` on the chart.
 
+{% raw %}
 ```
 import React, { useEffect, useRef } from "react";
 
@@ -396,6 +397,7 @@ const ChartGraphQL = () => {
 
 export default ChartGraphQL;
 ```
+{% endraw %}
 
 **Key configuration in the snippet above.**
 
