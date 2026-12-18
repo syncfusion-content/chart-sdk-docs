@@ -776,9 +776,9 @@ To use, add a `LegendItemTemplate` inside any [ChartSeries](https://help.syncfus
 
 ## Linked series legend
 
-Assign a grouping name for the legend to the `LegendGroup` property of each related [ChartSeries](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartSeries.html) to combine them into one legend item. Users can then toggle, select, or highlight the related series together. The series data and the way each series renders do not change.
+Assign a grouping name for the legend to the [LegendGroup](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartSeries_LegendGroup) property of each related [ChartSeries](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartSeries.html) to combine them into one legend item. Users can then toggle, select, or highlight the related series together. The series data and the way each series renders do not change.
 
-N> To select or highlight all series in a group together, set `SelectionMode` and `HighlightMode` to **Series** on `SfChart`. To highlight the grouped series when the pointer hovers over the legend item, also set `EnableHighlight` to **true** in `ChartLegendSettings`. For details, see [Selection](./selection).
+N> To select or highlight all series in a group together, set `SelectionMode` and `HighlightMode` to **Series** on `SfChart`. To highlight the grouped series when the pointer hovers over the legend item, also set [EnableHighlight](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartLegendSettings.html#Syncfusion_Blazor_Charts_ChartLegendSettings_EnableHighlight) to **true** in [ChartLegendSettings](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartLegendSettings.html). For details, see [Selection](./selection).
 
 ```cshtml
 
@@ -834,7 +834,7 @@ N> To select or highlight all series in a group together, set `SelectionMode` an
 
 ![Linked Series Legend in Blazor Stacked Column Chart](images/legend/blazor-stacked-column-chart-linked-series-legend.webp)
 
-N> Trendline and technical indicator series are excluded from `LegendGroup` grouping and retain their independent legend behavior.
+N> Trendline and technical indicator series are excluded from [LegendGroup](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartSeries_LegendGroup) grouping and retain their independent legend behavior.
 
 N> Refer to the [Blazor Charts](https://www.syncfusion.com/blazor-components/blazor-charts) feature tour page for its groundbreaking feature representations and also explore the [Blazor Chart Example](https://blazor.syncfusion.com/demos/chart/line?theme=fluent2) to know various Blazor Chart types and how to represent time-dependent data, showing trends at equal intervals.
 
