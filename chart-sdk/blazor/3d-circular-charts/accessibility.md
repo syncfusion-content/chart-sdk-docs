@@ -69,8 +69,8 @@ The Blazor 3D Circular Chart component follows keyboard interaction guidelines, 
 |-----|-----|-----|
 | <kbd>Tab</kbd> | <kbd>Tab</kbd> | Moves focus to the next focusable element in the 3D Circular Chart, such as slices and legend items. |
 | <kbd>Shift</kbd> + <kbd>Tab</kbd> | <kbd>⇧</kbd> + <kbd>Tab</kbd> | Moves focus to the previous focusable element in the 3D Circular Chart. |
-| <kbd>Enter</kbd> / <kbd>Space</kbd> (slice) | <kbd>Enter</kbd> / <kbd>Space</kbd> (slice) | Selects or toggles selection for the focused slice when `EnableSelection` is `true`. |
-| <kbd>Enter</kbd> / <kbd>Space</kbd> (legend) | <kbd>Enter</kbd> / <kbd>Space</kbd> (legend) | Toggles the visibility of the slice represented by the focused legend item when `ToggleVisibility` of `CircularChart3DLegendSettings` is `true`, which is the default. |
+| <kbd>Enter</kbd> / <kbd>Space</kbd> (slice) | <kbd>Enter</kbd> / <kbd>Space</kbd> (slice) | Selects or toggles selection for the focused slice when [EnableSelection](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.SfCircularChart3D.html#Syncfusion_Blazor_Chart3D_SfCircularChart3D_EnableSelection) is `true`. |
+| <kbd>Enter</kbd> / <kbd>Space</kbd> (legend) | <kbd>Enter</kbd> / <kbd>Space</kbd> (legend) | Toggles the visibility of the slice represented by the focused legend item when [ToggleVisibility](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DLegendSettings.html#Syncfusion_Blazor_Chart3D_CircularChart3DLegendSettings_ToggleVisibility) of [CircularChart3DLegendSettings](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DLegendSettings.html) is `true`, which is the default. |
 
 ## See also
 

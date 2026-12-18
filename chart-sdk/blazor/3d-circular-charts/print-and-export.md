@@ -11,15 +11,15 @@ appliesto: UI Component Suite, Chart SDK
 
 # Blazor 3D Circular Chart Print and Export
 
-The Blazor 3D Circular Chart can be printed directly from the browser and exported to image, document, and data formats. Both operations are available as methods on the `SfCircularChart3D` component, which you call through a component reference created with `@ref`.
+The Blazor 3D Circular Chart can be printed directly from the browser and exported to image, document, and data formats. Both operations are available as methods on the [SfCircularChart3D](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.SfCircularChart3D.html) component, which you call through a component reference created with `@ref`.
 
 N> The samples on this page use the `SfButton` component, which requires the [Syncfusion.Blazor.Buttons](https://www.nuget.org/packages/Syncfusion.Blazor.Buttons) NuGet package. You can use a plain HTML `<button>` instead.
 
-N> **Default values:** The `fileName` parameter of `ExportAsync` is `CircularChart3D`, `orientation` is `null`, `allowDownload` is `true`, and `isBase64` is `false`.
+N> **Default values:** The `fileName` parameter of [ExportAsync](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.SfCircularChart3D.html#Syncfusion_Blazor_Chart3D_SfCircularChart3D_ExportAsync_Syncfusion_Blazor_Chart3D_ExportType_System_String_System_Nullable_Syncfusion_PdfExport_PdfPageOrientation__System_Boolean_System_Boolean_) is `CircularChart3D`, `orientation` is `null`, `allowDownload` is `true`, and `isBase64` is `false`.
 
 ## Print
 
-The `PrintAsync` method opens the browser print dialog for the rendered chart. Create a reference to the chart with `@ref` and call the method from an event handler such as a button click. The `PrintCompleted` event is raised after printing completes.
+The [PrintAsync](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.SfCircularChart3D.html#Syncfusion_Blazor_Chart3D_SfCircularChart3D_PrintAsync_Microsoft_AspNetCore_Components_ElementReference_) method opens the browser print dialog for the rendered chart. Create a reference to the chart with `@ref` and call the method from an event handler such as a button click. The [PrintCompleted](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.SfCircularChart3D.html#Syncfusion_Blazor_Chart3D_SfCircularChart3D_PrintCompleted) event is raised after printing completes.
 
 {% tabs %}
 {% highlight razor tabtitle="Home.razor" %}
@@ -60,9 +60,9 @@ The `PrintAsync` method opens the browser print dialog for the rendered chart. C
 
 ## Export
 
-The `ExportAsync` method exports the rendered chart. It accepts the following parameters:
+The [ExportAsync](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.SfCircularChart3D.html#Syncfusion_Blazor_Chart3D_SfCircularChart3D_ExportAsync_Syncfusion_Blazor_Chart3D_ExportType_System_String_System_Nullable_Syncfusion_PdfExport_PdfPageOrientation__System_Boolean_System_Boolean_) method exports the rendered chart. It accepts the following parameters:
 
-* `type`: The file format of the exported chart, specified by using the `ExportType` enum. The supported values are:
+* [ExportType](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.ExportType.html): The file format of the exported chart, specified by using the `ExportType` enum. The supported values are:
     * `ExportType.PNG` - Exports the chart as a PNG image.
     * `ExportType.JPEG` - Exports the chart as a JPEG image.
     * `ExportType.SVG` - Exports the chart as an SVG vector image.
@@ -70,9 +70,9 @@ The `ExportAsync` method exports the rendered chart. It accepts the following pa
     * `ExportType.XLSX` - Exports the chart points to an Excel workbook.
     * `ExportType.CSV` - Exports the chart points to a comma-separated values file.
 * `fileName`: The name of the exported file, without the extension.
-* `orientation`: The page orientation of the exported PDF document, specified by using `PdfPageOrientation`. It applies only to the `ExportType.PDF` format.
+* [PdfPageOrientation](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Spreadsheet.PdfPageOrientation.html): The page orientation of the exported PDF document, specified by using `PdfPageOrientation`. It applies only to the `ExportType.PDF` format.
 * `allowDownload`: Set this parameter to `true` to show the browser download prompt, or to `false` to get the exported content without downloading it.
-* `isBase64`: Set this parameter to `true` to get the exported content as a Base64 string, or to `false` to get it as a data URL.
+* [Base64](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DExportedEventArgs.html#Syncfusion_Blazor_Chart3D_CircularChart3DExportedEventArgs_Base64): Set this parameter to `true` to get the exported content as a Base64 string, or to `false` to get it as a data URL.
 
 N> Add `@using Syncfusion.PdfExport` to use `PdfPageOrientation`.
 
@@ -200,7 +200,7 @@ Pass `ExportType.XLSX` or `ExportType.CSV` to export the data of the chart as a 
 
 ### Allow download and Base64 output
 
-By default, the exported file is downloaded by the browser. Set `allowDownload` to `false` to skip the download prompt, and set `isBase64` to `true` to receive the content as a Base64 string. Handle the `ExportCompleted` event to read the result, which is available in the `DataUrl` and `Base64` properties of `CircularChart3DExportedEventArgs`.
+By default, the exported file is downloaded by the browser. Set `allowDownload` to `false` to skip the download prompt, and set `isBase64` to `true` to receive the content as a Base64 string. Handle the [ExportCompleted](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.SfCircularChart3D.html#Syncfusion_Blazor_Chart3D_SfCircularChart3D_ExportCompleted) event to read the result, which is available in the [DataUrl](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DExportedEventArgs.html#Syncfusion_Blazor_Chart3D_CircularChart3DExportedEventArgs_DataUrl) and [Base64](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DExportedEventArgs.html#Syncfusion_Blazor_Chart3D_CircularChart3DExportedEventArgs_Base64) properties of [CircularChart3DExportedEventArgs](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DExportedEventArgs.html).
 
 {% tabs %}
 {% highlight razor tabtitle="Home.razor" %}
