@@ -30,6 +30,8 @@ The [React Charts](https://www.syncfusion.com/react-components/react-charts) com
 
 ## Local data
 
+### JSON Data Binding
+
 Bind simple JSON data to the chart using the [`dataSource`](https://ej2.syncfusion.com/react/documentation/api/chart/seriesModel#datasource) property in the series configuration. The `dataSource` accepts an array of objects, an array of arrays, or the result of a JSON parse. Map fields on each data object to the [`xName`](https://ej2.syncfusion.com/react/documentation/api/chart/seriesModel#xname) and [`yName`](https://ej2.syncfusion.com/react/documentation/api/chart/seriesModel#yname) properties to specify which data fields represent the x and y axis values.
 
 {% tabs %}
@@ -48,6 +50,35 @@ Bind simple JSON data to the chart using the [`dataSource`](https://ej2.syncfusi
 {% endtabs %}
 
 {% previewsample "https://help.syncfusion.com/code-snippet/chart-sdk/react/charts/preview-sample/series/column-cs8" %}
+
+### Column-Based Data Binding
+
+The Chart component supports column-based data sources through the [`dataSource`](https://ej2.syncfusion.com/react/documentation/api/chart/seriesModel#datasource) property. A column data source is a plain object in which each property contains an array or typed array, such as `{ x: Float64Array, y: Float64Array }`. Column-based data sources work with both SVG and WebGL rendering.
+
+This approach eliminates the need to create individual objects for each data point, reducing memory overhead and improving performance when rendering large datasets, particularly with WebGL Boost.
+
+Use the [`xName`](https://ej2.syncfusion.com/react/documentation/api/chart/seriesModel#xname), [`yName`](https://ej2.syncfusion.com/react/documentation/api/chart/seriesModel#yname), [`high`](https://ej2.syncfusion.com/react/documentation/api/chart/seriesModel#high), [`low`](https://ej2.syncfusion.com/react/documentation/api/chart/seriesModel#low), [`open`](https://ej2.syncfusion.com/react/documentation/api/chart/seriesModel#open), [`close`](https://ej2.syncfusion.com/react/documentation/api/chart/seriesModel#close), and [`size`](https://ej2.syncfusion.com/react/documentation/api/chart/seriesModel#size) series properties to map the corresponding data columns.
+
+The following data types are supported:
+
+- `Float64Array` (recommended)
+- `Float32Array`
+- `Int32Array`
+- `Uint32Array`
+- `number[]`
+
+Use `NaN` to represent empty data points.
+
+{% tabs %}
+{% highlight js tabtitle="index.jsx" %}
+{% include code-snippet/chart-sdk/react/charts/code-path/working-with-data-column-cs1/app/index.jsx %}
+{% endhighlight %}
+{% highlight ts tabtitle="index.tsx" %}
+{% include code-snippet/chart-sdk/react/charts/code-path/working-with-data-column-cs1/app/index.tsx %}
+{% endhighlight %}
+{% endtabs %}
+
+{% previewsample "https://help.syncfusion.com/code-snippet/chart-sdk/react/charts/preview-sample/working-with-data-column-cs1" %}
 
 ## Lazy loading
 
@@ -219,13 +250,19 @@ When using remote data binding, all filtering, sorting, and pagination normally 
 
 ## Empty points
 
-Data points with `null` or `undefined` values are interpreted as empty points. Empty data points are skipped and not rendered in the chart. Customize empty points with the [`emptyPointSettings`](https://ej2.syncfusion.com/react/documentation/api/chart/emptypointsettingsmodel) property in the series configuration. By default, empty points create a gap in the series line or bar.
+Data points with `null` or `undefined` values are interpreted as empty points. Empty data points are skipped and not rendered in the chart. Customize empty points with the [`emptyPointSettings`](https://ej2.syncfusion.com/react/documentation/api/chart/emptypointsettingsmodel) property in the series configuration. By default, empty points create a gap in the series line or bar. Use [mode](https://ej2.syncfusion.com/react/documentation/api/chart/emptyPointSettings#mode) to handle null or undefined y-values and [xValueMode](https://ej2.syncfusion.com/react/documentation/api/chart/emptyPointSettings#xvaluemode) to handle null or undefined x-values.
+
+### Handling null or undefined y-values
+
+Use the [mode](https://ej2.syncfusion.com/react/documentation/api/chart/emptyPointSettings#mode) property in [emptyPointSettings](https://ej2.syncfusion.com/react/documentation/api/chart/emptypointsettingsmodel) to control how data points with `null` or `undefined` y-values are rendered.
+
+
 
 **Default behavior:** Empty points use the `Gap` mode, which leaves a blank space in the chart visualization.
 
 **Available modes**
 
-The `mode` property of `emptyPointSettings` accepts the following values:
+The [mode](https://ej2.syncfusion.com/react/documentation/api/chart/emptyPointSettings#mode) property of [emptyPointSettings](https://ej2.syncfusion.com/react/documentation/api/chart/emptypointsettingsmodel) accepts the following values:
 
 * `Gap` - Leaves a blank space in the chart.
 * `Zero` - Treats the empty point as zero.
@@ -249,7 +286,7 @@ The `mode` property of `emptyPointSettings` accepts the following values:
 
 {% previewsample "https://help.syncfusion.com/code-snippet/chart-sdk/react/charts/preview-sample/series/column-cs12" %}
 
-**Empty point color**
+#### Empty point color
 
 Assign a specific color to empty points by setting the [`fill`](https://ej2.syncfusion.com/react/documentation/api/chart/emptypointsettingsmodel#fill) property in the `emptyPointSettings` object. This allows you to visually distinguish empty data points from regular data in your chart.
 
@@ -269,6 +306,86 @@ Assign a specific color to empty points by setting the [`fill`](https://ej2.sync
 {% endtabs %}
 
 {% previewsample "https://help.syncfusion.com/code-snippet/chart-sdk/react/charts/preview-sample/series/column-cs13" %}
+
+### Handling null or undefined x-values
+
+Use the [xValueMode](https://ej2.syncfusion.com/react/documentation/api/chart/emptyPointSettings#xvaluemode) property in the series [emptyPointSettings](https://ej2.syncfusion.com/react/documentation/api/chart/seriesmodel#emptypointsettings) to control how the chart handles data points whose x-value is `null` or `undefined`. The [xValueMode](https://ej2.syncfusion.com/react/documentation/api/chart/emptyPointSettings#xvaluemode) property supports three values: `Drop`, `Gap` and `Show`. The following sections describe each value.
+
+> **Note:** The [mode](https://ej2.syncfusion.com/react/documentation/api/chart/emptyPointSettings#mode) property handles null or undefined y-values, while [xValueMode](https://ej2.syncfusion.com/react/documentation/api/chart/emptyPointSettings#xvaluemode) and [xValueText](https://ej2.syncfusion.com/react/documentation/api/chart/emptyPointSettings#xvaluetext) handle null or undefined x-values.
+
+#### Drop
+
+Set [xValueMode](https://ej2.syncfusion.com/react/documentation/api/chart/emptyPointSettings#xvaluemode) to `Drop` to exclude data points whose x-value is `null` or `undefined`. The chart renders the remaining valid points continuously, as though the dropped points do not exist, so the category axis has no slot for them.
+
+In the following example, the September data point has no x-value. The chart drops it, and the axis goes straight from `Aug` to `Oct`.
+
+{% tabs %}
+{% highlight js tabtitle="index.jsx" %}
+{% include code-snippet/chart-sdk/react/charts/code-path/series/column-cs22/app/index.jsx %}
+{% endhighlight %}
+{% highlight ts tabtitle="index.tsx" %}
+{% include code-snippet/chart-sdk/react/charts/code-path/series/column-cs22/app/index.tsx %}
+{% endhighlight %}
+{% highlight js tabtitle="datasource.jsx" %}
+{% include code-snippet/chart-sdk/react/charts/code-path/series/column-cs22/app/datasource.jsx %}
+{% endhighlight %}
+{% highlight ts tabtitle="datasource.tsx" %}
+{% include code-snippet/chart-sdk/react/charts/code-path/series/column-cs22/app/datasource.tsx %}
+{% endhighlight %}
+{% endtabs %}
+
+{% previewsample "https://help.syncfusion.com/code-snippet/chart-sdk/react/charts/preview-sample/series/column-cs22" %}
+
+#### Gap
+
+Set [xValueMode](https://ej2.syncfusion.com/react/documentation/api/chart/emptyPointSettings#xvaluemode) to `Gap` to keep the position of data points whose x-value is `null` or `undefined` without rendering them. The chart leaves a gap between the preceding and following valid points.
+
+In the following example, the chart keeps the position of the September data point but does not draw it, leaving a gap between `Aug` and `Oct`.
+
+{% tabs %}
+{% highlight js tabtitle="index.jsx" %}
+{% include code-snippet/chart-sdk/react/charts/code-path/series/column-cs23/app/index.jsx %}
+{% endhighlight %}
+{% highlight ts tabtitle="index.tsx" %}
+{% include code-snippet/chart-sdk/react/charts/code-path/series/column-cs23/app/index.tsx %}
+{% endhighlight %}
+{% highlight js tabtitle="datasource.jsx" %}
+{% include code-snippet/chart-sdk/react/charts/code-path/series/column-cs23/app/datasource.jsx %}
+{% endhighlight %}
+{% highlight ts tabtitle="datasource.tsx" %}
+{% include code-snippet/chart-sdk/react/charts/code-path/series/column-cs23/app/datasource.tsx %}
+{% endhighlight %}
+{% endtabs %}
+
+{% previewsample "https://help.syncfusion.com/code-snippet/chart-sdk/react/charts/preview-sample/series/column-cs23" %}
+
+#### Show
+
+Set [xValueMode](https://ej2.syncfusion.com/react/documentation/api/chart/emptyPointSettings#xvaluemode) to `Show` to render data points whose x-value is `null` or `undefined` under a common category on the category axis. Use the [xValueText](https://ej2.syncfusion.com/react/documentation/api/chart/emptyPointSettings#xvaluetext) property to set the text of that category. The [xValueText](https://ej2.syncfusion.com/react/documentation/api/chart/emptyPointSettings#xvaluetext) property applies only in `Show` mode. `Drop` and `Gap` ignore it.
+
+The category axis places null or undefined x-values as follows:
+
+- **Multiple null or undefined x-values:** The chart combines them into one category slot. The slot takes its position from the order in which these points appear in the data source. Each point is still rendered and can be interacted with, so the points in the combined slot overlap.
+- **A real category with the same text as [xValueText](https://ej2.syncfusion.com/react/documentation/api/chart/emptyPointSettings#xvaluetext):** The chart does not merge them. The real category and the null x-value category appear as two separate slots, each at its own position in the data source.
+
+In the following example, the September data point has no x-value, so the chart shows it under the `Unknown` category.
+
+{% tabs %}
+{% highlight js tabtitle="index.jsx" %}
+{% include code-snippet/chart-sdk/react/charts/code-path/series/column-cs21/app/index.jsx %}
+{% endhighlight %}
+{% highlight ts tabtitle="index.tsx" %}
+{% include code-snippet/chart-sdk/react/charts/code-path/series/column-cs21/app/index.tsx %}
+{% endhighlight %}
+{% highlight js tabtitle="datasource.jsx" %}
+{% include code-snippet/chart-sdk/react/charts/code-path/series/column-cs21/app/datasource.jsx %}
+{% endhighlight %}
+{% highlight ts tabtitle="datasource.tsx" %}
+{% include code-snippet/chart-sdk/react/charts/code-path/series/column-cs21/app/datasource.tsx %}
+{% endhighlight %}
+{% endtabs %}
+
+{% previewsample "https://help.syncfusion.com/code-snippet/chart-sdk/react/charts/preview-sample/series/column-cs21" %}
 
 ## Handling no data
 

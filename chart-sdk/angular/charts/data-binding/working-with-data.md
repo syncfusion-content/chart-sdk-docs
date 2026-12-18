@@ -27,6 +27,8 @@ The Angular Chart component supports multiple data binding approaches to suit di
 
 ## Local data
 
+### JSON Data Binding
+
 Bind simple JSON data to the chart using the [`dataSource`](https://ej2.syncfusion.com/angular/documentation/api/chart/seriesDirective#datasource) property in the series configuration. Map the JSON fields to the [`xName`](https://ej2.syncfusion.com/angular/documentation/api/chart/seriesDirective#xname) and [`yName`](https://ej2.syncfusion.com/angular/documentation/api/chart/seriesDirective#yname) properties to specify which data fields represent the x and y axis values.
 
 {% tabs %}
@@ -40,6 +42,36 @@ Bind simple JSON data to the chart using the [`dataSource`](https://ej2.syncfusi
 {% endtabs %}
   
 {% previewsample "https://help.syncfusion.com/samples/chart-sdk/angular/charts/series/column-cs25" %}
+
+### Column-Based Data Binding
+
+The Chart component supports column-based data sources through the [`dataSource`](https://ej2.syncfusion.com/angular/documentation/api/chart/seriesDirective#datasource) property. A column data source is a plain object in which each property contains an array or typed array, such as `{ x: Float64Array, y: Float64Array }`. Column-based data sources work with both SVG and WebGL rendering.
+
+This approach eliminates the need to create individual objects for each data point, reducing memory overhead and improving performance when rendering large datasets, particularly with WebGL Boost.
+
+Use the [`xName`](https://ej2.syncfusion.com/angular/documentation/api/chart/seriesDirective#xname), [`yName`](https://ej2.syncfusion.com/angular/documentation/api/chart/seriesDirective#yname), [`high`](https://ej2.syncfusion.com/angular/documentation/api/chart/seriesDirective#high), [`low`](https://ej2.syncfusion.com/angular/documentation/api/chart/seriesDirective#low), [`open`](https://ej2.syncfusion.com/angular/documentation/api/chart/seriesDirective#open), [`close`](https://ej2.syncfusion.com/angular/documentation/api/chart/seriesDirective#close), and [`size`](https://ej2.syncfusion.com/angular/documentation/api/chart/seriesDirective#size) series properties to map the corresponding data columns.
+
+The following data types are supported:
+
+- `Float64Array` (recommended)
+- `Float32Array`
+- `Int32Array`
+- `Uint32Array`
+- `number[]`
+
+Use `NaN` to represent empty data points.
+
+{% tabs %}
+{% highlight ts tabtitle="app.component.ts" %}
+{% include code-snippet/chart-sdk/angular/charts/working-with-data-column-cs1/src/app.component.ts %}
+{% endhighlight %}
+
+{% highlight ts tabtitle="main.ts" %}
+{% include code-snippet/chart-sdk/angular/charts/working-with-data-column-cs1/src/main.ts %}
+{% endhighlight %}
+{% endtabs %}
+
+{% previewsample "https://help.syncfusion.com/samples/chart-sdk/angular/charts/working-with-data-column-cs1" %}
 
 ## Common datasource
 
@@ -257,11 +289,17 @@ When using remote data binding, all filtering, sorting, and pagination normally 
 
 ## Empty points
 
-Data points with `null` or `undefined` values are treated as empty points. By default, empty points are not rendered as data — they create a gap in the series line, bar, or column. You can customize this behavior with the [`emptyPointSettings`](https://ej2.syncfusion.com/angular/documentation/api/chart/seriesDirective#emptypointsettings) property in the series configuration.
+Data points with `null` or `undefined` values are treated as empty points. By default, empty points are not rendered as data — they create a gap in the series line, bar, or column. You can customize this behavior with the [`emptyPointSettings`](https://ej2.syncfusion.com/angular/documentation/api/chart/seriesDirective#emptypointsettings) property in the series configuration. Use [mode](https://ej2.syncfusion.com/angular/documentation/api/chart/emptyPointSettings#mode) to handle null or undefined y-values and [xValueMode](https://ej2.syncfusion.com/angular/documentation/api/chart/emptyPointSettings#xvaluemode) to handle null or undefined x-values.
+
+### Handling null or undefined y-values
+
+Use the [mode](https://ej2.syncfusion.com/angular/documentation/api/chart/emptyPointSettings#mode) property in [emptyPointSettings](https://ej2.syncfusion.com/angular/documentation/api/chart/seriesDirective#emptypointsettings) to control how data points with `null` or `undefined` y-values are rendered.
+
+
 
 **Default behavior:** Empty points use the `Gap` mode, which leaves a blank space in the chart visualization.
 
-**Available `emptyPointSettings.mode` values:**
+**Available `emptyPointSettings.mode` values for y-values:**
 
 | Mode     | Description                                                                 |
 |----------|-----------------------------------------------------------------------------|
@@ -282,7 +320,7 @@ Data points with `null` or `undefined` values are treated as empty points. By de
   
 {% previewsample "https://help.syncfusion.com/samples/chart-sdk/angular/charts/series/column-cs29" %}
 
-**Customizing empty point**
+#### Customizing empty point
 
 Assign a specific color to empty points by setting the [`fill`](https://ej2.syncfusion.com/angular/documentation/api/chart/emptyPointSettings#fill) property in the [`emptyPointSettings`](https://ej2.syncfusion.com/angular/documentation/api/chart/seriesDirective#emptypointsettings) object. This allows you to visually distinguish empty data points from regular data in your chart.
 
@@ -297,6 +335,71 @@ Assign a specific color to empty points by setting the [`fill`](https://ej2.sync
 {% endtabs %}
   
 {% previewsample "https://help.syncfusion.com/samples/chart-sdk/angular/charts/series/column-cs30" %}
+
+### Handling null or undefined x-values
+
+Use the [xValueMode](https://ej2.syncfusion.com/angular/documentation/api/chart/emptyPointSettings#xvaluemode) property in the series [emptyPointSettings](https://ej2.syncfusion.com/angular/documentation/api/chart/seriesDirective#emptypointsettings) to control how the chart handles data points whose x-value is `null` or `undefined`. The [xValueMode](https://ej2.syncfusion.com/angular/documentation/api/chart/emptyPointSettings#xvaluemode) property supports three values: `Drop`, `Gap` and `Show`. The following sections describe each value.
+
+> **Note:** The [mode](https://ej2.syncfusion.com/angular/documentation/api/chart/emptyPointSettings#mode) property handles null or undefined y-values, while [xValueMode](https://ej2.syncfusion.com/angular/documentation/api/chart/emptyPointSettings#xvaluemode) and [xValueText](https://ej2.syncfusion.com/angular/documentation/api/chart/emptyPointSettings#xvaluetext) handle null or undefined x-values.
+
+#### Drop
+
+Set [xValueMode](https://ej2.syncfusion.com/angular/documentation/api/chart/emptyPointSettings#xvaluemode) to `Drop` to exclude data points whose x-value is `null` or `undefined`. The chart renders the remaining valid points continuously, as though the dropped points do not exist, so the category axis has no slot for them.
+
+In the following example, the September data point has no x-value. The chart drops it, and the axis goes straight from `Aug` to `Oct`.
+
+{% tabs %}
+{% highlight ts tabtitle="app.component.ts" %}
+{% include code-snippet/chart-sdk/angular/charts/series/column-cs56/src/app.component.ts %}
+{% endhighlight %}
+
+{% highlight ts tabtitle="main.ts" %}
+{% include code-snippet/chart-sdk/angular/charts/series/column-cs56/src/main.ts %}
+{% endhighlight %}
+{% endtabs %}
+
+{% previewsample "https://help.syncfusion.com/samples/chart-sdk/angular/charts/series/column-cs56" %}
+
+#### Gap
+
+Set [xValueMode](https://ej2.syncfusion.com/angular/documentation/api/chart/emptyPointSettings#xvaluemode) to `Gap` to keep the position of data points whose x-value is `null` or `undefined` without rendering them. The chart leaves a gap between the preceding and following valid points.
+
+In the following example, the chart keeps the position of the September data point but does not draw it, leaving a gap between `Aug` and `Oct`.
+
+{% tabs %}
+{% highlight ts tabtitle="app.component.ts" %}
+{% include code-snippet/chart-sdk/angular/charts/series/column-cs57/src/app.component.ts %}
+{% endhighlight %}
+
+{% highlight ts tabtitle="main.ts" %}
+{% include code-snippet/chart-sdk/angular/charts/series/column-cs57/src/main.ts %}
+{% endhighlight %}
+{% endtabs %}
+
+{% previewsample "https://help.syncfusion.com/samples/chart-sdk/angular/charts/series/column-cs57" %}
+
+#### Show
+
+Set [xValueMode](https://ej2.syncfusion.com/angular/documentation/api/chart/emptyPointSettings#xvaluemode) to `Show` to render data points whose x-value is `null` or `undefined` under a common category on the category axis. Use the [xValueText](https://ej2.syncfusion.com/angular/documentation/api/chart/emptyPointSettings#xvaluetext) property to set the text of that category. The [xValueText](https://ej2.syncfusion.com/angular/documentation/api/chart/emptyPointSettings#xvaluetext) property applies only in `Show` mode. `Drop` and `Gap` ignore it.
+
+The category axis places null or undefined x-values as follows:
+
+- **Multiple null or undefined x-values:** The chart combines them into one category slot. The slot takes its position from the order in which these points appear in the data source. Each point is still rendered and can be interacted with, so the points in the combined slot overlap.
+- **A real category with the same text as [xValueText](https://ej2.syncfusion.com/angular/documentation/api/chart/emptyPointSettings#xvaluetext):** The chart does not merge them. The real category and the null x-value category appear as two separate slots, each at its own position in the data source.
+
+In the following example, the September data point has no x-value, so the chart shows it under the `Unknown` category.
+
+{% tabs %}
+{% highlight ts tabtitle="app.component.ts" %}
+{% include code-snippet/chart-sdk/angular/charts/series/column-cs55/src/app.component.ts %}
+{% endhighlight %}
+
+{% highlight ts tabtitle="main.ts" %}
+{% include code-snippet/chart-sdk/angular/charts/series/column-cs55/src/main.ts %}
+{% endhighlight %}
+{% endtabs %}
+  
+{% previewsample "https://help.syncfusion.com/samples/chart-sdk/angular/charts/series/column-cs55" %}
 
 ## Handling no data
 

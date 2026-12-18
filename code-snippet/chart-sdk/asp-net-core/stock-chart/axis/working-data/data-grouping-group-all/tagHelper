@@ -1,0 +1,78 @@
+<div class="control-section">
+    <ejs-stockchart
+        id="container"
+        width="100%"
+        height="455px"
+        title="Group All Data Points (360 Raw Points)"
+        load="stockLoad"
+        enableSelector="true"
+        enablePeriodSelector="true">
+
+        <e-stockchart-chartarea>
+            <e-stockchart-chartarea-border width="0">
+            </e-stockchart-chartarea-border>
+        </e-stockchart-chartarea>
+
+        <e-stockchart-series-collection>
+            <e-stockchart-series
+                type="Line"
+                name="Price"
+                xName="x"
+                yName="close"
+                width="2">
+                <e-stockchart-series-marker visible="true" width="6" height="6"></e-stockchart-series-marker>
+            </e-stockchart-series>
+        </e-stockchart-series-collection>
+    </ejs-stockchart>
+</div>
+
+<script>
+    function generateData(pointCount) {
+        var data = [];
+        var startDate = new Date(2024, 0, 1, 10, 0, 0).getTime();
+
+        for (var i = 0; i < pointCount; i++) {
+            var trend = i * 0.05;
+            var wave = Math.sin(i / 4) * 8;
+            data.push({
+                x: new Date(startDate + i * 60 * 1000),
+                close: Number((100 + trend + wave).toFixed(2))
+            });
+        }
+
+        return data;
+    }
+
+    function stockLoad(args) {
+        var stockChart = args.stockChart;
+
+        stockChart.primaryXAxis = {
+            valueType: 'DateTime',
+            majorGridLines: { width: 0 }
+        };
+
+        stockChart.primaryYAxis = {
+            lineStyle: { width: 0 },
+            majorTickLines: { width: 0 }
+        };
+
+        stockChart.tooltip = {
+            enable: true,
+            shared: false,
+            format: '${point.x} : <b>${point.y}</b>'
+        };
+
+        stockChart.crosshair = {
+            enable: true,
+            lineType: 'Both'
+        };
+
+        stockChart.series[0].dataSource = generateData(360);
+        stockChart.series[0].dataGrouping = {
+            enabled: true,
+            groupAll: true,
+            approximation: 'Average',
+            units: [{ intervalType: 'Minutes', intervals: [30] }]
+        };
+    }
+</script>
