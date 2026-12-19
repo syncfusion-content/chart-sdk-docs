@@ -51,7 +51,7 @@ Set the [Visible](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3
 {% endhighlight %}
 {% endtabs %}
 
-{% previewsample "" backgroundimage "[Blazor 3D circular chart with data labels on the slices](images/data-label/blazor-3d-circular-chart-data-labels.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/rNhHiVWaFesaFVqs?appbar=false&editor=false&result=true&errorlist=false&theme=bootstrap5" backgroundimage "[Blazor 3D circular chart with data labels on the slices](images/data-label/blazor-3d-circular-chart-data-labels.webp)" %}
 
 ## Position
 
@@ -100,7 +100,7 @@ The following sample sets `Position` to `Outside` to place the labels around the
 {% endhighlight %}
 {% endtabs %}
 
-{% previewsample "" backgroundimage "[Blazor 3D circular chart with connector lines from slices to outside labels](images/data-label/blazor-3d-circular-chart-connector-lines.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/hDrRMrCkCZkWnSUC?appbar=false&editor=false&result=true&errorlist=false&theme=bootstrap5" backgroundimage "[Blazor 3D circular chart with connector lines from slices to outside labels](images/data-label/blazor-3d-circular-chart-connector-lines.webp)" %}
 
 ## Template
 
@@ -145,7 +145,7 @@ The [Template](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.C
 {% endhighlight %}
 {% endtabs %}
 
-{% previewsample "" backgroundimage "[Blazor 3D circular chart with templated data labels](images/data-label/blazor-3d-circular-chart-label-template.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/VZrRCBskVlGlnshf?appbar=false&editor=false&result=true&errorlist=false&theme=bootstrap5" backgroundimage "[Blazor 3D circular chart with templated data labels](images/data-label/blazor-3d-circular-chart-label-template.webp)" %}
 
 ## Text mapping
 
@@ -186,7 +186,7 @@ The [Name](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.Circu
 {% endhighlight %}
 {% endtabs %}
 
-{% previewsample "" backgroundimage "[Blazor 3D circular chart with data labels that show custom text from the data](images/data-label/blazor-3d-circular-chart-custom-text-mapping.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/VDhHiLikwMcUfbQH?appbar=false&editor=false&result=true&errorlist=false&theme=bootstrap5" backgroundimage "[Blazor 3D circular chart with data labels that show custom text from the data](images/data-label/blazor-3d-circular-chart-custom-text-mapping.webp)" %}
 
 ## Format
 
@@ -234,7 +234,7 @@ When `Format` is a standard numeric format string, such as `N1` (number), `P1` (
 {% endhighlight %}
 {% endtabs %}
 
-{% previewsample "" backgroundimage "[Blazor 3D circular chart with formatted data labels](images/data-label/blazor-3d-circular-chart-label-format.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/BXLxihMaYRGjVayJ?appbar=false&editor=false&result=true&errorlist=false&theme=bootstrap5" backgroundimage "[Blazor 3D circular chart with formatted data labels](images/data-label/blazor-3d-circular-chart-label-format.webp)" %}
 
 ## Smart labels
 
@@ -286,7 +286,7 @@ When the slices are small or close to each other, the outside labels can overlap
 {% endhighlight %}
 {% endtabs %}
 
-{% previewsample "" backgroundimage "[Blazor 3D circular chart with data labels arranged to avoid overlap](images/data-label/blazor-3d-circular-chart-smart-labels.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/VtVxsLMaCSdLWeyI?appbar=false&editor=false&result=true&errorlist=false&theme=bootstrap5" backgroundimage "[Blazor 3D circular chart with data labels arranged to avoid overlap](images/data-label/blazor-3d-circular-chart-smart-labels.webp)" %}
 
 ## Customization
 
@@ -328,7 +328,7 @@ The [Fill](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.Circu
 {% endhighlight %}
 {% endtabs %}
 
-{% previewsample "" backgroundimage "[Blazor 3D circular chart with data labels that have a background and border](images/data-label/blazor-3d-circular-chart-background-and-border.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/hjVHWBCkAAOEdEwm?appbar=false&editor=false&result=true&errorlist=false&theme=bootstrap5" backgroundimage "[Blazor 3D circular chart with data labels that have a background and border](images/data-label/blazor-3d-circular-chart-background-and-border.webp)" %}
 
 ## See also
 

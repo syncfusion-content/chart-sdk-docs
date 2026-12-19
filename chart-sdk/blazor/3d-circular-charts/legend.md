@@ -52,7 +52,7 @@ Set the [Visible](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3
 {% endhighlight %}
 {% endtabs %}
 
-{% previewsample "" backgroundimage "[Blazor 3D circular chart with a legend](images/legend/blazor-3d-circular-chart-show-or-hide-the-legend.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/LtBHCBsEzoWcTHrq?appbar=false&editor=false&result=true&errorlist=false&theme=bootstrap5" backgroundimage "[Blazor 3D circular chart with a legend](images/legend/blazor-3d-circular-chart-show-or-hide-the-legend.webp)" %}
 
 ## Position and alignment
 
@@ -97,7 +97,7 @@ Use the [Alignment](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Char
 {% endhighlight %}
 {% endtabs %}
 
-{% previewsample "" backgroundimage "[Blazor 3D circular chart with the legend aligned to the far end](images/legend/blazor-3d-circular-chart-legend-alignment.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/VXLnWLWYySGmwLoX?appbar=false&editor=false&result=true&errorlist=false&theme=bootstrap5" backgroundimage "[Blazor 3D circular chart with the legend aligned to the far end](images/legend/blazor-3d-circular-chart-legend-alignment.webp)" %}
 
 ## Legend customization
 
@@ -140,7 +140,7 @@ When the legend items do not fit in the available area, the legend is split into
 {% endhighlight %}
 {% endtabs %}
 
-{% previewsample "" backgroundimage "[Blazor 3D circular chart with a paged legend](images/legend/blazor-3d-circular-chart-legend-paging.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/VZrnMLWasCGEPmwd?appbar=false&editor=false&result=true&errorlist=false&theme=bootstrap5" backgroundimage "[Blazor 3D circular chart with a paged legend](images/legend/blazor-3d-circular-chart-legend-paging.webp)" %}
 
 ## Legend title, shapes, and styling
 
@@ -185,7 +185,7 @@ The [Title](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.Circ
 {% endhighlight %}
 {% endtabs %}
 
-{% previewsample "" backgroundimage "[Blazor 3D circular chart with a legend title](images/legend/blazor-3d-circular-chart-legend-title.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/LtLxWViEndYgZKcY?appbar=false&editor=false&result=true&errorlist=false&theme=bootstrap5" backgroundimage "[Blazor 3D circular chart with a legend title](images/legend/blazor-3d-circular-chart-legend-title.webp)" %}
 
 ### Legend shape
 
@@ -240,7 +240,7 @@ To use your own icon, set the [LegendImageUrl](https://help.syncfusion.com/cr/bl
 {% endhighlight %}
 {% endtabs %}
 
-{% previewsample "" backgroundimage "[Blazor 3D circular chart with custom legend shapes](images/legend/blazor-3d-circular-chart-legend-shape.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/LXBRMVMEtkJoIQJT?appbar=false&editor=false&result=true&errorlist=false&theme=bootstrap5" backgroundimage "[Blazor 3D circular chart with custom legend shapes](images/legend/blazor-3d-circular-chart-legend-shape.webp)" %}
 
 ### Shape size
 
@@ -281,7 +281,7 @@ The [ShapeWidth](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D
 {% endhighlight %}
 {% endtabs %}
 
-{% previewsample "" backgroundimage "[Blazor 3D circular chart with larger legend shapes](images/legend/blazor-3d-circular-chart-shape-size.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/BjhnWVMaDqQjeRUh?appbar=false&editor=false&result=true&errorlist=false&theme=bootstrap5" backgroundimage "[Blazor 3D circular chart with larger legend shapes](images/legend/blazor-3d-circular-chart-shape-size.webp)" %}
 
 ### Legend text wrap
 
@@ -327,7 +327,7 @@ Use the [MaxWidth](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart
 {% endhighlight %}
 {% endtabs %}
 
-{% previewsample "" backgroundimage "[Blazor 3D circular chart with wrapped legend text](images/legend/blazor-3d-circular-chart-text-wrap-and-overflow.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/BZrnsLMkDvNbLNPw?appbar=false&editor=false&result=true&errorlist=false&theme=bootstrap5" backgroundimage "[Blazor 3D circular chart with wrapped legend text](images/legend/blazor-3d-circular-chart-text-wrap-and-overflow.webp)" %}
 
 ### Background, border, and margin
 
@@ -374,7 +374,7 @@ N> The [CircularChart3DLegendBorder](https://help.syncfusion.com/cr/blazor/Syncf
 {% endhighlight %}
 {% endtabs %}
 
-{% previewsample "" backgroundimage "[Blazor 3D circular chart with a legend that has a background, border, and margin](images/legend/blazor-3d-circular-chart-background-border-and-margin.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/rtBnWBikaqAoydSg?appbar=false&editor=false&result=true&errorlist=false&theme=bootstrap5" backgroundimage "[Blazor 3D circular chart with a legend that has a background, border, and margin](images/legend/blazor-3d-circular-chart-background-border-and-margin.webp)" %}
 
 ### Legend item order
 
@@ -415,7 +415,7 @@ The [Reverse](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.Ci
 {% endhighlight %}
 {% endtabs %}
 
-{% previewsample "" backgroundimage "[Blazor 3D circular chart with the legend items in reverse order](images/legend/blazor-3d-circular-chart-legend-item-order.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/LZVxCrMOsyioBeLQ?appbar=false&editor=false&result=true&errorlist=false&theme=bootstrap5" backgroundimage "[Blazor 3D circular chart with the legend items in reverse order](images/legend/blazor-3d-circular-chart-legend-item-order.webp)" %}
 
 ## See also
 

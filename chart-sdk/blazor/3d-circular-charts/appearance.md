@@ -346,7 +346,7 @@ The 3D Circular Chart exposes a chart heading through the [Title](https://help.s
 {% endhighlight %}
 {% endtabs %}
 
-{% previewsample "" backgroundimage "[Blazor 3D circular chart with a title and subtitle](images/appearance/blazor-3d-circular-chart-title-and-subtitle.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/hNVdshiYLwGMdUxv?appbar=false&editor=false&result=true&errorlist=false&theme=bootstrap5" backgroundimage "[Blazor 3D circular chart with a title and subtitle](images/appearance/blazor-3d-circular-chart-title-and-subtitle.webp)" %}
 
 ## Customize the title and subtitle
 
@@ -384,7 +384,7 @@ Use the [CircularChart3DTitleStyle](https://help.syncfusion.com/cr/blazor/Syncfu
 {% endhighlight %}
 {% endtabs %}
 
-{% previewsample "" backgroundimage "[Blazor 3D circular chart with a styled title and subtitle](images/appearance/blazor-3d-circular-chart-title-subtitle-custom.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/VZrxMBWEiCCmekhx?appbar=false&editor=false&result=true&errorlist=false&theme=bootstrap5" backgroundimage "[Blazor 3D circular chart with a styled title and subtitle](images/appearance/blazor-3d-circular-chart-title-subtitle-custom.webp)" %}
 
 ## See also
 

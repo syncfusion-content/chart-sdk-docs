@@ -425,7 +425,7 @@ Set the [Enable](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D
 {% endhighlight %}
 {% endtabs %}
 
-{% previewsample "" backgroundimage "[Blazor 3D circular chart of browser market share with a title, data labels, and the legend at the bottom](images/getting-started/blazor-3d-circular-chart.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/VDBHWVCYUGojBipG?appbar=false&editor=false&result=true&errorlist=false&theme=bootstrap5" backgroundimage "[Blazor 3D circular chart of browser market share with a title, data labels, and the legend at the bottom](images/getting-started/blazor-3d-circular-chart.webp)" %}
 
 ## See also
 
