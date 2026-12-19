@@ -49,7 +49,7 @@ Set the [EnableSelection](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazo
 {% endhighlight %}
 {% endtabs %}
 
-{% previewsample "" backgroundimage "[Blazor 3D circular chart with a selected slice](images/selection-and-highlighting/blazor-3d-circular-chart-point-selection.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/rXBnCVsEbjSLpMdv?appbar=false&editor=false&result=true&errorlist=false&theme=bootstrap5" backgroundimage "[Blazor 3D circular chart with a selected slice](images/selection-and-highlighting/blazor-3d-circular-chart-point-selection.webp)" %}
 
 ### Multiple selection
 
@@ -86,7 +86,7 @@ Set the [AllowMultiSelection](https://help.syncfusion.com/cr/blazor/Syncfusion.B
 {% endhighlight %}
 {% endtabs %}
 
-{% previewsample "" backgroundimage "[Blazor 3D circular chart with several selected slices](images/selection-and-highlighting/blazor-3d-circular-chart-multiple-selection.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/VjrxChikAnSUqnAw?appbar=false&editor=false&result=true&errorlist=false&theme=bootstrap5" backgroundimage "[Blazor 3D circular chart with several selected slices](images/selection-and-highlighting/blazor-3d-circular-chart-multiple-selection.webp)" %}
 
 ### Selection during initial loading
 
@@ -126,7 +126,7 @@ Use the [CircularChart3DSelectedDataIndexes](https://help.syncfusion.com/cr/blaz
 {% endhighlight %}
 {% endtabs %}
 
-{% previewsample "" backgroundimage "[Blazor 3D circular chart with slices selected when it loads](images/selection-and-highlighting/blazor-3d-circular-chart-initial-selection.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/VXLdihMaNvJrtvsn?appbar=false&editor=false&result=true&errorlist=false&theme=bootstrap5" backgroundimage "[Blazor 3D circular chart with slices selected when it loads](images/selection-and-highlighting/blazor-3d-circular-chart-initial-selection.webp)" %}
 
 ## Hover highlighting
 
@@ -163,7 +163,7 @@ Set the [EnableHighlight](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazo
 {% endhighlight %}
 {% endtabs %}
 
-{% previewsample "" backgroundimage "[Blazor 3D circular chart with a custom highlight color on a hovered slice](images/selection-and-highlighting/blazor-3d-circular-chart-highlight-color.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/VNhHsBMaQjszVIzP?appbar=false&editor=false&result=true&errorlist=false&theme=bootstrap5" backgroundimage "[Blazor 3D circular chart with a custom highlight color on a hovered slice](images/selection-and-highlighting/blazor-3d-circular-chart-highlight-color.webp)" %}
 
 N> Use the `SelectionChanged` event to respond when the selection changes. Refer to the [Events](./events#selectionchanged) page for details.
 

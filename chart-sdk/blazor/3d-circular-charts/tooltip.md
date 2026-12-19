@@ -48,7 +48,7 @@ By default, the tooltip is hidden. Set the [Enable](https://help.syncfusion.com/
 {% endhighlight %}
 {% endtabs %}
 
-{% previewsample "" backgroundimage "[Blazor 3D circular chart with a tooltip on a hovered slice](images/tooltip/blazor-3d-circular-chart-enabling-tooltips.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/LDhdWLCEdArQOhAC?appbar=false&editor=false&result=true&errorlist=false&theme=bootstrap5" backgroundimage "[Blazor 3D circular chart with a tooltip on a hovered slice](images/tooltip/blazor-3d-circular-chart-enabling-tooltips.webp)" %}
 
 ## Format the tooltip
 
@@ -93,7 +93,7 @@ The [Format](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.Cir
 {% endhighlight %}
 {% endtabs %}
 
-{% previewsample "" backgroundimage "[Blazor 3D circular chart with a formatted tooltip](images/tooltip/blazor-3d-circular-chart-format.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/BNrxshiunNpVURUi?appbar=false&editor=false&result=true&errorlist=false&theme=bootstrap5" backgroundimage "[Blazor 3D circular chart with a formatted tooltip](images/tooltip/blazor-3d-circular-chart-format.webp)" %}
 
 ## Customize the appearance of tooltip
 
@@ -133,7 +133,7 @@ Use the [Fill](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.C
 {% endhighlight %}
 {% endtabs %}
 
-{% previewsample "" backgroundimage "[Blazor 3D circular chart with a customized tooltip appearance](images/tooltip/blazor-3d-circular-chart-appearance.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/LZhRCVsaJUxXvmpt?appbar=false&editor=false&result=true&errorlist=false&theme=bootstrap5" backgroundimage "[Blazor 3D circular chart with a customized tooltip appearance](images/tooltip/blazor-3d-circular-chart-appearance.webp)" %}
 
 ## Fixed tooltip
 
@@ -171,7 +171,7 @@ Add the [CircularChart3DLocation](https://help.syncfusion.com/cr/blazor/Syncfusi
 {% endhighlight %}
 {% endtabs %}
 
-{% previewsample "" backgroundimage "[Blazor 3D circular chart with a tooltip at a fixed location](images/tooltip/blazor-3d-circular-chart-tooltip-location.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/LtBdsVWkyVUvoNPf?appbar=false&editor=false&result=true&errorlist=false&theme=bootstrap5" backgroundimage "[Blazor 3D circular chart with a tooltip at a fixed location](images/tooltip/blazor-3d-circular-chart-tooltip-location.webp)" %}
 
 ## Tooltip template
 
@@ -216,7 +216,7 @@ The [Template](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.C
 {% endhighlight %}
 {% endtabs %}
 
-{% previewsample "" backgroundimage "[Blazor 3D circular chart with a templated tooltip](images/tooltip/blazor-3d-circular-chart-tooltip-template.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/VthHihWOCGdjRITm?appbar=false&editor=false&result=true&errorlist=false&theme=bootstrap5" backgroundimage "[Blazor 3D circular chart with a templated tooltip](images/tooltip/blazor-3d-circular-chart-tooltip-template.webp)" %}
 
 ## See also
 

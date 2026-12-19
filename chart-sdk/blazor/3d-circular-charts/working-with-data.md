@@ -51,7 +51,7 @@ An `IEnumerable<object>` object can be assigned to the [DataSource](https://help
 {% endhighlight %}
 {% endtabs %}
 
-{% previewsample "" backgroundimage "[Blazor 3D circular chart bound to a list of data](images/working-with-data/blazor-3d-circular-chart-list-binding.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/LjBnWBskVxgJceoN?appbar=false&editor=false&result=true&errorlist=false&theme=bootstrap5" backgroundimage "[Blazor 3D circular chart bound to a list of data](images/working-with-data/blazor-3d-circular-chart-list-binding.webp)" %}
 
 ### ExpandoObject binding
 
@@ -88,7 +88,7 @@ When the model type is unknown at compile time, bind the data as a list of `Expa
 {% endhighlight %}
 {% endtabs %}
 
-{% previewsample "" backgroundimage "[Blazor 3D circular chart bound to ExpandoObject data](images/working-with-data/blazor-3d-circular-chart-expando-object.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/hZBxMrWuPPTwinDO?appbar=false&editor=false&result=true&errorlist=false&theme=bootstrap5" backgroundimage "[Blazor 3D circular chart bound to ExpandoObject data](images/working-with-data/blazor-3d-circular-chart-expando-object.webp)" %}
 
 ## Remote data
 
@@ -115,7 +115,7 @@ N> Remote data is loaded when the chart is rendered. Use the [Query](https://hel
 {% endhighlight %}
 {% endtabs %}
 
-{% previewsample "" backgroundimage "[Blazor 3D circular chart bound to remote data](images/working-with-data/blazor-3d-circular-chart-remote-data.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/VDrRsrWYMrWqHqeo?appbar=false&editor=false&result=true&errorlist=false&theme=material3" backgroundimage "[Blazor 3D circular chart bound to remote data](images/working-with-data/blazor-3d-circular-chart-remote-data.webp)" %}
 
 ### Binding with OData v4 services
 
@@ -142,7 +142,7 @@ The [SfDataManager](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Data
 {% endhighlight %}
 {% endtabs %}
 
-{% previewsample "" backgroundimage "[Blazor 3D circular chart bound to an OData v4 service](images/working-with-data/blazor-3d-circular-chart-odata-binding.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/BjLRCrskMEltwAmV?appbar=false&editor=false&result=true&errorlist=false&theme=bootstrap5" backgroundimage "[Blazor 3D circular chart bound to an OData v4 service](images/working-with-data/blazor-3d-circular-chart-odata-binding.webp)" %}
 
 ### Sending additional parameters to the server
 
@@ -171,7 +171,7 @@ The following sample takes the first ten orders whose freight is greater than 30
 {% endhighlight %}
 {% endtabs %}
 
-{% previewsample "" backgroundimage "[Blazor 3D circular chart showing the first ten orders with freight above 300](images/working-with-data/blazor-3d-circular-chart-additional-parameters.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/hXVHCLMOIpzbCAFf?appbar=false&editor=false&result=false&errorlist=true&theme=bootstrap5" backgroundimage "[Blazor 3D circular chart showing the first ten orders with freight above 300](images/working-with-data/blazor-3d-circular-chart-additional-parameters.webp)" %}
 
 ## Empty points
 
@@ -216,7 +216,7 @@ Use the [Fill](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.C
 {% endhighlight %}
 {% endtabs %}
 
-{% previewsample "" backgroundimage "[Blazor 3D circular chart with a custom fill for empty points](images/working-with-data/blazor-3d-circular-chart-empty-point-fill.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/rtBdsriareOgzVqi?appbar=false&editor=false&result=true&errorlist=false&theme=bootstrap5" backgroundimage "[Blazor 3D circular chart with a custom fill for empty points](images/working-with-data/blazor-3d-circular-chart-empty-point-fill.webp)" %}
 
 ## Refresh the chart
 

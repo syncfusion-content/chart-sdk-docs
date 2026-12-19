@@ -47,7 +47,7 @@ A 3D pie chart shows proportional data as slices that have depth. The [CircularC
 {% endhighlight %}
 {% endtabs %}
 
-{% previewsample "" backgroundimage "[Blazor 3D pie chart of smartphone market share](images/pie-and-donut/blazor-3d-circular-chart-3d-pie-chart.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/LtrHiLMusfrHaxdQ?appbar=false&editor=false&result=true&errorlist=false&theme=bootstrap5" backgroundimage "[Blazor 3D pie chart of smartphone market share](images/pie-and-donut/blazor-3d-circular-chart-3d-pie-chart.webp)" %}
 
 ## Various radius pie chart
 
@@ -84,7 +84,7 @@ To give each slice its own radius, set the [Radius](https://help.syncfusion.com/
 {% endhighlight %}
 {% endtabs %}
 
-{% previewsample "" backgroundimage "[Blazor 3D pie chart with a different radius for each slice](images/pie-and-donut/blazor-3d-circular-chart-various-radius-pie-chart.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/LjBHMhMkgQlYzMFV?appbar=false&editor=false&result=true&errorlist=false&theme=bootstrap5" backgroundimage "[Blazor 3D pie chart with a different radius for each slice](images/pie-and-donut/blazor-3d-circular-chart-various-radius-pie-chart.webp)" %}
 
 ## 3D doughnut chart
 
@@ -120,7 +120,7 @@ To render a 3D doughnut chart, set the [InnerRadius](https://help.syncfusion.com
 {% endhighlight %}
 {% endtabs %}
 
-{% previewsample "" backgroundimage "[Blazor 3D doughnut chart of smartphone market share](images/pie-and-donut/blazor-3d-circular-chart-3d-doughnut-chart.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/LZrHiLskKifZeohm?appbar=false&editor=false&result=true&errorlist=false&theme=bootstrap5" backgroundimage "[Blazor 3D doughnut chart of smartphone market share](images/pie-and-donut/blazor-3d-circular-chart-3d-doughnut-chart.webp)" %}
 
 ## Start and end angle
 
@@ -156,7 +156,7 @@ By default, the series is rendered as a full circle from `0` to `360` degrees. T
 {% endhighlight %}
 {% endtabs %}
 
-{% previewsample "" backgroundimage "[Blazor 3D semi-circular doughnut chart using start and end angles](images/pie-and-donut/blazor-3d-circular-chart-start-and-end-angle.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/BjhniVMaQEdbJXCH?appbar=false&editor=false&result=true&errorlist=false&theme=bootstrap5" backgroundimage "[Blazor 3D semi-circular doughnut chart using start and end angles](images/pie-and-donut/blazor-3d-circular-chart-start-and-end-angle.webp)" %}
 
 ## Point color mapping
 
@@ -193,7 +193,7 @@ The fill color of each slice can be mapped from the data source by using the [Po
 {% endhighlight %}
 {% endtabs %}
 
-{% previewsample "" backgroundimage "[Blazor 3D pie chart with slice colors mapped from the data](images/pie-and-donut/blazor-3d-circular-chart-point-color-mapping.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/LNBRCrWkfcobvGkG?appbar=false&editor=false&result=true&errorlist=false&theme=bootstrap5" backgroundimage "[Blazor 3D pie chart with slice colors mapped from the data](images/pie-and-donut/blazor-3d-circular-chart-point-color-mapping.webp)" %}
 
 ## See also
 
