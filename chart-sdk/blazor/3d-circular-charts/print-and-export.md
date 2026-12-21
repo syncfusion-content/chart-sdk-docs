@@ -72,7 +72,7 @@ The [ExportAsync](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3
 * `fileName`: The name of the exported file, without the extension.
 * [PdfPageOrientation](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Spreadsheet.PdfPageOrientation.html): The page orientation of the exported PDF document, specified by using `PdfPageOrientation`. It applies only to the `ExportType.PDF` format.
 * `allowDownload`: Set this parameter to `true` to show the browser download prompt, or to `false` to get the exported content without downloading it.
-* [Base64](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DExportedEventArgs.html#Syncfusion_Blazor_Chart3D_CircularChart3DExportedEventArgs_Base64): Set this parameter to `true` to get the exported content as a Base64 string, or to `false` to get it as a data URL.
+* `Base64`: Set this parameter to `true` to get the exported content as a Base64 string, or to `false` to get it as a data URL.
 
 N> Add `@using Syncfusion.PdfExport` to use `PdfPageOrientation`.
 
