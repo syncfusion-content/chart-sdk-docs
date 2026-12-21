@@ -832,7 +832,7 @@ N> To select or highlight all series in a group together, set `SelectionMode` an
 
 ```
 
-![Linked Series Legend in Blazor Stacked Column Chart](images/legend/blazor-stacked-column-chart-linked-series-legend.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/VNLdMrrsMXTxxovH?appbar=false&editor=false&result=true&errorlist=false&theme=bootstrap5" backgroundimage "[Linked Series Legend in Blazor Stacked Column Chart](images/legend/blazor-stacked-column-chart-linked-series-legend.webp)" %}
 
 N> Trendline and technical indicator series are excluded from [LegendGroup](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartSeries_LegendGroup) grouping and retain their independent legend behavior.
 
