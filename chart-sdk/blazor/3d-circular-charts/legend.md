@@ -56,7 +56,7 @@ Set the [Visible](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3
 
 ## Position and alignment
 
-The [Position](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DLegendSettings.html#Syncfusion_Blazor_Chart3D_CircularChart3DLegendSettings_Position) property places the legend by using the `LegendPosition` enum. The available values are:
+The [Position](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DLegendSettings.html#Syncfusion_Blazor_Chart3D_CircularChart3DLegendSettings_Position) property places the legend by using the [LegendPosition](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.LegendPosition.html) enum. The available values are:
 
 * `Auto` - Places the legend on the right when the chart width is greater than its height, otherwise at the bottom.
 * `Top`, `Bottom`, `Left`, and `Right` - Places the legend at the specified side of the chart.
@@ -146,7 +146,7 @@ When the legend items do not fit in the available area, the legend is split into
 
 ### Legend title
 
-The [Title](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DLegendSettings.html#Syncfusion_Blazor_Chart3D_CircularChart3DLegendSettings_Title) property adds a title to the legend. The [TitlePosition](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DLegendSettings.html#Syncfusion_Blazor_Chart3D_CircularChart3DLegendSettings_TitlePosition) property places it at the `Top`, `Bottom`, `Right`, or `Left` of the legend by using the `Chart3DLegendTitlePosition` enum. The [MaximumTitleWidth](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DLegendSettings.html#Syncfusion_Blazor_Chart3D_CircularChart3DLegendSettings_MaximumTitleWidth) property restricts the title width in pixels, and the [CircularChart3DLegendTitleStyle](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DLegendTitleStyle.html) component customizes the title font through the `Size`, `Color`, `FontFamily`, `FontWeight`, `FontStyle`, and `Opacity` properties.
+The [Title](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DLegendSettings.html#Syncfusion_Blazor_Chart3D_CircularChart3DLegendSettings_Title) property adds a title to the legend. The [TitlePosition](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DLegendSettings.html#Syncfusion_Blazor_Chart3D_CircularChart3DLegendSettings_TitlePosition) property places it at the `Top`, `Bottom`, `Right`, or `Left` of the legend by using the [Chart3DLegendTitlePosition](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.Chart3DLegendTitlePosition.html) enum. The [MaximumTitleWidth](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DLegendSettings.html#Syncfusion_Blazor_Chart3D_CircularChart3DLegendSettings_MaximumTitleWidth) property restricts the title width in pixels, and the [CircularChart3DLegendTitleStyle](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DLegendTitleStyle.html) component customizes the title font through the `Size`, `Color`, `FontFamily`, `FontWeight`, `FontStyle`, and `Opacity` properties.
 
 {% tabs %}
 {% highlight razor tabtitle="Home.razor" %}
@@ -285,7 +285,7 @@ The [ShapeWidth](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D
 
 ### Legend text wrap
 
-The [TextWrap](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DLegendSettings.html#Syncfusion_Blazor_Chart3D_CircularChart3DLegendSettings_TextWrap) property wraps long legend text, and the [TextOverflow](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DLegendSettings.html#Syncfusion_Blazor_Chart3D_CircularChart3DLegendSettings_TextOverflow) property specifies whether text that still exceeds the available width is shortened by using the `LabelOverflow` enum. The default value is `LabelOverflow.Ellipse`. The available values are:
+The [TextWrap](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DLegendSettings.html#Syncfusion_Blazor_Chart3D_CircularChart3DLegendSettings_TextWrap) property wraps long legend text, and the [TextOverflow](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DLegendSettings.html#Syncfusion_Blazor_Chart3D_CircularChart3DLegendSettings_TextOverflow) property specifies whether text that still exceeds the available width is shortened by using the [LabelOverflow](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.LabelOverflow.html) enum. The default value is `LabelOverflow.Ellipse`. The available values are:
 
 * `Ellipse` - Trims legend text that does not fit and ends it with an ellipsis.
 * `Clip` - Cuts legend text after the last character that fits.

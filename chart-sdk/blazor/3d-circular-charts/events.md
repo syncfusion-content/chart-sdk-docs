@@ -36,7 +36,7 @@ Event Name | Argument Type
 
 ### Loaded
 
-The [Loaded](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.SfCircularChart3D.html#Syncfusion_Blazor_Chart3D_SfCircularChart3D_Loaded) event is raised after the chart completes its initial rendering. The [CircularChart3DLoadedEventArgs](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DLoadedEventArgs.html) provides the `Name` property, which holds the name of the event.
+The [Loaded](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.SfCircularChart3D.html#Syncfusion_Blazor_Chart3D_SfCircularChart3D_Loaded) event is raised after the chart completes its initial rendering. The [CircularChart3DLoadedEventArgs](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DLoadedEventArgs.html) provides the [Name](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DCancelEventArgs.html#Syncfusion_Blazor_Chart3D_CircularChart3DCancelEventArgs_Name) property, which holds the name of the event.
 
 {% tabs %}
 {% highlight razor tabtitle="Home.razor" %}
