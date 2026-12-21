@@ -23,7 +23,7 @@ N> While drill-down is enabled, `SelectionMode` is treated as `None` so point cl
 
 ## Enable drill-down
 
-Set the `Enable` property of `ChartDrillSettings` to `true`, and set [DrillDownField](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartSeries.html#Syncfusion_Blazor_Charts_ChartSeries_DrillDownField) on `ChartSeries` to the property on your data item that returns a [ChartSeriesDescriptor](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartSeriesDescriptor.html). The `ChartSeriesDescriptor` class defines the series configuration for the next drill-down level.
+Set the [Enable](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartDrillSettings.html#Syncfusion_Blazor_Charts_ChartDrillSettings_Enable) property of [ChartDrillSettings](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartDrillSettings.html) to `true`, and set [DrillDownField](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartSeries.html#Syncfusion_Blazor_Charts_ChartSeries_DrillDownField) on `ChartSeries` to the property on your data item that returns a [ChartSeriesDescriptor](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartSeriesDescriptor.html). The `ChartSeriesDescriptor` class defines the series configuration for the next drill-down level.
 
 Users drill down by clicking a data point whose `ChartSeriesDescriptor` has a non-null `DataSource`. Clicking a breadcrumb item drills up to that level, and clicking the root crumb returns to the root data source. Legend clicks and axis-label clicks never trigger a drill. From the keyboard, pressing `Enter` on a point that supports drill-down drills down, and pressing `Enter` or `Space` on a focused breadcrumb crumb drills up to that level.
 
@@ -412,7 +412,7 @@ The following example positions the breadcrumbs at the top center of the chart a
 }
 ```
 
-{% previewsample "https://blazorplayground.syncfusion.com/embed/htLnsBMPZEPRlBTL?appbar=false&editor=false&result=true&errorlist=false&theme=bootstrap5" backgroundimage "[Centered, blue-styled breadcrumb trail above a Blazor column chart](images/drill-down/blazor-chart-breadcrumb-customization.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/hjLRiVVWaYkkXeih?appbar=false&editor=false&result=true&errorlist=false&theme=bootstrap5" backgroundimage "[Centered, blue-styled breadcrumb trail above a Blazor column chart](images/drill-down/blazor-chart-breadcrumb-customization.webp)" %}
 
 ## See also
 
