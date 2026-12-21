@@ -52,7 +52,7 @@ The [DrillUpAsync(int? level)](https://help.syncfusion.com/cr/blazor/Syncfusion.
 | `DrillUpAsync(0)` | Returns to the root level. |
 | `DrillUpAsync(n)` | Returns to level `n`. |
 
-N> Level `0` is the root, and the first drilled level is `1`. [DrillUpAsync](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfChart.html#Syncfusion_Blazor_Charts_SfChart_DrillUpAsync_System_Nullable_System_Int32__) does nothing when drill-down is disabled, the chart is at the root, or `n` is not lower than the current level. [ResetDrillDownLevelAsync](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfChart.html#Syncfusion_Blazor_Charts_SfChart_ResetDrillDownLevelAsync) raises the drill-up events with `ToLevel` set to `0`, and raises no event when the chart is already at the root.
+N> Level `0` is the root, and the first drilled level is `1`. `DrillUpAsync` does nothing when drill-down is disabled, the chart is at the root, or `n` is not lower than the current level. `ResetDrillDownLevelAsync` raises the drill-up events with `ToLevel` set to `0`, and raises no event when the chart is already at the root.
 
 The following example uses Blazor Button components to navigate between drill-down levels programmatically. Click a chart data point to drill down. Click the **Drill Up** button to return to the previous level. Click the **Reset** button to return to the initial chart view.
 

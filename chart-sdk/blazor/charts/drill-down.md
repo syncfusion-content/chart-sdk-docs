@@ -14,7 +14,7 @@ The drill-down feature allows users to click a data point on `SfChart` and repla
 
 N> **Default behavior:**
 >
-> * Drill-down is disabled by default. The default value of [Enable](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartDrillSettings.html#Syncfusion_Blazor_Charts_ChartDrillSettings_Enable) is `false`.
+> * Drill-down is disabled by default. The default value of `Enable` is `false`.
 > * Breadcrumbs are visible by default and appear only while the chart is drilled into a level.
 > * Only data points whose `DrillDownField` returns a `ChartSeriesDescriptor` with a non-null `DataSource` can be drilled.
 > * Clicking a leaf point does not change the current drill level.
