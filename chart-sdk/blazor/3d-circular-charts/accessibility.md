@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Blazor 3D Circular Chart Accessibility | Syncfusion®
-description: Learn about Blazor 3D Circular Chart accessibility: WCAG 2.2 and Section 508 support, ARIA attributes, screen readers, and keyboard shortcuts.
+description: Learn about Blazor 3D Circular Chart accessibility, including WCAG 2.2 and Section 508 support, ARIA attributes, screen readers, and keyboard shortcuts.
 platform: chart-sdk
 control: 3D Circular Chart
 documentation: ug
