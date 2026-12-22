@@ -31,13 +31,19 @@ The following steps explain how to create 3D charts.
 2. Choose Windows > Extensions > Syncfusion controls for UWP XAML.
 3. Add the following namespace in your XAML page:
 
-{% highlight xml %} 
+{% tabs %}
 
-xmlns:Syncfusion="using:Syncfusion.UI.Xaml.Charts"
+{% highlight xaml %}
+
+xmlns:syncfusion="using:Syncfusion.UI.Xaml.Charts"
 
 {% endhighlight %}
 
+{% endtabs %}
+
 4. Initialize the chart represented by the following class, Syncfusion.UI.Xaml.Charts.SfChart3D:
+
+{% tabs %}
 
 {% highlight xaml %}
 
@@ -47,7 +53,11 @@ xmlns:Syncfusion="using:Syncfusion.UI.Xaml.Charts"
 
 {% endhighlight %}
 
+{% endtabs %}
+
 5. Next, declare the [`PrimaryAxis`](https://help.syncfusion.com/cr/uwp/Syncfusion.UI.Xaml.Charts.SfChart3D.html#Syncfusion_UI_Xaml_Charts_SfChart3D_PrimaryAxis) and [`SecondaryAxis`](https://help.syncfusion.com/cr/uwp/Syncfusion.UI.Xaml.Charts.SfChart3D.html#Syncfusion_UI_Xaml_Charts_SfChart3D_SecondaryAxis):
+
+{% tabs %}
 
 {% highlight xaml %}
 
@@ -65,11 +75,15 @@ xmlns:Syncfusion="using:Syncfusion.UI.Xaml.Charts"
 
 {% endhighlight %}
 
+{% endtabs %}
+
 ### Add chart series to chart
 
 To begin with plotting data, choose from a wide variety of graphical representations available in the Chart library (e.g., 3DColumn series, 3D PieSeries). The graph selected will depend on the user's scenario and the nature of the data.
 
-{% highlight xml %}
+{% tabs %}
+
+{% highlight xaml %}
 
 <Syncfusion:SfChart3D x:Name="Chart">
 
@@ -87,9 +101,13 @@ To begin with plotting data, choose from a wide variety of graphical representat
 
 {% endhighlight %}
 
+{% endtabs %}
+
 ### Create a sample data source
 
 Since the above step will produce only an empty column 3D chart, plotting data must be added to the chart. This step illustrates how to create a sample data source. The data source must implement the IEnumerable interface.
+
+{% tabs %}
 
 {% highlight c# %}
 
@@ -148,13 +166,17 @@ public class UsersViewModel
 
 {% endhighlight %}
 
+{% endtabs %}
+
 ### Binding data to ChartSeries
 
 Add the above UsersViewModel to the DataContext of the chart, bind the data source to the [`ItemsSource`](https://help.syncfusion.com/cr/uwp/Syncfusion.UI.Xaml.Charts.ChartSeriesBase.html#Syncfusion_UI_Xaml_Charts_ChartSeriesBase_ItemsSource) property of the 3D column series, and then map the data using [`XBindingPath`](https://help.syncfusion.com/cr/uwp/Syncfusion.UI.Xaml.Charts.ChartSeriesBase.html#Syncfusion_UI_Xaml_Charts_ChartSeriesBase_XBindingPath) and [`YBindingPath`](https://help.syncfusion.com/cr/uwp/Syncfusion.UI.Xaml.Charts.XyDataSeries3D.html#Syncfusion_UI_Xaml_Charts_XyDataSeries3D_YBindingPath) properties.
 
 >Note:- The data source must implement the `IEnumerable` interface. For dynamic updates, use `ObservableCollection<T>`. To reflect property changes in existing items, implement `INotifyPropertyChanged`.
 
-{% highlight xml %}
+{% tabs %}
+
+{% highlight xaml %}
 
 <Page.DataContext>
     <local:UsersViewModel />
@@ -178,6 +200,9 @@ Add the above UsersViewModel to the DataContext of the chart, bind the data sour
 </Syncfusion:SfChart3D>
 
 {% endhighlight %}
+
+{% endtabs %}
+
 The following screenshot illustrates the result of the above code sample:
 
 ![Chart 3D support in UWP](3D-Charts_images/Charts-3D_img1.png)
@@ -376,10 +401,15 @@ The following image illustrates the result of the above code sample:
 
 The following code example illustrates how to enable the dynamic rotation:
 
-{% highlight xml %}
+{% tabs %}
+
+{% highlight xaml %}
 
 <Syncfusion:SfChart3D EnableRotation="True" x:Name="Chart" Height="500" Width="600" />
+
 {% endhighlight %}
+
+{% endtabs %}
 
 ### SegmentSelection
 
@@ -387,7 +417,9 @@ To enable segment selection in a 3D chart, set the [`SegmentSelectionBrush`](htt
 
 The following code example illustrates how to set the selection brush for individual series. For data refer to the Series category in 3D charts.
 
-{% highlight xml %}
+{% tabs %}
+
+{% highlight xaml %}
 
 <Syncfusion:SfChart3D x:Name="Chart" EnableRotation="True" Height="500" Width="600">
 
@@ -408,6 +440,9 @@ The following code example illustrates how to set the selection brush for indivi
 </Syncfusion:SfChart3D>
 
 {% endhighlight %}
+
+{% endtabs %}
+
 The following screenshot illustrates the result of the above code example.
 
 ![Segment selection support in UWP 3D Chart](3D-Charts_images/Charts-3D_img3.png)
@@ -418,7 +453,9 @@ Series selection support is used to highlight the series programmatically or by 
 
 The following code example can be used to set series selection in a [`SfChart3D`](https://help.syncfusion.com/cr/uwp/Syncfusion.UI.Xaml.Charts.SfChart3D.html).
 
-{% highlight xml %}
+{% tabs %}
+
+{% highlight xaml %}
 
 <chart:SfChart3D EnableSeriesSelection="True" SeriesSelectedIndex="0">
 
@@ -455,6 +492,9 @@ The following code example can be used to set series selection in a [`SfChart3D`
 </chart:SfChart3D>
 
 {% endhighlight %}
+
+{% endtabs %}
+
 The following screenshot is an example of a [`SfChart3D`](https://help.syncfusion.com/cr/uwp/Syncfusion.UI.Xaml.Charts.SfChart3D.html) with series selection.
 
 ![Series selection support in UWP 3D Chart](3D-Charts_images/Charts-3D_img4.png)
@@ -465,7 +505,9 @@ This feature allows users to explode a particular segment in a circular series u
 
 The following code example illustrates how to enable dynamic explode for circular series, for data please refer series category in 3D charts.
 
-{% highlight xml %}
+{% tabs %}
+
+{% highlight xaml %}
 
 <Syncfusion:SfChart3D x:Name="Chart" EnableRotation="True" Height="500" Width="600">
 
@@ -488,6 +530,9 @@ The following code example illustrates how to enable dynamic explode for circula
 </Syncfusion:SfChart3D>
 
 {% endhighlight %}
+
+{% endtabs %}
+
 The following image illustrates the result of the above code sample:
 
 ![Dynamic explode support in UWP 3D Chart](3D-Charts_images/Charts-3D_img5.png)
