@@ -47,9 +47,9 @@ xmlns:syncfusion="using:Syncfusion.UI.Xaml.Charts"
 
 {% highlight xaml %}
 
-<Syncfusion:SfChart3D>
+<syncfusion:SfChart3D>
 
-</Syncfusion:SfChart3D>
+</syncfusion:SfChart3D>
 
 {% endhighlight %}
 
@@ -61,17 +61,17 @@ xmlns:syncfusion="using:Syncfusion.UI.Xaml.Charts"
 
 {% highlight xaml %}
 
-<Syncfusion:SfChart3D>
+<syncfusion:SfChart3D>
 
-    <Syncfusion:SfChart3D.PrimaryAxis>
-        <Syncfusion:CategoryAxis3D />
-    </Syncfusion:SfChart3D.PrimaryAxis>
+    <syncfusion:SfChart3D.PrimaryAxis>
+        <syncfusion:CategoryAxis3D />
+    </syncfusion:SfChart3D.PrimaryAxis>
 
-    <Syncfusion:SfChart3D.SecondaryAxis>
-        <Syncfusion:NumericalAxis3D />
-    </Syncfusion:SfChart3D.SecondaryAxis>
+    <syncfusion:SfChart3D.SecondaryAxis>
+        <syncfusion:NumericalAxis3D />
+    </syncfusion:SfChart3D.SecondaryAxis>
 
-</Syncfusion:SfChart3D>
+</syncfusion:SfChart3D>
 
 {% endhighlight %}
 
@@ -85,19 +85,19 @@ To begin with plotting data, choose from a wide variety of graphical representat
 
 {% highlight xaml %}
 
-<Syncfusion:SfChart3D x:Name="Chart">
+<syncfusion:SfChart3D x:Name="Chart">
 
-    <Syncfusion:SfChart3D.PrimaryAxis>
-        <Syncfusion:DateTimeAxis3D />
-    </Syncfusion:SfChart3D.PrimaryAxis>
+    <syncfusion:SfChart3D.PrimaryAxis>
+        <syncfusion:DateTimeAxis3D />
+    </syncfusion:SfChart3D.PrimaryAxis>
 
-    <Syncfusion:SfChart3D.SecondaryAxis>
-        <Syncfusion:NumericalAxis3D />
-    </Syncfusion:SfChart3D.SecondaryAxis>
+    <syncfusion:SfChart3D.SecondaryAxis>
+        <syncfusion:NumericalAxis3D />
+    </syncfusion:SfChart3D.SecondaryAxis>
 
-    <Syncfusion:ColumnSeries3D />
+    <syncfusion:ColumnSeries3D />
 
-</Syncfusion:SfChart3D>
+</syncfusion:SfChart3D>
 
 {% endhighlight %}
 
@@ -182,22 +182,22 @@ Add the above UsersViewModel to the DataContext of the chart, bind the data sour
     <local:UsersViewModel />
 </Page.DataContext>
 
-<Syncfusion:SfChart3D x:Name="Chart" Height="500" Width="500">
+<syncfusion:SfChart3D x:Name="Chart" Height="500" Width="500">
 
-    <Syncfusion:SfChart3D.PrimaryAxis>
-        <Syncfusion:CategoryAxis3D />
-    </Syncfusion:SfChart3D.PrimaryAxis>
+    <syncfusion:SfChart3D.PrimaryAxis>
+        <syncfusion:CategoryAxis3D />
+    </syncfusion:SfChart3D.PrimaryAxis>
 
-    <Syncfusion:SfChart3D.SecondaryAxis>
-        <Syncfusion:NumericalAxis3D />
-    </Syncfusion:SfChart3D.SecondaryAxis>
+    <syncfusion:SfChart3D.SecondaryAxis>
+        <syncfusion:NumericalAxis3D />
+    </syncfusion:SfChart3D.SecondaryAxis>
 
-    <Syncfusion:ColumnSeries3D
+    <syncfusion:ColumnSeries3D
         ItemsSource="{Binding UsersList}"
         XBindingPath="TimeStamp"
         YBindingPath="NoOfUsers" />
 
-</Syncfusion:SfChart3D>
+</syncfusion:SfChart3D>
 
 {% endhighlight %}
 
@@ -309,22 +309,22 @@ The following code can be used to create a simple doughnut series:
     <local:UsersViewModel />
 </Page.DataContext>
 
-<Syncfusion:SfChart3D x:Name="Chart" Height="500" Width="500">
+<syncfusion:SfChart3D x:Name="Chart" Height="500" Width="500">
 
-    <Syncfusion:SfChart3D.PrimaryAxis>
-        <Syncfusion:CategoryAxis3D />
-    </Syncfusion:SfChart3D.PrimaryAxis>
+    <syncfusion:SfChart3D.PrimaryAxis>
+        <syncfusion:CategoryAxis3D />
+    </syncfusion:SfChart3D.PrimaryAxis>
 
-    <Syncfusion:SfChart3D.SecondaryAxis>
-        <Syncfusion:NumericalAxis3D />
-    </Syncfusion:SfChart3D.SecondaryAxis>
+    <syncfusion:SfChart3D.SecondaryAxis>
+        <syncfusion:NumericalAxis3D />
+    </syncfusion:SfChart3D.SecondaryAxis>
 
-    <Syncfusion:DoughnutSeries3D
+    <syncfusion:DoughnutSeries3D
         ItemsSource="{Binding UsersList}"
         XBindingPath="TimeStamp"
         YBindingPath="NoOfUsers" />
 
-</Syncfusion:SfChart3D>
+</syncfusion:SfChart3D>
 
 {% endhighlight %}
 
@@ -405,7 +405,7 @@ The following code example illustrates how to enable the dynamic rotation:
 
 {% highlight xaml %}
 
-<Syncfusion:SfChart3D EnableRotation="True" x:Name="Chart" Height="500" Width="600" />
+<syncfusion:SfChart3D EnableRotation="True" x:Name="Chart" Height="500" Width="600" />
 
 {% endhighlight %}
 
@@ -421,23 +421,23 @@ The following code example illustrates how to set the selection brush for indivi
 
 {% highlight xaml %}
 
-<Syncfusion:SfChart3D x:Name="Chart" EnableRotation="True" Height="500" Width="600">
+<syncfusion:SfChart3D x:Name="Chart" EnableRotation="True" Height="500" Width="600">
 
-    <Syncfusion:SfChart3D.PrimaryAxis>
-        <Syncfusion:CategoryAxis3D />
-    </Syncfusion:SfChart3D.PrimaryAxis>
+    <syncfusion:SfChart3D.PrimaryAxis>
+        <syncfusion:CategoryAxis3D />
+    </syncfusion:SfChart3D.PrimaryAxis>
 
-    <Syncfusion:SfChart3D.SecondaryAxis>
-        <Syncfusion:NumericalAxis3D />
-    </Syncfusion:SfChart3D.SecondaryAxis>
+    <syncfusion:SfChart3D.SecondaryAxis>
+        <syncfusion:NumericalAxis3D />
+    </syncfusion:SfChart3D.SecondaryAxis>
 
-    <Syncfusion:ColumnSeries3D
+    <syncfusion:ColumnSeries3D
         SegmentSelectionBrush="Red"
         ItemsSource="{Binding UsersList}"
         XBindingPath="TimeStamp"
         YBindingPath="NoOfUsers" />
 
-</Syncfusion:SfChart3D>
+</syncfusion:SfChart3D>
 
 {% endhighlight %}
 
@@ -509,25 +509,25 @@ The following code example illustrates how to enable dynamic explode for circula
 
 {% highlight xaml %}
 
-<Syncfusion:SfChart3D x:Name="Chart" EnableRotation="True" Height="500" Width="600">
+<syncfusion:SfChart3D x:Name="Chart" EnableRotation="True" Height="500" Width="600">
 
-    <Syncfusion:SfChart3D.PrimaryAxis>
-        <Syncfusion:CategoryAxis3D />
-    </Syncfusion:SfChart3D.PrimaryAxis>
+    <syncfusion:SfChart3D.PrimaryAxis>
+        <syncfusion:CategoryAxis3D />
+    </syncfusion:SfChart3D.PrimaryAxis>
 
-    <Syncfusion:SfChart3D.SecondaryAxis>
-        <Syncfusion:NumericalAxis3D />
-    </Syncfusion:SfChart3D.SecondaryAxis>
+    <syncfusion:SfChart3D.SecondaryAxis>
+        <syncfusion:NumericalAxis3D />
+    </syncfusion:SfChart3D.SecondaryAxis>
 
-    <Syncfusion:PieSeries3D
+    <syncfusion:PieSeries3D
         ExplodeOnMouseClick="True"
         ItemsSource="{Binding UsersList}"
         XBindingPath="TimeStamp"
         YBindingPath="NoOfUsers">
 
-    </Syncfusion:PieSeries3D>
+    </syncfusion:PieSeries3D>
 
-</Syncfusion:SfChart3D>
+</syncfusion:SfChart3D>
 
 {% endhighlight %}
 
