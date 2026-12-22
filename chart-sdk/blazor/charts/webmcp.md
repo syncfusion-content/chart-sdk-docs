@@ -179,7 +179,7 @@ N> A misconfiguration in `ChartWebMcpTool` is logged and skipped instead of thro
 
 ### Step 4: Monitor and control tool execution
 
-Bind `ChartEvents.OnWebMcpExecute` to a host handler to audit, cancel, or reshape a WebMCP write-tool call before it runs. The dispatcher raises this event before the confirmation dialog, so the host can audit, veto, or customize the response before the user is prompted. The event fires for every write tool that reaches the dispatcher, including built-in tools that are not registered through `ChartWebMcpTool`, so a single binding defends against any built-in write tool. Read-only tools, such as `getInfo` and `getSeriesData`, do not raise this event.
+Bind `ChartEvents.OnWebMcpExecute` to a host handler to audit, cancel, or reshape a WebMCP write-tool call before it runs. The dispatcher raises this event before the confirmation dialog, so the host can audit, veto, or customize the response before the user is prompted. The event fires for every write tool that reaches the dispatcher, including built-in tools that are not registered through `ChartWebMcpTool`, so a single binding defends against any built-in write tool.
 
 The event argument `ChartWebMcpExecuteEventArgs` exposes the following members:
 
