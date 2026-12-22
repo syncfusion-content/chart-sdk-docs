@@ -72,7 +72,7 @@ WebMCP integrates into Syncfusion Blazor Chart applications once the chart is co
 
 Set `EnableWebMcp` to `true` on the `SfChart` component to opt in. The chart creates its WebMCP adapter and registers the catalog with the browser on first render. WebMCP is disabled by default and must be opted into explicitly.
 
-N> WebMCP support requires `Syncfusion.Blazor.Charts` **35.1.41 or later**. Earlier 35.1.x packages do not expose `EnableWebMcp`, `ChartWebMcpSettings`, `ChartWebMcpTool`, or `ChartEvents.OnWebMcpExecute`.
+N> WebMCP support requires `Syncfusion.Blazor.Charts` **35.1.41 or later**. Earlier 35.1.x packages do not expose `EnableWebMcp`, `ChartWebMcpSettings`, `ChartWebMcpTool`, or `ChartEvents.OnWebMcpExecute`. The tool names in this guide (such as `getInfo`, `addSeries`, and `export`) apply to **35.2.17 or later**. Versions 35.1.41 through 35.2.15 use the earlier tool names and include `updateChartProperties`, which was removed in 35.2.17.
 
 ```cshtml
 
