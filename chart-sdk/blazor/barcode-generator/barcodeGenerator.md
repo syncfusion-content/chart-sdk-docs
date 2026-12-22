@@ -19,6 +19,9 @@ The Code 39 character set includes digits 0-9, uppercase letters A–Z, and the 
 <SfBarcodeGenerator Width="200px" Height="150px" Type="@BarcodeType.Code39" Value="SYNCFUSION"></SfBarcodeGenerator>
 
 ```
+
+A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Barcode/BarcodeSamples/BarcodeSamples.Client/Pages/BarcodeGenerator/Code39.razor)
+
 {% previewsample "https://blazorplayground.syncfusion.com/embed/LNhHNdWipDssBiZh?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Code39 in Blazor Barcode](images/blazor-code39-barcode.webp)" %}
 
 ## Code39 Extended
@@ -31,6 +34,9 @@ Code 39 Extended is an enhanced version of Code 39 that supports ASCII character
 <SfBarcodeGenerator Width="200px" Height="150px" Type="@BarcodeType.Code39Extension" Value="SYNCFUSION"></SfBarcodeGenerator>
 
 ```
+
+A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Barcode/BarcodeSamples/BarcodeSamples.Client/Pages/BarcodeGenerator/Code39Extended.razor)
+
 {% previewsample "https://blazorplayground.syncfusion.com/embed/BjLdtnWspXWJDpdW?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Code39 Extended in Blazor Barcode](images/blazor-code39-extended-barcode.webp)" %}
 
 ## Code 11
@@ -43,6 +49,9 @@ Code 11 is used primarily for labeling telecommunications equipment. The charact
 <SfBarcodeGenerator Width="200px" Height="150px" Type="@BarcodeType.Code11" Value="112"></SfBarcodeGenerator>
 
 ```
+
+A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Barcode/BarcodeSamples/BarcodeSamples.Client/Pages/BarcodeGenerator/Code11.razor)
+
 {% previewsample "https://blazorplayground.syncfusion.com/embed/rjBdXxsWfDAGVdTj?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Code11 in Blazor Barcode](images/blazor-code11-barcode.webp)" %}
 
 ## Codabar
@@ -59,6 +68,9 @@ The characters A, B, C, and D serve as start and stop characters. Codabar is use
 <SfBarcodeGenerator Width="200px" Height="150px" Type="@BarcodeType.Codabar" Value="123456789"></SfBarcodeGenerator>
 
 ```
+
+A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Barcode/BarcodeSamples/BarcodeSamples.Client/Pages/BarcodeGenerator/CodaBar.razor)
+
 {% previewsample "https://blazorplayground.syncfusion.com/embed/hthxtHWWTjTAClSC?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Codabar in Blazor Barcode](images/blazor-codebar-barcode.webp)" %}
 
 ## Code 32
@@ -77,6 +89,9 @@ The value to be encoded must be 8 digits Pharmacode (prefix it with ‘0’ if n
 <SfBarcodeGenerator Width="200px" Height="150px" Type="@BarcodeType.Code32" Value="01234567"></SfBarcodeGenerator>
 
 ```
+
+A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Barcode/BarcodeSamples/BarcodeSamples.Client/Pages/BarcodeGenerator/Code32.razor)
+
 {% previewsample "https://blazorplayground.syncfusion.com/embed/BjLnDHiMfZIWwdlF?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Code32 in Blazor Barcode](images/blazor-code32-barcode.webp)" %}
 
 ## Code 93
@@ -89,6 +104,9 @@ Code 93 is designed to complement and improve Code 39. It represents the entire 
 <SfBarcodeGenerator Width="200px" Height="150px" Type="@BarcodeType.Code93" Value="01234567"></SfBarcodeGenerator>
 
 ```
+
+A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Barcode/BarcodeSamples/BarcodeSamples.Client/Pages/BarcodeGenerator/Code93.razor)
+
 {% previewsample "https://blazorplayground.syncfusion.com/embed/VjVRjnCipDSRBRSl?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Code 93 in Blazor Barcode](images/blazor-code93-barcode.webp)" %}
 
 ## Code 93 Extended
@@ -115,6 +133,9 @@ The last seven characters of Code Sets A and B (character values 96-102) and the
 <SfBarcodeGenerator Width="200px" Height="150px" Type="@BarcodeType.Code128" Value="SYNCFUSION"></SfBarcodeGenerator>
 
 ```
+
+A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Barcode/BarcodeSamples/BarcodeSamples.Client/Pages/BarcodeGenerator/Code128.razor)
+
 {% previewsample "https://blazorplayground.syncfusion.com/embed/LjhxDxCiftSEKWfu?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Code 128 Special Characters in Blazor Barcode](images/blazor-code128-barcode.webp)" %}
 
 ## EAN-8
@@ -126,6 +147,9 @@ EAN-8 is a linear barcode symbology used to encode 8-digit Global Trade Item Num
 
 <SfBarcodeGenerator Width="200px" Height="150px" Type="@BarcodeType.Ean8" Value="11223344"></SfBarcodeGenerator>
 ```
+
+A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Barcode/BarcodeSamples/BarcodeSamples.Client/Pages/BarcodeGenerator/Ean8.razor)
+
 {% previewsample "https://blazorplayground.syncfusion.com/embed/LDhHXYhUzUQOsdqG?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[EAN-8 in Blazor Barcode](images/EAN8.png)" %}
 
 ## EAN-13
@@ -137,6 +161,9 @@ EAN-13 is a widely used barcode symbology for retail product identification. It 
 
 <SfBarcodeGenerator Width="200px" Height="150px" Type="@BarcodeType.Ean13" Value="012345678901"></SfBarcodeGenerator>
 ```
+
+A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Barcode/BarcodeSamples/BarcodeSamples.Client/Pages/BarcodeGenerator/Ean13.razor)
+
 {% previewsample "https://blazorplayground.syncfusion.com/embed/rZrnNuLqfActqkjn?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[EAN-13 in Blazor Barcode](images/EAN13.png)" %}
 
 ## UPC-A
@@ -150,6 +177,9 @@ The [EnableCheckSum](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Bar
 
 <SfBarcodeGenerator Width="200px" Height="150px" Type="@BarcodeType.UpcA" Value="01234567890" EnableCheckSum="true"></SfBarcodeGenerator>
 ```
+
+A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Barcode/BarcodeSamples/BarcodeSamples.Client/Pages/BarcodeGenerator/UpcA.razor)
+
 {% previewsample "https://blazorplayground.syncfusion.com/embed/VNBdDahgpAHhmIHc?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[UPC-A in Blazor Barcode](images/UPCA.png)" %}
 
 ## UPC-E
@@ -161,6 +191,9 @@ UPC-E (Universal Product Code - Version E) is a compressed representation of the
 
 <SfBarcodeGenerator Width="200px" Height="150px" Type="@BarcodeType.UpcE" Value="123456"></SfBarcodeGenerator>
 ```
+
+A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Barcode/BarcodeSamples/BarcodeSamples.Client/Pages/BarcodeGenerator/UpcE.razor)
+
 {% previewsample "https://blazorplayground.syncfusion.com/embed/LZrnZEhAfgePrVuU?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[UPC-E in Blazor Barcode](images/UPCE.png)" %}
 
 ## Barcode Customizations
@@ -181,6 +214,9 @@ The [ForeColor](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeG
 <SfBarcodeGenerator Width="200px" Height="150px" Type="@BarcodeType.Code128" ForeColor="red" Value="SYNCFUSION"></SfBarcodeGenerator>
 
 ```
+
+A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Barcode/BarcodeSamples/BarcodeSamples.Client/Pages/BarcodeGenerator/CustomBarcodeColor.razor)
+
 {% previewsample "https://blazorplayground.syncfusion.com/embed/BDVHZxsWfNdKfmdh?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Customizing Blazor Barcode Color](images/blazor-barcode-color-customization.webp)" %}
 
 #### Background Color
@@ -193,6 +229,9 @@ The [BackgroundColor](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Ba
 <SfBarcodeGenerator Width="200px" Height="150px" Type="@BarcodeType.Code128" BackgroundColor="lightyellow" ForeColor="darkblue" Value="SYNCFUSION"></SfBarcodeGenerator>
 
 ```
+
+A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Barcode/BarcodeSamples/BarcodeSamples.Client/Pages/BarcodeGenerator/CustomBarcodeBackgroundColor.razor)
+
 {% previewsample "https://blazorplayground.syncfusion.com/embed/BXrRWtjQLpaGfNAq?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 ### Barcode Dimension Customization
@@ -205,6 +244,9 @@ The dimensions of the barcode can be adjusted using the [Height](https://help.sy
 <SfBarcodeGenerator Width="300px" Height="300px" Type="@BarcodeType.Code128" Value="SYNCFUSION"></SfBarcodeGenerator>
 
 ```
+
+A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Barcode/BarcodeSamples/BarcodeSamples.Client/Pages/BarcodeGenerator/CustomBarcodeDimension.razor)
+
 {% previewsample "https://blazorplayground.syncfusion.com/embed/htBHDRsCpZxREHGZ?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Customizing Blazor Barcode Dimension](images/blazor-barcode-dimension-customization.webp)" %}
 
 ### Margin Customization
@@ -228,6 +270,9 @@ All properties accept double values representing pixels.
 </SfBarcodeGenerator>
 
 ```
+
+A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Barcode/BarcodeSamples/BarcodeSamples.Client/Pages/BarcodeGenerator/CustomBarcodeMargin.razor)
+
 {% previewsample "https://blazorplayground.syncfusion.com/embed/rthHMZtGhSXxxSKp?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 ### Display Text Customization
@@ -246,6 +291,9 @@ The [Text](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGenera
 </SfBarcodeGenerator>
 
 ```
+
+A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Barcode/BarcodeSamples/BarcodeSamples.Client/Pages/BarcodeGenerator/CustomText.razor)
+
 {% previewsample "https://blazorplayground.syncfusion.com/embed/LtBdNnMCfsVnhoWO?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Customizing the Text in Blazor Barcode](images/blazor-barcode-text-customization.webp)" %}
 
 #### Font Configuration
@@ -260,6 +308,9 @@ The [Font](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGenera
 </SfBarcodeGenerator>
 
 ```
+
+A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Barcode/BarcodeSamples/BarcodeSamples.Client/Pages/BarcodeGenerator/CustomBarcodeFontConfiguration.razor)
+
 {% previewsample "https://blazorplayground.syncfusion.com/embed/LtLdiNtcVSCNGCBm?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 #### Text Size
@@ -274,6 +325,9 @@ The [Size](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGenera
 </SfBarcodeGenerator>
 
 ```
+
+A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Barcode/BarcodeSamples/BarcodeSamples.Client/Pages/BarcodeGenerator/CustomBarcodeTextSize.razor)
+
 {% previewsample "https://blazorplayground.syncfusion.com/embed/LtLdiNtcVSCNGCBm?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 #### Text Alignment
@@ -288,6 +342,9 @@ The [Alignment](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeG
 </SfBarcodeGenerator>
 
 ```
+
+A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Barcode/BarcodeSamples/BarcodeSamples.Client/Pages/BarcodeGenerator/CustomBarcodeTextAlignment.razor)
+
 {% previewsample "https://blazorplayground.syncfusion.com/embed/BDhdCZtmBSYNXHpn?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 #### Text Position
@@ -302,6 +359,9 @@ The [Position](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGe
 </SfBarcodeGenerator>
 
 ```
+
+A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Barcode/BarcodeSamples/BarcodeSamples.Client/Pages/BarcodeGenerator/CustomBarcodeTextPosition.razor)
+
 {% previewsample "https://blazorplayground.syncfusion.com/embed/BjVnMZjGrIOALSVn?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 #### Text Visibility
@@ -316,6 +376,9 @@ The [Visibility](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Barcode
 </SfBarcodeGenerator>
 
 ```
+
+A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Barcode/BarcodeSamples/BarcodeSamples.Client/Pages/BarcodeGenerator/CustomBarcodeTextVisibility.razor)
+
 {% previewsample "https://blazorplayground.syncfusion.com/embed/VtLRijZGVouyprpd?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 #### Text Margin
@@ -339,6 +402,9 @@ The [Margin](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGene
 </SfBarcodeGenerator>
 
 ```
+
+A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Barcode/BarcodeSamples/BarcodeSamples.Client/Pages/BarcodeGenerator/CustomBarcodeTextMargin.razor)
+
 {% previewsample "https://blazorplayground.syncfusion.com/embed/rthRWtDcrIuwbLGS?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 ## Dynamic Property Updates
@@ -409,6 +475,9 @@ The following example demonstrates how to dynamically update barcode properties.
     private string DisplayTextValue = "Product Code";
 }
 ```
+
+A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Barcode/BarcodeSamples/BarcodeSamples.Client/Pages/BarcodeGenerator/UpdateBarcodeProperties.razor)
+
 {% previewsample "https://blazorplayground.syncfusion.com/embed/rDrnsZjcLxKlMPFq?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 ### Change Barcode Type Dynamically
@@ -461,6 +530,9 @@ The following example demonstrates how to dynamically switch between supported b
     }
 }
 ```
+
+A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Barcode/BarcodeSamples/BarcodeSamples.Client/Pages/BarcodeGenerator/ChangeBarcodeType.razor)
+
 {% previewsample "https://blazorplayground.syncfusion.com/embed/htLRCtjcBnxRShbV?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 ## Data Validation and Error Detection
@@ -479,6 +551,9 @@ When enabled, the barcode will include a check digit that helps verify the barco
                     Value="SYNCFUSION">
 </SfBarcodeGenerator>
 ```
+
+A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Barcode/BarcodeSamples/BarcodeSamples.Client/Pages/BarcodeGenerator/BarcodeEnableCheckSum.razor)
+
 {% previewsample "https://blazorplayground.syncfusion.com/embed/VtrHXxMspWUHuUcT?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 ## Event
@@ -496,6 +571,9 @@ When enabled, the barcode will include a check digit that helps verify the barco
     }
 }
 ```
+
+A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Barcode/BarcodeSamples/BarcodeSamples.Client/Pages/BarcodeGenerator/Event.razor)
+
 {% previewsample "https://blazorplayground.syncfusion.com/embed/BXLHZniCTMfPFDvD?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 ## See also
