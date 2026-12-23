@@ -28,7 +28,7 @@ DotCode is a two-dimensional (2D) barcode designed for high-density data encodin
 <SfDotCodeGenerator Width="300" Height="250" Value="Product Serialization"></SfDotCodeGenerator>
 ```
 
-{% previewsample "https://blazorplayground.syncfusion.com/embed/rDVRCjtcLwKCujkf?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Dot Code Generator in Blazor Barcode](images/DotCodeBarcode.png)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/rDrRWLLKyXfeDWlE?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Dot Code Generator in Blazor Barcode](images/DotCodeBarcode.png)" %}
 
 >**Note:** DotCode supports encoding numeric, alphanumeric, and supported special characters. The component automatically determines the appropriate encoding based on the provided input.
 
@@ -44,7 +44,7 @@ To enable GS1 encoding, use the [EnableGS1](https://help.syncfusion.com/cr/blazo
 <SfDotCodeGenerator Width="350" Height="250" Value="(01)12345678901231" EnableGS1="true"></SfDotCodeGenerator>
 ```
 
-{% previewsample "https://blazorplayground.syncfusion.com/embed/hjLnCNXQBGqHrNxT?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Dot Code Generator in Blazor Barcode](images/GS1-DotCode.png)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/hNLxWBrqrdBCSVmd?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Dot Code Generator in Blazor Barcode](images/GS1-DotCode.png)" %}
 
 **Common GS1 Application Identifiers:**
 
@@ -82,7 +82,7 @@ The DotCode Generator validates input data before generating the barcode. If the
     }
 }
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/BDBHstNwVGUuwuYM?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/rXrHirhKuIrlMAOV?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 ## DotCode Customizations
 
@@ -102,7 +102,7 @@ The [ForeColor](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeG
 <SfDotCodeGenerator Width="250" Height="200" ForeColor="red" Value="SYNCFUSION"></SfDotCodeGenerator>
 
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/VZVnMNjcVmfvAAwH?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/BjrdChBAFymBqMYt?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 #### Background Color
 
@@ -114,7 +114,7 @@ The [BackgroundColor](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Ba
 <SfDotCodeGenerator Width="250" Height="200" BackgroundColor="lightyellow" ForeColor="darkblue" Value="SYNCFUSION"></SfDotCodeGenerator>
 
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/rjrdCtNQhQSDrqHL?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/LZBRihBKVNLhpjjZ?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 ### DotCode Dimension Customization
 
@@ -126,7 +126,7 @@ The dimensions of the barcode can be adjusted using the [Height](https://help.sy
 <SfDotCodeGenerator Width="300px" Height="250px" Value="SYNCFUSION"></SfDotCodeGenerator>
 
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/BtVRMXjQVwehASji?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/BjLRMLLqtDlpkCZb?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 ### Margin Customization
 
@@ -149,7 +149,7 @@ All properties accept double values representing pixels.
 </SfDotCodeGenerator>
 
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/hZVxMjjchmeJttVd?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/rjVdsBBAipgFxHhM?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 ### Display Text Customization
 
@@ -167,7 +167,7 @@ The [Text](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGenera
 </SfDotCodeGenerator>
 
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/LjhRWXDmLmoSRvYv?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/rZVnMBBKIXtifbYX?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 #### Font Configuration
 
@@ -181,7 +181,7 @@ The [FontFamily](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Barcode
 </SfDotCodeGenerator>
 
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/LZhxstNGLwIPJsQC?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/rNLnsLhgtCMJyfgb?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 The [FontSize](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGenerator.DotCodeDisplayText.html#Syncfusion_Blazor_BarcodeGenerator_DotCodeDisplayText_FontSize) property specifies the size of the display text. By default, it is set to `20` pixels.
 
@@ -193,7 +193,7 @@ The [FontSize](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGe
 </SfDotCodeGenerator>
 
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/htBRsZNwLQxNCDra?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/LXBRChBAgnTBVIsR?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 #### Text Alignment
 
@@ -207,7 +207,7 @@ The [Alignment](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeG
 </SfDotCodeGenerator>
 
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/LNBniXDQBwRMdsdA?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/hXhRsVVUviyYmGgm?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 #### Text Position
 
@@ -221,7 +221,7 @@ The [Position](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGe
 </SfDotCodeGenerator>
 
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/VtVdMZjmrQxqKyIU?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/VNBnMBVqnKNCXRZv?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 #### Text Visibility
 
@@ -235,7 +235,7 @@ The [Visibility](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Barcode
 </SfDotCodeGenerator>
 
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/LtBxCtZmLQnIiUrJ?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/hXVdshVKFNWWQyLa?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 #### Text Margin
 
@@ -258,7 +258,7 @@ The [Margin](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGene
 </SfDotCodeGenerator>
 
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/LXLdMDjwVwndQpFO?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/VjLxMLBqEjZmyqQS?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 ## Dynamic Property Updates
 
@@ -327,4 +327,4 @@ Here is an example showing how to dynamically update DotCode properties using Bl
     private string DisplayTextValue = "High-Density Code";
 }
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/LNrHCDjwBcxvyBPc?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/BtVHWhBAvWFyEBbm?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
