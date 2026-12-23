@@ -19,7 +19,7 @@ The Code 39 character set includes digits 0-9, uppercase letters A–Z, and the 
 <SfBarcodeGenerator Width="200px" Height="150px" Type="@BarcodeType.Code39" Value="SYNCFUSION"></SfBarcodeGenerator>
 
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/LNhHNdWipDssBiZh?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Code39 in Blazor Barcode](images/blazor-code39-barcode.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/hDVxCrrUzxyuEGel?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Code39 in Blazor Barcode](images/blazor-code39-barcode.webp)" %}
 
 ## Code39 Extended
 

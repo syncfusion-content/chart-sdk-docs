@@ -19,7 +19,7 @@ The [Blazor QR Code](https://www.syncfusion.com/blazor-components/blazor-barcode
 <SfQRCodeGenerator Width="200px" Height="150px" Value="Syncfusion"></SfQRCodeGenerator>
 
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/BXLdtnWszsIxjDVB?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[QR Code in Blazor Barcode Component](images/blazor-barcode-with-qrcode.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/BNBRsBVKKyLWSYwT?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[QR Code in Blazor Barcode Component](images/blazor-barcode-with-qrcode.webp)" %}
 
 ## QR code with logo
 
@@ -45,7 +45,7 @@ The following code example demonstrates how to generate a QR barcode with a logo
     <QRCodeLogo ImageSource="https://cdn.syncfusion.com/content/images/Contact-us/primary_logo.svg"></QRCodeLogo>
 </SfQRCodeGenerator>
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/LDrRsZDmgSIPRolY?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/rXrHiBVgKnmYMMTs?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 ![QR barcode with logo in Blazor Barcode](images/blazor-barcode-qrcode-with-logo.webp)
 
@@ -62,7 +62,7 @@ The size of the logo can be changed using the [Height](https://help.syncfusion.c
     <QRCodeLogo Width="30" Height="30" ImageSource="https://cdn.syncfusion.com/content/images/Contact-us/primary_logo.svg"></QRCodeLogo>
 </SfQRCodeGenerator>
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/VNrdZRWCJiuTkJsk?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/BtrHWVBUhXydfbkb?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 >**Note:** The default value is one-third of the QR code size.
 
@@ -83,7 +83,7 @@ Use the [EnableGS1](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Barc
 </SfQRCodeGenerator>
 ```
 
-{% previewsample "https://blazorplayground.syncfusion.com/embed/htVxiXtmgTmUrrlQ?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[GS1 QR Code](images/Gs1-QrCode.png)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/hDhRWrLgVfixTdvG?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[GS1 QR Code](images/Gs1-QrCode.png)" %}
 
 ### GS1 QR Code with Error Correction
 
@@ -100,7 +100,7 @@ Combining GS1 encoding with error correction levels:
     <QRCodeGeneratorDisplayText Text="Product Code" Visibility="true" Alignment="Alignment.Center" />
 </SfQRCodeGenerator>
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/hZrnsjDQKpFReBfX?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/VXVHMLrqzQBnWbXt?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 This configuration provides robust scanning even with partial damage to the QR code.
 
@@ -122,7 +122,7 @@ The [ForeColor](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeG
 <SfQRCodeGenerator Width="200px" Height="150px" ForeColor="red" Value="Syncfusion"></SfQRCodeGenerator>
 
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/BtrdNRCCJWxjtKTQ?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Customizing QR Code Color in Blazor Barcode](images/blazor-barcode-qrcode-color-customization.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/LDrRMLhUmdzebDBD?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Customizing QR Code Color in Blazor Barcode](images/blazor-barcode-qrcode-color-customization.webp)" %}
 
 #### Background Color
 
@@ -134,7 +134,7 @@ The [BackgroundColor](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Ba
 <SfQRCodeGenerator Width="200px" Height="150px" BackgroundColor="lightyellow" ForeColor="darkblue" Value="Syncfusion"></SfQRCodeGenerator>
 
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/VtVnsXDmgKIgCWmK?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/rthxCrrgOhquQSlg?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 ### QR Code Dimension Customization
 
@@ -146,7 +146,7 @@ The dimensions of the QR code can be adjusted using the [Height](https://help.sy
 <SfQRCodeGenerator Width="250px" Height="250px" Value="Syncfusion"></SfQRCodeGenerator>
 
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/BNLHtRsCzsdglVtt?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/VNhHCrBAAuKseHVY?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 ### Version and Error Correction Configuration
 
@@ -165,7 +165,7 @@ The [Version](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGen
                    Value="This QR code can recover from significant damage"></SfQRCodeGenerator>
 
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/LXrdsjNwgUHLTnvw?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/VjhnsLhqYWBNMRcI?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 ### Margin Customization
 
@@ -188,7 +188,7 @@ All properties accept double values representing pixels.
 </SfQRCodeGenerator>
 
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/VZVHWjjwUJDwNWUM?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/hZrnsBVKxFTvKtlC?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 ### Display Text Customization
 
@@ -206,7 +206,7 @@ The [Text](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGenera
 </SfQRCodeGenerator>
 
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/hjLnMXXQgzLjwwgB?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Customizing the Text for QR Code in Blazor Barcode](images/blazor-barcode-qrcode-text-customization.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/VjBHCrBgIqjMuadx?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Customizing the Text for QR Code in Blazor Barcode](images/blazor-barcode-qrcode-text-customization.webp)" %}
 
 #### Font Configuration
 
@@ -220,7 +220,7 @@ The [Font](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGenera
 </SfQRCodeGenerator>
 
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/hZVHiNDQgThUurwz?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/rZVHWLhUnjHnOEpl?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 #### Text Size
 
@@ -234,7 +234,7 @@ The [Size](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGenera
 </SfQRCodeGenerator>
 
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/BjhnWDXwUJrntlGQ?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/hDrRMhBANzTeGVdU?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 #### Text Position
 
@@ -248,7 +248,7 @@ The [Position](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGe
 </SfQRCodeGenerator>
 
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/VjhxMjNcAzJtCdjm?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/VthniBhKeYYTZqLb?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 #### Text Visibility
 
@@ -262,7 +262,7 @@ The [Visibility](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Barcode
 </SfQRCodeGenerator>
 
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/VNrRCjXmKzJhRCWE?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/LDBxiBLUYHKAQhTC?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 #### Text Margin
 
@@ -285,7 +285,7 @@ The [Margin](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGene
 </SfQRCodeGenerator>
 
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/LZVnCNXcqJfpGdbF?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/VjLRMLVqmJtIbFzV?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 ## Error Correction Level
 
@@ -309,7 +309,7 @@ The QR Barcode employs error correction to generate a series of error correction
 <!-- High error correction - larger but very robust -->
 <SfQRCodeGenerator Width="200px" Height="200px" ErrorCorrectionLevel="ErrorCorrectionLevel.High" Value="https://www.syncfusion.com"></SfQRCodeGenerator>
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/BXrRMttmUzujqKWH?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/LDVRMVVKBjzJuRPT?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 Choose higher error correction levels for environments where the QR code may be damaged, printed on uneven surfaces, or scanned from difficult angles.
 
@@ -318,7 +318,7 @@ Choose higher error correction levels for environments where the QR code may be 
     <QRCodeGeneratorDisplayText Visibility="false"></QRCodeGeneratorDisplayText>
 </SfQRCodeGenerator>
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/LZrRWNjGqJkTXPiB?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/hZVnsVVAErILmsiz?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 ## Dynamic Property Updates
 
@@ -391,7 +391,7 @@ Here is an example showing how to dynamically update QR code properties using Bl
     private List<ErrorCorrectionLevel> ErrorCorrectionLevels = new() { ErrorCorrectionLevel.Low, ErrorCorrectionLevel.Medium, ErrorCorrectionLevel.Quartile, ErrorCorrectionLevel.High };
 }
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/LDBniXNmgJoxPHxQ?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/hjBdWLhKnMFTTfDa?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 ## Event
 
