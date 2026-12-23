@@ -70,7 +70,7 @@ The Sunburst Chart can be scaled to fit its container. As shown in the example b
 
 ```
 
-![Blazor Sunburst Chart sized to fit a CSS container](images/dimensions/sunburst-chart-size-for-container.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/VtrdMBhsAlpxjvTm?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Sunburst Chart sized to fit a CSS container](images/dimensions/sunburst-chart-size-for-container.webp)" %}
 
 ## Size for chart
 
@@ -126,7 +126,7 @@ Set the [Width](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.S
 
 ```
 
-![Blazor Sunburst Chart sized in pixel values](images/dimensions/sunburst-chart-size-in-pixel.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/LNLRChLWXiMysIPj?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Sunburst Chart sized in pixel values](images/dimensions/sunburst-chart-size-in-pixel.webp)" %}
 
 ### In percentage values
 
@@ -178,7 +178,7 @@ By setting the [Width](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.C
 
 ```
 
-![Blazor Sunburst Chart sized in percentage values](images/dimensions/sunburst-chart-size-in-percentage.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/LDhniLrsIksLTnnD?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Sunburst Chart sized in percentage values](images/dimensions/sunburst-chart-size-in-percentage.webp)" %}
 
 ## See also
 
