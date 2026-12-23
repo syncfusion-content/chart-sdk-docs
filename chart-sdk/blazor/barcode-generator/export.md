@@ -28,7 +28,7 @@ documentation: ug
 }
 
  ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/BZLHXnMsTBUxakMy?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/BZBHWVLAtcGKiOQK?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 ### ExportAsBaseImage
 
@@ -46,14 +46,14 @@ Barcode provides support to export as an image in the specified image type and r
 {
     SfQRCodeGenerator QRcode;
 
-    private async void OnExport()
+    private void OnExport()
     {
-        await QRcode.ExportAsBase64Image(BarcodeExportType.JPG);
+        QRcode.ExportAsBase64Image(BarcodeExportType.JPG);
     }
 }
 
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/BZVxZnMCphJlUjJS?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/VDVHWVLUQHuPfKrh?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 N> Format specifies the image type of the exported file. The following export formats are supported:
 <br/>* JPG.
