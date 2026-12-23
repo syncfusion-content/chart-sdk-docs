@@ -103,7 +103,7 @@ N> WebMCP support requires `Syncfusion.Blazor.Charts` **35.1.41 or later**. Earl
 
 ```
 
-N> When WebMCP is enabled, read-only catalog tools (such as `inspectChart`, `getSeriesData`, and `getChartAxes`) return chart data to the calling agent. Enable WebMCP only when that data exposure is acceptable for your application.
+N> When WebMCP is enabled, read-only catalog tools (such as `getInfo`, `getSeriesData`, and `getAxes`) return chart data to the calling agent. Enable WebMCP only when that data exposure is acceptable for your application.
 
 ### Step 2: Register chart tools
 
@@ -144,8 +144,8 @@ Each entry supports the following customizations:
 <SfChart ID="sales" Title="Monthly Sales" EnableWebMcp="true">
     <ChartWebMcpSettings Name="SalesChart">
         <ChartWebMcpTools>
-            <ChartWebMcpTool Command="@ChartWebMcpToolCommand.PrintChart" Enabled="false" />
-            <ChartWebMcpTool Command="@ChartWebMcpToolCommand.InspectChart" Name="inspectSalesChart" Description="Return the current chart configuration." />
+            <ChartWebMcpTool Command="@ChartWebMcpToolCommand.Print" Enabled="false" />
+            <ChartWebMcpTool Command="@ChartWebMcpToolCommand.GetInfo" Name="getSalesChartInfo" Description="Return the current chart configuration." />
             <ChartWebMcpTool Command="@ChartWebMcpToolCommand.Custom" Name="getPeakMonth" Description="Returns the month with the highest sales value." InputSchema="@PeakMonthSchema" />
         </ChartWebMcpTools>
     </ChartWebMcpSettings>
@@ -179,7 +179,7 @@ N> A misconfiguration in `ChartWebMcpTool` is logged and skipped instead of thro
 
 ### Step 4: Monitor and control tool execution
 
-Bind `ChartEvents.OnWebMcpExecute` to a host handler to audit, cancel, or reshape any WebMCP tool call before it runs. The dispatcher raises this event before the confirmation dialog, so the host can audit, veto, or customize the response before the user is prompted. The event fires for every write tool that reaches the dispatcher, including built-in tools that are not registered through `ChartWebMcpTool`, so a single binding defends against any built-in tool.
+Bind `ChartEvents.OnWebMcpExecute` to a host handler to audit, cancel, or reshape a WebMCP write-tool call before it runs. The dispatcher raises this event before the confirmation dialog, so the host can audit, veto, or customize the response before the user is prompted. The event fires for every write tool that reaches the dispatcher, including built-in tools that are not registered through `ChartWebMcpTool`, so a single binding defends against any built-in write tool.
 
 The event argument `ChartWebMcpExecuteEventArgs` exposes the following members:
 
@@ -223,7 +223,7 @@ The event argument `ChartWebMcpExecuteEventArgs` exposes the following members:
     private void OnWebMcpExecute(ChartWebMcpExecuteEventArgs args)
     {
         // Veto a write tool by name without showing the user a prompt.
-        if (args.Name == "updateChartTitle")
+        if (args.Name == "updateTitle")
         {
             args.Cancel = true;
             args.CancellationResponse = "[USER_CANCELLED] title changes are disabled for this chart.";
@@ -302,59 +302,58 @@ Agents can add or update annotations, export charts, and print visualizations.
 
 ## Supported features
 
-The Syncfusion Blazor Chart component exposes 37 WebMCP tools for inspecting chart state, managing data and configuration, controlling interactions, and exporting visualizations.
+The Syncfusion Blazor Chart component exposes 36 WebMCP tools for inspecting chart state, managing data and configuration, controlling interactions, and exporting visualizations.
 
 | Category | Tools | Purpose |
 | --- | --- | --- |
-| **Chart Inspection** | `inspectChart`, `getChartAxes`, `getChartLegend`, `getChartIndicators`, `getChartStriplines`, `getChartAnnotations` | Inspect chart configuration and visual metadata |
-| **Series and Data** | `addChartSeries`, `updateChartSeries`, `removeChartSeries`, `clearChartSeries`, `toggleChartSeriesVisibility`, `getSeriesData`, `appendChartData`, `updateChartDataSource`, `getChartPoint`, `updateChartPoint`, `removeChartPoints` | Manage series configuration and data points |
-| **Axes and Zoom** | `addChartAxis`, `updateChartAxis`, `removeChartAxis`, `configureChartZoom`, `resetChartZoom` | Manage axes and zoom behavior |
-| **Annotations** | `addChartAnnotation`, `updateChartAnnotation`, `removeChartAnnotation` | Create and maintain chart annotations |
-| **Selection and Interaction** | `selectChartPoints`, `clearChartSelection`, `getSelectedChartData`, `showChartTooltip`, `hideChartTooltip`, `showChartCrosshair`, `hideChartCrosshair` | Control point selection and interactive elements |
-| **Chart Configuration** | `updateChartProperties`, `updateChartTitle`, `animateChart` | Update chart-level properties and animation |
-| **Export and Output** | `exportChart`, `printChart` | Export or print the chart |
+| **Chart Inspection** | `getInfo`, `getAxes`, `getLegend`, `getIndicators`, `getStriplines`, `getAnnotations` | Inspect chart configuration and visual metadata |
+| **Series and Data** | `addSeries`, `updateSeries`, `removeSeries`, `clearSeries`, `setSeriesVisibility`, `getSeriesData`, `appendData`, `updateDataSource`, `getPoint`, `updatePoint`, `removePoints` | Manage series configuration and data points |
+| **Axes and Zoom** | `addAxis`, `updateAxis`, `removeAxis`, `setZoom`, `resetZoom` | Manage axes and zoom behavior |
+| **Annotations** | `addAnnotation`, `updateAnnotation`, `removeAnnotation` | Create and maintain chart annotations |
+| **Selection and Interaction** | `selectPoints`, `clearSelection`, `getSelectedData`, `showTooltip`, `hideTooltip`, `showCrosshair`, `hideCrosshair` | Control point selection and interactive elements |
+| **Chart Configuration** | `updateTitle`, `animate` | Update the chart title and run the chart animation |
+| **Export and Output** | `export`, `print` | Export or print the chart |
 
 ### Complete tool reference
 
 | Tool | Description |
 | --- | --- |
-| `addChartAnnotation` | Adds one or more annotations to the chart. |
-| `addChartAxis` | Adds secondary axes to the chart. |
-| `addChartSeries` | Adds one or more series to the chart. |
-| `animateChart` | Starts chart animation with an optional duration in milliseconds. |
-| `appendChartData` | Adds data records to a chart series and optionally limits retained records. |
-| `clearChartSelection` | Clears all chart selections. |
-| `clearChartSeries` | Removes all series from the chart. |
-| `configureChartZoom` | Updates chart zoom settings. |
-| `exportChart` | Exports the chart in PNG, JPEG, SVG, PDF, XLSX, or CSV format. |
-| `getChartAnnotations` | Returns all chart annotations. |
-| `getChartAxes` | Returns chart axis information. |
-| `getChartIndicators` | Returns configured chart indicators. |
-| `getChartLegend` | Returns chart legend information. |
-| `getChartPoint` | Returns information about a specific chart point. |
-| `getChartStriplines` | Returns chart stripline information. |
-| `getSelectedChartData` | Returns the currently selected chart data points. |
+| `addAnnotation` | Adds one or more annotations to the chart. Use `text` for the annotation content, and set `coordinateUnits` to `Point` to place the annotation at chart data values. |
+| `addAxis` | Adds secondary axes to the chart. |
+| `addSeries` | Adds one or more series to the chart. |
+| `animate` | Starts chart animation with an optional duration in milliseconds (defaults to 1000 ms). |
+| `appendData` | Appends data records to one or more chart series in a single operation and optionally limits the retained records. |
+| `clearSelection` | Clears all chart selections. |
+| `clearSeries` | Removes all series from the chart. |
+| `export` | Exports the chart in PNG, JPEG, SVG, PDF, XLSX, or CSV format. |
+| `getAnnotations` | Returns all chart annotations. |
+| `getAxes` | Returns chart axis information. |
+| `getIndicators` | Returns configured chart indicators. |
+| `getInfo` | Returns the current chart configuration and series information. |
+| `getLegend` | Returns chart legend information. |
+| `getPoint` | Returns information about a specific chart point. |
+| `getSelectedData` | Returns the currently selected chart data points. |
 | `getSeriesData` | Returns data points from a chart series. |
-| `hideChartCrosshair` | Hides the chart crosshair. |
-| `hideChartTooltip` | Hides the chart tooltip. |
-| `inspectChart` | Returns the current chart configuration and series information. |
-| `printChart` | Prints the chart. |
-| `removeChartAnnotation` | Removes a chart annotation. |
-| `removeChartAxis` | Removes a secondary chart axis. |
-| `removeChartPoints` | Removes data points from a chart series. |
-| `removeChartSeries` | Removes a series from the chart. |
-| `resetChartZoom` | Resets chart zoom settings. |
-| `selectChartPoints` | Selects chart data points. |
-| `showChartCrosshair` | Displays the chart crosshair. |
-| `showChartTooltip` | Displays the chart tooltip. |
-| `toggleChartSeriesVisibility` | Shows or hides a chart series. |
-| `updateChartAnnotation` | Updates an existing chart annotation. |
-| `updateChartAxis` | Updates chart axis properties. |
-| `updateChartDataSource` | Updates the chart data source or a series data source. |
-| `updateChartPoint` | Updates a data point in a chart series. |
-| `updateChartProperties` | Updates supported chart properties. |
-| `updateChartSeries` | Updates properties of an existing chart series. |
-| `updateChartTitle` | Updates the chart title and subtitle. |
+| `getStriplines` | Returns chart stripline information. |
+| `hideCrosshair` | Hides the displayed chart crosshair and, by default, disables the crosshair module so later hovers and show calls do not display it. |
+| `hideTooltip` | Hides the displayed chart tooltip and, by default, disables the tooltip module so later hovers and show calls do not display it. |
+| `print` | Prints the chart. |
+| `removeAnnotation` | Removes a chart annotation. |
+| `removeAxis` | Removes a secondary chart axis. |
+| `removePoints` | Removes data points from one or more chart series in a single operation. |
+| `removeSeries` | Removes a series from the chart. |
+| `resetZoom` | Resets chart zoom settings. |
+| `selectPoints` | Selects chart data points. |
+| `setSeriesVisibility` | Shows or hides a chart series. |
+| `setZoom` | Updates chart zoom settings. |
+| `showCrosshair` | Displays the chart crosshair at the given coordinates, optionally customizing the line color, dash pattern, and width. |
+| `showTooltip` | Displays the chart tooltip at the given point, optionally customizing the header, format, shared mode, and fill. |
+| `updateAnnotation` | Updates the position and coordinate settings of an existing chart annotation that was created through WebMCP. |
+| `updateAxis` | Updates chart axis properties. |
+| `updateDataSource` | Updates the chart data source or a series data source. |
+| `updatePoint` | Updates a data point in a chart series. |
+| `updateSeries` | Updates properties of an existing chart series. |
+| `updateTitle` | Updates the chart title and subtitle. |
 
 ## Writing effective prompts
 
