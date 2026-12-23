@@ -83,7 +83,7 @@ The legend is hidden by default. Set the [Visible](https://help.syncfusion.com/c
 
 ```
 
-![Blazor Sunburst Chart displaying a legend at the bottom](images/legends/sunburst-chart-legend-default.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/rDBHWhLiplhdAeIo?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Sunburst Chart displaying a legend at the bottom](images/legends/sunburst-chart-legend-default.webp)" %}
 
 ## Customization
 
@@ -195,7 +195,7 @@ In the [SunburstLegendBorder](https://help.syncfusion.com/cr/blazor/Syncfusion.B
 
 ```
 
-![Blazor Sunburst Chart with a customized legend](images/legends/sunburst-chart-legend-customization.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/LNBdWrhAjPOPnlsL?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Sunburst Chart with a customized legend](images/legends/sunburst-chart-legend-customization.webp)" %}
 
 ## Toggle segment visibility from the legend
 
@@ -265,7 +265,7 @@ When [ToggleVisibility](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.
 
 ```
 
-![Blazor Sunburst Chart displaying a legend at the bottom](images/legends/sunburst-chart-legend-toggle.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/VNhdCLrquwuyHgpH?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Sunburst Chart with legend visibility toggle](images/legends/sunburst-chart-legend-toggle.webp)" %}
 
 ## See also
 

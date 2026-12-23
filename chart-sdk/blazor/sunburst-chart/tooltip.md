@@ -83,7 +83,7 @@ Set the [Enable](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.
 
 ```
 
-![Blazor Sunburst Chart with a tooltip showing label and value](images/tooltip/sunburst-chart-tooltip.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/hNVdMVLMlgQYdSCf?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Sunburst Chart with a tooltip showing label and value](images/tooltip/sunburst-chart-tooltip.webp)" %}
 
 ## Customization
 
@@ -186,7 +186,7 @@ In the [SunburstTooltipBorder](https://help.syncfusion.com/cr/blazor/Syncfusion.
 
 ```
 
-![Blazor Sunburst Chart with a customized tooltip](images/tooltip/sunburst-chart-tooltip-customization.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/rjrdWhBsCoUpvdPJ?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Sunburst Chart with a customized tooltip](images/tooltip/sunburst-chart-tooltip-customization.webp)" %}
 
 N> The default `${point.label} : ${point.value}` format matches the tooltip content shown in the image above (for example, `USA : 530`). Use the Format property to change the order, include prefixes or units, or add additional placeholders.
 

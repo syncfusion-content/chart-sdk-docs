@@ -68,7 +68,7 @@ The Sunburst Chart ships with built-in themes that control the overall look and 
 
 ```
 
-![Blazor Sunburst Chart rendered with the Bootstrap5 theme](images/appearance/sunburst-chart-theme-bootstrap5.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/BXBxihLCXViPpmqG?appbar=false&editor=false&result=true&errorlist=false&theme=bootstrap5" backgroundimage "[Blazor Sunburst Chart rendered with the Bootstrap5 theme](images/appearance/sunburst-chart-theme-bootstrap5.webp)" %}
 
 ## Custom color palette
 
@@ -130,7 +130,7 @@ The Sunburst Chart applies colors from the active theme by default. Pass an arra
 
 ```
 
-![Blazor Sunburst Chart with a custom color palette](images/appearance/sunburst-chart-custom-palette.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/rXBnMhhixLaTAQQo?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Sunburst Chart with a custom color palette](images/appearance/sunburst-chart-custom-palette.webp)" %}
 
 ## Background color
 
@@ -182,7 +182,7 @@ Use the [Background](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Cha
 
 ```
 
-![Blazor Sunburst Chart with a custom background color](images/appearance/sunburst-chart-background.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/BXBxsLLWpFUGSObT?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Sunburst Chart with a custom background color](images/appearance/sunburst-chart-background.webp)" %}
 
 ## Chart border
 
@@ -235,7 +235,7 @@ Add a visible border around the chart area using the [SunburstChartBorder](https
 
 ```
 
-![Blazor Sunburst Chart with a custom border around the chart area](images/appearance/sunburst-chart-border.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/LZrHCBrMcnfFfowS?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Sunburst Chart with a custom border around the chart area](images/appearance/sunburst-chart-border.webp)" %}
 
 ## Chart margin
 
@@ -288,7 +288,7 @@ Use the [SunburstChartMargin](https://help.syncfusion.com/cr/blazor/Syncfusion.B
 
 ```
 
-![Blazor Sunburst Chart with custom margin settings](images/appearance/sunburst-chart-margin.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/VthHWrLijBUGoyBq?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Sunburst Chart with custom margin settings](images/appearance/sunburst-chart-margin.webp)" %}
 
 ## Radius and inner radius
 
@@ -380,7 +380,7 @@ Together, Radius and InnerRadius control the size of the rings and the size of t
 
 ```
 
-![Blazor Sunburst Chart with custom Radius and InnerRadius values](images/appearance/sunburst-chart-radius-inner-radius.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/BDrxCVrMpFfQPbsA?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Sunburst Chart with custom Radius and InnerRadius values](images/appearance/sunburst-chart-radius-inner-radius.webp)" %}
 
 ## Start angle and end angle
 
@@ -472,7 +472,7 @@ Setting EndAngle to less than `360` rotates the segments so the chart occupies a
 
 ```
 
-![Blazor Sunburst Chart rendered using StartAngle and EndAngle](images/appearance/sunburst-chart-start-end-angle.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/LDLdWLVWPPaCBIWU?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Sunburst Chart rendered using StartAngle and EndAngle](images/appearance/sunburst-chart-start-end-angle.webp)" %}
 
 ## Animation
 
@@ -515,7 +515,7 @@ The Blazor Sunburst Chart exposes a chart heading through the [Title](https://he
 
 ```
 
-![Blazor Sunburst Chart with a title and subtitle](images/appearance/sunburst-chart-title-subtitle.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/rNBdMVViCWBZBBUz?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Sunburst Chart with a title and subtitle](images/appearance/sunburst-chart-title-subtitle.webp)" %}
 
 ## Customize the title and subtitle
 
@@ -595,7 +595,7 @@ In the [SunburstSubtitleSettings](https://help.syncfusion.com/cr/blazor/Syncfusi
 
 ```
 
-![Blazor Sunburst Chart with custom title and subtitle styling](images/appearance/sunburst-chart-title-subtitle-custom.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/VthHshhsmqlinDBA?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Sunburst Chart with custom title and subtitle styling](images/appearance/sunburst-chart-title-subtitle-custom.webp)" %}
 
 ## Accessibility of the title and subtitle
 
@@ -651,7 +651,7 @@ In the [SunburstSubtitleSettings](https://help.syncfusion.com/cr/blazor/Syncfusi
 
 ```
 
-![Blazor Sunburst Chart with title and subtitle accessibility settings](images/appearance/sunburst-chart-title-subtitle-accessibility.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/VZLHsLLMmRtIlkdg?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Sunburst Chart with title and subtitle accessibility settings](images/appearance/sunburst-chart-title-subtitle-accessibility.webp)" %}
 
 ## See also
 
