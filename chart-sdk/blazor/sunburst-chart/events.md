@@ -93,7 +93,7 @@ The event fires **after** the chart has confirmed the clicked segment has childr
 }
 
 ```
-![Blazor Sunburst Chart DrillDownStarting event](images/events/sunburst-chart-drill-down-starting.gif)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/htLdChVCpcEjEchX?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Sunburst Chart DrillDownStarting event](images/events/sunburst-chart-drill-down-starting.gif)" %}
 
 N> Set `args.Cancel = true` to prevent the drill-down when, for example, the target value is below a threshold set by your application. The handler in the example receives `args.EventName`, `args.Point.Label`, `args.Point.ParentLabel`, `args.Point.RootLabel`, and `args.Point.Value`, which mirror the values in [SunburstDrillPointInfo<TItem>](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstDrillPointInfo-1.html).
 
@@ -179,7 +179,7 @@ The corresponding event arguments are [SunburstDrillStartingEventArgs<TItem>](ht
 
 ```
 
-![Blazor Sunburst Chart DrillDownStarting event](images/events/sunburst-chart-drill-up-starting.gif)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/hDrRCVrCYDZmnrhR?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Sunburst Chart DrillUpStarting event](images/events/sunburst-chart-drill-up-starting.gif)" %}
 
 ## DrillDownCompleted and DrillUpCompleted
 
@@ -288,7 +288,7 @@ The corresponding event arguments are [SunburstPointClickEventArgs<TItem>](https
 
 ```
 
-![Blazor Sunburst Chart PointClick event](images/events/sunburst-chart-point-click.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/VthxsBhiBSvRWGRi?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Sunburst Chart PointClick event](images/events/sunburst-chart-point-click.webp)" %}
 
 ## SunburstPointClickEventArgs properties
 
@@ -379,7 +379,7 @@ The corresponding event arguments are [SunburstSelectionChangedEventArgs<TItem>]
 
 ```
 
-![Blazor Sunburst Chart SelectionChanged event](images/events/sunburst-chart-selection-changed.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/hNVRMVLiCdhhYWrm?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Sunburst Chart SelectionChanged event](images/events/sunburst-chart-selection-changed.webp)" %}
 
 The [SunburstSelectionChangedEventArgs<TItem>](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SunburstSelectionChangedEventArgs-1.html) instance exposes the current selection state after the interaction completes:
 
@@ -473,7 +473,7 @@ The corresponding event arguments are [SunburstLegendClickEventArgs<TItem>](http
 
 ```
 
-![Blazor Sunburst Chart with legend at the bottom](images/events/sunburst-chart-legend-default.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/VjVnMLBWKzJzKLVY?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Sunburst Chart with legend at the bottom](images/events/sunburst-chart-legend-default.webp)" %}
 
 ## SunburstLegendClickEventArgs properties
 
@@ -567,7 +567,7 @@ The [LegendItemRendering](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazo
 
 ```
 
-![Blazor Sunburst Chart LegendItemRendering event with legend customization](images/events/sunburst-chart-legend-item-rendering.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/VNhHsBBCZoieVEnL?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Sunburst Chart LegendItemRendering event with legend customization](images/events/sunburst-chart-legend-item-rendering.webp)" %}
 
 ## SunburstLegendItemRenderingEventArgs properties
 
@@ -660,7 +660,7 @@ The [DataLabelRendering](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor
 
 ```
 
-![Blazor Sunburst Chart DataLabelRendering event with custom data label](images/events/sunburst-chart-datalabel-rendering.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/hDrnWBLWtdWTapnB?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Sunburst Chart DataLabelRendering event with custom data label](images/events/sunburst-chart-datalabel-rendering.webp)" %}
 
 ## SunburstDataLabelRenderingEventArgs properties
 
@@ -748,7 +748,7 @@ The [SegmentRendering](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.C
 
 ```
 
-![Blazor Sunburst Chart SegmentRendering event](images/events/sunburst-chart-segment-rendering.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/VNVxsLVClTyMxIgZ?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Sunburst Chart SegmentRendering event](images/events/sunburst-chart-segment-rendering.webp)" %}
 
 ## SunburstSegmentRenderingEventArgs properties
 
@@ -838,7 +838,7 @@ The [TooltipRendering](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.C
 
 ```
 
-![Blazor Sunburst Chart TooltipRendering event](images/events/sunburst-chart-tooltip-rendering.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/hXBdMBriMwLiguao?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Sunburst Chart TooltipRendering event](images/events/sunburst-chart-tooltip-rendering.webp)" %}
 
 ## SunburstTooltipRenderingEventArgs properties
 
@@ -929,7 +929,7 @@ The [Loaded](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSu
 
 ```
 
-![Blazor Sunburst Chart Loaded event](images/events/sunburst-chart-loaded.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/VjBHiBBsFpGwxzNl?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Sunburst Chart Loaded event](images/events/sunburst-chart-loaded.webp)" %}
 
 ## SunburstLoadedEventArgs properties
 
@@ -1032,7 +1032,7 @@ The Blazor Sunburst Chart exposes synchronous `Action` callbacks for the print a
 
 ```
 
-![Blazor Sunburst Chart ExportCompleted event](images/events/sunburst-chart-export-completed.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/BjrHihrCjLeYvyNp?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Sunburst Chart ExportCompleted event](images/events/sunburst-chart-export-completed.webp)" %}
 
 ## SfSunburstChart event callbacks
 
