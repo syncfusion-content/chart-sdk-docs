@@ -40,7 +40,7 @@ The Syncfusion Blazor Chart integration with WebMCP provides significant benefit
 ### Key benefits
 
 * **Universal Tool Access** - AI agents and compatible clients can discover and invoke chart operations
-* **Zero Custom Integration** - Set `EnableWebMcp` to `true`, and the component manages tool registration and schema binding
+* **Zero Custom Integration** - Set [EnableWebMcp](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfChart.html#Syncfusion_Blazor_Charts_SfChart_EnableWebMcp) to `true`, and the component manages tool registration and schema binding
 * **Schema-Validated I/O** - Tool inputs use JSON Schema, helping clients validate requests before they are sent
 * **Controlled Execution** - Applications can monitor, validate, restrict, or cancel tool operations before execution
 * **Multi-Instance Friendly** - Unique tool prefixes prevent naming conflicts when multiple chart instances are present
@@ -59,7 +59,7 @@ When an AI agent invokes a Chart WebMCP tool, the following process occurs:
 * **Tool Registration** - The chart registers its tools on `document.modelContext` with an instance-specific prefix
 * **Tool Invocation** - The agent invokes a registered tool with structured input
 * **Adapter Routing** - The WebMCP adapter resolves the tool and validates the request
-* **Host Review** - The `OnWebMcpExecute` event lets the host audit, restrict, or cancel the call before it runs
+* **Host Review** - The [OnWebMcpExecute](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartEvents.html#Syncfusion_Blazor_Charts_ChartEvents_OnWebMcpExecute) event lets the host audit, restrict, or cancel the call before it runs
 * **Confirmation** - Tools that require confirmation prompt the user, and the user's decision is honored
 * **Execution** - The requested chart operation is performed
 * **Response Formatting** - A structured success or error response is returned to the agent
@@ -70,9 +70,9 @@ WebMCP integrates into Syncfusion Blazor Chart applications once the chart is co
 
 ### Step 1: Enable WebMCP support
 
-Set `EnableWebMcp` to `true` on the `SfChart` component to opt in. The chart creates its WebMCP adapter and registers the catalog with the browser on first render. WebMCP is disabled by default and must be opted into explicitly.
+Set [EnableWebMcp](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfChart.html#Syncfusion_Blazor_Charts_SfChart_EnableWebMcp) to `true` on the `SfChart` component to opt in. The chart creates its WebMCP adapter and registers the catalog with the browser on first render. WebMCP is disabled by default and must be opted into explicitly.
 
-N> WebMCP support requires `Syncfusion.Blazor.Charts` **35.1.41 or later**. Earlier 35.1.x packages do not expose `EnableWebMcp`, `ChartWebMcpSettings`, `ChartWebMcpTool`, or `ChartEvents.OnWebMcpExecute`.
+N> WebMCP support requires `Syncfusion.Blazor.Charts` **35.1.41 or later**. Earlier 35.1.x packages do not expose `EnableWebMcp`, `ChartWebMcpSettings`, [ChartWebMcpTool](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartWebMcpTool.html), or [ChartEvents.OnWebMcpExecute](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartEvents.html#Syncfusion_Blazor_Charts_ChartEvents_OnWebMcpExecute).
 
 ```cshtml
 
@@ -107,13 +107,13 @@ N> When WebMCP is enabled, read-only catalog tools (such as `inspectChart`, `get
 
 ### Step 2: Register chart tools
 
-With `EnableWebMcp` set to `true`, the supported chart tools are registered with the WebMCP runtime and become discoverable by authorized clients. No additional component or module injection is required in Blazor.
+With [EnableWebMcp](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfChart.html#Syncfusion_Blazor_Charts_SfChart_EnableWebMcp) set to `true`, the supported chart tools are registered with the WebMCP runtime and become discoverable by authorized clients. No additional component or module injection is required in Blazor.
 
-The tools are registered under an instance-specific prefix so that multiple charts on the same page do not conflict. The prefix is derived from the `ChartWebMcpSettings.Name` value when it is set, then the chart `ID`, and finally `SfChart-{DataId}`.
+The tools are registered under an instance-specific prefix so that multiple charts on the same page do not conflict. The prefix is derived from the [ChartWebMcpSettings.Name](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartWebMcpSettings.html#Syncfusion_Blazor_Charts_ChartWebMcpSettings_Name) value when it is set, then the chart `ID`, and finally `SfChart-{DataId}`.
 
 ### Step 3: Customize tool registration
 
-Use the `ChartWebMcpSettings` child component to give the chart a logical tool-group name. The `Name` becomes the browser registration prefix (`{Name}_{toolName}`). When `Name` is empty, the parent chart's `ID` is used, then `SfChart-{DataId}`. Give each chart a unique `ID` or `Name` when more than one chart has WebMCP enabled.
+Use the [ChartWebMcpSettings](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartWebMcpSettings.html) child component to give the chart a logical tool-group name. The [Name](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartWebMcpSettings.html#Syncfusion_Blazor_Charts_ChartWebMcpSettings_Name) becomes the browser registration prefix (`{Name}_{toolName}`). When [Name](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartWebMcpSettings.html#Syncfusion_Blazor_Charts_ChartWebMcpSettings_Name) is empty, the parent chart's `ID` is used, then `SfChart-{DataId}`. Give each chart a unique `ID` or `Name` when more than one chart has WebMCP enabled.
 
 ```cshtml
 
@@ -129,13 +129,13 @@ Use the `ChartWebMcpSettings` child component to give the chart a logical tool-g
 
 ```
 
-To select which tools the agent sees, nest one or more `ChartWebMcpTool` entries inside `ChartWebMcpSettings`. The `ChartWebMcpTools` component groups the tool entries, and each entry maps to a built-in operation through the `Command` parameter, which accepts a value from the `ChartWebMcpToolCommand` enumeration.
+To select which tools the agent sees, nest one or more [ChartWebMcpTool](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartWebMcpTool.html) entries inside [ChartWebMcpSettings](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartWebMcpSettings.html). The [ChartWebMcpTools](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartWebMcpTools.html) component groups the tool entries, and each entry maps to a built-in operation through the [Command](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartWebMcpTool.html#Syncfusion_Blazor_Charts_ChartWebMcpTool_Command) parameter, which accepts a value from the [ChartWebMcpToolCommand](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartWebMcpToolCommand.html) enumeration.
 
 Each entry supports the following customizations:
 
-* Set `Enabled` to `false` to remove a built-in tool from the registered set.
-* Override `Name` and `Description` to give a built-in tool a different agent-facing identity.
-* Set `Command` to `Custom` and supply `Name`, `Description`, and `InputSchema` to register a fully custom tool. `InputSchema` is a JSON-encoded string (for example `{"type":"object","properties":{}}`).
+* Set [Enabled](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartWebMcpTool.html#Syncfusion_Blazor_Charts_ChartWebMcpTool_Enabled) to `false` to remove a built-in tool from the registered set.
+* Override [Name](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartWebMcpTool.html#Syncfusion_Blazor_Charts_ChartWebMcpTool_Name) and [Description](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartWebMcpTool.html#Syncfusion_Blazor_Charts_ChartWebMcpTool_Description) to give a built-in tool a different agent-facing identity.
+* Set [Command](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartWebMcpTool.html#Syncfusion_Blazor_Charts_ChartWebMcpTool_Command) to `Custom` and supply [Name](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartWebMcpTool.html#Syncfusion_Blazor_Charts_ChartWebMcpTool_Name), [Description](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartWebMcpTool.html#Syncfusion_Blazor_Charts_ChartWebMcpTool_Description), and [InputSchema](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartWebMcpTool.html#Syncfusion_Blazor_Charts_ChartWebMcpTool_InputSchema) to register a fully custom tool. [InputSchema](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartWebMcpTool.html#Syncfusion_Blazor_Charts_ChartWebMcpTool_InputSchema) is a JSON-encoded string (for example `{"type":"object","properties":{}}`).
 
 ```cshtml
 
@@ -179,17 +179,17 @@ N> A misconfiguration in `ChartWebMcpTool` is logged and skipped instead of thro
 
 ### Step 4: Monitor and control tool execution
 
-Bind `ChartEvents.OnWebMcpExecute` to a host handler to audit, cancel, or reshape any WebMCP tool call before it runs. The dispatcher raises this event before the confirmation dialog, so the host can audit, veto, or customize the response before the user is prompted. The event fires for every write tool that reaches the dispatcher, including built-in tools that are not registered through `ChartWebMcpTool`, so a single binding defends against any built-in tool.
+Bind [ChartEvents.OnWebMcpExecute](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartEvents.html#Syncfusion_Blazor_Charts_ChartEvents_OnWebMcpExecute) to a host handler to audit, cancel, or reshape any WebMCP tool call before it runs. The dispatcher raises this event before the confirmation dialog, so the host can audit, veto, or customize the response before the user is prompted. The event fires for every write tool that reaches the dispatcher, including built-in tools that are not registered through [ChartWebMcpTool](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartWebMcpTool.html), so a single binding defends against any built-in tool.
 
-The event argument `ChartWebMcpExecuteEventArgs` exposes the following members:
+The event argument [ChartWebMcpExecuteEventArgs](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartWebMcpExecuteEventArgs.html) exposes the following members:
 
-* `Command` - The built-in operation this invocation maps to (or `Custom` for host-registered tools).
-* `Name` - The bare catalog name the dispatcher is about to execute.
-* `Arguments` - The agent's arguments as a read-only dictionary of CLR objects.
-* `Cancel` - Set to `true` to veto the operation without showing the dialog.
-* `ShowConfirmationDialog` - Override the catalog-driven dialog flag to force or suppress the prompt.
-* `CancellationResponse` - Customize the message returned to the agent when the host vetoes the call or the user denies the dialog.
-* `Result` - Supply a JSON string to short-circuit a per-instance entry (a custom tool or a built-in override) with a host-produced result. Required for `Command="Custom"` tools; ignored for plain built-ins that have no matching `ChartWebMcpTool` entry.
+* [Command](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartWebMcpExecuteEventArgs.html#Syncfusion_Blazor_Charts_ChartWebMcpExecuteEventArgs_Command) - The built-in operation this invocation maps to (or `Custom` for host-registered tools).
+* [Name](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartWebMcpExecuteEventArgs.html#Syncfusion_Blazor_Charts_ChartWebMcpExecuteEventArgs_Name) - The bare catalog name the dispatcher is about to execute.
+* [Arguments](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartWebMcpExecuteEventArgs.html#Syncfusion_Blazor_Charts_ChartWebMcpExecuteEventArgs_Arguments) - The agent's arguments as a read-only dictionary of CLR objects.
+* [Cancel](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartWebMcpExecuteEventArgs.html#Syncfusion_Blazor_Charts_ChartWebMcpExecuteEventArgs_Cancel) - Set to `true` to veto the operation without showing the dialog.
+* [ShowConfirmationDialog](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartWebMcpExecuteEventArgs.html#Syncfusion_Blazor_Charts_ChartWebMcpExecuteEventArgs_ShowConfirmationDialog) - Override the catalog-driven dialog flag to force or suppress the prompt.
+* [CancellationResponse](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartWebMcpExecuteEventArgs.html#Syncfusion_Blazor_Charts_ChartWebMcpExecuteEventArgs_CancellationResponse) - Customize the message returned to the agent when the host vetoes the call or the user denies the dialog.
+* [Result](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartWebMcpExecuteEventArgs.html#Syncfusion_Blazor_Charts_ChartWebMcpExecuteEventArgs_Result) - Supply a JSON string to short-circuit a per-instance entry (a custom tool or a built-in override) with a host-produced result. Required for `Command="Custom"` tools; ignored for plain built-ins that have no matching `ChartWebMcpTool` entry.
 
 ```cshtml
 
@@ -239,7 +239,7 @@ The event argument `ChartWebMcpExecuteEventArgs` exposes the following members:
 
 ### Step 5: Discover tools at runtime
 
-Call `GetWebMcpToolsAsync` on the chart instance to read the current effective tool list, including any per-instance overrides applied through `ChartWebMcpSettings`. Pass an optional list of tool names to filter the result. Each entry exposes the `Name`, `Description`, and `InputSchema` of the tool.
+Call [GetWebMcpToolsAsync](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfChart.html#Syncfusion_Blazor_Charts_SfChart_GetWebMcpToolsAsync_System_Collections_Generic_IEnumerable_System_String__) on the chart instance to read the current effective tool list, including any per-instance overrides applied through [ChartWebMcpSettings](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartWebMcpSettings.html). Pass an optional list of tool names to filter the result. Each entry implements [IChartWebMcpTool](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.IChartWebMcpTool.html) and exposes [Name](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.IChartWebMcpTool.html#Syncfusion_Blazor_Charts_IChartWebMcpTool_Name), [Description](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.IChartWebMcpTool.html#Syncfusion_Blazor_Charts_IChartWebMcpTool_Description), and [InputSchema](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.IChartWebMcpTool.html#Syncfusion_Blazor_Charts_IChartWebMcpTool_InputSchema).
 
 ```cshtml
 
@@ -379,8 +379,8 @@ AI responses are only as reliable as the prompt provided. Specific prompts help 
 * **Browser dependency** - The browser must expose the `document.modelContext` API for the tools to be registered
 * **Chart instance scope** - A tool operates on the chart instance with which it is registered
 * **Data exposure through read tools** - Read-only tools return chart series, axis, and configuration data to the agent, so enable WebMCP only when that exposure is acceptable
-* **Write tools require host review** - Write tools can be vetoed or gated by the `OnWebMcpExecute` handler, and tools flagged for confirmation prompt the user
-* **Invalid tool entries are skipped** - A `ChartWebMcpTool` with an invalid configuration is logged and omitted from the registered set instead of throwing. This includes custom tools missing any of `Name`/`Description`/`InputSchema`, and built-in overrides that set `InputSchema` (the entry is dropped, taking its `Name`/`Description` overrides with it).
+* **Write tools require host review** - Write tools can be vetoed or gated by the [OnWebMcpExecute](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartEvents.html#Syncfusion_Blazor_Charts_ChartEvents_OnWebMcpExecute) handler, and tools flagged for confirmation prompt the user
+* **Invalid tool entries are skipped** - A [ChartWebMcpTool](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartWebMcpTool.html) with an invalid configuration is logged and omitted from the registered set instead of throwing. This includes custom tools missing any of `Name`/`Description`/`InputSchema`, and built-in overrides that set `InputSchema` (the entry is dropped, taking its `Name`/`Description` overrides with it).
 * **Prompt clarity affects results** - Ambiguous series, axis, annotation, or point references can produce unintended results
 * **Application authorization remains required** - Applications should validate AI-generated requests before allowing configuration changes, data mutations, exports, or printing
 

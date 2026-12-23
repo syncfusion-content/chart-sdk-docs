@@ -198,7 +198,7 @@ dotnet run
 
 ## Populate the 3D Circular Chart with data
 
-To bind data, assign a collection to the `DataSource` property of `CircularChart3DSeries`. Map the property that holds the category names to `XName` and the numeric property to `YName`. Each slice size is its share of the total.
+To bind data, assign a collection to the [DataSource](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DSeries.html#Syncfusion_Blazor_Chart3D_CircularChart3DSeries_DataSource) property of [CircularChart3DSeries](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DSeries.html). Map the property that holds the category names to [XName](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DSeries.html#Syncfusion_Blazor_Chart3D_CircularChart3DSeries_XName) and the numeric property to [YName](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DSeries.html#Syncfusion_Blazor_Chart3D_CircularChart3DSeries_YName). Each slice size is its share of the total.
 
 {% tabs %}
 {% highlight razor tabtitle="Home.razor" %}
@@ -235,7 +235,7 @@ To bind data, assign a collection to the `DataSource` property of `CircularChart
 
 ## Add a title
 
-Use the `Title` property to add a title that describes the plotted data.
+Use the [Title](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.SfCircularChart3D.html#Syncfusion_Blazor_Chart3D_SfCircularChart3D_Title) property to add a title that describes the plotted data.
 
 {% tabs %}
 {% highlight razor tabtitle="Home.razor" %}
@@ -272,7 +272,7 @@ Use the `Title` property to add a title that describes the plotted data.
 
 ## Enable the legend
 
-Set the `Visible` property of `CircularChart3DLegendSettings` to **true** to show the legend. Use `Position` to place it at the `Left`, `Right`, `Top`, `Bottom`, or `Auto` position.
+Set the [Visible](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DLegendSettings.html#Syncfusion_Blazor_Chart3D_CircularChart3DLegendSettings_Visible) property of [CircularChart3DLegendSettings](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DLegendSettings.html) to **true** to show the legend. Use [Position](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DLegendSettings.html#Syncfusion_Blazor_Chart3D_CircularChart3DLegendSettings_Position) to place it at the `Left`, `Right`, `Top`, `Bottom`, or `Auto` position.
 
 {% tabs %}
 {% highlight razor tabtitle="Home.razor" %}
@@ -310,7 +310,7 @@ Set the `Visible` property of `CircularChart3DLegendSettings` to **true** to sho
 
 ## Add a data label
 
-Set the `Visible` property of `CircularChart3DDataLabelSettings` to **true** to show the value of each slice.
+Set the [Visible](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DDataLabelSettings.html#Syncfusion_Blazor_Chart3D_CircularChart3DDataLabelSettings_Visible) property of [CircularChart3DDataLabelSettings](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DDataLabelSettings.html) to **true** to show the value of each slice.
 
 {% tabs %}
 {% highlight razor tabtitle="Home.razor" %}
@@ -349,7 +349,7 @@ Set the `Visible` property of `CircularChart3DDataLabelSettings` to **true** to 
 
 ## Enable tooltip
 
-Set the `Enable` property of `CircularChart3DTooltipSettings` to **true** to show the details of a slice when you hover over it.
+Set the [Enable](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DTooltipSettings.html#Syncfusion_Blazor_Chart3D_CircularChart3DTooltipSettings_Enable) property of [CircularChart3DTooltipSettings](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DTooltipSettings.html) to **true** to show the details of a slice when you hover over it.
 
 {% tabs %}
 {% highlight razor tabtitle="Home.razor" %}
@@ -387,7 +387,7 @@ Set the `Enable` property of `CircularChart3DTooltipSettings` to **true** to sho
 {% endhighlight %}
 {% endtabs %}
 
-![Blazor 3D circular chart of browser market share with a title, data labels, and the legend at the bottom](images/getting-started/blazor-3d-circular-chart.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/hNrRMBikSdMKOWIf?appbar=false&editor=false&result=true&errorlist=false&theme=bootstrap5" backgroundimage "[Blazor 3D circular chart of browser market share with a title, data labels, and the legend at the bottom](images/getting-started/blazor-3d-circular-chart.webp)" %}
 
 ## See also
 
