@@ -59,7 +59,7 @@ The size of the logo can be changed using the [Height](https://help.syncfusion.c
 @using Syncfusion.Blazor.BarcodeGenerator
 
 <SfQRCodeGenerator Width="200px" Height="200px" Value="https://www.syncfusion.com/blazor-components/blazor-barcode">
-    <QRCodeLogo Width="90" Height="30" ImageSource="https://cdn.syncfusion.com/content/images/Contact-us/primary_logo.svg"></QRCodeLogo>
+    <QRCodeLogo Width="30" Height="30" ImageSource="https://cdn.syncfusion.com/content/images/Contact-us/primary_logo.svg"></QRCodeLogo>
 </SfQRCodeGenerator>
 ```
 {% previewsample "https://blazorplayground.syncfusion.com/embed/VNrdZRWCJiuTkJsk?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
