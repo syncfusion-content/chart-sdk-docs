@@ -109,7 +109,7 @@ The following code example illustrates how to create icons of various shapes on 
 ```
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/Nodes/ExpandAndCollapse/Icon.razor)
 
-{% previewsample "https://blazorplayground.syncfusion.com/embed/VZVdDQWmUCTboBAt?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Displaying DiagramIcon in Blazor Diagram](../images/blazor-diagram-ExpandCollapse.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/BjLHChrKTxKcvqTe?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Displaying DiagramIcon in Blazor Diagram](../images/blazor-diagram-ExpandCollapse.webp)" %}
 
 The following code example illustrates how to create an icon of various shapes in a layout.
 ```csharp
@@ -347,7 +347,7 @@ The following code explains how to initialize the icon with a path shape.
 ```
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/Nodes/ExpandAndCollapse/IconWithPathShape.razor)
 
-{% previewsample "https://blazorplayground.syncfusion.com/embed/LjhHtQMGAdNweSWw?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Displaying DiagramIcon in Blazor Diagram](../images/blazor-diagram-ExpandCollapse-Shape.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/LjrRCBBUggUbAApD?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Displaying DiagramIcon in Blazor Diagram](../images/blazor-diagram-ExpandCollapse-Shape.webp)" %}
 
 ### How to Customize Expand and Collapse Icon Appearance 
 
@@ -452,7 +452,7 @@ The following code explains how to change the appearance of the Icon using `Fill
 ```
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/Nodes/ExpandAndCollapse/Appearance.razor)
 
-{% previewsample "https://blazorplayground.syncfusion.com/embed/BjrHtdBozMVxrSdq?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Displaying DiagramIcon in Blazor Diagram layout](../images/blazor-diagram-DiagramIcon1.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/BtVRMrhKJFMLjEQD?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Displaying DiagramIcon in Blazor Diagram layout](../images/blazor-diagram-DiagramIcon1.webp)" %}
 
 The following code explains how to change the icon appearance using the `CornerRadius` property.
 
@@ -549,7 +549,7 @@ The following code explains how to change the icon appearance using the `CornerR
 ```
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/Nodes/ExpandAndCollapse/CornerRadius.razor)
 
-{% previewsample "https://blazorplayground.syncfusion.com/embed/BXVxDRLepCAxKiBq?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Displaying DiagramIcon in Blazor Diagram layout](../images/blazor-diagram-ExpandCollapse-Shape-CornerRadius.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/LZVRWLLAkMArahvk?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Displaying DiagramIcon in Blazor Diagram layout](../images/blazor-diagram-ExpandCollapse-Shape-CornerRadius.webp)" %}
 
 ### How to Position and Align Expand and Collapse Icon
 
@@ -678,7 +678,7 @@ The following table shows the relationship between the Icon position and Icon **
     }
 }
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/LthnNRLoJsJdWxgh?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/BDVnsLhKXyorjQeS?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/Nodes/ExpandAndCollapse/IsExpandedProperty.razor)
 
@@ -795,7 +795,7 @@ To implement a custom template for expand and collapse icons, please refer to th
 ```
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/Nodes/ExpandAndCollapse/ExpandCollapseIconTemplate.razor)
 
-{% previewsample "https://blazorplayground.syncfusion.com/embed/VZLnjHhyJsSVQdde?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Displaying DiagramIcon in Blazor Diagram layout](../images/ExpandCollapseIconTemplate.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/LXVRCLrqJFpSORst?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Displaying DiagramIcon in Blazor Diagram layout](../images/ExpandCollapseIconTemplate.webp)" %}
 
 ### How to Set Padding for the Expand/Collapse Icon
 
@@ -914,7 +914,7 @@ The following code shows how to set the `Padding` property of expand or collapse
     }
 }
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/LtrxDdVSJWxKOiFC?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/rZBnsrhgqxBNkmAp?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/Nodes/ExpandAndCollapse/ExpandCollapsePadding.razor)
 
@@ -1033,7 +1033,7 @@ The Blazor Diagram component includes a [Margin](https://help.syncfusion.com/cr/
     }
 }
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/LNVRtdrezWxPNHIA?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/BNVnsVVKaikctIad?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/Nodes/ExpandAndCollapse/ExpandCollapseMargin.razor)
 

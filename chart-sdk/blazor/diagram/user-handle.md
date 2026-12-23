@@ -80,7 +80,7 @@ Enable user handles for selected nodes or connectors by setting [SelectorConstra
 ```
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/UserHandle/InitializeUserHandle.razor)
 
-{% previewsample "https://blazorplayground.syncfusion.com/embed/BZBHDxqDhFkOZoAT?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Diagram Node with User Handle](images/blazor-diagram-with-user-handle.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/VXVnWrVAQcRAkiKa?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Diagram Node with User Handle](images/blazor-diagram-with-user-handle.webp)" %}
 
 ## How to Customize User Handle Actions
 User handles in the Blazor Diagram component can be customized to perform specific actions when clicked. By default, user handles provide basic functionality; they can also be configured to execute custom logic such as cloning, deleting, or triggering other actions.
@@ -211,7 +211,7 @@ The following code explains how to customize user handle click actions.
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/UserHandle/UserHandleClickEvents.razor)
 
 
-{% previewsample "https://blazorplayground.syncfusion.com/embed/rXrnDnANraCsjQcA?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Diagram Node with User Handle](images/UserHandleClickEvents.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/BXhniBBgGwbLDDor?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Diagram Node with User Handle](images/UserHandleClickEvents.webp)" %}
 
 ## Customization
 
@@ -296,7 +296,7 @@ The following code explains how to customize the displacement(margin) of the use
     }
 }
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/VjhHXRgZrElleuTL?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/VZBxshLUoavBgPWo?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/UserHandle/UserHandleDisplacement.razor)
 
@@ -381,7 +381,7 @@ The following code explains how to customize horizontal and vertical alignment o
 
 }
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/LZrHDdAXqtXphcQU?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/BZVnWhBAeWvmXNkY?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/UserHandle/UserHandleAlignment.razor)
 
@@ -475,7 +475,7 @@ The following code explains how to customize the appearance of the user handle.
 ```
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/UserHandle/Style.razor)
 
-{% previewsample "https://blazorplayground.syncfusion.com/embed/rtBnNdAjKHMvOPpa?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Customizing Appearance of Userhandle in Blazor Diagram](images/blazor-diagram-custom-user-handle-appearance.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/hZhdshVUCZaHKkRd?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Customizing Appearance of Userhandle in Blazor Diagram](images/blazor-diagram-custom-user-handle-appearance.webp)" %}
 
 ### How to Change the Userhandle's Visible Target
 
@@ -719,7 +719,7 @@ The following code example shows how to change the VisibleTarget in the user han
 ```
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/UserHandle/VisibleofUserhandle.razor)
 
-{% previewsample "https://blazorplayground.syncfusion.com/embed/hXrRjdqDAtIPbpMO?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[VisibleTarget](images/blazor-diagram-user-handle-visible-target.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/hXhdsBhULErWHCsF?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[VisibleTarget](images/blazor-diagram-user-handle-visible-target.webp)" %}
 
 ### How to define the type of user handle
 
@@ -795,7 +795,7 @@ The following code demonstrates how to create a user handle using PathData:
     }
 }
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/hXhxjRUXUDdqAqUK?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/VDVRMLhqzEAhRqzJ?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/UserHandle/CustomizeUserHandlePath.razor)
 
@@ -871,7 +871,7 @@ The following code demonstrates how to create a user handle using an image URL:
     }
 }
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/BthxjHUjKZRHdfSv?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/VDLdCBLKZsbmtoxB?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/UserHandle/CustomizeUserHandleImage.razor)
 
@@ -958,7 +958,7 @@ The following code explains how to define a template for the [UserHandle](https:
 ```
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/UserHandle/CustomizeUserHandleTemplate.razor)
 
-{% previewsample "https://blazorplayground.syncfusion.com/embed/VXhdZnANgDmhtReH?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Template for UserHandle](images/UserHandleTemplate.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/LNVxshrqoMngeFNb?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Template for UserHandle](images/UserHandleTemplate.webp)" %}
 
 #### Precedence Order
 
@@ -1016,7 +1016,7 @@ Create fixed user handles by defining them in the corresponding node or connecto
     }
 }
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/VjVnXdADADPPBYIB?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/rNLxMVVgcjmhyfxD?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/UserHandle/FixedUserHandleSample.razor)
 
@@ -1091,7 +1091,7 @@ The following code explains how to customize the appearance of fixed user handle
     }
 }
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/hZVxNxUXqSGYrHwb?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/BXBHshLASTYXlyIL?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/UserHandle/ConnectorFixedUserHandleSample.razor)
 
@@ -1170,7 +1170,7 @@ The following code explains how to customize the node fixed user handle.
     }
 }
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/hXrxjRKNUylSewvE?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/rthHMrVqoTCodxKq?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/UserHandle/Offset.razor)
 
@@ -1259,7 +1259,7 @@ The following code explains how to customize the connector fixed user handle.
     }
 }
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/rXLRjxANKSblyTer?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/VtVxMLVAflzumHMa?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/UserHandle/ConnectorFixedUserHandleSample.razor)
 
@@ -1339,7 +1339,7 @@ Define a custom style for fixed user handles using a template in the [FixedUserH
 ```
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/UserHandle/CustomizeFixedUserHandle.razor)
 
-{% previewsample "https://blazorplayground.syncfusion.com/embed/hNhHDdUXqIOUGzmC?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Template for FixedUserHandle](images/FixedUserTemplate.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/rZLnCrBqBVeVnyWw?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Template for FixedUserHandle](images/FixedUserTemplate.webp)" %}
 
 ## How to Handle Fixed User Handle Events
 
@@ -1402,7 +1402,7 @@ The Blazor Diagram Component provides the following event for fixed user handle.
     }
 }
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/LjLRXxgtUdNPjtGN?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/VXBRihhgHRGzpiSe?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/UserHandle/FixedUserHandleEvent.razor)
 

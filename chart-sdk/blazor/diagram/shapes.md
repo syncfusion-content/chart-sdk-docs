@@ -77,7 +77,7 @@ The following code illustrates how to create a text node.
 
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/Shapes/TextNodeSample.razor)
 
-{% previewsample "https://blazorplayground.syncfusion.com/embed/rjBHDRLIpLIYqgnG?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Text Node in Blazor Diagram](images/blazor-diagram-TextNode.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/LDhnMrrKbTxHNRsJ?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Text Node in Blazor Diagram](images/blazor-diagram-TextNode.webp)" %}
 
 ## How to Create an Image Node
 
@@ -121,7 +121,7 @@ The following code illustrates how an image node is created.
 
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/Shapes/ImageShapeSample.razor)
 
-{% previewsample "https://blazorplayground.syncfusion.com/embed/BZVnZnBIJhwNCuqh?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Image Node in Blazor Diagram](images/blazor-diagram-image-node.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/LNBRsVBqTDBpaSVP?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Image Node in Blazor Diagram](images/blazor-diagram-image-node.webp)" %}
 
 ### How to Add a Base64 Encoded Image to an Image Node
 
@@ -164,7 +164,7 @@ The following code illustrates how to add a Base64 image to the image node.
 
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/Shapes/Base64image.razor)
 
-{% previewsample "https://blazorplayground.syncfusion.com/embed/VZrRZdVIfBOynuGY?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Base64 Image Node in Blazor Diagram](images/blazor-diagram-base64-image-node.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/hZVRMhBqfVUeJjAr?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Base64 Image Node in Blazor Diagram](images/blazor-diagram-base64-image-node.webp)" %}
 
 N> Deploy your HTML file in the web application and export the diagram (image node) or else the image node will not be exported in the Chrome and Firefox due to security issues.
 
@@ -208,7 +208,7 @@ Stretch and align the image content anywhere but within the node boundary. The [
     }
 }
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/hNLdtxLSTUZWFHCt?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/rZhdWhVUMSSqBtoG?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/Shapes/ImageAlign.razor)
 
@@ -318,7 +318,7 @@ HTML elements can be embedded in the diagram by setting the node Shape type to [
 
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/Shapes/HTMLShape.razor)
 
-{% previewsample "https://blazorplayground.syncfusion.com/embed/BZhHjRhyzKCqJItf?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[HTML Node Template in Blazor Diagram](images/blazor-diagram-html-node-template.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/BjBdihrgqmUMZoGR?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[HTML Node Template in Blazor Diagram](images/blazor-diagram-html-node-template.webp)" %}
 
 N> HTML nodes cannot be exported to image format, like JPEG and PNG. It is by design, while exporting the diagram is drawn in a canvas. Further, this canvas is exported into image formats. Currently, drawing in a canvas equivalent from all possible HTML is not feasible. Hence, this limitation. Also , HTML node always appears as topmost layer ( whose index is the higher index, even though it is defined at the last).
 
@@ -373,7 +373,7 @@ N> By default, the [Shape](https://help.syncfusion.com/cr/blazor/Syncfusion.Blaz
 
 The list of basic shapes are as follows.
 
-{% previewsample "https://blazorplayground.syncfusion.com/embed/BjBHXHLITgBMxbvX?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[BasicShape Node in Blazor Diagram](images/blazor-diagram-basic-shape-node.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/VjLRWVLKwyekGvpC?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[BasicShape Node in Blazor Diagram](images/blazor-diagram-basic-shape-node.webp)" %}
 
 ## How to Create a Path Shape Node
 
@@ -420,7 +420,7 @@ To create a path node, set the shape as **Path**. The geometry of the path is de
 
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/Shapes/PathShapeSample.razor)
 
-{% previewsample "https://blazorplayground.syncfusion.com/embed/hZrdNHLyzKqMcBHc?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Path Shape Node in Blazor Diagram](images/blazor-diagram-path-shape-node.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/VDBnMrhKiviZcldc?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Path Shape Node in Blazor Diagram](images/blazor-diagram-path-shape-node.webp)" %}
 
 ## How to Create a Flow Shape Node
 
@@ -464,7 +464,7 @@ A complete working sample can be downloaded from [GitHub](https://github.com/Syn
 
 The list of flow shapes are as follows.
 
-{% previewsample "https://blazorplayground.syncfusion.com/embed/rNLnXdrepgfXuqKm?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[FlowShape Node in Blazor Diagram](images/blazor-diagram-flow-shapes-node.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/VjLHCBVUdNKVVzVe?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[FlowShape Node in Blazor Diagram](images/blazor-diagram-flow-shapes-node.webp)" %}
 
 ## How to Create an SVG Template Shape
 
@@ -520,7 +520,7 @@ The diagram provides support to embed [SVG](https://help.syncfusion.com/cr/blazo
 
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/Shapes/SVGShape.razor)
 
-{% previewsample "https://blazorplayground.syncfusion.com/embed/rNVnDxLypKzOqJIq?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[SVG Node in Blazor Diagram](images/blazor-diagram-svg-node.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/hjrxCLhUSiSqZcQt?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[SVG Node in Blazor Diagram](images/blazor-diagram-svg-node.webp)" %}
 
 N> Similar to HTML node, SVG nodes cannot be exported to image format. The fill color of an SVG node can be overridden by inline style or fill of the SVG element specified in the template.
 
@@ -568,7 +568,7 @@ The following code example illustrates how to create a BPMN shape.
 
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/Shapes/BPMNShapeSample.razor)
 
-{% previewsample "https://blazorplayground.syncfusion.com/embed/rXBRDdVyJASxgMWM?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[BPMN Node in Blazor Diagram](images/BPMNShape.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/LjhxWLVUkxuvjmYK?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[BPMN Node in Blazor Diagram](images/BPMNShape.webp)" %}
 
 ## How to Change a Node's Shape Type at Runtime
 

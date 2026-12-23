@@ -247,7 +247,7 @@ Determines how strongly connected nodes pull toward each other.
 ```
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/Layout/ForceDirectedTreeLayout.razor).
 
-{% previewsample "https://blazorplayground.syncfusion.com/embed/LDBHjRVdUueboWvM?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Diagram Force-Directed layout example](../images/Force-DirectedTreeLayout.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/BXVRWVVUJmXHhaog?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Diagram Force-Directed layout example](../images/Force-DirectedTreeLayout.webp)" %}
 
 ## How to create a force-directed tree using datasource
 
@@ -317,7 +317,7 @@ The Force-Directed Tree Layout can be rendered by binding a collection of object
 ```
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/Layout/ForceDirectedTreeDataSource.razor).
 
-{% previewsample "https://blazorplayground.syncfusion.com/embed/BZLRNxhnguxRnSEZ?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Force Directed Tree Data Source Diagram](../images/ForceDirectedTreeDataSource.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/hZVdsVhUoWvvBTaN?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Force Directed Tree Data Source Diagram](../images/ForceDirectedTreeDataSource.webp)" %}
 
 ## See also
 

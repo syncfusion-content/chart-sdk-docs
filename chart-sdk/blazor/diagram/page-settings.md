@@ -70,7 +70,7 @@ To learn more about customization of diagram page, refer to the below video link
     private PageOrientation _orientation = PageOrientation.Landscape;
 }
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/BjBHDxVEopxQZPVT?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/VDLxshBgVysdOjVS?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/PageSettings/PageAppearance.razor)
 
@@ -118,7 +118,7 @@ Based on the diagramming element position, the size of the page dynamically incr
 ```
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/PageSettings/MultiplePage.razor)
 
-{% previewsample "https://blazorplayground.syncfusion.com/embed/rXrHtxhaeJmCQmxq?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Multiple Page](./images/MultiplePage.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/hNVniLBqRnlQeFmI?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Multiple Page](./images/MultiplePage.webp)" %}
 
 ## How to Customize Page Appearance
 
@@ -173,7 +173,7 @@ Customize page appearance using the `PageSettings` properties:
 ```
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/PageSettings/PageAppearance.razor)
 
-{% previewsample "https://blazorplayground.syncfusion.com/embed/rZrdjnVOepcEqzYA?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[PageBackground Color](./images/PageBackground.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/rXrdsBrqnrXsSxwj?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[PageBackground Color](./images/PageBackground.webp)" %}
 
 ### How to Customize Page Break Appearance
 
@@ -206,7 +206,7 @@ Refer to the following code example on how to change the stroke, stroke-dasharra
 ```
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/PageSettings/PageBreak.razor)
 
-{% previewsample "https://blazorplayground.syncfusion.com/embed/LNBRDRraoflzInec?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Pagebreak Color](./images/Pagebreak.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/LjrdMLBUOFZxsMlr?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Pagebreak Color](./images/Pagebreak.webp)" %}
 
 ## How to Change Page Margins
 
@@ -226,7 +226,7 @@ The area between the main content of a page and the page edges can be changed by
     </PageSettings>
 </SfDiagramComponent>
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/VDVdNRrOeflYwwoQ?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/LXBdshLqFfWpfKdT?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/PageSettings/Margin.razor)
 
@@ -257,7 +257,7 @@ A complete working sample can be downloaded from [GitHub](https://github.com/Syn
     }
 }
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/VtBRXdBOooVtvvgL?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/rZLHCrVUrCHywDUP?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 ## How to Restrict Node Interaction Using Boundary Constraints
 
@@ -325,7 +325,7 @@ The following code example illustrates how to define boundary constraints with r
     }
 }
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/rXrHjRhEopEKrgyI?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/hXhnChrqvJdTrNwY?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/PageSettings/BoundaryConstraintsExample.razor)
 
@@ -360,7 +360,7 @@ The following code example illustrates how to set width and height in percentage
     }
 }
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/rDVHXxrkeeCvXRqz?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/VDhnWBhUHLWBtWVq?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/PageSettings/ResponsiveWithParentContainer.razor)
 

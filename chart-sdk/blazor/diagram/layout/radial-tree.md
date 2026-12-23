@@ -144,7 +144,7 @@ Create a radial tree layout with a `DataSource`. The following code example illu
 ```
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/Layout/RadialTreeWithDataSource.razor).
 
-{% previewsample "https://blazorplayground.syncfusion.com/embed/hZLHjnVdzBfmMsdk?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Radial Tree Diagram](../images/RadialTreeUG.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/htrniLVUDQRmzGIs?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Radial Tree Diagram](../images/RadialTreeUG.webp)" %}
 
 >**Note:** In `DataSourceSettings`, the `ID` and `ParentID` properties are string. The provided `DataSource` should have a parent-child relationship. It is necessary for at least one node to have an empty `ParentID`.
 
@@ -244,7 +244,7 @@ Render a radial tree layout without using a `Datasource`. The following example 
     }
 }
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/hXhHNdLRTroNNTCc?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/hZhRirhAZUQDHCFI?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/Layout/RadialTreeWithNodes.razor).
 

@@ -260,7 +260,7 @@ The following example demonstrates that a constraint can also be enabled or disa
 
 ``` 
 
-{% previewsample "https://blazorplayground.syncfusion.com/embed/htBxtnBkqMvKzUMZ?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Allow Drag Within Swimlane](../Swimlane-images/AllowDragWithinSwimlane.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/VtVRMBVKdCIvzQht?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Allow Drag Within Swimlane](../Swimlane-images/AllowDragWithinSwimlane.webp)" %}
 
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/Swimlanes/LaneInteraction/AllowDragWithinSwimlane.razor)
 

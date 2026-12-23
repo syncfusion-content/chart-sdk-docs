@@ -84,7 +84,7 @@ The following example shows how to align selected objects.
     }
 }
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/hXBdDRAXAxeoQuKo?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/VXhdCrhUBrwguqHd?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/Commands/AlignLeft.razor)
 ### How to Align the Selected Objects to the Right
@@ -147,7 +147,7 @@ The following code example illustrates how to align all the selected objects at 
     }     
 }
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/hjVRXHgNgxoPyvgj?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/LZrniVLKTAhWuzLP?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/Commands/AlignRight.razor)
 ### How to Align the Selected Objects to the Top
@@ -210,7 +210,7 @@ The following code example illustrates how to align all the selected objects at 
     }       
 }
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/hXhdXxgjUHRZQlVs?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/hNrHWLVqduwdgrIX?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/Commands/AlignTop.razor)
 ### How to Align the Selected Objects to the Bottom
@@ -273,7 +273,7 @@ The following code example illustrates how to align all the selected objects at 
     }     
 }
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/BNhRZRqZqdHLckJf?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/VZBxiVLUVxurfPEC?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/Commands/AlignBottom.razor)
 ### How to Align the Selected Objects to the Middle
@@ -336,7 +336,7 @@ The following code example illustrates how to align all the selected objects at 
     }         
 }
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/rNVHDRUtKnHeDKlB?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/hZLRWBLAmQrbpiRx?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/Commands/AlignMiddle.razor)
 ### How to Align the Selected Objects to the Center
@@ -399,7 +399,7 @@ The following code example illustrates how to align all the selected objects at 
     }        
 }
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/VjLHjxgNgHxbqOCl?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/BZVnihBATilbxABl?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/Commands/AlignCenter.razor)
 ## How to Distribute Diagram Elements
@@ -523,7 +523,7 @@ The following code example illustrates how to execute the space commands.
     }
 }
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/LjhHXnqjAxFRlmKE?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/BXLxCVhqLSYoZuJk?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/Commands/SetDistributeCommands.razor)
 ## How to Use Sizing Commands
@@ -611,7 +611,7 @@ The following code example illustrates how to execute the size commands.
     }
 }
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/BtBHtHUNARaAemMo?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/BtrnihhKUkHYpFvV?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/Commands/SizingCommands.razor)
 ## How to Use Clipboard Commands
@@ -777,7 +777,7 @@ The following example demonstrates the grouping commands.
     }
 }
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/VtLxXRKDqGDzFozH?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/LZLnirLUZewFxMXD?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/Commands/GroupingCommands.razor)
 ## How to Arrange Diagram Elements Using Z-Order Commands
@@ -844,7 +844,7 @@ The following code illustrates how to execute the BringToFront command.
     } 
 }
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/LNLnXdgZqQDkLpuc?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/hNLxsVBALrcHeSJd?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/Commands/BringToFront.razor)
 
@@ -909,7 +909,7 @@ The following code illustrates how to execute the SendToBack command.
     } 
 }
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/rNhRXRAZgGCriSKc?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/rDrRWhhUHAHVvznl?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/Commands/SendToBack.razor)
 
@@ -973,7 +973,7 @@ The following code illustrates how to execute the BringForward command.
     } 
 }
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/BDhntdqNUGiTvKPw?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/rNhdshrKarWxDwqp?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/Commands/BringForward.razor)
 
@@ -1037,7 +1037,7 @@ The following code illustrates how to execute the SendBackward command.
     } 
 }
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/LXhdZdUZqcCFfoVo?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/VDhdsBrgRMIgVyhb?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/Commands/SendBackward.razor)
 
@@ -1090,7 +1090,7 @@ The following code illustrates how to zoom-in/zoom out the diagram.
     }
 }
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/LNhRXxgNUcgCMIBt?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/LNVHWhBKWGKaKgWc?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-Diagram-Examples/tree/master/UG-Samples/Commands/ZoomingCommands)
 
@@ -1126,7 +1126,7 @@ The following code illustrates how to execute nudge command.
     }
 }
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/LXBRNdUDKcKgyCqE?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/VZLHCBBAhfuMopPZ?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/Commands/NudgeCommand.razor)
 
@@ -1174,7 +1174,7 @@ These commands enhance user experience by offering flexibility in diagram editin
     }
 }
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/rZVnDdAtgmKywiKs?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/VthniBrKwBvDGSni?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/Commands/UndoRedoCommands.razor)
 
@@ -1213,7 +1213,7 @@ protected override void OnInitialized()
     }
 }
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/rDrdNRgZqcgaribz?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/LZrxWLrKZSTcZqxm?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/Commands/BringIntoView.razor)
 
@@ -1251,7 +1251,7 @@ protected override void OnInitialized()
     }
 }
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/hZLdXRAtUwfWAwEL?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/VjVRWBBgqXJtPMeq?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/Commands/BringIntoCenter.razor)
 
@@ -1390,7 +1390,7 @@ The following code illustrates how to execute the FitToPage method.
     }
 }
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/rXLnZHAjAmpgOojf?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/BNhdWLhAApEhvfPQ?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/Commands/FitToPage.razor)
 
@@ -1540,7 +1540,7 @@ The following code illustrates how to execute the CanZoomIn command.
 
 }
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/VDhnZHKNUQplMXyV?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/BNrRsLVqekFfYHqg?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/Commands/CanZoomIn.razor)
 
@@ -1756,6 +1756,6 @@ The following code example shows how to disable a command and how to modify the 
     }
 }
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/VNVdtxgZKwIArspT?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/hjVxMLhgTmrIXGvx?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/Commands/ModifyExistingCommands.razor)

@@ -157,7 +157,7 @@ Rotation of a node is controlled by the [RotationAngle](https://help.syncfusion.
 ```
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/Nodes/Position/NodeRotateAngle.razor)
 
-{% previewsample "https://blazorplayground.syncfusion.com/embed/hDLnXRBeTVsGLmKu?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Changing a nodes rotation angle in Blazor Diagram](../images/blazor-diagram-node-rotation-angle.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/hDrxWBrUqvSHygiG?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Changing a nodes rotation angle in Blazor Diagram](../images/blazor-diagram-node-rotation-angle.webp)" %}
 
 ## How to Set Minimum and Maximum Node Size
 
@@ -204,7 +204,7 @@ The [MinWidth](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Diagram.N
 ```
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/Nodes/Position/MinMaxSize.razor)
 
-{% previewsample "https://blazorplayground.syncfusion.com/embed/LNVnjxBopVBzcxec?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Displaying Maximum and Minimum Size of Blazor Diagram Node](../images/blazor-diagram-show-max-min-size-node.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/hthHsrLqIpOqfcLR?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Displaying Maximum and Minimum Size of Blazor Diagram Node](../images/blazor-diagram-show-max-min-size-node.webp)" %}
 
 ## See also
 

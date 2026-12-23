@@ -103,7 +103,7 @@ Add a connector at runtime by adding it to the connectors collection in the Blaz
     }
 }
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/hjrxNnhEJXvGDtEo?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/BjVHCLrgjTJlOFzQ?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/Connectors/Connector/AddConnectorAtRuntime.razor).
 
@@ -197,7 +197,7 @@ A complete working sample can be downloaded from [GitHub](https://github.com/Syn
 ```
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/Connectors/Connector/CloneConnector.razor)
 
-{% previewsample "https://blazorplayground.syncfusion.com/embed/VXVnNnrEpZulXIzo?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Cloning a connector in Blazor Diagram](../images/CloneConnector.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/BNLxMBVAxLCFDSqh?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Cloning a connector in Blazor Diagram](../images/CloneConnector.webp)" %}
 
 ## How to Add a Connector with Annotations at Runtime
 
@@ -254,7 +254,7 @@ The following code explains how to add a connector with annotation  at runtime b
     }
 }
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/LtVRNxBOJssAqWEe?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/rjVRMLBqHXtYTyfx?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 ## How to Add a Connector to the Symbol Palette
 
@@ -339,7 +339,7 @@ Connectors can be predefined and added to the symbol palette. Then, drag and dro
 ```
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/Connectors/Connector/ConnectorFromPalette.razor)
 
-{% previewsample "https://blazorplayground.syncfusion.com/embed/VtVdXdBazWStHuOo?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Dragging connectors from the symbol palette into the diagram in Blazor](../images/blazor-diagram-connector-from-palette.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/rtLRihrqhllenWKM?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Dragging connectors from the symbol palette into the diagram in Blazor](../images/blazor-diagram-connector-from-palette.webp)" %}
 
 ## How to Draw Connectors Using the Drawing Object
 
@@ -447,7 +447,7 @@ The following code example illustrates how to connect two nodes.
 ```
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/Connectors/Connector/ConnectWithNode.razor).
 
-{% previewsample "https://blazorplayground.syncfusion.com/embed/htrnjnVuTWkxFSgm?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Displaying Connection between Nodes in Blazor Diagram](../images/blazor-diagram-node-to-node-connection.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/hjBxsVLKLCfmoCGl?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Displaying Connection between Nodes in Blazor Diagram](../images/blazor-diagram-node-to-node-connection.webp)" %}
 
 * Removing [NodeConstraints.InConnect](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Diagram.NodeConstraints.html#Syncfusion_Blazor_Diagram_NodeConstraints_InConnect) from Default, the node accepts only an outgoing connection to dock in it. Similarly, when you remove [NodeConstraints.OutConnect](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Diagram.NodeConstraints.html#Syncfusion_Blazor_Diagram_NodeConstraints_OutConnect) from Default, the node accepts only an incoming connection to dock in it.
 
@@ -550,7 +550,7 @@ The following code example illustrates how to create port to port connections.
 ```
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/Connectors/Connector/ConnectWithPort.razor).
 
-{% previewsample "https://blazorplayground.syncfusion.com/embed/VtrRXHBkJLDRzCZb?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Connecting two nodes using specific ports in Blazor Diagram](../images/blazor-diagram-port-to-port-connection.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/hNrRiLrgfzZtmwBb?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Connecting two nodes using specific ports in Blazor Diagram](../images/blazor-diagram-port-to-port-connection.webp)" %}
 
 * Set [PortConstraints](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Diagram.PortConstraints.html) to **InConnect**, to accept only incoming connection to dock in it. Similarly, Set PortConstraints to **OutConnect**, to accept only an outgoing connection to dock in it.
 * Setting **None**, the port restricts connectors from establishing a connection to the port.
@@ -609,7 +609,7 @@ The following example demonstrates how to remove the selected connector at runti
     }
 }
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/LtBnXnhkpCltupeN?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/BNLRCLLULtodfTCL?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/Connectors/Connector/RemoveConnectorsAtRunTime.razor)
 
@@ -796,7 +796,7 @@ The following code example explains how to change the connector properties.
     }
 }
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/BtrnDxBEJCaUQqRl?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/LZBxCVhqtQsJkrfW?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/Connectors/Connector/UpdateConnectorAtRunTime.razor).
 

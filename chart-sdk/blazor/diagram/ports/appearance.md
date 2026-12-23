@@ -71,7 +71,7 @@ The following code shows how to change the appearance of the port.
 ```
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/Ports/Appearance/Appearance.razor)
 
-{% previewsample "https://blazorplayground.syncfusion.com/embed/VDLHNRLHprHtZXtB?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Customizing port appearance in Blazor Diagram](../images/blazor-diagram-port-appearance.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/LNhdiBLqTWqAlDCI?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Customizing port appearance in Blazor Diagram](../images/blazor-diagram-port-appearance.webp)" %}
 
 ## How to Control the Port Visibility
 
@@ -144,7 +144,7 @@ We have provided some basic built-in [PortShapes](https://help.syncfusion.com/cr
 ```
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/Ports/Appearance/CustomShape.razor)
 
-{% previewsample "https://blazorplayground.syncfusion.com/embed/LDLdjnrRTVxcTWyl?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Port rendered with a custom path shape in Blazor Diagram](../images/blazor-diagram-port-custom-shape.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/BjVdCBLAwzzAyCgS?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Port rendered with a custom path shape in Blazor Diagram](../images/blazor-diagram-port-custom-shape.webp)" %}
 
 ## How to Enable or Disable Port Behaviors Using Constraints
 
@@ -204,7 +204,7 @@ The following code shows how to set the `AdditionalInfo` value for a port.
     }
 }
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/BDrRtnrHpBGIZFeT?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/BNLdWVVguJAwRsIP?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/Ports/Appearance/AdditionalInfoPropertyPort.razor)
 

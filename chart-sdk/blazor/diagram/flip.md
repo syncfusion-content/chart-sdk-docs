@@ -216,7 +216,7 @@ The following code example shows how to flip the node.
     }
 }
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/LZrRjxBkJlMFlMZA?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/BDhRihrURDwThiCw?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/Flip/FlipDirectionSample.razor)
 
@@ -467,7 +467,7 @@ The following code example shows how to flip the group.
     }
 }
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/VXrnjnBETPhBXPVl?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/VthdWLhKfKAQqIWz?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 For more information about node interaction, refer to [Node Interaction](./nodes/interaction).
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/Flip/FlipGroup.razor)
@@ -565,6 +565,6 @@ The following code example shows how to flip the connector.
 |Vertical|![VerticalDirection](./images/blazor-diagram-flip-direction-as-vertical.webp)|
 |Both|![BothDirection](./images/blazor-diagram-flip-direction-as-both.webp)|
 
-{% previewsample "https://blazorplayground.syncfusion.com/embed/VNLxjdhYJFVHGgRf?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Flip Connector](./images/blazor-diagram-connector-flip-direction.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/LNhnCLLKsoEiCxKA?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Flip Connector](./images/blazor-diagram-connector-flip-direction.webp)" %}
 
 For more information about node interaction, refer to [Connector Interaction](./connectors/interactions).

@@ -73,7 +73,7 @@ The complex hierarchical tree layout arranges nodes in a tree-like structure in 
 ```
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/Layout/ComplexHierarchicalTree.razor)
 
-{% previewsample "https://blazorplayground.syncfusion.com/embed/LXhdDHLnUblagZVQ?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor complex hierarchical layout with multi-parent support](../images/blazor-diagram-complex.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/LZVdMBLqtjaPHbLD?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor complex hierarchical layout with multi-parent support](../images/blazor-diagram-complex.webp)" %}
 
 ## How to Enable or Disable Line Distribution
 
@@ -146,7 +146,7 @@ The following code example shows how to create a complex hierarchical tree with 
 ```
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/Layout/LineDistribution.razor)
 
-{% previewsample "https://blazorplayground.syncfusion.com/embed/hXhHDxBxglYawfln?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor complex hierarchical layout with SamePoint disabled](../images/blazor-diagram-samepoint.webp) %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/VZrHWhhKTesDyLgn?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor complex hierarchical layout with SamePoint disabled](../images/blazor-diagram-samepoint.webp) %}
 
 >**Note:** In `DataSourceSettings`, the type of the `ID` and `ParentID` properties are **string**. The provided `DataSource` should have a parent-child relationship. It is necessary for at least one node to have an empty `ParentID`.
 
@@ -217,7 +217,7 @@ The following code illustrates how to arrange the nodes in a non linear manner.
 ```
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/Layout/LinearArrangementNonLinear.razor)
 
-{% previewsample "https://blazorplayground.syncfusion.com/embed/rjLxNxBHKaXxOYVM?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor complex hierarchical layout with nonlinear child arrangement](../images/blazor-diagram-non-linear.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/BXrHWLhqYjdDMjZC?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor complex hierarchical layout with nonlinear child arrangement](../images/blazor-diagram-non-linear.webp)" %}
 
 The following code illustrates how to arrange the nodes in  linear manner by enabling linear arrangement.
 
@@ -283,4 +283,4 @@ The following code illustrates how to arrange the nodes in  linear manner by ena
 ```
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/Layout/LinearArrangementLinear.razor)
 
-{% previewsample "https://blazorplayground.syncfusion.com/embed/rZVRDnrdqYMAwVbR?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor complex hierarchical layout with linear child arrangement](../images/blazor-diagram-lineararrangement.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/BDrnWVBURsPbQoqJ?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor complex hierarchical layout with linear child arrangement](../images/blazor-diagram-lineararrangement.webp)" %}

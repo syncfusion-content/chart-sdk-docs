@@ -86,7 +86,7 @@ The `ID` and `ParentID` properties are string in `DataSourceSettings`. When crea
     };
 }
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/rNhnDnBapHzPADXI?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/LDBRsBBqmArXEmBG?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/DataBinding/Parent-Child%20Relationship.razor)
 
@@ -197,7 +197,7 @@ To map the user defined JSON data with diagram, configure the fields of `DataSou
     };
 }
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/rDhdtRhapHegaGcP?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/BXLdshrUjkeiarrj?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/DataBinding/LocalData.razor)
 
@@ -386,7 +386,7 @@ The following code example illustrates how to bind ExpandoObject data with the d
     }
 }
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/hjVdNdBYpxIGqqPM?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/hjrxWhrqgKaWfQuy?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/DataBinding/ExpandoObjectSample.razor)
 
@@ -590,7 +590,7 @@ The following code example illustrates how to bind DynamicObject data with the d
     }
 }
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/LZrRZHBYJxxZTiuA?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/VXLxihhAvEeztiep?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/DataBinding/DynamicObj.razor)
 
@@ -661,7 +661,7 @@ The following sample code demonstrates binding local data through SfDataManager 
     }
 }
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/rXrxtxVOpdHVlTgE?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/LtLxWVVAgrELUBEW?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/DataBinding/JSONData.razor)
 
@@ -758,7 +758,7 @@ OData (Open Data Protocol) is a standardized protocol for building and consuming
 
 }
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/rNhdNHBYTndyuLUW?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/BjrRMhLUzIUHQCkm?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/DataBinding/ODataAdaptor.razor)
 
@@ -849,7 +849,7 @@ OData V4 is an updated version of the OData protocols, and the `SfDataManager` c
 
 }
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/rthxXRLuzdHvovKX?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/hNLHWhVKHGbeqKfh?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/DataBinding/ODataV4Adaptor.razor)
 
@@ -944,7 +944,7 @@ The following sample code demonstrates how to bind remote data to the Diagram co
 
 }
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/VDVnNnhOJncsNmHR?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/rthxsLrqCrrFhZQH?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/DataBinding/WebAPIAdaptor.razor)
 
@@ -1036,7 +1036,7 @@ The following sample code demonstrates how to bind data to the Diagram component
 
 }
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/LNrHjdrOznbtALAk?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/rtVRWVLUINGeFZTU?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/DataBinding/URLAdaptor.razor)
 

@@ -72,7 +72,7 @@ Constraints="@_diagramConstraints" />
     }
 }
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/LjrnNxhEpoHCdpmW?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/rNLRMrLKfmmeshvG?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 The following example shows how to add the Bridging constraint to the default constraints of the diagram.
 
@@ -173,7 +173,7 @@ The following example shows how to disable the `Rotate` constraint from the defa
     }
 }
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/VZrRDxhafSRgOJLz?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/VtLnChrKBZWkVzsN?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/Constraints/NodeConstraintsSample.razor)
 
@@ -377,7 +377,7 @@ The following code shows how to disable creating connections with a port.
     }
 }
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/BZVRjdBkfeRbOeyg?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/BjhxWLrgwoEVNaDr?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/Constraints/PortConstraintsSample.razor)
 
@@ -457,7 +457,7 @@ The following code shows how to enable read-only mode for annotations.
     }
 }
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/hZrdNdrOzScWyrXk?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/BjVHsBLKcinvRdGh?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/Constraints/AnnotationConstraintsSample.razor)
 
@@ -581,7 +581,7 @@ The following code illustrates how to show or hide the tooltip for drag, resize,
     }
 }
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/BNhxtxVkJyvrTVfC?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/LNrxsLhUTPEfMGjb?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/Constraints/SelectorDisableEnable.razor)
 
@@ -663,7 +663,7 @@ The following code shows how to display only horizontal gridlines.
     }
 }
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/LXLHXxLuzebJOijO?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/LZhxihVAdUgkIDmD?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/Constraints/SnapConstraintsSample.razor)
 
@@ -729,7 +729,7 @@ The following code shows how to limit interaction within a page.
     }
 }
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/VXrHtnrYJevcQmQZ?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/BNLRChVAhoEMLfIu?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/Constraints/BoundaryConstraintsSample.razor)
 
@@ -781,7 +781,7 @@ The following code example shows how to inherit line bridging behavior from the 
     }
 }
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/BZVRDnhaJSaWAvLV?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/BNLHMVVqvMduuhmC?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/Constraints/InheritBehaviors.razor)
 

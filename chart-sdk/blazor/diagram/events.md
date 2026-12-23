@@ -81,7 +81,7 @@ The [Click](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Diagram.SfDi
     }
 }
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/VZhHtRBkzGrVCEIe?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/BtBxiLhKAPDtfdRA?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/Events/ClickEvent.razor)
 
@@ -120,7 +120,7 @@ The [KeyDown](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Diagram.Sf
     }
 }
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/VNrnZRVEpwVTvAUU?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/LtLnChVAhMnPyKvu?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/Events/KeyDownEvent.razor)
 
@@ -158,7 +158,7 @@ The [KeyUp](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Diagram.SfDi
     }
 }
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/rtVdXxBkpcVcCQFd?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/BDLdCVhAlQsvakUp?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/Events/KeyUpEvent.razor)
 
@@ -454,7 +454,7 @@ These properties allow for fine-tuned control over the auto-scrolling behavior i
     }
 }
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/hDLdjdrufcehpdPR?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/LtVRCVrKMvwLAifx?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 ![Speed Limit control in autoScroll support for node](images/SpeedLimitNodeConnector.webp) 
 

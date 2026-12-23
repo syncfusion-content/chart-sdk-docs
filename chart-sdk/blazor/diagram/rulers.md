@@ -30,7 +30,7 @@ The following code demonstrates how to add a ruler to the diagram.
 </SfDiagramComponent>
 
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/rXhnNdqDMaqHNpnd?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Ruler](images/Ruler.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/BZBdCBLqqAuIcCBF?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Ruler](images/Ruler.webp)" %}
 
 ## How to Customize the Ruler
 
@@ -71,7 +71,7 @@ The following code illustrates how to customize the diagram ruler.
 }
 
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/LjhxXxUtCkKuYBGV?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/rXhdCBhgmvJHWSDk?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/Ruler/Ruler.razor)
 

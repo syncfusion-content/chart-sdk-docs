@@ -57,7 +57,7 @@ To create a node, define the [Node](https://help.syncfusion.com/cr/blazor/Syncfu
 ```
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/Nodes/ActionsofNodes/AddNode.razor)
 
-{% previewsample "https://blazorplayground.syncfusion.com/embed/rDVRDHVTTlEgoOnv?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Adding a node from the nodes collection in Blazor Diagram](../images/blazor-diagram-add-node-from-collection.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/rNBdsVrgcJGRlRJA?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Adding a node from the nodes collection in Blazor Diagram](../images/blazor-diagram-add-node-from-collection.webp)" %}
 
 >**Note:** Node ID should not start with numbers or special characters and should not contain special characters such as underscore(_) or space.
 
@@ -113,7 +113,7 @@ A node can be added at runtime by adding it to the `Nodes` collection of the Bla
     }
 }
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/rXLHZHVffajQZaTe?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/hDrRWVBUgwltGTPE?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/Nodes/ActionsofNodes/AddNodeAtRuntime.razor)
 
@@ -242,7 +242,7 @@ The following code explains how to add a node with an annotation at runtime by u
     }
 }
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/VNVdZGCQrYRSHTrq?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/BDhHiBhAEWZMwPwJ?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 ## How to Add a Node to the Palette
 
@@ -342,7 +342,7 @@ The following example demonstrates how to remove a selected node at runtime.
     }
 }
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/VNrdjxBTzkiplZkT?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/VXhHWhrKKETQfkxx?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/Nodes/ActionsofNodes/RemoveNode.razor)
 
@@ -538,7 +538,7 @@ The following example demonstrates how to remove multiple nodes at runtime.
 ```
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/Nodes/CloneNode/CloneNode.razor)
 
-{% previewsample "https://blazorplayground.syncfusion.com/embed/LtVRXRhppEMmdCcd?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Clonning Node](../images/CloneNode.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/VjrHihLqeQDbuyxn?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Clonning Node](../images/CloneNode.webp)" %}
 
 ## How to Update Nodes at Runtime
 
@@ -588,7 +588,7 @@ The following code example explains how to change node properties.
     }
 }
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/VZVRXRBTfOhscAKT?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/hZrnWLVAZXuAEgFt?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/Nodes/ActionsofNodes/UpdateNode.razor)
 

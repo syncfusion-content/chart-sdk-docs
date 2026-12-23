@@ -127,7 +127,7 @@ The [StackLimit](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Diagram
 ```
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/Undo-Redo/StackLimit.razor)
 
-{% previewsample "https://blazorplayground.syncfusion.com/embed/rNrxjHqZLFSrQLIZ?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[StackLimit in Blazor Diagram](images/stackLimitGIF.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/LZBHihrqDXeRdlXS?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[StackLimit in Blazor Diagram](images/stackLimitGIF.webp)" %}
 
 ## How to Get the Current History Entry
 
@@ -177,7 +177,7 @@ The following code shows how to get the current entry from the diagram history:
 }
 
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/rXhRjxqDBbRhiPfL?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/BjVxCLrAVAjANgld?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/Undo-Redo/CurrentEntry.razor)
 
@@ -231,7 +231,7 @@ A complete working sample can be downloaded from [GitHub](https://github.com/Syn
     }
 }
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/hNrHNxUtBPxnVjKy?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/rZrHWLhKnZjWrVdf?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/Undo-Redo/CustomEntry.razor)
 
@@ -278,7 +278,7 @@ A complete working sample can be downloaded from [GitHub](https://github.com/Syn
     }
 }
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/BNhRNdqjhvHFxnjz?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/hjBHCrLKfZfNangW?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/Undo-Redo/HistoryAdding.razor)
 
@@ -359,7 +359,7 @@ The [Undo](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Diagram.Diagr
     }
 }
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/hjrnZngZLFQiGjkj?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/VjhHChBKIkyZNgGt?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/Undo-Redo/CustomUndoRedo.razor)
 
@@ -425,6 +425,6 @@ This feature is useful when want to temporarily restrict users from performing u
     }
 }
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/VXrdDnUDrvcSlvno?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/LjrHiVLATsniISKr?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/Undo-Redo/DisableUndoRedo.razor)

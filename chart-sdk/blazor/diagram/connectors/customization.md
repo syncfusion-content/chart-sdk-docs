@@ -70,7 +70,7 @@ To learn more about connector customization, watch the following video:
     }
 }
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/hDBdZHBaglYOzRXJ?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/LNLRCVLqVEKgAMmd?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/Connectors/Customization/Decorator.razor)
 
@@ -143,7 +143,7 @@ The following code example illustrates how to customize the decorator appearance
 ```
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/Connectors/Customization/DecoratorAppearance.razor)
 
-{% previewsample "https://blazorplayground.syncfusion.com/embed/VDrxDdruKYNUJoqT?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Connector with customized decorators in Blazor Diagram](../images/blazor-diagram-decorator.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/rjrnMVVAnoIgkcFu?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Connector with customized decorators in Blazor Diagram](../images/blazor-diagram-decorator.webp)" %}
 
 ## How to Set Padding for Connector
 
@@ -219,7 +219,7 @@ Padding adds space between the connector’s end point and the object to where i
 ```
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/Connectors/Customization/Padding.razor)
 
-{% previewsample "https://blazorplayground.syncfusion.com/embed/VNBHjxVaqkCBMJkB?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Connector demonstrating source and target padding in Blazor Diagram](../images/blazor-diagram-connector-padding.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/VjLdCLrKpsUbsbde?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Connector demonstrating source and target padding in Blazor Diagram](../images/blazor-diagram-connector-padding.webp)" %}
 
 ## How to Enable Bridging
 
@@ -320,7 +320,7 @@ The [BridgeSpace](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Diagra
 
 Limitation: [BezierSegment](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Diagram.BezierSegment.html) does not support bridging.
 
-{% previewsample "https://blazorplayground.syncfusion.com/embed/VjVHXxLEgYVKXUry?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Diagram Connector with Line Bridge](../images/blazor-diagram-connector-with-bridging.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/BthRiVrUhYVDivTT?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Diagram Connector with Line Bridge](../images/blazor-diagram-connector-with-bridging.webp)" %}
 
 ## How to Update Corner Radius for Connector
 
@@ -379,7 +379,7 @@ A complete working sample can be downloaded from [GitHub](https://github.com/Syn
 
 Limitation: [BezierSegment](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Diagram.BezierSegment.html) does not support corner radius.
 
-{% previewsample "https://blazorplayground.syncfusion.com/embed/LjhRZRVaUugHoKxN?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Diagram Connector with Corner Radius](../images/blazor-diagram-connector-with-corner-radious.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/hDrHsLrKddpHVquN?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Diagram Connector with Corner Radius](../images/blazor-diagram-connector-with-corner-radious.webp)" %}
 
 ## How to Customize Connector Appearance
 
@@ -440,7 +440,7 @@ The following code example illustrates how to customize the segment appearance.
     }
 }
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/VtrxDxLuKapGUkfP?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/rNLRWLBgdQHEqyIO?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/Connectors/Customization/SegmentAppearance.razor)
 
@@ -500,7 +500,7 @@ The following code illustrates how to disable selection.
     }
 }
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/LtVdXnLEquIZgpPL?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/hjLdCBhKUWhHIsgV?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Wasm/Pages/Connectors/Customization/Constraints.razor)
 
@@ -558,7 +558,7 @@ A complete working sample can be downloaded from [GitHub](https://github.com/Syn
     }
 }
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/VDLRZHBOqkyKmweK?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/VXVdWrVqHWFmnjII?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/Connectors/Customization/CustomProperty.razor)
 
@@ -884,7 +884,7 @@ The following code illustrates how to render a connector based on stack order.
     }
 }
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/BNhxNdruKaSHEYPM?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/hNVdirBUwftCRTvA?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/Connectors/Customization/ZIndexProperty.razor)
 
@@ -929,7 +929,7 @@ The following code illustrates how to set hit padding for a connector.
     }
 }
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/VtVnDxLYKaGhOzZK?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/VXrRMrrAuQImwllC?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 ## How to Set Source Padding and Target Padding for Connector
 
@@ -982,7 +982,7 @@ The following code example illustrates how to leave space between the connection
     }
 }
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/hXrRZnhaUOcHqLGc?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/rDBdiBhqsfJcWzYU?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/Connectors/Customization/SourcePaddingAndTargetPadding.razor)
 
@@ -1034,7 +1034,7 @@ The following code example illustrates how to set connection padding for a conne
     }
 }
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/rtLnXRhkKkGElrfY?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/LXBnCBBqFUyacZYy?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Wasm/Pages/Connectors/Customization/ConnectionPadding.razor)
 
@@ -1119,7 +1119,7 @@ The following code illustrates how to enable connector splitting and create conn
 ```
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/Connectors/Interaction/ConnectorSplitting.razor)
 
-{% previewsample "https://blazorplayground.syncfusion.com/embed/hXrdXxrugEPhQYwj?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[ConnectorSplitting](../images/ConnectorSplitDemo.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/VDBRsBhAeTdMNprp?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[ConnectorSplitting](../images/ConnectorSplitDemo.webp)" %}
 
 >**Note:** Enable [AllowDrop](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Diagram.ConnectorConstraints.html#Syncfusion_Blazor_Diagram_ConnectorConstraints_AllowDrop) in the connector constraints to allow dropping a node. The **AllowDrop** flag must be combined with **ConnectorConstraints.Default** (using `|`) to retain the other default behaviors.
 
@@ -1177,7 +1177,7 @@ A complete working sample can be downloaded from [GitHub](https://github.com/Syn
 ```
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/Connectors/Customization/MaxSegmentThumb.razor).
 
-{% previewsample "https://blazorplayground.syncfusion.com/embed/rtBRDHBafDBRDxiX?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[MaxSegmentThumbs](../images/MaxSegmentThumb.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/LDVHsBrUyxIbaDyz?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[MaxSegmentThumbs](../images/MaxSegmentThumb.webp)" %}
 
 The following example demonstrates how to update the `MaxSegmentThumbs` value at runtime for both selected connectors and all connectors in the diagram.
 
@@ -1266,7 +1266,7 @@ The following example demonstrates how to update the `MaxSegmentThumbs` value at
 }
 
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/BXLxNdLYfjdTcOTM?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/VNrdWLLUZNeSHvbX?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/Connectors/Customization/MaxSegmentThumbRuntime.razor).
 

@@ -44,7 +44,7 @@ The annotation size can be customized using the [Height](https://help.syncfusion
     }
 }
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/LZrxjRhnUxRBTTJG?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/LNBHMhhAsbRgVEKz?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/Annotations/SizeOfAnnotation.razor)
 
@@ -92,7 +92,7 @@ A [Hyperlink](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Diagram.An
     }
 }
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/LNLxtnrRgnwFMPkt?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/LZBdihhgnFafDYTn?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/Annotations/HyperLinktoAnnotation.razor)
 
@@ -141,7 +141,7 @@ The [Content](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Diagram.An
     }
 }
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/LjLRtHVnKRFQCTrp?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/VtVxiVVgXWEwaWqm?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/Annotations/HyperLinkWithContent.razor)
 
@@ -193,7 +193,7 @@ By default, the `OpenMode` property is set to **HyperlinkOpenMode.Self**, which 
     }
 }
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/rNLnDmtkixXouruK?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/VXrdCVLgJoPjHgpp?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/Annotations/HyperlinksOpenMode.razor)
 
@@ -246,7 +246,7 @@ The following example demonstrates how to change the hyperlink open mode at runt
     }
 }
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/VZBntmXkidWBWuli?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/BNLxsVBAZYLhjnlR?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/Annotations/HyperlinksOpenModeRuntime.razor)
 
@@ -295,7 +295,7 @@ The [TextWrapping](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Diagr
     }
 }
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/BNVnZdVdUdOLzqgm?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/LDhRCBLUalqaUmNV?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/Annotations/AnnotationWithTextWrapping.razor)
 
@@ -355,7 +355,7 @@ The following code sample demonstrates how the `TextOverflow` property works wit
     }
 }
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/hDBxXxrngHEmzbQw?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/hXLdMrrAUwrEMUre?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/Annotations/AnnotationWithTextOverflow.razor)
 
@@ -431,7 +431,7 @@ The following code explains how to customize the visual appearance of an annotat
     }
 }
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/VtVnNdVRAwNUiEaJ?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/VZhxWVBKaatTybGC?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/Annotations/Appearance.razor)
 
@@ -501,7 +501,7 @@ The font style of annotations can be changed dynamically at runtime by modifying
     }
 }
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/BjBHXRVxqGHHJqcC?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/VjLxChhUrmpuABRq?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/Annotations/AnnotationStyleAtRunTime.razor)
 
@@ -555,7 +555,7 @@ Annotations can be set to read-only mode by configuring their [Constraints](http
     }
 }
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/hjBHjnVnAwQNnWXR?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/hNrHsBVAtiTFHcHj?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/Annotations/ReadonlyConstraints.razor)
 
@@ -638,7 +638,7 @@ Multiple annotations can be added to a single node or connector. The following c
     }
 }
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/BZrntRBRqcwetSmQ?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/LZVniLrKDhyGFBpv?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/Annotations/MultipleAnnotation.razor)
 
@@ -763,7 +763,7 @@ The following code illustrates how to define a template for both a node and a co
     }
 }
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/hZrxDdVdKwQaSqsV?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/LZrRiBBggEkAdesO?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/Annotations/TemplateSupportforAnnotation.razor)
 
@@ -814,7 +814,7 @@ The following code demonstrates how to set a value for the `AdditionalInfo` prop
     }
 }
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/BtLxjxBxqwlclibn?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/VjrnMLhAhqBrKhGx?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/Annotations/AdditionalInfoProperty.razor)
 

@@ -54,7 +54,7 @@ Bezier segments are used to create curved connectors. The curve can be configure
 ```
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/Connectors/Segments/Bezier.razor).
 
-{% previewsample "https://blazorplayground.syncfusion.com/embed/LXrntnrIzbUZOYGt?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Connector with Bezier Segment in Blazor Diagram](../../../images/blazor-diagram-connector-with-bezier.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/LtLHsLrqqtVOEPbd?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Connector with Bezier Segment in Blazor Diagram](../../../images/blazor-diagram-connector-with-bezier.webp)" %}
 
  [Point1](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Diagram.BezierSegment.html#Syncfusion_Blazor_Diagram_BezierSegment_Point1) and [Point2](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Diagram.BezierSegment.html#Syncfusion_Blazor_Diagram_BezierSegment_Point2) configure the control points of the Bezier connector.
  The [Vector1](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Diagram.BezierSegment.html#Syncfusion_Blazor_Diagram_BezierSegment_Vector1) and [Vector2](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Diagram.BezierSegment.html#Syncfusion_Blazor_Diagram_BezierSegment_Vector2) properties define the length and angle between the source point and target point, respectively. The following code example illustrates how to use these properties.
@@ -113,7 +113,7 @@ A complete working sample can be downloaded from [GitHub](https://github.com/Syn
     }
 }
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/VNrnXdrozvfUXfgL?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/BjhxsLhAeJIqvUVj?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/Connectors/Segments/BezierSegmentSample.razor)
 
@@ -190,7 +190,7 @@ By default, when there are no segments defined for a bezier connector, the bezie
     }
 }
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/htrRDRByJveQhOKe?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/hNrdWBrAOFzlBtgv?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/Connectors/Segments/BezierSegmentThumb.razor).
 
@@ -267,7 +267,7 @@ To prevent the segments from being updated dynamically when the connector's ends
 ```
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/Connectors/Segments/UpdateBezierSegment.razor).
 
-{% previewsample "https://blazorplayground.syncfusion.com/embed/htrHjnLefahsOHyq?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Avoid overlapping with bezier](../../../images/bezierOverlap.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/VNVRWVLqRyoXvgvK?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Avoid overlapping with bezier](../../../images/bezierOverlap.webp)" %}
 
 ## How to Customize Bezier Segment Thumb Shape 
 
@@ -334,7 +334,7 @@ The following code example illustrates how to create a customized bezier segment
 ```
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/Connectors/Segments/BezierSegmentShape.razor).
 
-{% previewsample "https://blazorplayground.syncfusion.com/embed/VthHXHLeTYrEGSrh?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Connector with Bezier Segment Shape and Style in Blazor Diagram](../../../images/BezierSegmentShape.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/VXBHCLBUWKbLiWIp?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Connector with Bezier Segment Shape and Style in Blazor Diagram](../../../images/BezierSegmentShape.webp)" %}
 
 The following code example illustrates how to create a customized bezier segment thumb shape without  using the `InheritSegmentThumbShape` constraints.
 
@@ -377,7 +377,7 @@ The following code example illustrates how to create a customized bezier segment
 ```
 A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/Connectors/Segments/BezierSegmentShape1.razor).
 
-{% previewsample "https://blazorplayground.syncfusion.com/embed/rtVRjxryfaAFmxRM?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Connector with Bezier Segment Shape and Style in Blazor Diagram](../../../images/BezierSegmentShape1.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/rthHCLhUkGssIaWA?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Connector with Bezier Segment Shape and Style in Blazor Diagram](../../../images/BezierSegmentShape1.webp)" %}
 
 > Note: This feature ensures that the shape is updated regardless of whether the [InheritSegmentThumbShape](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Diagram.ConnectorConstraints.html#Syncfusion_Blazor_Diagram_ConnectorConstraints_InheritSegmentThumbShape) enum value is added to the [Constraints](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Diagram.Connector.html#Syncfusion_Blazor_Diagram_Connector_Constraints) property of the diagram. When the `InheritSegmentThumbShape` constraint is applied, the shape is updated at the diagram level. Without this constraint, the shape is updated at the connector level.
  To make the shapes visible, ensure that the [DragSegmentThumb](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Diagram.ConnectorConstraints.html#Syncfusion_Blazor_Diagram_ConnectorConstraints_DragSegmentThumb) enum is added to the connector's constraints.
