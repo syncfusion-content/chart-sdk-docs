@@ -46,9 +46,9 @@ Barcode provides support to export as an image in the specified image type and r
 {
     SfQRCodeGenerator QRcode;
 
-    private async void OnExport()
+    private void OnExport()
     {
-        await QRcode.ExportAsBase64Image(BarcodeExportType.JPG);
+        QRcode.ExportAsBase64Image(BarcodeExportType.JPG);
     }
 }
 
