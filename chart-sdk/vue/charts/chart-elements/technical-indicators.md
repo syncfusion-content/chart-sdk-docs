@@ -199,7 +199,7 @@ Stochastic shows how a stock compares to its previous price levels. To render a 
 
 * Customization of StochasticIndicator
 
-`stroke`, `stroke-width`, and `color` of `upperLine` can be customized by using [`upperLine`](./api-technicalIndicatorModel.html), the `lowerLine` can be customized by using [`lowerLine`](https://ej2.syncfusion.com/vue/documentation/chart/api-technicalindicatormodel#lowerline-connectormodel) and the `periodLine` can be customized by using [`periodLine`](https://ej2.syncfusion.com/vue/documentation/chart/api-technicalindicatormodel#lowerline-connectormodel) properties of the indicator. Customize the period used to find the average price using [`kPeriod`](https://ej2.syncfusion.com/vue/documentation/api/chart/technicalIndicatorModel#kperiod) and [`dPeriod`](https://ej2.syncfusion.com/vue/documentation/api/chart/technicalIndicatorModel#dperiod) properties.
+`stroke`, `stroke-width`, and `color` of `upperLine` can be customized by using [`upperLine`](./api-technicalIndicatorModel.html), the `lowerLine` can be customized by using [`lowerLine`](https://ej2.syncfusion.com/vue/documentation/api/chart/technicalindicatormodel#lowerline-connectormodel) and the `periodLine` can be customized by using [`periodLine`](https://ej2.syncfusion.com/vue/documentation/api/chart/technicalindicatormodel#lowerline-connectormodel) properties of the indicator. Customize the period used to find the average price using [`kPeriod`](https://ej2.syncfusion.com/vue/documentation/api/chart/technicalIndicatorModel#kperiod) and [`dPeriod`](https://ej2.syncfusion.com/vue/documentation/api/chart/technicalIndicatorModel#dperiod) properties.
 
 {% tabs %}
 {% highlight html tabtitle="Composition API (~/src/App.vue)" %}
