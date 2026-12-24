@@ -13,116 +13,116 @@ domainurl: https://help.syncfusion.com/chart-sdk
 
 ## animationComplete
 
-When the animation in the component is completed, the [`animationComplete`](../api/maps/#animationcomplete) event will be triggered. To know more about the arguments of this event, refer [here](../api/maps/iAnimationCompleteEventArgs/)
+When the animation in the component is completed, the [`animationComplete`](https://ej2.syncfusion.com/javascript/documentation/api/maps#animationcomplete) event will be triggered. To know more about the arguments of this event, refer [here](https://ej2.syncfusion.com/javascript/documentation/api/maps/ianimationcompleteeventargs)
 
 ## annotationRendering
 
-Before the annotation is rendered in the Maps, the [`annotationRendering`](../api/maps/#annotationrendering) event will be triggered. To know more about the arguments of this event, refer [here](../api/maps/iAnnotationRenderingEventArgs/).
+Before the annotation is rendered in the Maps, the [`annotationRendering`](https://ej2.syncfusion.com/javascript/documentation/api/maps#annotationrendering) event will be triggered. To know more about the arguments of this event, refer [here](https://ej2.syncfusion.com/javascript/documentation/api/maps/iannotationrenderingeventargs).
 
 ## beforePrint
 
-The [`beforePrint`](../api/maps/#beforeprint) event will be triggered before the print operation is started. To know more about the arguments of this event, refer [here](../api/maps/iPrintEventArgs/).
+The [`beforePrint`](https://ej2.syncfusion.com/javascript/documentation/api/maps#beforeprint) event will be triggered before the print operation is started. To know more about the arguments of this event, refer [here](https://ej2.syncfusion.com/javascript/documentation/api/maps/iprinteventargs).
 
 ## bubbleClick
 
-The [`bubbleClick`](../api/maps/#bubbleclick) event will be triggered when clicking on the bubbles. To know more about the arguments of this event, refer [here](../api/maps/iBubbleClickEventArgs/).
+The [`bubbleClick`](https://ej2.syncfusion.com/javascript/documentation/api/maps#bubbleclick) event will be triggered when clicking on the bubbles. To know more about the arguments of this event, refer [here](https://ej2.syncfusion.com/javascript/documentation/api/maps/ibubbleclickeventargs).
 
 ## bubbleMouseMove
 
-The [`bubbleMouseMove`](../api/maps/#bubblemousemove) event will be triggered when the cursor moves over the bubbles. To know more about the arguments of this event, refer [here](../api/maps/iBubbleMoveEventArgs/).
+The [`bubbleMouseMove`](https://ej2.syncfusion.com/javascript/documentation/api/maps#bubblemousemove) event will be triggered when the cursor moves over the bubbles. To know more about the arguments of this event, refer [here](https://ej2.syncfusion.com/javascript/documentation/api/maps/ibubblemoveeventargs).
 
 ## bubbleRendering
 
-The [`bubbleRendering`](../api/maps/#bubblerendering) event is triggered before rendering each bubble. To know more about the arguments of this event, refer [here](../api/maps/iBubbleRenderingEventArgs/).
+The [`bubbleRendering`](https://ej2.syncfusion.com/javascript/documentation/api/maps#bubblerendering) event is triggered before rendering each bubble. To know more about the arguments of this event, refer [here](https://ej2.syncfusion.com/javascript/documentation/api/maps/ibubblerenderingeventargs).
 
 ## click
 
-The [`click`](../api/maps/#click) event will be triggered after the Maps is clicked. To know more about the arguments of this event, refer [here](../api/maps/iMouseEventArgs/).
+The [`click`](https://ej2.syncfusion.com/javascript/documentation/api/maps#click) event will be triggered after the Maps is clicked. To know more about the arguments of this event, refer [here](https://ej2.syncfusion.com/javascript/documentation/api/maps/imouseeventargs).
 
 ## dataLabelRendering
 
-The [`dataLabelRendering`](../api/maps/#datalabelrendering) event is triggered before rendering each label. To know more about the arguments of this event, refer [here](../api/maps/iLabelRenderingEventArgs/).
+The [`dataLabelRendering`](https://ej2.syncfusion.com/javascript/documentation/api/maps#datalabelrendering) event is triggered before rendering each label. To know more about the arguments of this event, refer [here](https://ej2.syncfusion.com/javascript/documentation/api/maps/ilabelrenderingeventargs).
 
 ## doubleClick
 
-When performing the double click operation on an element in Maps, the [`doubleClick`](../api/maps/#doubleclick) will be triggered. To know more about the arguments of this event, refer [here](../api/maps/iMouseEventArgs/).
+When performing the double click operation on an element in Maps, the [`doubleClick`](https://ej2.syncfusion.com/javascript/documentation/api/maps#doubleclick) will be triggered. To know more about the arguments of this event, refer [here](https://ej2.syncfusion.com/javascript/documentation/api/maps/imouseeventargs).
 
 ## itemHighlight
 
-The [`itemHighlight`](../api/maps/#itemhighlight) event occurs when the cursor moves over the shapes. To know more about the arguments of this event, refer [here](../api/maps/iSelectionEventArgs/).
+The [`itemHighlight`](https://ej2.syncfusion.com/javascript/documentation/api/maps#itemhighlight) event occurs when the cursor moves over the shapes. To know more about the arguments of this event, refer [here](https://ej2.syncfusion.com/javascript/documentation/api/maps/iselectioneventargs).
 
 ## itemSelection
 
-The [`itemSelection`](../api/maps/#itemselection) event occurs when selecting the shapes in the Maps. To know more about the arguments of this event, refer [here](../api/maps/iSelectionEventArgs/).
+The [`itemSelection`](https://ej2.syncfusion.com/javascript/documentation/api/maps#itemselection) event occurs when selecting the shapes in the Maps. To know more about the arguments of this event, refer [here](https://ej2.syncfusion.com/javascript/documentation/api/maps/iselectioneventargs).
 
 ## layerRendering
 
-The [`layerRendering`](../api/maps/#layerrendering) event is triggered before rendering each layer. To know more about the arguments of this event, refer [here](../api/maps/iLayerRenderingEventArgs/).
+The [`layerRendering`](https://ej2.syncfusion.com/javascript/documentation/api/maps#layerrendering) event is triggered before rendering each layer. To know more about the arguments of this event, refer [here](https://ej2.syncfusion.com/javascript/documentation/api/maps/ilayerrenderingeventargs).
 
 ## legendRendering
 
-The [`legendRendering`](../api/maps/#legendrendering) event is triggered before rendering the legend in the component. To know more about the arguments of this event, refer [here](../api/maps/iLegendRenderingEventArgs/).
+The [`legendRendering`](https://ej2.syncfusion.com/javascript/documentation/api/maps#legendrendering) event is triggered before rendering the legend in the component. To know more about the arguments of this event, refer [here](https://ej2.syncfusion.com/javascript/documentation/api/maps/ilegendrenderingeventargs).
 
 ## load
 
-The [`load`](../api/maps/#load) event will be triggered before rendering the Maps. To know more about the arguments of this event, refer [here](../api/maps/iLoadEventArgs/).
+The [`load`](https://ej2.syncfusion.com/javascript/documentation/api/maps#load) event will be triggered before rendering the Maps. To know more about the arguments of this event, refer [here](https://ej2.syncfusion.com/javascript/documentation/api/maps/iloadeventargs).
 
 ## loaded
 
-The [`loaded`](/api/maps/#loaded) event is triggered after the Maps component has been loaded. To know more about the arguments of this event, refer [here](../api/maps/iLoadedEventArgs/).
+The [`loaded`](https://ej2.syncfusion.com/javascript/documentation/api/maps#loaded) event is triggered after the Maps component has been loaded. To know more about the arguments of this event, refer [here](https://ej2.syncfusion.com/javascript/documentation/api/maps/iloadedeventargs).
 
 ## markerClick
 
-[`markerClick`](../api/maps/#markerclick) event will be triggered by clicking the markers in the Maps. To know more about the arguments of this event, refer [here](../api/maps/iMarkerClickEventArgs/).
+[`markerClick`](https://ej2.syncfusion.com/javascript/documentation/api/maps#markerclick) event will be triggered by clicking the markers in the Maps. To know more about the arguments of this event, refer [here](https://ej2.syncfusion.com/javascript/documentation/api/maps/imarkerclickeventargs).
 
 ## markerClusterClick
 
-The [`markerClusterClick`](../api/maps/#markerclusterclick) event is triggered after clicking the marker cluster. To know more about the arguments of this event, refer [here](../api/maps/iMarkerClusterClickEventArgs/).
+The [`markerClusterClick`](https://ej2.syncfusion.com/javascript/documentation/api/maps#markerclusterclick) event is triggered after clicking the marker cluster. To know more about the arguments of this event, refer [here](https://ej2.syncfusion.com/javascript/documentation/api/maps/imarkerclusterclickeventargs).
 
 ## markerClusterMouseMove
 
-The [`markerClusterMouseMove`](../api/maps/#markerclustermousemove) event will be triggered when the cursor moves over the marker cluster. To know more about the arguments of this event, refer [here](../api/maps/iMarkerClusterMoveEventArgs/).
+The [`markerClusterMouseMove`](https://ej2.syncfusion.com/javascript/documentation/api/maps#markerclustermousemove) event will be triggered when the cursor moves over the marker cluster. To know more about the arguments of this event, refer [here](https://ej2.syncfusion.com/javascript/documentation/api/maps/imarkerclustermoveeventargs).
 
 ## markerClusterRendering
 
-The [`markerClusterRendering`](../api/maps/#markerclusterrendering) event is triggered before rendering each marker cluster. To know more about the arguments of this event, refer [here](../api/maps/#markerclusterrendering).
+The [`markerClusterRendering`](https://ej2.syncfusion.com/javascript/documentation/api/maps#markerclusterrendering) event is triggered before rendering each marker cluster. To know more about the arguments of this event, refer [here](https://ej2.syncfusion.com/javascript/documentation/api/maps#markerclusterrendering).
 
 ## markerRendering
 
-The [`markerRendering`](../api/maps/#markerrendering) event is triggered before rendering each marker. To know more about the arguments of this event, refer [here](../api/maps/iMarkerRenderingEventArgs/).
+The [`markerRendering`](https://ej2.syncfusion.com/javascript/documentation/api/maps#markerrendering) event is triggered before rendering each marker. To know more about the arguments of this event, refer [here](https://ej2.syncfusion.com/javascript/documentation/api/maps/imarkerrenderingeventargs).
 
 ## pan
 
-When panning the Maps, the [`pan`](../api/maps/#pan) event will be triggered. To know more about the arguments of this event, refer [here](../api/maps/iMapPanEventArgs/).
+When panning the Maps, the [`pan`](https://ej2.syncfusion.com/javascript/documentation/api/maps#pan) event will be triggered. To know more about the arguments of this event, refer [here](https://ej2.syncfusion.com/javascript/documentation/api/maps/imappaneventargs).
 
 ## resize
 
-The [`resize`](../api/maps/#resize) event will be triggered when resizing the Maps. To know more about the arguments of this event, refer [here](../api/maps/iResizeEventArgs/).
+The [`resize`](https://ej2.syncfusion.com/javascript/documentation/api/maps#resize) event will be triggered when resizing the Maps. To know more about the arguments of this event, refer [here](https://ej2.syncfusion.com/javascript/documentation/api/maps/iresizeeventargs).
 
 ## rightClick
 
-The [`rightClick`](../api/maps/#rightclick) event will be triggered when performing the right click operation on an element in Maps. To know more about the arguments of this event, refer [here](../api/maps/iMouseEventArgs/).
+The [`rightClick`](https://ej2.syncfusion.com/javascript/documentation/api/maps#rightclick) event will be triggered when performing the right click operation on an element in Maps. To know more about the arguments of this event, refer [here](https://ej2.syncfusion.com/javascript/documentation/api/maps/imouseeventargs).
 
 ## shapeHighlighted
 
-The [`shapeHighlighted`](../api/maps/#shapehighlight) event is triggered when mouse move on the shape in Maps and before the shape gets highlighted. To know more about the arguments of this event, refer [here](../api/maps/iShapeSelectedEventArgs/).
+The [`shapeHighlighted`](https://ej2.syncfusion.com/javascript/documentation/api/maps#shapehighlight) event is triggered when mouse move on the shape in Maps and before the shape gets highlighted. To know more about the arguments of this event, refer [here](https://ej2.syncfusion.com/javascript/documentation/api/maps/ishapeselectedeventargs).
 
 ## shapeRendering
 
-The [`shapeRendering`](../api/maps/#shaperendering) event will be triggered before rendering a shape of the Maps. To know more about the arguments of this event, refer [here](../api/maps/iShapeSelectedEventArgs/).
+The [`shapeRendering`](https://ej2.syncfusion.com/javascript/documentation/api/maps#shaperendering) event will be triggered before rendering a shape of the Maps. To know more about the arguments of this event, refer [here](https://ej2.syncfusion.com/javascript/documentation/api/maps/ishapeselectedeventargs).
 
 ## shapeSelected
 
-The [`shapeSelected`](../api/maps/#shapeselected) event is triggered when select a shape in Maps. To know more about the arguments of this event, refer [here](../api/maps/iShapeSelectedEventArgs/).
+The [`shapeSelected`](https://ej2.syncfusion.com/javascript/documentation/api/maps#shapeselected) event is triggered when select a shape in Maps. To know more about the arguments of this event, refer [here](https://ej2.syncfusion.com/javascript/documentation/api/maps/ishapeselectedeventargs).
 
 ## tooltipRender
 
-The [`tooltipRender`](../api/maps/#tooltiprender) event is triggered before the tooltip gets rendered. To know more about the arguments of this event, refer [here](../api/maps/iTooltipRenderEventArgs/).
+The [`tooltipRender`](https://ej2.syncfusion.com/javascript/documentation/api/maps#tooltiprender) event is triggered before the tooltip gets rendered. To know more about the arguments of this event, refer [here](https://ej2.syncfusion.com/javascript/documentation/api/maps/itooltiprendereventargs).
 
 ## tooltipRenderComplete
 
-The [`tooltipRenderComplete`](../api/maps/#tooltipRenderComplete) event is triggered after the tooltip gets rendered. To know more about the arguments of this event, refer [here](../api/maps/iTooltipRenderCompleteEventArgs/).
+The [`tooltipRenderComplete`](https://ej2.syncfusion.com/javascript/documentation/api/maps#tooltiprendercomplete) event is triggered after the tooltip gets rendered. To know more about the arguments of this event, refer [here](https://ej2.syncfusion.com/javascript/documentation/api/maps/itooltiprendercompleteeventargs).
 
 ## zoom
 
-The [`zoom`](../api/maps/#zoom) event will be triggered after zooming-in or zooming-out the Maps. To know more about the arguments of this event, refer [here](../api/maps/iMapZoomEventArgs/).
+The [`zoom`](https://ej2.syncfusion.com/javascript/documentation/api/maps#zoom) event will be triggered after zooming-in or zooming-out the Maps. To know more about the arguments of this event, refer [here](https://ej2.syncfusion.com/javascript/documentation/api/maps/imapzoomeventargs).

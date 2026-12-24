@@ -236,4 +236,4 @@ The following list describes common issues you may encounter when working with t
 * [Tooltip](../../../chart-interactive/tool-tip)
 * [Column chart](./column)
 * [Bar chart](./bar)
-* [Range Area chart](./range-area)
+* [Range Area chart](../area-types/range-area)

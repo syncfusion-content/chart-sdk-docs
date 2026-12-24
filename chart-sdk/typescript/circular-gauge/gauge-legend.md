@@ -35,7 +35,7 @@ The position of the legend is used to place legend in various positions. You can
 
 * Auto
 
-The legend alignment is used to align the legend items in specific location. You can use the alignment property in [`legendSettings`](../api/circular-gauge/legendSettings) to align the legend items. The following options are available to customize the legend alignment:
+The legend alignment is used to align the legend items in specific location. You can use the alignment property in [`legendSettings`](https://ej2.syncfusion.com/documentation/api/circular-gauge/legendsettings) to align the legend items. The following options are available to customize the legend alignment:
 
 * Near
 
@@ -112,7 +112,7 @@ The following code example shows how to add legend in the gauge.
 
 ## Toggle option in legend
 
-The toggle option has been provided for legend. So, if you toggle the legend, the given color will be changed to the corresponding circular gauge range. You can enable the toggle option using [`toggleVisibility`]((../api/circular-gauge/legendSettings-toggleVisibility-boolean)) in the `legendSettings` property.
+The toggle option has been provided for legend. So, if you toggle the legend, the given color will be changed to the corresponding circular gauge range. You can enable the toggle option using [`toggleVisibility`](https://ej2.syncfusion.com/documentation/api/circular-gauge/legendsettings#togglevisibility) in the `legendSettings` property.
 
  {% tabs %}
 {% highlight ts tabtitle="index.ts" %}
@@ -142,7 +142,7 @@ By default, paging will be enabled if the legend items exceed the legend bounds.
 
 ## Legend text customization
 
-You can customize the legend text using [`legendText`](../api/circular-gauge/range#legendtext) property in `ranges`.
+You can customize the legend text using [`legendText`](https://ej2.syncfusion.com/documentation/api/circular-gauge/range#legendtext) property in `ranges`.
 
  {% tabs %}
 {% highlight ts tabtitle="index.ts" %}
