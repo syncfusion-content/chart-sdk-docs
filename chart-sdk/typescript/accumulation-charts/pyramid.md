@@ -11,7 +11,7 @@ appliesto: UI Component Suite, Chart SDK
 
 # Pyramid in TypeScript Accumulation Charts
 
-To render a pyramid series, use the series [`type`](../api/accumulation-chart/accumulationSeriesModel) as `Pyramid` and inject `PyramidSeries` module using the `AccumulationChart.Inject(PyramidSeries)` method.
+To render a pyramid series, use the series [`type`](https://ej2.syncfusion.com/documentation/api/accumulation-chart/accumulationseriesmodel) as `Pyramid` and inject `PyramidSeries` module using the `AccumulationChart.Inject(PyramidSeries)` method.
 
 {% tabs %}
 {% highlight ts tabtitle="index.ts" %}

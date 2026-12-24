@@ -15,7 +15,7 @@ This section describes the Linear Gauge component's event that gets triggered wh
 
 ## animationComplete
 
-When the pointer animation is completed, the [`animationComplete`](../api/linear-gauge#animationcomplete) event will be triggered. To know more about the arguments of this event, refer [here](../api/linear-gauge/iAnimationCompleteEventArgs).
+When the pointer animation is completed, the [`animationComplete`](https://ej2.syncfusion.com/javascript/documentation/api/linear-gauge#animationcomplete) event will be triggered. To know more about the arguments of this event, refer [here](https://ej2.syncfusion.com/javascript/documentation/api/linear-gauge/ianimationcompleteeventargs).
 
 {% tabs %}
 {% highlight ts tabtitle="index.ts" %}
@@ -30,7 +30,7 @@ When the pointer animation is completed, the [`animationComplete`](../api/linear
 
 ## annotationRender
 
-Before the annotation is rendered in the Linear Gauge, the [`annotationRender`](../api/linear-gauge#annotationrender) event will be triggered. To know more about the arguments of this event, refer [here](../api/linear-gauge/iAnnotationRenderEventArgs).
+Before the annotation is rendered in the Linear Gauge, the [`annotationRender`](https://ej2.syncfusion.com/javascript/documentation/api/linear-gauge#annotationrender) event will be triggered. To know more about the arguments of this event, refer [here](https://ej2.syncfusion.com/javascript/documentation/api/linear-gauge/iannotationrendereventargs).
 
 {% tabs %}
 {% highlight ts tabtitle="index.ts" %}
@@ -45,7 +45,7 @@ Before the annotation is rendered in the Linear Gauge, the [`annotationRender`](
 
 ## axisLabelRender
 
-Before each axis label is rendered in the Linear Gauge, the [`axisLabelRender`](../api/linear-gauge#axislabelrender) event is fired. To know more about the arguments of this event, refer [here](../api/linear-gauge/iAxisLabelRenderEventArgs).
+Before each axis label is rendered in the Linear Gauge, the [`axisLabelRender`](https://ej2.syncfusion.com/javascript/documentation/api/linear-gauge#axislabelrender) event is fired. To know more about the arguments of this event, refer [here](https://ej2.syncfusion.com/javascript/documentation/api/linear-gauge/iaxislabelrendereventargs).
 
 {% tabs %}
 {% highlight ts tabtitle="index.ts" %}
@@ -60,7 +60,7 @@ Before each axis label is rendered in the Linear Gauge, the [`axisLabelRender`](
 
 ## beforePrint
 
-The [`beforePrint`](../api/linear-gauge#beforeprint) event is fired before the print begins. To know more about the arguments of this event, refer [here](../api/linear-gauge/iPrintEventArgs).
+The [`beforePrint`](https://ej2.syncfusion.com/javascript/documentation/api/linear-gauge#beforeprint) event is fired before the print begins. To know more about the arguments of this event, refer [here](https://ej2.syncfusion.com/javascript/documentation/api/linear-gauge/iprinteventargs).
 
 {% tabs %}
 {% highlight ts tabtitle="index.ts" %}
@@ -75,7 +75,7 @@ The [`beforePrint`](../api/linear-gauge#beforeprint) event is fired before the p
 
 ## dragEnd
 
-The [`dragEnd`](../api/linear-gauge#dragend) event will be fired before the pointer drag is completed. To know more about the argument of this event, refer [here](../api/linear-gauge/iPointerDragEventArgs).
+The [`dragEnd`](https://ej2.syncfusion.com/javascript/documentation/api/linear-gauge#dragend) event will be fired before the pointer drag is completed. To know more about the argument of this event, refer [here](https://ej2.syncfusion.com/javascript/documentation/api/linear-gauge/ipointerdrageventargs).
 
 {% tabs %}
 {% highlight ts tabtitle="index.ts" %}
@@ -90,7 +90,7 @@ The [`dragEnd`](../api/linear-gauge#dragend) event will be fired before the poin
 
 ## dragMove
 
-The [`dragMove`](../api/linear-gauge#dragmove) event will be fired when the pointer is dragged. To know more about the arguments of this event, refer [here](../api/linear-gauge/iPointerDragEventArgs).
+The [`dragMove`](https://ej2.syncfusion.com/javascript/documentation/api/linear-gauge#dragmove) event will be fired when the pointer is dragged. To know more about the arguments of this event, refer [here](https://ej2.syncfusion.com/javascript/documentation/api/linear-gauge/ipointerdrageventargs).
 
 {% tabs %}
 {% highlight ts tabtitle="index.ts" %}
@@ -105,7 +105,7 @@ The [`dragMove`](../api/linear-gauge#dragmove) event will be fired when the poin
 
 ## dragStart
 
-When the pointer drag begins, the [`dragStart`](../api/linear-gauge#dragstart) event is triggered. To know more about the arguments of this event, refer [here](../api/linear-gauge/iPointerDragEventArgs).
+When the pointer drag begins, the [`dragStart`](https://ej2.syncfusion.com/javascript/documentation/api/linear-gauge#dragstart) event is triggered. To know more about the arguments of this event, refer [here](https://ej2.syncfusion.com/javascript/documentation/api/linear-gauge/ipointerdrageventargs).
 
 {% tabs %}
 {% highlight ts tabtitle="index.ts" %}
@@ -120,7 +120,7 @@ When the pointer drag begins, the [`dragStart`](../api/linear-gauge#dragstart) e
 
 ## gaugeMouseDown
 
-When mouse is pressed down on the gauge, the [`gaugeMouseDown`](../api/linear-gauge#gaugemousedown) event is triggered. To know more about the arguments of this event, refer [here](../api/linear-gauge/iMouseEventArgs).
+When mouse is pressed down on the gauge, the [`gaugeMouseDown`](https://ej2.syncfusion.com/javascript/documentation/api/linear-gauge#gaugemousedown) event is triggered. To know more about the arguments of this event, refer [here](https://ej2.syncfusion.com/javascript/documentation/api/linear-gauge/imouseeventargs).
 
 {% tabs %}
 {% highlight ts tabtitle="index.ts" %}
@@ -135,7 +135,7 @@ When mouse is pressed down on the gauge, the [`gaugeMouseDown`](../api/linear-ga
 
 ## gaugeMouseLeave
 
-When mouse pointer moves over the gauge, the [`gaugemouseleave`](../api/linear-gauge#gaugemouseleave) event is triggered. To know more about the arguments of this event, refer [here](../api/linear-gauge/iMouseEventArgs).
+When mouse pointer moves over the gauge, the [`gaugemouseleave`](https://ej2.syncfusion.com/javascript/documentation/api/linear-gauge#gaugemouseleave) event is triggered. To know more about the arguments of this event, refer [here](https://ej2.syncfusion.com/javascript/documentation/api/linear-gauge/imouseeventargs).
 
 {% tabs %}
 {% highlight ts tabtitle="index.ts" %}
@@ -150,7 +150,7 @@ When mouse pointer moves over the gauge, the [`gaugemouseleave`](../api/linear-g
 
 ## gaugeMouseMove
 
-When mouse pointer leaves the gauge, the [`gaugeMouseMove`](../api/linear-gauge#gaugemousemove) event is triggered. To know more about the arguments of this event, refer [here](../api/linear-gauge/iMouseEventArgs).
+When mouse pointer leaves the gauge, the [`gaugeMouseMove`](https://ej2.syncfusion.com/javascript/documentation/api/linear-gauge#gaugemousemove) event is triggered. To know more about the arguments of this event, refer [here](https://ej2.syncfusion.com/javascript/documentation/api/linear-gauge/imouseeventargs).
 
 {% tabs %}
 {% highlight ts tabtitle="index.ts" %}
@@ -165,7 +165,7 @@ When mouse pointer leaves the gauge, the [`gaugeMouseMove`](../api/linear-gauge#
 
 ## gaugeMouseUp
 
-When the mouse pointer is released over the Linear Gauge, the [`gaugeMouseUp`](../api/linear-gauge#gaugemouseup) event is triggered. To know more about the arguments of this event, refer [here](../api/linear-gauge/iMouseEventArgs).
+When the mouse pointer is released over the Linear Gauge, the [`gaugeMouseUp`](https://ej2.syncfusion.com/javascript/documentation/api/linear-gauge#gaugemouseup) event is triggered. To know more about the arguments of this event, refer [here](https://ej2.syncfusion.com/javascript/documentation/api/linear-gauge/imouseeventargs).
 
 {% tabs %}
 {% highlight ts tabtitle="index.ts" %}
@@ -180,7 +180,7 @@ When the mouse pointer is released over the Linear Gauge, the [`gaugeMouseUp`](.
 
 ## load
 
-Before the Linear Gauge is loaded, the [`load`](../api/linear-gauge#load) event is fired. To know more about the arguments of this event, refer [here](../api/linear-gauge/iLoadEventArgs).
+Before the Linear Gauge is loaded, the [`load`](https://ej2.syncfusion.com/javascript/documentation/api/linear-gauge#load) event is fired. To know more about the arguments of this event, refer [here](https://ej2.syncfusion.com/javascript/documentation/api/linear-gauge/iloadeventargs).
 
 {% tabs %}
 {% highlight ts tabtitle="index.ts" %}
@@ -195,7 +195,7 @@ Before the Linear Gauge is loaded, the [`load`](../api/linear-gauge#load) event 
 
 ## loaded
 
-After the Linear Gauge has been loaded, the [`loaded`](../api/linear-gauge#loaded) event will be triggered. To know more about the arguments of this event, refer [here](../api/linear-gauge/iLoadedEventArgs).
+After the Linear Gauge has been loaded, the [`loaded`](https://ej2.syncfusion.com/javascript/documentation/api/linear-gauge#loaded) event will be triggered. To know more about the arguments of this event, refer [here](https://ej2.syncfusion.com/javascript/documentation/api/linear-gauge/iloadedeventargs).
 
 {% tabs %}
 {% highlight ts tabtitle="index.ts" %}
@@ -210,7 +210,7 @@ After the Linear Gauge has been loaded, the [`loaded`](../api/linear-gauge#loade
 
 ## resized
 
-After the window resizing, the [`resized`](../api/linear-gauge#resized) event is triggered. To know more about the arguments of this event, refer [here](../api/linear-gauge/iResizeEventArgs).
+After the window resizing, the [`resized`](https://ej2.syncfusion.com/javascript/documentation/api/linear-gauge#resized) event is triggered. To know more about the arguments of this event, refer [here](https://ej2.syncfusion.com/javascript/documentation/api/linear-gauge/iresizeeventargs).
 
 {% tabs %}
 {% highlight ts tabtitle="index.ts" %}
@@ -225,7 +225,7 @@ After the window resizing, the [`resized`](../api/linear-gauge#resized) event is
 
 ## tooltipRender
 
-The [`tooltipRender`](../api/linear-gauge#tooltiprender) event is fired before the tooltip is rendered. To know more about the arguments of this event, refer [here](../api/linear-gauge/iTooltipRenderEventArgs).
+The [`tooltipRender`](https://ej2.syncfusion.com/javascript/documentation/api/linear-gauge#tooltiprender) event is fired before the tooltip is rendered. To know more about the arguments of this event, refer [here](https://ej2.syncfusion.com/javascript/documentation/api/linear-gauge/itooltiprendereventargs).
 
 {% tabs %}
 {% highlight ts tabtitle="index.ts" %}
@@ -240,7 +240,7 @@ The [`tooltipRender`](../api/linear-gauge#tooltiprender) event is fired before t
 
 ## valueChange
 
-The [`valueChange`](../api/linear-gauge#valuechange) event is triggered when the pointer is dragged from one value to another. To know more about the arguments of this event, refer [here](../api/linear-gauge/iValueChangeEventArgs).
+The [`valueChange`](https://ej2.syncfusion.com/javascript/documentation/api/linear-gauge#valuechange) event is triggered when the pointer is dragged from one value to another. To know more about the arguments of this event, refer [here](https://ej2.syncfusion.com/javascript/documentation/api/linear-gauge/ivaluechangeeventargs).
 
 {% tabs %}
 {% highlight ts tabtitle="index.ts" %}

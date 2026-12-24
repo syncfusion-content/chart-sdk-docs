@@ -17,7 +17,7 @@ Annotations allow marking specific areas of interest on a map by adding custom c
 
 ## Annotation
 
-The [`content`](../api/maps/annotationModel#content) property of the [`annotations`](../api/maps/annotationModel) accepts text content, the ID of an HTML element, or an HTML string to render custom content on the map.
+The [`content`](https://ej2.syncfusion.com/javascript/documentation/api/maps/annotationmodel#content) property of the [`annotations`](https://ej2.syncfusion.com/javascript/documentation/api/maps/annotationmodel) accepts text content, the ID of an HTML element, or an HTML string to render custom content on the map.
 
 <!-- markdownlint-disable MD036 -->
 
@@ -53,7 +53,7 @@ maps.appendTo('#element');
 
 ### Changing the z-index
 
-The [`zIndex`](../api/maps/annotationModel#zindex) property in the [`annotations`](../api/maps/annotationModel) controls the stack order of annotation elements. A higher z-index value places the annotation above other Maps elements.
+The [`zIndex`](https://ej2.syncfusion.com/javascript/documentation/api/maps/annotationmodel#zindex) property in the [`annotations`](https://ej2.syncfusion.com/javascript/documentation/api/maps/annotationmodel) controls the stack order of annotation elements. A higher z-index value places the annotation above other Maps elements.
 
 {% tabs %}
 {% highlight js tabtitle="index.js" %}
@@ -70,7 +70,7 @@ The [`zIndex`](../api/maps/annotationModel#zindex) property in the [`annotations
 
 ### Positioning an Annotation
 
-Annotations can be placed anywhere in the Maps by specifying pixel or percentage values to the [`x`](../api/maps/annotationModel#x) and [`y`](../api/maps/annotationModel#y) properties in the [`annotation`](../api/maps/annotationModel).
+Annotations can be placed anywhere in the Maps by specifying pixel or percentage values to the [`x`](https://ej2.syncfusion.com/javascript/documentation/api/maps/annotationmodel#x) and [`y`](https://ej2.syncfusion.com/javascript/documentation/api/maps/annotationmodel#y) properties in the [`annotation`](https://ej2.syncfusion.com/javascript/documentation/api/maps/annotationmodel).
 
 {% tabs %}
 {% highlight js tabtitle="index.js" %}
@@ -87,7 +87,7 @@ Annotations can be placed anywhere in the Maps by specifying pixel or percentage
 
 ### Alignment of an annotation
 
-Annotations can be aligned using the [`horizontalAlignment`](../api/maps/annotationModel#horizontalalignment) and [`verticalAlignment`](../api/maps/annotationModel#verticalalignment) properties in the [`annotations`](../api/maps/annotationModel). The supported values are **Center**, **Far**, **Near**, and **None**.
+Annotations can be aligned using the [`horizontalAlignment`](https://ej2.syncfusion.com/javascript/documentation/api/maps/annotationmodel#horizontalalignment) and [`verticalAlignment`](https://ej2.syncfusion.com/javascript/documentation/api/maps/annotationmodel#verticalalignment) properties in the [`annotations`](https://ej2.syncfusion.com/javascript/documentation/api/maps/annotationmodel). The supported values are **Center**, **Far**, **Near**, and **None**.
 
 {% tabs %}
 {% highlight js tabtitle="index.js" %}
@@ -102,7 +102,7 @@ Annotations can be aligned using the [`horizontalAlignment`](../api/maps/annotat
 
 ## Multiple annotations
 
-Multiple annotations can be added to the Maps component by defining an array of annotation objects in the [`annotations`](../api/maps/annotationModel) property. Each annotation can be customized individually using the [`annotation`](../api/maps/annotationModel) settings.
+Multiple annotations can be added to the Maps component by defining an array of annotation objects in the [`annotations`](https://ej2.syncfusion.com/javascript/documentation/api/maps/annotationmodel) property. Each annotation can be customized individually using the [`annotation`](https://ej2.syncfusion.com/javascript/documentation/api/maps/annotationmodel) settings.
 
 {% tabs %}
 {% highlight js tabtitle="index.js" %}
@@ -117,7 +117,7 @@ Multiple annotations can be added to the Maps component by defining an array of 
 
 ## Creating custom annotation templates
 
-Initialize the Maps component with annotation option, text content or ID of an HTML element or an HTML string can be specified to render a new element that needs to be displayed in the Maps by using the [`content`](../../api/maps/annotationModel#content) property. To specify the content position with [`x`](../../api/maps/annotationModel#x) and [`y`](../../api/maps/annotationModel#y) properties as mentioned in the following example.
+Initialize the Maps component with annotation option, text content or ID of an HTML element or an HTML string can be specified to render a new element that needs to be displayed in the Maps by using the [`content`](https://ej2.syncfusion.com/javascript/documentation/api/maps/annotationmodel#content) property. To specify the content position with [`x`](https://ej2.syncfusion.com/javascript/documentation/api/maps/annotationmodel#x) and [`y`](https://ej2.syncfusion.com/javascript/documentation/api/maps/annotationmodel#y) properties as mentioned in the following example.
 
 
 {% tabs %}

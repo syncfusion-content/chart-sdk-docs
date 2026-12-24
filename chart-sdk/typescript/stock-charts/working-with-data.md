@@ -16,7 +16,7 @@ Stock Chart can visualize data bound from local or remote data.
 
 ## Local Data
 
-You can bind a simple JSON data to the chart using [`dataSource`](../api/stock-chart/stockSeriesModel#datasource) property in series.
+You can bind a simple JSON data to the chart using [`dataSource`](https://ej2.syncfusion.com/documentation/api/stock-chart/stockseriesmodel#datasource) property in series.
 
  {% tabs %}
 {% highlight ts tabtitle="index.ts" %}
@@ -46,7 +46,7 @@ When no data is available to render in the stock chart, the `noDataTemplate` pro
 
 ## Live Stock Chart
 
-The Stock Chart can be updated in real time by pushing new and modified OHLC (open, high, low, close, volume) values into an existing candle series without re-rendering the entire chart. This is achieved with the help of the [`addPoint`](../api/stock-chart/stockSeries#addpoint) and [`setData`](../api/stock-chart/stockSeries#setdata) methods exposed on a [`StockSeries`](../api/stock-chart/stockSeries) instance.
+The Stock Chart can be updated in real time by pushing new and modified OHLC (open, high, low, close, volume) values into an existing candle series without re-rendering the entire chart. This is achieved with the help of the [`addPoint`](https://ej2.syncfusion.com/documentation/api/stock-chart/stockseries#addpoint) and [`setData`](https://ej2.syncfusion.com/documentation/api/stock-chart/stockseries#setdata) methods exposed on a [`StockSeries`](https://ej2.syncfusion.com/documentation/api/stock-chart/stockseries) instance.
 
 * `setData(point, animationDuration)` – replaces the current forming candle with the supplied point. Use this when you want to update the price of the candle that is currently being built.
 * `addPoint(point, animationDuration)` – appends a brand-new candle to the end of the series. Use this when a new time bucket starts (for example, every new minute on a one-minute candle).
@@ -72,7 +72,7 @@ In the following example, simulated one-minute OHLC data is generated locally an
 
 ## Data Grouping
 
-Data grouping combines dense time-series points into larger time intervals (such as 5 minutes, 30 minutes, or 1 hour) so the chart stays readable and responsive. To use data grouping, inject the `DataGrouping` module into `StockChart` and configure [`dataGrouping`](../api/stock-chart/stockChartDataGroupingSettingsModel) on the series.
+Data grouping combines dense time-series points into larger time intervals (such as 5 minutes, 30 minutes, or 1 hour) so the chart stays readable and responsive. To use data grouping, inject the `DataGrouping` module into `StockChart` and configure [`dataGrouping`](https://ej2.syncfusion.com/documentation/api/stock-chart/stockchartdatagroupingsettingsmodel) on the series.
 
 {% tabs %}
 {% highlight ts tabtitle="index.ts" %}
@@ -87,7 +87,7 @@ Data grouping combines dense time-series points into larger time intervals (such
 
 ### Forced Grouping
 
-By default, the chart groups data only when the visible points would crowd the plot area. Set [`forced`](../api/stock-chart/stockChartDataGroupingSettingsModel#forced) to `true` to group data points even when all visible points already fit in the plot area.
+By default, the chart groups data only when the visible points would crowd the plot area. Set [`forced`](https://ej2.syncfusion.com/documentation/api/stock-chart/stockchartdatagroupingsettingsmodel#forced) to `true` to group data points even when all visible points already fit in the plot area.
 
 {% tabs %}
 {% highlight ts tabtitle="index.ts" %}
@@ -102,7 +102,7 @@ By default, the chart groups data only when the visible points would crowd the p
 
 ### Group All
 
-By default, the chart crops the series to the visible range first and then groups the visible points, which means group boundaries can shift as you pan or zoom. Set [`groupAll`](../api/stock-chart/stockChartDataGroupingSettingsModel#groupall) to `true` to group the complete series first and then crop the grouped result to the visible range, keeping the groups consistent while zooming or panning.
+By default, the chart crops the series to the visible range first and then groups the visible points, which means group boundaries can shift as you pan or zoom. Set [`groupAll`](https://ej2.syncfusion.com/documentation/api/stock-chart/stockchartdatagroupingsettingsmodel#groupall) to `true` to group the complete series first and then crop the grouped result to the visible range, keeping the groups consistent while zooming or panning.
 
 {% tabs %}
 {% highlight ts tabtitle="index.ts" %}
@@ -117,7 +117,7 @@ By default, the chart crops the series to the visible range first and then group
 
 ### Units and Group Pixel Width
 
-[`units`](../api/stock-chart/stockChartDataGroupingSettingsModel#units) sets the group lengths the chart may use. Each entry has an `intervalType` and an `intervals` list of multiples:
+[`units`](https://ej2.syncfusion.com/documentation/api/stock-chart/stockchartdatagroupingsettingsmodel#units) sets the group lengths the chart may use. Each entry has an `intervalType` and an `intervals` list of multiples:
 
 ```ts
 units: [
@@ -126,11 +126,11 @@ units: [
 ]
 ```
 
-[`groupPixelWidth`](../api/stock-chart/stockChartDataGroupingSettingsModel#grouppixelwidth) sets the target width, in pixels, of each grouped point. The chart picks the shortest length from `units` that fits this width. A lower value gives shorter groups, and a higher value gives longer groups.
+[`groupPixelWidth`](https://ej2.syncfusion.com/documentation/api/stock-chart/stockchartdatagroupingsettingsmodel#grouppixelwidth) sets the target width, in pixels, of each grouped point. The chart picks the shortest length from `units` that fits this width. A lower value gives shorter groups, and a higher value gives longer groups.
 
 ### Approximation
 
-Use [`approximation`](../api/stock-chart/stockChartDataGroupingSettingsModel#approximation) to control how raw values in each interval combine into a single point:
+Use [`approximation`](https://ej2.syncfusion.com/documentation/api/stock-chart/stockchartdatagroupingsettingsmodel#approximation) to control how raw values in each interval combine into a single point:
 
 | Approximation | Behavior |
 |---|---|
@@ -143,7 +143,7 @@ Use [`approximation`](../api/stock-chart/stockChartDataGroupingSettingsModel#app
 
 ### Anchors
 
-Use [`anchor`](../api/stock-chart/stockChartDataGroupingSettingsModel#anchor) to position each grouped point within its time interval:
+Use [`anchor`](https://ej2.syncfusion.com/documentation/api/stock-chart/stockchartdatagroupingsettingsmodel#anchor) to position each grouped point within its time interval:
 
 * `Start` places the point at the beginning of its interval (matching the first raw point's time).
 * `Middle` places the point at the center of its interval.
@@ -151,8 +151,8 @@ Use [`anchor`](../api/stock-chart/stockChartDataGroupingSettingsModel#anchor) to
 
 To align the boundary points of the entire dataset independently of `anchor`:
 
-* [`firstAnchor`](../api/stock-chart/stockChartDataGroupingSettingsModel#firstanchor): Set to `FirstPoint` to place the first grouped point exactly on the first raw point, or `Inherit` to use the `anchor` setting.
-* [`lastAnchor`](../api/stock-chart/stockChartDataGroupingSettingsModel#lastanchor): Set to `LastPoint` to place the last grouped point exactly on the last raw point, or `Inherit` to use the `anchor` setting.
+* [`firstAnchor`](https://ej2.syncfusion.com/documentation/api/stock-chart/stockchartdatagroupingsettingsmodel#firstanchor): Set to `FirstPoint` to place the first grouped point exactly on the first raw point, or `Inherit` to use the `anchor` setting.
+* [`lastAnchor`](https://ej2.syncfusion.com/documentation/api/stock-chart/stockchartdatagroupingsettingsmodel#lastanchor): Set to `LastPoint` to place the last grouped point exactly on the last raw point, or `Inherit` to use the `anchor` setting.
 
 ## See Also
 

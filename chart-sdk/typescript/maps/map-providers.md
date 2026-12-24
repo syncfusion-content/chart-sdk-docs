@@ -64,4 +64,4 @@ The bing Map key is provided as input to this key property. The Bing Map key can
 
 ## See Also
 
-* [Adding multiple layers in map](../maps/how-to/multiple-layer)
+* [Adding multiple layers in map](./layers)

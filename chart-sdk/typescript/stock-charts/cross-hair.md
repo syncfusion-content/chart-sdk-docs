@@ -13,7 +13,7 @@ appliesto: UI Component Suite, Chart SDK
 
 Crosshair has a vertical and horizontal line to view the value of the axis at mouse or touch position.
 
-Crosshair lines can be enabled by using [`enable`](../api/chart/crosshairSettingsModel#enable) property in the `crosshair`.
+Crosshair lines can be enabled by using [`enable`](https://ej2.syncfusion.com/documentation/api/chart/crosshairsettingsmodel#enable) property in the `crosshair`.
 
 {% tabs %}
 {% highlight ts tabtitle="index.ts" %}
@@ -28,7 +28,7 @@ Crosshair lines can be enabled by using [`enable`](../api/chart/crosshairSettin
 
 ## Tooltip for axis
 
-Tooltip label for an axis can be enabled by using [`enable`](../api/chart/crosshairTooltipModel#enable) property of `crosshairTooltip` in the corresponding axis.
+Tooltip label for an axis can be enabled by using [`enable`](https://ej2.syncfusion.com/documentation/api/chart/crosshairtooltipmodel#enable) property of `crosshairTooltip` in the corresponding axis.
 
 {% tabs %}
 {% highlight ts tabtitle="index.ts" %}
@@ -43,7 +43,7 @@ Tooltip label for an axis can be enabled by using [`enable`](../api/chart/cross
 
 ## Customization
 
-The [`fill`](../api/chart/crosshairTooltipModel#fill) and [`textStyle`](../api/chart/crosshairTooltipModel#textstyle) property of the `crosshairTooltip` is used to customize the background color and font style of the crosshair label respectively. Color and width of the crosshair line can be customized by using the [`line`](../api/chart/crosshairSettingsModel#line) property in the crosshair.
+The [`fill`](https://ej2.syncfusion.com/documentation/api/chart/crosshairtooltipmodel#fill) and [`textStyle`](https://ej2.syncfusion.com/documentation/api/chart/crosshairtooltipmodel#textstyle) property of the `crosshairTooltip` is used to customize the background color and font style of the crosshair label respectively. Color and width of the crosshair line can be customized by using the [`line`](https://ej2.syncfusion.com/documentation/api/chart/crosshairsettingsmodel#line) property in the crosshair.
 
 {% tabs %}
 {% highlight ts tabtitle="index.ts" %}
@@ -58,7 +58,7 @@ The [`fill`](../api/chart/crosshairTooltipModel#fill) and [`textStyle`](../api/c
 
 **Snap to data**
 
-Enabling the [`snapToData`](../api/chart/crosshairSettingsModel#snaptodata) property in the crosshair aligns it with the nearest data point instead of following the exact mouse position.
+Enabling the [`snapToData`](https://ej2.syncfusion.com/documentation/api/chart/crosshairsettingsmodel#snaptodata) property in the crosshair aligns it with the nearest data point instead of following the exact mouse position.
 
 {% tabs %}
 {% highlight ts tabtitle="index.ts" %}
@@ -75,7 +75,7 @@ Enabling the [`snapToData`](../api/chart/crosshairSettingsModel#snaptodata) prop
 
 ## Crosshair label customization
 
-The [`crosshairLabelRender`](../api/stock-chart/stockChartModel#crosshairlabelrender) event is triggered before each crosshair axis label is rendered in the stock chart. This event provides the ability to customize the appearance and content of crosshair labels, or to conditionally prevent specific labels from being displayed.
+The [`crosshairLabelRender`](https://ej2.syncfusion.com/documentation/api/stock-chart/stockchartmodel#crosshairlabelrender) event is triggered before each crosshair axis label is rendered in the stock chart. This event provides the ability to customize the appearance and content of crosshair labels, or to conditionally prevent specific labels from being displayed.
 
 The event arguments include:
 

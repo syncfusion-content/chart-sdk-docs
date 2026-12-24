@@ -163,7 +163,7 @@ By default, the page number will be enabled while legend paging. Now, you can di
 
 ## Legend item padding
 
-The [`itemPadding`](../api/accumulation-chart/legendSettings#itempadding) property can be used to adjust the space between the legend items.
+The [`itemPadding`](https://ej2.syncfusion.com/documentation/api/accumulation-chart/legendsettings#itempadding) property can be used to adjust the space between the legend items.
 
 {% tabs %}
 {% highlight ts tabtitle="index.ts" %}
@@ -178,7 +178,7 @@ The [`itemPadding`](../api/accumulation-chart/legendSettings#itempadding) proper
 
 ## Legend layout
 
-The [`layout`](../api/accumulation-chart/legendSettingsModel#layout) property in [`legendSettings`](../api/accumulation-chart#legendsettings) allows you to display the legend either horizontally or vertically. By default, the [`layout`](../api/accumulation-chart/legendSettingsModel#layout) is set to **Auto**. The [`maximumColumns`](../api/accumulation-chart/legendSettingsModel#maximumcolumns) property in [`legendSettings`](../api/accumulation-chart#legendsettings) defines the maximum number of columns that can be displayed within the available space when using the auto layout. Additionally, enabling the [`fixedWidth`](../api/accumulation-chart/legendSettingsModel#fixedwidth) property in [`legendSettings`](../api/accumulation-chart#legendsettings) ensures that all legend items are displayed with equal widths. The width of each item is determined by the maximum width among the legend items.
+The [`layout`](https://ej2.syncfusion.com/documentation/api/accumulation-chart/legendsettingsmodel#layout) property in [`legendSettings`](https://ej2.syncfusion.com/documentation/api/accumulation-chart#legendsettings) allows you to display the legend either horizontally or vertically. By default, the [`layout`](https://ej2.syncfusion.com/documentation/api/accumulation-chart/legendsettingsmodel#layout) is set to **Auto**. The [`maximumColumns`](https://ej2.syncfusion.com/documentation/api/accumulation-chart/legendsettingsmodel#maximumcolumns) property in [`legendSettings`](https://ej2.syncfusion.com/documentation/api/accumulation-chart#legendsettings) defines the maximum number of columns that can be displayed within the available space when using the auto layout. Additionally, enabling the [`fixedWidth`](https://ej2.syncfusion.com/documentation/api/accumulation-chart/legendsettingsmodel#fixedwidth) property in [`legendSettings`](https://ej2.syncfusion.com/documentation/api/accumulation-chart#legendsettings) ensures that all legend items are displayed with equal widths. The width of each item is determined by the maximum width among the legend items.
 
 {% tabs %}
 {% highlight ts tabtitle="index.ts" %}
@@ -210,7 +210,7 @@ You can customize the legend items by using the [`template`](https://ej2.syncfus
 
 ## Expose series and point in legendRender event
 
-The [`legendRender`](../api/accumulation-chart#legendrender) event is triggered for each legend item while the legend is being rendered. The `args.series` provides the underlying [`series`](../api/accumulation-chart/accumulationSeries) model and `args.point` provides the underlying data point. Use these arguments to customize the legend item text dynamically based on series and point data.
+The [`legendRender`](https://ej2.syncfusion.com/documentation/api/accumulation-chart#legendrender) event is triggered for each legend item while the legend is being rendered. The `args.series` provides the underlying [`series`](https://ej2.syncfusion.com/documentation/api/accumulation-chart/accumulationseries) model and `args.point` provides the underlying data point. Use these arguments to customize the legend item text dynamically based on series and point data.
 
 {% tabs %}
 {% highlight ts tabtitle="index.ts" %}
