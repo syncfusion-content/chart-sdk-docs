@@ -1,0 +1,44 @@
+---
+title: Getting Started with Chart SDK
+description: Quick introduction to setting up and rendering your first chart using the Chart SDK.
+---
+
+# Getting Started with Chart SDK
+
+This guide walks you through creating a basic chart with the Chart SDK.
+
+## Prerequisites
+
+- Node.js 18 or later
+- A package manager such as `npm` or `yarn`
+
+## Installation
+
+```bash
+npm install @syncfusion/ej2-charts
+```
+
+## Basic Example
+
+```jsx
+import { ChartComponent, SeriesCollectionDirective, SeriesDirective, Inject, LineSeries, Category } from '@syncfusion/ej2-react-charts';
+
+const data = [
+  { month: 'Jan', sales: 35 },
+  { month: 'Feb', sales: 28 },
+  { month: 'Mar', sales: 34 },
+  { month: 'Apr', sales: 32 },
+  { month: 'May', sales: 40 },
+];
+
+export default function SalesChart() {
+  return (
+    <ChartComponent primaryXAxis={{ valueType: 'Category' }} title="Monthly Sales">
+      <Inject services={[LineSeries, Category]} />
+      <SeriesCollectionDirective>
+        <SeriesDirective dataSource={data} xName="month" yName="sales" type="Line" />
+      </SeriesCollectionDirective>
+    </ChartComponent>
+  );
+}
+```
