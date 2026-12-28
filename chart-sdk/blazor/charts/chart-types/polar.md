@@ -52,7 +52,7 @@ To render a [polar](https://www.syncfusion.com/blazor-components/blazor-charts/c
 }
 
 ```
-{% previewsample "" backgroundimage "[Blazor Polar Chart](../images/polar-radar/blazor-polar-chart.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/hXBHWVBbHnTHwofP?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Polar Chart](../images/polar-radar/blazor-polar-chart.webp)" %}
 
 N> Refer to our [Blazor Polar Chart](https://www.syncfusion.com/blazor-components/blazor-charts/chart-types/polar-chart) feature tour page to know about its other groundbreaking feature representations. Explore our [Blazor Polar Chart Example](https://blazor.syncfusion.com/demos/chart/polar-line?theme=fluent2) to know how to render and configure the Polar type chart.
 
@@ -92,7 +92,7 @@ You can bind data to the chart using the [`DataSource`](https://help.syncfusion.
 }
 
 ```
-{% previewsample "" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/hZrHCrBFieLXweoi?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 ## Draw types
 
@@ -135,7 +135,7 @@ To render a [line](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart
 }
 
 ``` 
-{% previewsample "" %} 
+{% previewsample "https://blazorplayground.syncfusion.com/embed/rZBxiBBlLBpZNdUk?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %} 
 
 ### Spline
 
@@ -174,7 +174,7 @@ To render a [spline](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Cha
 }
 
 ``` 
-{% previewsample "" %} 
+{% previewsample "https://blazorplayground.syncfusion.com/embed/VjhnCrVbxUfVAAMz?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %} 
 
 ### Area
 
@@ -213,7 +213,7 @@ To render an [area](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Char
 }
 
 ``` 
-{% previewsample "" %} 
+{% previewsample "https://blazorplayground.syncfusion.com/embed/LXhdCLLFsgAYVXAX?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %} 
 
 ### Stacked Area
 
@@ -267,7 +267,7 @@ To render a [stacking area](https://help.syncfusion.com/cr/blazor/Syncfusion.Bla
 }
 
 ``` 
-{% previewsample "" %} 
+{% previewsample "https://blazorplayground.syncfusion.com/embed/LZVdsBVbxOjadoFg?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %} 
 
 ### Column
 
@@ -306,7 +306,7 @@ To render a [column](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Cha
 }
 
 ``` 
-{% previewsample "" %} 
+{% previewsample "https://blazorplayground.syncfusion.com/embed/BDhRCVVbrhfFfARJ?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %} 
 
 ### Stacked column
 
@@ -357,7 +357,7 @@ To render a [stacking column](https://help.syncfusion.com/cr/blazor/Syncfusion.B
 }
 
 ``` 
-{% previewsample "" %} 
+{% previewsample "https://blazorplayground.syncfusion.com/embed/rtLHMBLFNhSfNoHJ?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %} 
 
 ### Range column
 
@@ -404,7 +404,7 @@ To render a [range column](https://help.syncfusion.com/cr/blazor/Syncfusion.Blaz
 }
 
 ``` 
-{% previewsample "" %} 
+{% previewsample "https://blazorplayground.syncfusion.com/embed/rDBRiLVFChUDUOcs?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %} 
 
 ### Scatter
   
@@ -445,7 +445,7 @@ To render a [scatter](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Ch
 }
 
 ``` 
-{% previewsample "" %} 
+{% previewsample "https://blazorplayground.syncfusion.com/embed/BDLxWhhlTHMPQiXp?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %} 
 
 ## Series customization
 
@@ -488,7 +488,7 @@ To customize the start angle of the [Polar Chart](https://help.syncfusion.com/cr
 }
 
 ```
-{% previewsample "" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/VXVxWLVPaWGbPabO?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 ### Radius
 
@@ -529,7 +529,7 @@ To customize the radius of the [Polar Chart](https://help.syncfusion.com/cr/blaz
 }
 
 ``` 
-{% previewsample "" %} 
+{% previewsample "https://blazorplayground.syncfusion.com/embed/rthxWBhFIYVArEyK?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %} 
 
 ## Empty points
 
@@ -573,7 +573,7 @@ Use the [`Mode`](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.
 }
 
 ```
-{% previewsample "" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/htVdCVLFtCyBbgjn?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 **Fill**
 
@@ -613,7 +613,7 @@ Use the [`Fill`](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.
 }
 
 ```
-{% previewsample "" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/LjBxMLVFCSTYoGSD?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 **Border**
 
@@ -655,7 +655,7 @@ Use the [`Border`](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart
 }
 
 ```
-{% previewsample "" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/LthnWBBvBUNTjLxR?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 ## Events
 
@@ -701,7 +701,7 @@ The [`OnSeriesRender`](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.C
 
 
 ```
-{% previewsample "" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/BthdWBVbDfyxzaRR?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 ### Point render
 
@@ -746,7 +746,7 @@ The [`OnPointRender`](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Ch
 }
 
 ```
-{% previewsample "" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/rtLRiLBlWUxAfNEy?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 N> Refer to the [Blazor Charts](https://www.syncfusion.com/blazor-components/blazor-charts) feature tour page for its groundbreaking feature representations and also explore the [Blazor Chart Example](https://blazor.syncfusion.com/demos/chart/line?theme=fluent2) to know various chart types and how to represent time-dependent data, showing trends at equal intervals.
 
