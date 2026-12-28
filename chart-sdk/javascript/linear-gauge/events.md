@@ -135,7 +135,7 @@ When mouse is pressed down on the gauge, the [`gaugeMouseDown`](https://ej2.sync
 
 ## gaugeMouseLeave
 
-When mouse pointer moves over the gauge, the [`gaugemouseleave`](https://ej2.syncfusion.com/javascript/documentation/api/linear-gauge#gaugemouseleave) event is triggered. To know more about the arguments of this event, refer [here](https://ej2.syncfusion.com/javascript/documentation/api/linear-gauge/imouseeventargs).
+When mouse pointer moves over the gauge, the [`gaugeMouseLeave`](https://ej2.syncfusion.com/javascript/documentation/api/linear-gauge#gaugemouseleave) event is triggered. To know more about the arguments of this event, refer [here](https://ej2.syncfusion.com/javascript/documentation/api/linear-gauge/imouseeventargs).
 
 {% tabs %}
 {% highlight ts tabtitle="index.ts" %}

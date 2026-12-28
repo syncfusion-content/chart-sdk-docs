@@ -10,7 +10,7 @@ appliesto: UI Component Suite, Chart SDK
 ---
 
 
-# Aointers in JavaScript Circular Gauge
+# Pointers in JavaScript Circular Gauge
 
 Pointers are used to indicate values on the axis. Value of the pointer can be modified using the [`value`](https://ej2.syncfusion.com/javascript/documentation/api/circular-gauge/pointer#value) property.
 

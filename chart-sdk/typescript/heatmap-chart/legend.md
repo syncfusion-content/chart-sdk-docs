@@ -46,7 +46,7 @@ You can change the legend type by using the [type](https://ej2.syncfusion.com/do
 
 ## Placement
 
-You can place the legend at left, right, top, or bottom to the heat map layout by using the [position](https://ej2.syncfusion.com/documentation/api/heatmap/legendsettings#position)property. The legend is positioned at the right to the heat map by default.
+You can place the legend at left, right, top, or bottom to the heat map layout by using the [position](https://ej2.syncfusion.com/documentation/api/heatmap/legendsettings#position) property. The legend is positioned at the right to the heat map by default.
 
  {% tabs %}
 {% highlight ts tabtitle="index.ts" %}
