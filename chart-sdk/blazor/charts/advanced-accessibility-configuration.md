@@ -320,4 +320,4 @@ The [ChartLegendSettings](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazo
 ```
 
 Here is a preview sample demonstrating the accessibility customization support for all Blazor Chart elements:
-{% previewsample "https://blazorplayground.syncfusion.com/embed/BNhRDHsreiUpbASQ?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "" %}

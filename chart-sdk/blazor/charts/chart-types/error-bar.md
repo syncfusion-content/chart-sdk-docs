@@ -50,7 +50,7 @@ Error bars are graphical representations of the variability of data that are use
 }
 
 ``` 
-{% previewsample "https://blazorplayground.syncfusion.com/embed/htVRjdCeAakdQhfU?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Line Chart with Error Bar](../images/othertypes/blazor-error-bar-chart.webp)" %}
+{% previewsample "" backgroundimage "[Blazor Line Chart with Error Bar](../images/othertypes/blazor-error-bar-chart.webp)" %}
 
 ## Error bar type
 
@@ -92,7 +92,7 @@ To change the error bar rendering type, set [Type](https://help.syncfusion.com/c
 }
 
 ``` 
-{% previewsample "https://blazorplayground.syncfusion.com/embed/VXrdtdMeTtjZdXEM?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %} 
+{% previewsample "" %} 
 
 ## Customizing error bar type
 
@@ -135,7 +135,7 @@ To customize the error bar type, specify the [Type](https://help.syncfusion.com/
 }
 
 ``` 
-{% previewsample "https://blazorplayground.syncfusion.com/embed/LDLxDdieptNJZxUC?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %} 
+{% previewsample "" %} 
 
 ## Error bar mode
 
@@ -177,7 +177,7 @@ Error bar mode is used to define whether the error bar line should be drawn hori
 }
 
 ``` 
-{% previewsample "https://blazorplayground.syncfusion.com/embed/LZLxtdMIzNWtKKBe?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "" %}
 
 ## Error bar direction
 
@@ -219,7 +219,7 @@ To change the error bar direction to plus, minus, or both sides, use [Direction]
 }
 
 ``` 
-{% previewsample "https://blazorplayground.syncfusion.com/embed/LNrRNnioJZiBGwUC?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %} 
+{% previewsample "" %} 
 
 ## Customizing error bar cap
 
@@ -262,7 +262,7 @@ To customize the error bar cap [Length](https://help.syncfusion.com/cr/blazor/Sy
 }
 
 ``` 
-{% previewsample "https://blazorplayground.syncfusion.com/embed/LZBdNxsozXMSwmCb?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "" %}
 
 ## Events
 
@@ -313,7 +313,7 @@ The [`OnSeriesRender`](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.C
 }
 
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/LXVdNHWoJtWGkuwQ?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "" %}
 
 ### Point render
 
@@ -363,7 +363,7 @@ The [`OnPointRender`](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Ch
 }
 
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/rtBdZdWoJtBNIRrS?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "" %}
 
 N> Refer to the [Blazor Charts](https://www.syncfusion.com/blazor-components/blazor-charts) feature tour page for its groundbreaking feature representations and also explore the [Blazor Chart Example](https://blazor.syncfusion.com/demos/chart/line?theme=fluent2) to know various chart types and how to represent time-dependent data, showing trends at equal intervals.
 
