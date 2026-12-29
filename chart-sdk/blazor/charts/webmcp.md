@@ -179,7 +179,7 @@ N> A misconfiguration in `ChartWebMcpTool` is logged and skipped instead of thro
 
 ### Step 4: Monitor and control tool execution
 
-Bind `ChartEvents.OnWebMcpExecute` to a host handler to audit, cancel, or reshape a WebMCP write-tool call before it runs. The dispatcher raises this event before the confirmation dialog, so the host can audit, veto, or customize the response before the user is prompted. The event fires for every write tool that reaches the dispatcher, including built-in tools that are not registered through `ChartWebMcpTool`, so a single binding defends against any built-in write tool.
+Bind [ChartEvents.OnWebMcpExecute](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartEvents.html#Syncfusion_Blazor_Charts_ChartEvents_OnWebMcpExecute) to a host handler to audit, cancel, or reshape a WebMCP write-tool call before it runs. The dispatcher raises this event before the confirmation dialog, so the host can audit, veto, or customize the response before the user is prompted. The event fires for every write tool that reaches the dispatcher, including built-in tools that are not registered through [ChartWebMcpTool](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartWebMcpTool.html), so a single binding defends against any built-in write tool.
 
 The event argument [ChartWebMcpExecuteEventArgs](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartWebMcpExecuteEventArgs.html) exposes the following members:
 
