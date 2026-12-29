@@ -267,6 +267,8 @@ To bind data, assign a collection to the [DataSource](https://help.syncfusion.co
 {% endhighlight %}
 {% endtabs %}
 
+{% previewsample "https://blazorplayground.syncfusion.com/embed/hNVxWVBOGrEWDptg?appbar=false&editor=false&result=true&errorlist=false&theme=bootstrap5" %}
+
 ## Add a title
 
 Use the [Title](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.SfCircularChart3D.html#Syncfusion_Blazor_Chart3D_SfCircularChart3D_Title) property to add a title that describes the plotted data.
@@ -304,6 +306,8 @@ Use the [Title](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.
 
 {% endhighlight %}
 {% endtabs %}
+
+{% previewsample "https://blazorplayground.syncfusion.com/embed/LtVdWLLErnrCSrPm?appbar=false&editor=false&result=true&errorlist=false&theme=bootstrap5" %}
 
 ## Enable the legend
 
@@ -344,6 +348,8 @@ Set the [Visible](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3
 {% endhighlight %}
 {% endtabs %}
 
+{% previewsample "https://blazorplayground.syncfusion.com/embed/BDBxMLLaiZSqOjPL?appbar=false&editor=false&result=true&errorlist=false&theme=bootstrap5" %}
+
 ## Add a data label
 
 Set the [Visible](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DDataLabelSettings.html#Syncfusion_Blazor_Chart3D_CircularChart3DDataLabelSettings_Visible) property of [CircularChart3DDataLabelSettings](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DDataLabelSettings.html) to **true** to show the value of each slice.
@@ -383,6 +389,8 @@ Set the [Visible](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3
 
 {% endhighlight %}
 {% endtabs %}
+
+{% previewsample "https://blazorplayground.syncfusion.com/embed/LNrHirBuwobxBIts?appbar=false&editor=false&result=true&errorlist=false&theme=bootstrap5" %}
 
 ## Enable tooltip
 

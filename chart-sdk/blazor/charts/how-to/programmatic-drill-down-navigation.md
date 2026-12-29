@@ -157,7 +157,6 @@ N> This example requires the [Syncfusion.Blazor.Buttons](https://www.nuget.org/p
 }
 ```
 
-
 {% previewsample "https://blazorplayground.syncfusion.com/embed/VtrHChClLpfhrlYV?appbar=false&editor=false&result=true&errorlist=false&theme=bootstrap5" backgroundimage "[Blazor column chart with Drill Up and Reset buttons below it](../images/drill-down/blazor-chart-programmatic-drill-down.webp)" %}
 
 N> Use the [OnDrillDownStarting](../events#ondrilldownstarting) and [OnDrillUpStarting](../events#ondrillupstarting) events to execute custom logic or cancel a drill operation before navigation. Use the [OnDrillDownCompleted](../events#ondrilldowncompleted) and [OnDrillUpCompleted](../events#ondrillupcompleted) events to respond after the drill operation is completed.
