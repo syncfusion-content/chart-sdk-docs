@@ -61,7 +61,7 @@ When the axis labels overlap, the [LabelIntersectAction](https://help.syncfusion
 
 
 ```
-{% previewsample "" backgroundimage "[Hiding Smart Axis Label in Blazor Column Chart](images/axis-labels/blazor-column-chart-hide-smart-axis-label.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/LNhdsVLOqkegYKiI?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Hiding Smart Axis Label in Blazor Column Chart](images/axis-labels/blazor-column-chart-hide-smart-axis-label.webp)" %}
 
 **Case 2:** When [LabelIntersectAction](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartAxis.html#Syncfusion_Blazor_Charts_ChartAxis_LabelIntersectAction) is set to **Rotate45**.
 
@@ -103,7 +103,7 @@ When the axis labels overlap, the [LabelIntersectAction](https://help.syncfusion
 }
 
 ```
-{% previewsample "" backgroundimage "[Blazor Column Chart with Smart Axis Label in Rotate45](images/axis-labels/blazor-column-chart-axis-label-in-rotate45.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/BthdWVBOgfiUeKbo?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Column Chart with Smart Axis Label in Rotate45](images/axis-labels/blazor-column-chart-axis-label-in-rotate45.webp)" %}
 
 **Case 3:** When [LabelIntersectAction](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartAxis.html#Syncfusion_Blazor_Charts_ChartAxis_LabelIntersectAction) is set to **Rotate90**.
 
@@ -145,7 +145,7 @@ When the axis labels overlap, the [LabelIntersectAction](https://help.syncfusion
 }
 
 ```
-{% previewsample "" backgroundimage "[Blazor Column Chart with Smart Axis Label in Rotate90](images/axis-labels/blazor-column-chart-axis-label-in-rotate90.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/rNLRMLhkHwLqKpdp?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Column Chart with Smart Axis Label in Rotate90](images/axis-labels/blazor-column-chart-axis-label-in-rotate90.webp)" %}
 
 ## Axis labels positioning
 
@@ -189,7 +189,7 @@ The axis labels can be put **Outside** of the axis line by default, however the 
 }
 
 ```
-{% previewsample "" backgroundimage "[Changing Axis Label Position in Blazor Column Chart](images/axis-labels/blazor-column-chart-axis-label-position.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/rDBRsBLEDYebiJbu?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Changing Axis Label Position in Blazor Column Chart](images/axis-labels/blazor-column-chart-axis-label-position.webp)" %}
 
 ## Multilevel labels
 
@@ -244,7 +244,7 @@ The [Start](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.Chart
 }
 
 ```
-{% previewsample "" backgroundimage "[Blazor Column Chart with Multilevel Labels](images/axis-labels/blazor-column-chart-multi-labels.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/LNBnCrVOZCFeKHra?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Column Chart with Multilevel Labels](images/axis-labels/blazor-column-chart-multi-labels.webp)" %}
 
 ### Overflow
 
@@ -296,7 +296,7 @@ Using the [Overflow](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Cha
 }
 
 ```
-{% previewsample "" backgroundimage "[Blazor Column Chart Multilevel Labels with Overflow](images/axis-labels/blazor-column-chart-axis-label-overflow.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/rthdWLVOeOSGmBgq?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Column Chart Multilevel Labels with Overflow](images/axis-labels/blazor-column-chart-axis-label-overflow.webp)" %}
 
 ### Alignment
 
@@ -348,7 +348,7 @@ The [Alignment](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.C
 }
 
 ```
-{% previewsample "" backgroundimage "[Changing Multilevel Labels Alignment in Blazor Column Chart](images/axis-labels/blazor-column-chart-axis-label-alignment.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/rNBHChhYyWQzQbFX?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Changing Multilevel Labels Alignment in Blazor Column Chart](images/axis-labels/blazor-column-chart-axis-label-alignment.webp)" %}
 
 ### Text customization
 
@@ -401,7 +401,7 @@ The [Size](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartA
 }
 
 ```
-{% previewsample "" backgroundimage "[Customizing Multilevel Labels Text in Blazor Column Chart](images/axis-labels/blazor-column-chart-custom-axis-label.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/htrdMBhOteDxnuyO?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Customizing Multilevel Labels Text in Blazor Column Chart](images/axis-labels/blazor-column-chart-custom-axis-label.webp)" %}
 
 ### Border customization
 
@@ -454,7 +454,7 @@ The [Width](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.Chart
 }
 
 ```
-{% previewsample "" backgroundimage "[Customizing Multilevel Labels Border in Blazor Column Chart](images/axis-labels/blazor-column-chart-label-with-custom-border.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/hNLRWLraqoOPSRPv?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Customizing Multilevel Labels Border in Blazor Column Chart](images/axis-labels/blazor-column-chart-label-with-custom-border.webp)" %}
 
 ## Edge label placement
 
@@ -473,7 +473,7 @@ The longer text labels at the axes edges may only be partially visible in the c
 	</ChartPrimaryYAxis>	
 
     <ChartSeriesCollection>
-        <ChartSeries DataSource="@MedalDetails" XName="X" YName="Y" Type="ChartSeriesType.Line">
+        <ChartSeries DataSource="@MetalDetails" XName="X" YName="Y" Type="ChartSeriesType.Line">
         </ChartSeries>
     </ChartSeriesCollection>
 </SfChart>
@@ -502,7 +502,7 @@ The longer text labels at the axes edges may only be partially visible in the c
 }
 
 ```
-{% previewsample "" backgroundimage "[Displaying Blazor Chart Axis Label in Edge Position](images/axis-labels/blazor-chart-axis-label-in-edge.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/LDhdCLBumZlXgrHW?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Displaying Blazor Chart Axis Label in Edge Position](images/axis-labels/blazor-chart-axis-label-in-edge.webp)" %}
 
 ## Labels customization
 
@@ -544,7 +544,7 @@ The label [Color](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts
 }
 
 ```
-{% previewsample "" backgroundimage "[Blazor Column Chart Axis with Custom Label](images/axis-labels/blazor-column-chart-axis-custom-label.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/BXVRMBVkiXWdDETD?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Column Chart Axis with Custom Label](images/axis-labels/blazor-column-chart-axis-custom-label.webp)" %}
 
 ## Trim label
 
@@ -585,7 +585,7 @@ The label can be trimmed using the [EnableTrim](https://help.syncfusion.com/cr/b
 }
 
 ```
-{% previewsample "" backgroundimage "[Label Trimming in Blazor Column Chart Axis](images/axis-labels/blazor-column-chart-axis-label-trim.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/hDLdiVraUBWbOuET?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Label Trimming in Blazor Column Chart Axis](images/axis-labels/blazor-column-chart-axis-label-trim.webp)" %}
 
 ## Line break
 
@@ -627,7 +627,7 @@ The `<br>` tag can used to separate the long axis label into multiple lines.
 }
 
 ```
-{% previewsample "" backgroundimage "[Blazor Column Chart Axis with Line break Label](images/axis-labels/blazor-column-chart-axis-line-break-label.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/LtBnirrOqxVByLPF?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Column Chart Axis with Line break Label](images/axis-labels/blazor-column-chart-axis-line-break-label.webp)" %}
 
 ## Label format
 
@@ -707,7 +707,7 @@ You can customize the axis labels by using [OnAxisLabelRender](https://help.sync
 }
 
 ```
-{% previewsample "" backgroundimage "[Blazor Column Chart Axis with Label customization](images/axis-labels/blazor-column-chart-label-customization.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/hXLnMBhYQdcLXGks?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Column Chart Axis with Label customization](images/axis-labels/blazor-column-chart-label-customization.webp)" %}
 
 ## Axis label template
 
@@ -761,7 +761,7 @@ Within the `LabelTemplate`, the implicit parameter context provides access to la
 }
 
 ```
-{% previewsample "" backgroundimage "[Blazor Column Chart Axis with Template using Text](images/axis-labels/blazor-column-chart-axis-text-template.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/rZBHWrraKweOwpGf?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Column Chart Axis with Template using Text](images/axis-labels/blazor-column-chart-axis-text-template.webp)" %}
 
 N> [View Sample in GitHub](https://github.com/SyncfusionExamples/Blazor-Chart-Axis-Label-Customization).
 

@@ -53,7 +53,7 @@ appliesto: UI Component Suite, Chart SDK
 }
 
 ``` 
-{% previewsample "" backgroundimage "[Blazor Waterfall Chart](../images/othertypes/blazor-waterfall-chart.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/VXhHMhhODjeuMWpv?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Waterfall Chart](../images/othertypes/blazor-waterfall-chart.webp)" %}
 
 N> Explore the [Blazor Waterfall Chart Example](https://blazor.syncfusion.com/demos/chart/waterfall?theme=fluent2) to know how to render and configure the Waterfall type chart.
 
@@ -100,7 +100,7 @@ You can bind data to the chart using the [`DataSource`](https://help.syncfusion.
 }
 
 ``` 
-{% previewsample "" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/LNLRWLLEDbrNPfCB?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 ## Series customization 
 
@@ -146,7 +146,7 @@ The negative changes of waterfall charts are represented by using [NegativeFillC
 
 ``` 
 
-{% previewsample "" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/VZrRMrVEzMQMELIh?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 ### Corner radius
 
@@ -190,7 +190,7 @@ The [ChartCornerRadius](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.
 }
 ```
 
-{% previewsample "" backgroundimage "[Blazor Waterfall Chart with corner radius](../images/chart-types-images/blazor-waterfall-chart-corner-radius.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/BZVHCBVEVKttzMBE?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Waterfall Chart with corner radius](../images/chart-types-images/blazor-waterfall-chart-corner-radius.webp)" %}
 
 Customize the corner radius for individual points in the chart series using the [OnPointRender](https://help.syncfusion.com/chart-sdk/blazor/charts/events#onpointrender) event by utilizing the [CornerRadius](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.PointRenderEventArgs.html#Syncfusion_Blazor_Charts_PointRenderEventArgs_CornerRadius) property in its event argument.
 
@@ -243,7 +243,7 @@ Customize the corner radius for individual points in the chart series using the 
 }
 ```
 
-{% previewsample "" backgroundimage "[Blazor Waterfall Chart with corner radius using OnPointRender event](../images/chart-types-images/blazor-waterfall-chart-corner-radius-onPointRender.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/VtBxMVLawUIsOwLE?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Waterfall Chart with corner radius using OnPointRender event](../images/chart-types-images/blazor-waterfall-chart-corner-radius-onPointRender.webp)" %}
 
 ## Empty points
 
@@ -293,7 +293,7 @@ Use the [`Mode`](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.
 }
 
 ```
-{% previewsample "" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/hjhHWLrEHdyiIJzl?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 **Fill**
 
@@ -339,7 +339,7 @@ Use the [`Fill`](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.
 }
 
 ```
-{% previewsample "" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/VNVxirLYicWpKvxC?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 **Border**
 
@@ -387,7 +387,7 @@ Use the [`Border`](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart
 }
 
 ```
-{% previewsample "" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/LZhRWrruNOAhcRXO?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 ## Events
 
@@ -440,7 +440,7 @@ The [`OnSeriesRender`](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.C
 }
 
 ```
-{% previewsample "" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/LjBRsLVaapWOkIJe?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 ### Point render
 
@@ -491,7 +491,7 @@ The [`OnPointRender`](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Ch
 }
 
 ```
-{% previewsample "" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/rXBRMBVYKxlYvsqF?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 N> Refer to the [Blazor Charts](https://www.syncfusion.com/blazor-components/blazor-charts) feature tour page for its groundbreaking feature representations and also explore the [Blazor Chart Example](https://blazor.syncfusion.com/demos/chart/line?theme=fluent2) to know various chart types and how to represent time-dependent data, showing trends at equal intervals.
 

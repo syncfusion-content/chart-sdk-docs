@@ -51,7 +51,7 @@ A detailed walkthrough for customizing the dateTime axis is provided in the vide
 }
 
 ```
-{% previewsample "" backgroundimage "[Blazor Chart with DateTime Axis](images/datetime/blazor-line-chart-datetime-axis.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/rNVRChrYUcRKCevD?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Chart with DateTime Axis](images/datetime/blazor-line-chart-datetime-axis.webp)" %}
 
 ## DateTime category axis
 
@@ -88,7 +88,7 @@ The [DateTime Category](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.
 }
 
 ```
-{% previewsample "" backgroundimage "[Blazor Line Chart with DateTime Axis](images/datetime/blazor-line-chart-with-datetime-axis.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/LtBdCLLYvXYlKtVO?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Line Chart with DateTime Axis](images/datetime/blazor-line-chart-with-datetime-axis.webp)" %}
 
 ### Range
 
@@ -128,7 +128,7 @@ The axis range will be calculated automatically based on the provided data; howe
 }
 
 ```
-{% previewsample "" backgroundimage "[Changing Blazor Line Chart DateTime Axis based on Range](images/datetime/blazor-line-chart-axis-based-on-range.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/rthxirLkEangXulA?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Changing Blazor Line Chart DateTime Axis based on Range](images/datetime/blazor-line-chart-axis-based-on-range.webp)" %}
 
 ### Interval customization
 
@@ -177,7 +177,7 @@ The [Interval](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.Ch
 }
 
 ```
-{% previewsample "" backgroundimage "[Changing Blazor Line Chart DateTime Axis based on Interval](images/datetime/blazor-line-chart-axis-based-on-interval.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/htVxWBrammxArWsF?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Changing Blazor Line Chart DateTime Axis based on Interval](images/datetime/blazor-line-chart-axis-based-on-interval.webp)" %}
 
 **Applying padding to the Range**
 
@@ -222,7 +222,7 @@ When the [RangePadding](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor
 }
 
 ```
-{% previewsample "" backgroundimage "[Blazor Line Chart without RangePadding](images/datetime/blazor-line-chart-axis-based-on-range.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/hXBdWBVOAWOXtwdP?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Line Chart without RangePadding](images/datetime/blazor-line-chart-axis-based-on-range.webp)" %}
 
 **DateTime - Round**
 
@@ -259,7 +259,7 @@ When the [RangePadding](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.
 }
 
 ```
-{% previewsample "" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/LXrdWVBaJrnWIPYs?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 **DateTime - Additional**
 
@@ -295,7 +295,7 @@ When the [RangePadding](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.
 }
 
 ```
-{% previewsample "" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/hjVnshLaXhjaWLty?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 ## Label format
 
@@ -330,7 +330,7 @@ Using the [LabelFormat](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.
 }
 
 ```
-{% previewsample "" backgroundimage "[Axis Label Formatting in Blazor Line Chart](images/datetime/blazor-line-chart-axis-label-format.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/hNrRWVrOaIzzzaSc?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Axis Label Formatting in Blazor Line Chart](images/datetime/blazor-line-chart-axis-label-format.webp)" %}
 
 The table below shows the results of applying various popular date and time formats to the [LabelFormat](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartAxis.html#Syncfusion_Blazor_Charts_ChartAxis_LabelFormat) property.
 

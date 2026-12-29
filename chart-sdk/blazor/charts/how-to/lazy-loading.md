@@ -95,14 +95,14 @@ else
 }
 ```
 
-![LazyLoad Line](../images/lazyload-line.webp)
-
 ## Line 
 
-{% previewsample "" backgroundimage "[LazyLoad Column](../images/lazyload-column.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/VZVHCLBExqwCJDsZ?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[LazyLoad Line](../images/lazyload-line.webp)" %}
 
 ## Column 
 
-{% previewsample "" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/VDBRMrLaBcGxTRfz?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[LazyLoad Column](../images/lazyload-column.webp)" %}
+
+N> To render the column chart output shown below, change the series `Type` from `ChartSeriesType.Line` to `ChartSeriesType.Column` in the code snippet above.
 
 N> Refer to the [Blazor Charts](https://www.syncfusion.com/blazor-components/blazor-charts) feature tour page for its groundbreaking feature representations and also explore the [Blazor Chart Example](https://blazor.syncfusion.com/demos/chart/line?theme=fluent2) to know various chart types and how to represent time-dependent data, showing trends at equal intervals.

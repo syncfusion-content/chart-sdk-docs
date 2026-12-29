@@ -55,7 +55,7 @@ An axis can be positioned in the Blazor Chart area using [CrossesAt](https://hel
 }
 
 ```
-{% previewsample "" backgroundimage "[Blazor Column Chart with Cross Axis](images/axis-customization/blazor-column-chart-cross-axis.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/VZBnMhLaaahtRzhg?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Column Chart with Cross Axis](images/axis-customization/blazor-column-chart-cross-axis.webp)" %}
 
 ## Title
 
@@ -96,7 +96,7 @@ A title can be added to the axis using [Title](https://help.syncfusion.com/cr/bl
 }
 
 ```
-{% previewsample "" backgroundimage "[Blazor Column Chart with Axis Title](images/axis-customization/blazor-column-chart-axis-title.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/LDhdCBrEooMwigpP?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Column Chart with Axis Title](images/axis-customization/blazor-column-chart-axis-title.webp)" %}
 
 ### Axis title alignment
 
@@ -140,7 +140,7 @@ The axis title's position can be aligned using the `TextAlignment` property in [
 }
 
 ```
-{% previewsample "" backgroundimage "[Blazor Column Chart with Axis Title Alignment](images/axis-customization/blazor-column-chart-axis-title-alignment.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/LtVRWBrkUVhJNghx?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Column Chart with Axis Title Alignment](images/axis-customization/blazor-column-chart-axis-title-alignment.webp)" %}
 
 ## Tick lines
 
@@ -183,7 +183,7 @@ The width, color, and size of the minor and major tick lines can be customi
 }
 
 ```
-{% previewsample "" backgroundimage "[Blazor Column Chart with Custom Tick Lines](images/axis-customization/blazor-column-chart-custom-tick-lines.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/rtLnMVhkHWZKBUXr?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Column Chart with Custom Tick Lines](images/axis-customization/blazor-column-chart-custom-tick-lines.webp)" %}
 
 ## Grid lines customization
 
@@ -225,7 +225,7 @@ The width, color, and dash array of the minor and major grid lines can be c
 }
 
 ```
-{% previewsample "" backgroundimage "[Blazor Column Chart with Custom GridLines](images/axis-customization/blazor-column-chart-custom-gridline.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/BjrnCLLkDzvnnvnR?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Column Chart with Custom GridLines](images/axis-customization/blazor-column-chart-custom-gridline.webp)" %}
 
 ## Multiple Axis
 
@@ -270,7 +270,7 @@ The [ChartAxes](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.C
 }
 
 ```
-{% previewsample "" backgroundimage "[Blazor Column Chart with Multiple Axes](images/axis-customization/blazor-column-chart-multiple-axes.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/BZrdChVOISnvyMyB?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Column Chart with Multiple Axes](images/axis-customization/blazor-column-chart-multiple-axes.webp)" %}
 
 ## See also
 
@@ -317,7 +317,7 @@ When an axis is inversed, the greatest value on the axis moves closer to the ori
 }
 
 ```
-{% previewsample "" backgroundimage "[Blazor Column Chart with Inversed Axis](images/axis-customization/blazor-column-chart-inversed-axis.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/hDLHMLBuuDpDrKaU?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Column Chart with Inversed Axis](images/axis-customization/blazor-column-chart-inversed-axis.webp)" %}
 
 ## Opposed position
 
@@ -358,7 +358,7 @@ To place an axis in the opposite position of its original position, set its [Opp
 }
 
 ```
-{% previewsample "" backgroundimage "[Blazor Column Chart Axis in Opposed Position](images/axis-customization/blazor-column-chart-axis-at-opposed-position.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/LjhRCLLkdMvEDiFr?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Column Chart Axis in Opposed Position](images/axis-customization/blazor-column-chart-axis-at-opposed-position.webp)" %}
 
 N> Refer to the [Blazor Charts](https://www.syncfusion.com/blazor-components/blazor-charts) feature tour page for its groundbreaking feature representations and also explore the [Blazor Chart Example](https://blazor.syncfusion.com/demos/chart/line?theme=fluent2) to know various chart types and how to represent time-dependent data, showing trends at equal intervals.
 
