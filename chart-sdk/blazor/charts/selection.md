@@ -315,7 +315,7 @@ A point or series can be selected programmatically on a Blazor Chart using the [
 
 @using Syncfusion.Blazor.Charts
 
-<SfChart Title="Olympic Medals" SelectionMode="SelectionMode.Point" IsMultiSelect="true">
+<SfChart Title="Olympic Medals" SelectionMode="SelectionMode.Point" AllowMultiSelection="true">
     <ChartPrimaryXAxis ValueType="Syncfusion.Blazor.Charts.ValueType.Category">
     </ChartPrimaryXAxis>
     <ChartSelectedDataIndexes>
@@ -373,7 +373,7 @@ A point or series can be selected programmatically on a Blazor Chart using the [
 
 ```
 
-{% previewsample "" backgroundimage "[Programmatically Selection in Blazor Column Chart](images/selection/blazor-column-chart-programmatic-selection.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/VNBRCVUDWFZCHjIb?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Programmatically Selection in Blazor Column Chart](images/selection/blazor-column-chart-programmatic-selection.webp)" %}
 
 ## Legend Selection
 
