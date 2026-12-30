@@ -234,7 +234,7 @@ Again, the [PrintAsync](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.
 ```
 
 {% previewsample "https://blazorplayground.syncfusion.com/embed/BNhHCrUNyjVpunVt?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Chart - Print Multiple Charts](images/getting-started/blazor-chart-print-all-charts.webp)" %}
-![Blazor Chart - Print Multiple Charts](images/getting-started/blazor-chart-print-all-charts2.webp)"
+![Blazor Chart - Print Multiple Charts](images/getting-started/blazor-chart-print-all-charts2.webp)
 
 ## Export
 

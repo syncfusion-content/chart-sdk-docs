@@ -98,7 +98,7 @@ Similar to the polar chart, use the [`DrawType`](https://help.syncfusion.com/cr/
 }
 
 ``` 
-{% previewsample "https://blazorplayground.syncfusion.com/embed/rXrHihrPEpNkUUwe?appbar=false&editor=false&result=false&errorlist=true&theme=fluent2" %} 
+{% previewsample "https://blazorplayground.syncfusion.com/embed/rXrHihrPEpNkUUwe?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %} 
 
 ## Binding data with series
 

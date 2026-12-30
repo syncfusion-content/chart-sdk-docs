@@ -553,7 +553,7 @@ Use the trendline [visible](https://help.syncfusion.com/cr/blazor/Syncfusion.Bla
 
 ```
 
-![Hide Trendlines in Blazor Spline Chart](images/trend-lines/blazor-spline-chart-hide-trendlines.webp)"
+![Hide Trendlines in Blazor Spline Chart](images/trend-lines/blazor-spline-chart-hide-trendlines.webp)
 
 ## See also
 
