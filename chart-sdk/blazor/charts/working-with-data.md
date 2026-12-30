@@ -92,7 +92,7 @@ Chart is a generic component which is strongly bound to a model type. There are 
 }
 ```
 
-![Blazor Chart with ExpandoObject Binding](images/working-data/blazor-chart-expando-object-binding.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/LDVdMhUtEKuFoXzp?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Chart with ExpandoObject Binding](images/working-data/blazor-chart-expando-object-binding.webp)" %}
 
 ### DynamicObject binding
 
@@ -149,7 +149,7 @@ Chart supports **DynamicObject** data source when the model type is unknown. The
 }
 ```
 
-![Blazor Chart with DynamicObject Binding](images/working-data/blazor-chart-dynamic-object.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/rZVnMVqDQQqAOJIW?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Chart with DynamicObject Binding](images/working-data/blazor-chart-dynamic-object.webp)" %}
 
 ## Remote data
 

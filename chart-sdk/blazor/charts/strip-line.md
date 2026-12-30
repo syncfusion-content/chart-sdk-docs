@@ -246,7 +246,7 @@ To create a stripline in a specific region with respect to a segment (segmented 
     };
 }
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/hjVRCVUtTnGgHOMp?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Chart With Segmented Stripline](../chart/images/strip-line/blazor-chart-segmented-stripline.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/hjVRCVUtTnGgHOMp?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Chart With Segmented Stripline](images/strip-line/blazor-chart-segmented-stripline.webp)" %}
 
 ## Stripline tooltip
 
@@ -314,7 +314,7 @@ Below is the simplest way to enable a stripline tooltip using default settings. 
 
 ```
 
-![Blazor Chart with Default Stripline Tooltip](images/strip-line/blazor-chart-stripline-tooltip-default.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/htLnihAXgmUZVxvS?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Chart with Default Stripline Tooltip](images/strip-line/blazor-chart-stripline-tooltip-default.webp)" %}
 
 ### Tooltip customization properties
 
@@ -432,7 +432,7 @@ The [ChartStriplineTooltipBorder](https://help.syncfusion.com/cr/blazor/Syncfusi
 
 ```
 
-![Blazor Chart with Customized Stripline Tooltip](images/strip-line/blazor-chart-stripline-tooltip-customized.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/BjLHCBgXhARigVPo?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Chart with Customized Stripline Tooltip](images/strip-line/blazor-chart-stripline-tooltip-customized.webp)" %}
 
 N> Refer to the [Blazor Charts](https://www.syncfusion.com/blazor-components/blazor-charts) feature tour page for its groundbreaking feature representations and also explore the [Blazor Chart Example](https://blazor.syncfusion.com/demos/chart/line?theme=fluent2) to know various Blazor Chart types and how to represent time-dependent data, showing trends at equal intervals.
 

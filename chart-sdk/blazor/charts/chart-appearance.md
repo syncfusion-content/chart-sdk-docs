@@ -58,7 +58,7 @@ The default color of series or points can be changed by providing a custom color
 
 ```
 
-![Blazor Column Chart with Custom Color Palette](images/appearance/blazor-column-chart-custom-color-palette.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/hNBHsVUDsZKboMcQ?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Column Chart with Custom Color Palette](images/appearance/blazor-column-chart-custom-color-palette.webp)" %}
 
 <!-- markdownlint-disable MD036 -->
 
@@ -109,7 +109,7 @@ The chart's background color can be customized using the [Background](https://he
 
 ```
 
-![Blazor Column Chart with Custom Background and Border](images/appearance/blazor-column-chart-custom-background-and-border.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/VNLxMLgXnQlFzZZD?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Column Chart with Custom Background and Border](images/appearance/blazor-column-chart-custom-background-and-border.webp)" %}
 
 ### Chart margin
 
@@ -155,7 +155,7 @@ The chart's margin from its container can be customized using the [ChartMargin](
 
 ```
 
-![Blazor Column Chart with Custom Margin](images/appearance/blazor-column-chart-custom-margin.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/VXVxsBgZGnLFSWCm?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Column Chart with Custom Margin](images/appearance/blazor-column-chart-custom-margin.webp)" %}
 
 ### Chart area customization
 
@@ -199,7 +199,7 @@ Using [Background](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart
 
 ```
 
-![Blazor Area Chart with Custom Background and Border](images/appearance/blazor-area-chart-custom-background-and-border.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/BtrnMhqDwZLyNQUu?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Area Chart with Custom Background and Border](images/appearance/blazor-area-chart-custom-background-and-border.webp)" %}
 
 ## Animation
 
@@ -286,7 +286,7 @@ A Blazor Chart title can be specified using the [Title](https://help.syncfusion.
 
 ```
 
-![Blazor Column Chart with Title](images/appearance/blazor-column-chart-title.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/VDLnMBgNllVTTcmz?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Column Chart with Title](images/appearance/blazor-column-chart-title.webp)" %}
 
 ### Title position
 
@@ -374,7 +374,7 @@ When the `Position` is set to `Custom`, the title can be positioned anywhere on 
 }
 
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/rNLnMBhONdFQsKIQ?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Custom position of title in Blazor Chart](images/appearance/blazor-chart-title-position-custom.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/rDrdsLKtlySLiqkr?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Custom position of title in Blazor Chart](images/appearance/blazor-chart-title-position-custom.webp)" %}
 
 ## Chart subtitle
 
@@ -420,7 +420,7 @@ The [SubTitle](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.Sf
 
 ```
 
-![Blazor Column Chart with Subtitle](images/appearance/blazor-column-chart-with-subtitle.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/LNrHiBKNvvSFBpIj?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Column Chart with Subtitle](images/appearance/blazor-column-chart-with-subtitle.webp)" %}
 
 N> The Blazor Chart components do not use any CSS style for customization; Blazor Chart elements like axis labels, datalabel, background, series palette, legend text, and tooltip text can be customized by using the [ChartAxisLabelStyle](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartAxisLabelStyle.html), [ChartDataLabelFont](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartDataLabelFont.html), [BackGround](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfChart.html#Syncfusion_Blazor_Charts_SfChart_Background), [Palettes](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfChart.html#Syncfusion_Blazor_Charts_SfChart_Palettes), [ChartLegendTextStyle](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartLegendTextStyle.html), and [ChartTooltipTextStyle](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartTooltipTextStyle.html), respectively. 
 

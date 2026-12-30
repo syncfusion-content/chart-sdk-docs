@@ -94,7 +94,7 @@ Apply a linear gradient to a series by adding [ChartLinearGradient](https://help
 }
 
 ```
-![Blazor Column Chart with Linear Gradient](images/gradient/blazor-column-chart-linear-gradient.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/BDrdsrAthcxaTxaP?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Column Chart with Linear Gradient](images/gradient/blazor-column-chart-linear-gradient.webp)" %}
 
 ### Trendlines
 
@@ -159,7 +159,7 @@ Apply a linear gradient to a trendline by adding [ChartLinearGradient](https://h
 }
 
 ```
-![Trendlines in Blazor Spline Chart with Linear Gradient](images/gradient/blazor-spline-chart-linear-trendlines-linear-gradient.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/rNLxCBqjOEWsPcFR?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Trendlines in Blazor Spline Chart with Linear Gradient](images/gradient/blazor-spline-chart-linear-trendlines-linear-gradient.webp)" %}
 
 ### Technical Indicators
 
@@ -228,7 +228,7 @@ Apply a linear gradient to a technical indicator by adding [ChartLinearGradient]
 }
 
 ```
-![Exponential Moving Average in Blazor Candle Chart with Linear Gradient](images/gradient/blazor-candle-chart-exponential-moving-average-linear-gradient.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/BjBHWBUZZJxQGEjp?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Exponential Moving Average in Blazor Candle Chart with Linear Gradient](images/gradient/blazor-candle-chart-exponential-moving-average-linear-gradient.webp)" %}
 
 ## Radial gradient
 
@@ -304,7 +304,7 @@ Apply a radial gradient to a series by adding [ChartRadialGradient](https://help
 }
 
 ```
-![Blazor Column Chart with Radial Gradient](images/gradient/blazor-column-chart-radial-gradient.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/htVHMLgjBkuFOBHM?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Column Chart with Radial Gradient](images/gradient/blazor-column-chart-radial-gradient.webp)" %}
 
 N> Radial gradients can also be applied to Trendlines and Technical Indicators in the same way by placing a [ChartRadialGradient](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartRadialGradient.html) with color stops inside the target `ChartTrendline` or `ChartIndicator`.
 

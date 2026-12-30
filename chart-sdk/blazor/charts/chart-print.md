@@ -61,7 +61,7 @@ The `PrintAsync` method can be used to print a rendered Blazor Chart directly fr
 
 ```
 
-![Printing in Blazor Chart](images/getting-started/blazor-chart-printing.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/rjBnCrKjlfgUIdVE?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Printing in Blazor Chart](images/getting-started/blazor-chart-printing.webp)" %}
 
 ### Print - Multiple Charts
 
@@ -233,8 +233,8 @@ Again, the [PrintAsync](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.
 
 ```
 
-![Blazor Chart - Print Multiple Charts](images/getting-started/blazor-chart-print-all-charts.webp)
-![Blazor Chart - Print Multiple Charts](images/getting-started/blazor-chart-print-all-charts2.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/BNhHCrUNyjVpunVt?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Chart - Print Multiple Charts](images/getting-started/blazor-chart-print-all-charts.webp)" %}
+![Blazor Chart - Print Multiple Charts](images/getting-started/blazor-chart-print-all-charts2.webp)"
 
 ## Export
 

@@ -57,7 +57,7 @@ Enabling the [SnapToData](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazo
 
 ```
 
-![SnapToData Crosshair in Blazor Line Chart](images/crosshair/blazor-line-chart-with-crosshair.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/BjVnsLqjfMYobhhC?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[SnapToData Crosshair in Blazor Line Chart](images/crosshair/blazor-line-chart-with-crosshair.webp)" %}
 
 ## Enable Tooltip
 
@@ -104,7 +104,7 @@ The [Enable](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.Char
 
 ```
 
-![Crosshair with Tooltip in Blazor Line Chart](images/crosshair/blazor-line-chart-crosshair-with-tooltip.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/rZBRsLUteVHaNGNo?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Crosshair with Tooltip in Blazor Line Chart](images/crosshair/blazor-line-chart-crosshair-with-tooltip.webp)" %}
 
 ## Crosshair customization
 
@@ -157,7 +157,7 @@ The [Fill](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartA
 
 ```
 
-![Blazor Line Chart with Custom crosshair and Tooltip](images/crosshair/blazor-line-chart-custom-crosshair-and-tooltip.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/VNrRWVgtSGEmtdsw?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Line Chart with Custom crosshair and Tooltip](images/crosshair/blazor-line-chart-custom-crosshair-and-tooltip.webp)" %}
 
 ## Trackball
 
@@ -214,7 +214,7 @@ The trackball is used to track the data point that is closest to the mouse or to
 
 ```
 
-![Trackball in Blazor Line Chart](images/crosshair/blazor-line-chart-with-trackball.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/LXVRiLgXNVLyfTKe?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Trackball in Blazor Line Chart](images/crosshair/blazor-line-chart-with-trackball.webp)" %}
 
 ## Highlighting data range with crosshair
 

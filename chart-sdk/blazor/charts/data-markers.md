@@ -53,7 +53,7 @@ Markers can be added to the points by enabling the [Visible](https://help.syncf
 
 ```
 
-![Data Markers in Blazor Line Chart](images/marker/blazor-line-chart-data-marker.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/BZVdsLAtLAJAOdGY?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Data Markers in Blazor Line Chart](images/marker/blazor-line-chart-data-marker.webp)" %}
 
 ## Shape
 
@@ -92,7 +92,7 @@ Markers can be assigned with different shapes such as [Rectangle](https://help.s
 
 ```
 
-![Blazor Line Chart with Diamond Marker](images/marker/blazor-line-chart-diamond-marker.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/hZrRirAXrerkMrhr?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Line Chart with Diamond Marker](images/marker/blazor-line-chart-diamond-marker.webp)" %}
 
 ## Auto marker shape
 
@@ -151,7 +151,7 @@ By default, the Blazor Chart [marker shape](https://help.syncfusion.com/cr/blazo
 
 ```
 
-![Blazor Chart with different marker shapes](images/marker/blazor-line-chart-with-different-marker.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/rjhHWLADPlQZcxrJ?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Chart with different marker shapes](images/marker/blazor-line-chart-with-different-marker.webp)" %}
 
 ## Images
 
@@ -191,7 +191,7 @@ Apart from shapes, one can also add custom images to mark the data point using t
 
 ```
 
-![Blazor Chart with image marker shape](images/marker/blazor-line-chart-image-marker.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/rtrHWBgNyRomsqPv?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Chart with image marker shape](images/marker/blazor-line-chart-image-marker.webp)" %}
 
 ## Fill marker with series color
 
@@ -233,7 +233,7 @@ Marker can be filled with the series color by setting [IsFilled](https://help.sy
 
 ```
 
-![Blazor Line Chart with Custom Markers](images/marker/blazor-line-chart-filled-marker.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/LjVnWrKXdlxFNOTY?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Line Chart with Custom Markers](images/marker/blazor-line-chart-filled-marker.webp)" %}
 
 ## Customization
 
@@ -277,7 +277,7 @@ Markers color can be customized using [Fill](https://help.syncfusion.com/cr/blaz
 
 ```
 
-![Blazor Line Chart with Custom Markers](images/marker/blazor-line-chart-custom-marker.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/hNLdihqNWpmwMFep?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Line Chart with Custom Markers](images/marker/blazor-line-chart-custom-marker.webp)" %}
 
 N> Refer to the [Blazor Charts](https://www.syncfusion.com/blazor-components/blazor-charts) feature tour page for its groundbreaking feature representations and also explore the [Blazor Chart Example](https://blazor.syncfusion.com/demos/chart/line?theme=fluent2) to know various Blazor Chart types and how to represent time-dependent data, showing trends at equal intervals.
 
