@@ -61,7 +61,7 @@ To display the legend for the chart, set the [Visible](https://help.syncfusion.c
 
 ```
 
-![Blazor Column Chart with Legend](images/legend/blazor-column-chart-legend.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/LDVnihgNyDmiVljO?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Column Chart with Legend](images/legend/blazor-column-chart-legend.webp)" %}
 
 ## Position and alignment
 
@@ -114,7 +114,7 @@ The legend can be placed at [Left](https://help.syncfusion.com/cr/blazor/Syncfu
 
 ```
 
-![Changing Legend Position in Blazor Column Chart](images/legend/blazor-column-chart-legend-position.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/BthdWBqjmLxTeDtu?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Changing Legend Position in Blazor Column Chart](images/legend/blazor-column-chart-legend-position.webp)" %}
 
 The [Custom](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.LegendPosition.html#Syncfusion_Blazor_Charts_LegendPosition_Custom) position helps to position the legend anywhere in the Blazor Chart using x and y coordinates.
 
@@ -164,7 +164,7 @@ The [Custom](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.Lege
 
 ```
 
-![Blazor Column Chart Legend in Custom Position](images/legend/blazor-column-chart-legend-in-custom-position.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/hZrnsLgXEEdRUfRt?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Column Chart Legend in Custom Position](images/legend/blazor-column-chart-legend-in-custom-position.webp)" %}
 
 <!-- markdownlint-disable MD036 -->
 
@@ -218,7 +218,7 @@ The order of the legend items can be reversed by using the [Reverse](https://hel
 
 ```
 
-![Changing Blazor Column Chart Legend Reverse](images/legend/blazor-column-chart-legend-reverse.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/VjhRirUXdZbpzQxZ?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Changing Blazor Column Chart Legend Reverse](images/legend/blazor-column-chart-legend-reverse.webp)" %}
 
 **Legend Alignment**
 
@@ -272,7 +272,7 @@ Using the [Alignment](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Ch
 
 ```
 
-![Changing Blazor Column Chart Legend Alignment Position](images/legend/blazor-column-chart-legend-alignment-position.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/rthnWrgZwgnvnXGQ?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Changing Blazor Column Chart Legend Alignment Position](images/legend/blazor-column-chart-legend-alignment-position.webp)" %}
 
 ## Legend customization
 
@@ -321,7 +321,7 @@ The [LegendShape](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts
 
 ```
 
-![Changing Legend Shape in Blazor Column Chart](images/legend/blazor-column-chart-legend-shape.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/hNrxChAXHZUwfMgI?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Changing Legend Shape in Blazor Column Chart](images/legend/blazor-column-chart-legend-shape.webp)" %}
 
 ### Legend Size
 
@@ -373,7 +373,7 @@ When the legend is placed on the top or bottom of the chart, it takes up 20% - 2
 
 ```
 
-![Blazor Column Chart Legend with Custom Size](images/legend/blazor-column-chart-legend-custom-size.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/LXrnMLKXFGbIGUDa?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Column Chart Legend with Custom Size](images/legend/blazor-column-chart-legend-custom-size.webp)" %}
 
 ### Legend Shape Size
 
@@ -424,7 +424,7 @@ The [ShapeHeight](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts
 
 ```
 
-![Blazor Column Chart Legend Shape with Custom Size](images/legend/blazor-column-chart-custom-legend-shape-size.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/VtLRCLKtJjqyUThh?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Column Chart Legend Shape with Custom Size](images/legend/blazor-column-chart-custom-legend-shape-size.webp)" %}
 
 ### Legend Item Padding
 
@@ -473,7 +473,7 @@ The [ItemPadding](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts
 
 ```
 
-![Blazor Column Chart Legend Shape with Item Padding](images/legend/blazor-column-chart-legend-item-padding.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/rZLnWrqNmeomLAsj?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Column Chart Legend Shape with Item Padding](images/legend/blazor-column-chart-legend-item-padding.webp)" %}
 
 ### Legend Paging
 
@@ -526,7 +526,7 @@ When the legend items exceed the available legend bounds, paging is enabled by d
 
 ```
 
-![Blazor Column Chart Legend with Paging](images/legend/blazor-column-chart-legend-paging.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/rNVxMhqjBxjYZVPz?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Column Chart Legend with Paging](images/legend/blazor-column-chart-legend-paging.webp)" %}
 
 ### Legend Text Wrap
 
@@ -547,7 +547,7 @@ When the legend text exceeds the container, the text can be wrapped by using [Te
         <ChartSeries DataSource="@MedalDetails" Name="Bronze Medals" XName="Country" Width="2" LegendShape="LegendShape.Diamond" Opacity="1" YName="Bronze" Type="ChartSeriesType.Column">
         </ChartSeries>
     </ChartSeriesCollection>
-    <ChartLegendSettings Visible="true" Position="@LegendPosition.Right" TextWrap="@TextWrap.Wrap" MaximumLabelWidth="50">
+    <ChartLegendSettings Visible="true" Position="@LegendPosition.Right" TextWrap="@Syncfusion.Blazor.TextWrap.Wrap" MaximumLabelWidth="50">
         <ChartLegendBorder Color="red" Width="1"/>
     </ChartLegendSettings>
 </SfChart>
@@ -577,7 +577,7 @@ When the legend text exceeds the container, the text can be wrapped by using [Te
 
 ```
 
-![Blazor Chart Legend with Wrap](images/legend/blazor-chart-legend-wrap.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/BZrHWBqDNTYoeelN?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Chart Legend with Wrap](images/legend/blazor-chart-legend-wrap.webp)" %}
 
 ## Series selection based on legend
 
@@ -626,7 +626,7 @@ By default, when you click on the legend item, the appropriate series visibility
 
 ```
 
-![Blazor Column Chart Legend with Series Selection](images/legend/blazor-column-chart-legend-series-selection.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/VtrdMrKDsXzykaGB?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Column Chart Legend with Series Selection](images/legend/blazor-column-chart-legend-series-selection.webp)" %}
 
 ## Hiding legend item
 
@@ -677,7 +677,7 @@ The series [Name](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts
 
 ```
 
-![Hiding Legend Item in Blazor Column Chart](images/legend/blazor-column-chart-hide-legend-item.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/LZVdirUDBqLjgvab?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Hiding Legend Item in Blazor Column Chart](images/legend/blazor-column-chart-hide-legend-item.webp)" %}
 
 ## Legend Template
 
@@ -772,7 +772,7 @@ To use, add a `LegendItemTemplate` inside any [ChartSeries](https://help.syncfus
     public int BronzeTotal => (int)MedalDetails.Sum(m => m.Bronze);
 }
 ```
-![Legend Template in Blazor Column Chart](images/legend/blazor-column-chart-legend-template.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/hNLnMhqZRXcoBzjQ?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Legend Template in Blazor Column Chart](images/legend/blazor-column-chart-legend-template.webp)" %}
 
 ## Linked series legend
 

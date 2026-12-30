@@ -72,7 +72,7 @@ In the below example, axis, point and tooltip labels are globalized to EUR.
 
 ```
 
-![Globalization in Blazor Column Chart](images/blazor-column-chart-globalization.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/rthHiLKNejclIvfH?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Globalization in Blazor Column Chart](images/blazor-column-chart-globalization.webp)" %}
 
 ## Label format
 

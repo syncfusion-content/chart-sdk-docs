@@ -70,7 +70,7 @@ Data editing allows rendered data points to be dragged and dropped at run time. 
 
 ```
 
-![Data Editing in Blazor Chart](images/data-editing/blazor-chart-data-editing.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/VtrRCrqNDmelxiWC?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Data Editing in Blazor Chart](images/data-editing/blazor-chart-data-editing.webp)" %}
 
 N> Refer to the [Blazor Charts](https://www.syncfusion.com/blazor-components/blazor-charts) feature tour page for its groundbreaking feature representations and also explore the [Blazor Chart Example](https://blazor.syncfusion.com/demos/chart/line?theme=fluent2) to know various Blazor Chart types and how to represent time-dependent data, showing trends at equal intervals.
 

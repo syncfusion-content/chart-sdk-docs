@@ -213,7 +213,7 @@ dotnet run
 
 {% endtabcontents %}
 
-![Blazor Charts Component](images/blazor-chart-maui-app.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/htrHChUXidfzAXIs?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Charts Component](images/blazor-chart-maui-app.webp)" %}
 
 ## Run the application on Android
 
@@ -223,7 +223,7 @@ Refer [here](https://learn.microsoft.com/en-us/dotnet/maui/android/emulator/devi
 
 N> If you encounter any errors while using the Android Emulator, refer to the following link for troubleshooting guidance [Troubleshooting Android Emulator](https://learn.microsoft.com/en-us/dotnet/maui/android/emulator/troubleshooting).
 
-![Blazor Charts Component](images/getting-started/blazor-chart.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/VjLdsrKXpoGWrBKG?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Charts Component](images/getting-started/blazor-chart.webp)" %}
 
 ## See also
 
