@@ -209,7 +209,7 @@ The [Fill](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartS
             <stop offset="100%" style="stop-color:black;stop-opacity:1" />
         </linearGradient>
     </defs>
-</svg>  
+</svg>
 
 <svg style="height: 0">
     <defs>

@@ -339,7 +339,7 @@ When the `Position` is set to `Custom`, the title can be positioned anywhere on 
 
 @using Syncfusion.Blazor.Charts
 
-<SfChart Title="Olympic Medals" SubTitle="Medals" Width="750px">
+<SfChart Title="Olympic Medals" SubTitle="Medals">
 
     <ChartTitleStyle Position="ChartTitlePosition.Custom" X="365" Y="60"></ChartTitleStyle>
 
