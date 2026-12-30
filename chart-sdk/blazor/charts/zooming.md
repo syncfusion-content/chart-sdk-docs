@@ -63,7 +63,7 @@ The Blazor Chart can be zoomed in three different ways.
 
 ```
 
-![Zooming in Blazor Column Chart](images/zoom/blazor-column-chart-zooming.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/BtVRsrgjrVCcHNfv?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Zooming in Blazor Column Chart](images/zoom/blazor-column-chart-zooming.webp)" %}
 
 A zooming toolbar will show after zooming the chart, featuring options for **Zoom**, **Zoom In**, **Zoom Out**, **Pan**, and **Reset**. The **Pan** option allows you to pan the chart, while the **Reset** option allows you to reset the zoomed chart.
 
@@ -113,7 +113,7 @@ There are three types of modes.
 
 ```
 
-![Horizontal Zooming in Blazor Column Chart](images/zoom/blazor-column-chart-horizontal-zooming.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/LNLRsBANxGUrTcUz?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Horizontal Zooming in Blazor Column Chart](images/zoom/blazor-column-chart-horizontal-zooming.webp)" %}
 
 ## Toolbar
 
@@ -159,7 +159,7 @@ By default, zoom in, zoom out, pan, and reset buttons are available in the toolb
 
 ```
 
-![Zooming Option in Blazor Column Chart Toolbar](images/zoom/blazor-column-chart-zoom-in-toolbar.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/VXrHChqjcynDvlIB?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Zooming Option in Blazor Column Chart Toolbar](images/zoom/blazor-column-chart-zoom-in-toolbar.webp)" %}
 
 ### Toolbar display mode
 
@@ -200,7 +200,7 @@ By default, the zooming toolbar appears only when the Blazor Chart is zoomed. Ho
 }
 ```
 
-![Toolbar displayed during the initial load](images/zoom/blazor-column-chart-zoom-toolbar-displaymode.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/VjVdMhKZpPJowBPI?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Toolbar displayed during the initial load](images/zoom/blazor-column-chart-zoom-toolbar-displaymode.webp)" %}
 
 ### Toolbar positioning
 
@@ -243,7 +243,7 @@ The zoom toolbar in the Blazor Chart can be repositioned using the [ChartZoomToo
     };
 }
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/rtrxNHshpuQbgFmO?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Line Chart with Zooming Toolbar Positioning](./images/zoom/blazor-line-chart-zoom-toolbar-position.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/hXhRshgtfclOndlx?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Line Chart with Zooming Toolbar Positioning](./images/zoom/blazor-line-chart-zoom-toolbar-position.webp)" %}
 
 ## Enable pan
 
@@ -285,7 +285,7 @@ The [EnablePan](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.C
 
 ```
 
-![Zooming with Pan in Blazor Column Chart Toolbar](images/zoom/blazor-column-chart-zoom-pan.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/BDrdMLgZhaZVAJHA?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Zooming with Pan in Blazor Column Chart Toolbar](images/zoom/blazor-column-chart-zoom-pan.webp)" %}
 
 ## Scrollbar
 
@@ -301,7 +301,7 @@ The [EnableScrollbar](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Ch
 
 <SfChart Title="Sales History of Product X">
     <ChartPrimaryXAxis Title="Years" ValueType="Syncfusion.Blazor.Charts.ValueType.DateTime"
-                       Skeleton="yMMM" EdgeLabelPlacement="EdgeLabelPlacement.Shift">
+                       LabelFormat="yyyy" EdgeLabelPlacement="EdgeLabelPlacement.Shift">
         <ChartAxisMajorGridLines Width="0"></ChartAxisMajorGridLines>
     </ChartPrimaryXAxis>
 
@@ -354,7 +354,7 @@ The [EnableScrollbar](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Ch
 
 ```
 
-![Zooming with Scrollbar in Blazor Area Chart](images/zoom/blazor-area-chart-zoom-with-scrollbar.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/VjLdWhgZfKCvhICD?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Zooming with Scrollbar in Blazor Area Chart](images/zoom/blazor-area-chart-zoom-with-scrollbar.webp)" %}
 
 ### Scrollbar positioning
 
@@ -365,7 +365,7 @@ The [Position](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.Ch
 
 <SfChart Title="Sales History of Product X">
     <ChartPrimaryXAxis Title="Years" ValueType="Syncfusion.Blazor.Charts.ValueType.DateTime"
-                       EdgeLabelPlacement="EdgeLabelPlacement.Shift">
+                    LabelFormat="yyyy" EdgeLabelPlacement="EdgeLabelPlacement.Shift">
         <ChartAxisMajorGridLines Width="0"></ChartAxisMajorGridLines>
         <ChartAxisScrollbarSettings Enable="false" PointsLength="1000" Position="ScrollbarPosition.Bottom" />
     </ChartPrimaryXAxis>
@@ -417,7 +417,7 @@ The [Position](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.Ch
     };
 }
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/rDrnNHWBTaFegDhy?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Line Chart with customized scrollbar position](./images/zoom/blazor-line-chart-scroll-bar-position.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/LDrdMLKjhmQtAIJJ?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Line Chart with customized scrollbar position](./images/zoom/blazor-line-chart-scroll-bar-position.webp)" %}
 
 ### Customization
 
@@ -477,7 +477,7 @@ Scrollbar appearance and behavior are customizable using [ChartAxisScrollbarSett
     };
 }
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/LZBRjxsrpOEMasUM?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Area Chart with scrollbar customization](images/zoom/blazor-area-chart-scroll-bar-customization.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/VDBRCBqNhzFKMbIU?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Area Chart with scrollbar customization](images/zoom/blazor-area-chart-scroll-bar-customization.webp)" %}
 
 ## Auto interval on zooming
 
@@ -489,7 +489,7 @@ The axis interval will be calculated automatically with respect to the zoomed ra
 
 <SfChart Title="Sales History of Product X">
     <ChartPrimaryXAxis Title="Years" ValueType="Syncfusion.Blazor.Charts.ValueType.DateTime"
-                       Skeleton="yMMM" EdgeLabelPlacement="EdgeLabelPlacement.Shift" EnableAutoIntervalOnZooming="true">
+                        EdgeLabelPlacement="EdgeLabelPlacement.Shift" EnableAutoIntervalOnZooming="true">
         <ChartAxisMajorGridLines Width="0"></ChartAxisMajorGridLines>
     </ChartPrimaryXAxis>
 
@@ -542,7 +542,7 @@ The axis interval will be calculated automatically with respect to the zoomed ra
 
 ```
 
-![Auto Interval on Zooming in Blazor Area Chart](images/zoom/blazor-area-chart-auto-interval-zooming.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/VDhRMrgZZwVtZgab?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Auto Interval on Zooming in Blazor Area Chart](images/zoom/blazor-area-chart-auto-interval-zooming.webp)" %}
 
 N> Refer to the [Blazor Charts](https://www.syncfusion.com/blazor-components/blazor-charts) feature tour page for its groundbreaking feature representations and also explore the [Blazor Chart Example](https://blazor.syncfusion.com/demos/chart/line?theme=fluent2) to know various Blazor Chart types and how to represent time-dependent data, showing trends at equal intervals.
 
