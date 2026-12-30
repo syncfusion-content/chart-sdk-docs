@@ -361,7 +361,7 @@ After the series has been added, add the ItemsSource, ResistancePath, and Reacta
 
 ### Adding legends to the smith chart
 
-The following code example illustrates how to add the syntax [`legends`]() in the smith chart.
+The following code example illustrates how to add the syntax [`legends`](https://help.syncfusion.com/cr/wpf/Syncfusion.UI.Xaml.SmithChart.SfSmithChart.html#Syncfusion_UI_Xaml_SmithChart_SfSmithChart_Legend) in the smith chart.
 
 {% highlight xaml %}
 
@@ -543,7 +543,7 @@ After the series has been added, add the ItemsSource, ResistancePath, and Reacta
 
 ### Adding legends to the chart
 
-The following code example illustrates how to add [`legends`]() to your smith chart.
+The following code example illustrates how to add [`legends`](https://help.syncfusion.com/cr/wpf/Syncfusion.UI.Xaml.SmithChart.SfSmithChart.html#Syncfusion_UI_Xaml_SmithChart_SfSmithChart_Legend) to your smith chart.
 
 {% highlight c# %}
 
