@@ -112,7 +112,7 @@ The following code example shows how to add legend in the gauge.
 
 ## Toggle option in legend
 
-The toggle option has been provided for legend. So, if you toggle the legend, the given color will be changed to the corresponding circular gauge range. You can enable the toggle option using [`toggleVisibility`]((../api/circular-gauge/legendSettings-toggleVisibility-boolean)) in the `legendSettings` property.
+The toggle option has been provided for legend. So, if you toggle the legend, the given color will be changed to the corresponding circular gauge range. You can enable the toggle option using [`toggleVisibility`](https://ej2.syncfusion.com/javascript/documentation/api/circular-gauge/legendsettings#togglevisibility) in the `legendSettings` property.
 
 {% tabs %}
 {% highlight js tabtitle="index.js" %}

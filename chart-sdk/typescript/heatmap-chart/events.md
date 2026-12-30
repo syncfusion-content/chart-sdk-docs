@@ -15,7 +15,7 @@ This section describes the HeatMap chart control event, which occurs when the re
 
 ## cellClick
 
-When you click on a HeatMap cell, the [cellClick](../api/heatmap#cellclick) event is triggered. To know more about arguments of this event, refer [here](../api/heatmap/iCellClickEventArgs).
+When you click on a HeatMap cell, the [cellClick](https://ej2.syncfusion.com/documentation/api/heatmap#cellclick) event is triggered. To know more about arguments of this event, refer [here](https://ej2.syncfusion.com/documentation/api/heatmap/icellclickeventargs).
 
 {% tabs %}
 {% highlight ts tabtitle="index.ts" %}
@@ -30,7 +30,7 @@ When you click on a HeatMap cell, the [cellClick](../api/heatmap#cellclick) even
 
 ## cellDoubleClick
 
-When you double click on a HeatMap cell, the [cellDoubleClick](../api/heatmap#celldoubleclick) event is triggered. To know more about arguments of this event, refer [here](../api/heatmap/iCellClickEventArgs).
+When you double click on a HeatMap cell, the [cellDoubleClick](https://ej2.syncfusion.com/documentation/api/heatmap#celldoubleclick) event is triggered. To know more about arguments of this event, refer [here](https://ej2.syncfusion.com/documentation/api/heatmap/icellclickeventargs).
 
 {% tabs %}
 {% highlight ts tabtitle="index.ts" %}
@@ -45,7 +45,7 @@ When you double click on a HeatMap cell, the [cellDoubleClick](../api/heatmap#ce
 
 ## cellRender
 
-The [cellRender](../api/heatmap#cellrender) event will be triggered before each HeatMap cell is rendered. To know more about arguments of this event, refer [here](../api/heatmap/iCellEventArgs).
+The [cellRender](https://ej2.syncfusion.com/documentation/api/heatmap#cellrender) event will be triggered before each HeatMap cell is rendered. To know more about arguments of this event, refer [here](https://ej2.syncfusion.com/documentation/api/heatmap/icelleventargs).
 
 {% tabs %}
 {% highlight ts tabtitle="index.ts" %}
@@ -60,7 +60,7 @@ The [cellRender](../api/heatmap#cellrender) event will be triggered before each 
 
 ## cellSelected
 
-When single or multiple cells in the HeatMap are selected, the [cellSelected](../api/heatmap#cellselected) event is triggered. To know more about arguments of this event, refer [here](../api/heatmap/iSelectedEventArgs).
+When single or multiple cells in the HeatMap are selected, the [cellSelected](https://ej2.syncfusion.com/documentation/api/heatmap#cellselected) event is triggered. To know more about arguments of this event, refer [here](https://ej2.syncfusion.com/documentation/api/heatmap/iselectedeventargs).
 
 {% tabs %}
 {% highlight ts tabtitle="index.ts" %}
@@ -75,7 +75,7 @@ When single or multiple cells in the HeatMap are selected, the [cellSelected](..
 
 ## created
 
-Once HeatMap has been completely rendered, the [created](../api/heatmap#created) event is triggered.
+Once HeatMap has been completely rendered, the [created](https://ej2.syncfusion.com/documentation/api/heatmap#created) event is triggered.
 
 {% tabs %}
 {% highlight ts tabtitle="index.ts" %}
@@ -90,7 +90,7 @@ Once HeatMap has been completely rendered, the [created](../api/heatmap#created)
 
 ## legendRender
 
-The [legendRender](../api/heatmap#legendrender) event is triggered before the legend is rendered. To know more about arguments of this event, refer [here](../api/heatmap/iLegendRenderEventArgs).
+The [legendRender](https://ej2.syncfusion.com/documentation/api/heatmap#legendrender) event is triggered before the legend is rendered. To know more about arguments of this event, refer [here](https://ej2.syncfusion.com/documentation/api/heatmap/ilegendrendereventargs).
 
 {% tabs %}
 {% highlight ts tabtitle="index.ts" %}
@@ -105,7 +105,7 @@ The [legendRender](../api/heatmap#legendrender) event is triggered before the le
 
 ## load
 
-The [load](../api/heatmap#load) event is triggered before the HeatMap is rendered. To know more about arguments of this event, refer [here](../api/heatmap/iLoadedEventArgs).
+The [load](https://ej2.syncfusion.com/documentation/api/heatmap#load) event is triggered before the HeatMap is rendered. To know more about arguments of this event, refer [here](https://ej2.syncfusion.com/documentation/api/heatmap/iloadedeventargs).
 
 {% tabs %}
 {% highlight ts tabtitle="index.ts" %}
@@ -120,7 +120,7 @@ The [load](../api/heatmap#load) event is triggered before the HeatMap is rendere
 
 ## loaded
 
-Once HeatMap is loaded, the [loaded](../api/heatmap#loaded) event is triggered. To know more about arguments of this event, refer [here](../api/heatmap/iLoadedEventArgs).
+Once HeatMap is loaded, the [loaded](https://ej2.syncfusion.com/documentation/api/heatmap#loaded) event is triggered. To know more about arguments of this event, refer [here](https://ej2.syncfusion.com/documentation/api/heatmap/iloadedeventargs).
 
 {% tabs %}
 {% highlight ts tabtitle="index.ts" %}
@@ -135,7 +135,7 @@ Once HeatMap is loaded, the [loaded](../api/heatmap#loaded) event is triggered. 
 
 ## resized
 
-When the window is resized, the [resized](../api/heatmap#resized) event is triggered to notify the resize of the HeatMap. To know more about arguments of this event, refer [here](../api/heatmap/iResizeEventArgs).
+When the window is resized, the [resized](https://ej2.syncfusion.com/documentation/api/heatmap#resized) event is triggered to notify the resize of the HeatMap. To know more about arguments of this event, refer [here](https://ej2.syncfusion.com/documentation/api/heatmap/iresizeeventargs).
 
 {% tabs %}
 {% highlight ts tabtitle="index.ts" %}
@@ -150,7 +150,7 @@ When the window is resized, the [resized](../api/heatmap#resized) event is trigg
 
 ## tooltipRender
 
-The [tooltipRender](../api/heatmap#tooltiprender) event is triggered before the tooltip is rendered on the HeatMap cell. To know more about arguments of this event, refer [here](../api/heatmap/iTooltipEventArgs).
+The [tooltipRender](https://ej2.syncfusion.com/documentation/api/heatmap#tooltiprender) event is triggered before the tooltip is rendered on the HeatMap cell. To know more about arguments of this event, refer [here](https://ej2.syncfusion.com/documentation/api/heatmap/itooltipeventargs).
 
 {% tabs %}
 {% highlight ts tabtitle="index.ts" %}

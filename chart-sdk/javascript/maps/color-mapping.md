@@ -11,11 +11,11 @@ appliesto: UI Component Suite, Chart SDK
 
 # Color mapping in JavaScript Maps
 
-Color mapping customizes shape colors based on data values. It supports three primary types: range, equal, and desaturation. To apply color mapping, bind data to the [`dataSource`](../api/maps/layerSettingsModel#datasource) property of [`layerSettings`](../api/maps/layerSettingsModel) and set the [`colorValuePath`](../api/maps/shapeSettingsModel#colorvaluepath) property in [`shapeSettings`](../api/maps/shapeSettingsModel) to specify which field controls the color value.
+Color mapping customizes shape colors based on data values. It supports three primary types: range, equal, and desaturation. To apply color mapping, bind data to the [`dataSource`](https://ej2.syncfusion.com/javascript/documentation/api/maps/layersettingsmodel#datasource) property of [`layerSettings`](https://ej2.syncfusion.com/javascript/documentation/api/maps/layersettingsmodel) and set the [`colorValuePath`](https://ej2.syncfusion.com/javascript/documentation/api/maps/shapesettingsmodel#colorvaluepath) property in [`shapeSettings`](https://ej2.syncfusion.com/javascript/documentation/api/maps/shapesettingsmodel) to specify which field controls the color value.
 
 ## Range color mapping
 
-Range color mapping assigns colors to shapes based on numeric value ranges. Use the [`from`](../api/maps/colorMappingSettingsModel#from) and [`to`](../api/maps/colorMappingSettingsModel#to) properties in [`colorMapping`](../api/maps/colorMappingSettingsModel) to define the ranges and their corresponding colors.
+Range color mapping assigns colors to shapes based on numeric value ranges. Use the [`from`](https://ej2.syncfusion.com/javascript/documentation/api/maps/colormappingsettingsmodel#from) and [`to`](https://ej2.syncfusion.com/javascript/documentation/api/maps/colormappingsettingsmodel#to) properties in [`colorMapping`](https://ej2.syncfusion.com/javascript/documentation/api/maps/colormappingsettingsmodel) to define the ranges and their corresponding colors.
 
 ```ts
 export var Population_Density = [
@@ -45,7 +45,7 @@ export var Population_Density = [
     ];
 ```
 
-Set the **Population_Density** data as the [`dataSource`](../api/maps/layerSettingsModel#datasource) property of [`layerSettings`](../api/maps/layerSettingsModel) and set the [`colorValuePath`](../api/maps/shapeSettingsModel#colorvaluepath) property of [`shapeSettings`](../api/maps/shapeSettingsModel) to **density**. Create color mappings by specifying [`from`](../api/maps/colorMappingSettingsModel#from) and [`to`](../api/maps/colorMappingSettingsModel#to) value ranges in [`colorMapping`](../api/maps/colorMappingSettingsModel).
+Set the **Population_Density** data as the [`dataSource`](https://ej2.syncfusion.com/javascript/documentation/api/maps/layersettingsmodel#datasource) property of [`layerSettings`](https://ej2.syncfusion.com/javascript/documentation/api/maps/layersettingsmodel) and set the [`colorValuePath`](https://ej2.syncfusion.com/javascript/documentation/api/maps/shapesettingsmodel#colorvaluepath) property of [`shapeSettings`](https://ej2.syncfusion.com/javascript/documentation/api/maps/shapesettingsmodel) to **density**. Create color mappings by specifying [`from`](https://ej2.syncfusion.com/javascript/documentation/api/maps/colormappingsettingsmodel#from) and [`to`](https://ej2.syncfusion.com/javascript/documentation/api/maps/colormappingsettingsmodel#to) value ranges in [`colorMapping`](https://ej2.syncfusion.com/javascript/documentation/api/maps/colormappingsettingsmodel).
 
 {% tabs %}
 {% highlight js tabtitle="index.js" %}
@@ -60,7 +60,7 @@ Set the **Population_Density** data as the [`dataSource`](../api/maps/layerSetti
 
 ## Equal color mapping
 
-Equal color mapping assigns colors to shapes when a data value matches a specified [`value`](../api/maps/colorMappingSettingsModel#value) property in [`colorMapping`](../api/maps/colorMappingSettingsModel). This approach is useful for categorical or discrete data. The following example demonstrates equal color mapping with the **unCountries** dataset, which categorizes UN Security Council members as permanent or non-permanent.
+Equal color mapping assigns colors to shapes when a data value matches a specified [`value`](https://ej2.syncfusion.com/javascript/documentation/api/maps/colormappingsettingsmodel#value) property in [`colorMapping`](https://ej2.syncfusion.com/javascript/documentation/api/maps/colormappingsettingsmodel). This approach is useful for categorical or discrete data. The following example demonstrates equal color mapping with the **unCountries** dataset, which categorizes UN Security Council members as permanent or non-permanent.
 
 ```ts
 export var unCountries: object[] = [
@@ -82,7 +82,7 @@ export var unCountries: object[] = [
 ];
 ```
 
-Set **unCountries** as the [`dataSource`](../api/maps/layerSettingsModel#datasource) and  set the [`colorValuePath`](../api/maps/shapeSettingsModel#colorvaluepath) property of [`shapeSettings`](../api/maps/shapeSettingsModel) to **Membership**. In [`colorMapping`](../api/maps/colorMappingSettingsModel), specify [`value`](../api/maps/colorMappingSettingsModel#value) entries for **Permanent** and **Non-Permanent**, each with an assigned color. When a shape's field value matches a [`value`](../api/maps/colorMappingSettingsModel#value) entry, the corresponding color is applied.
+Set **unCountries** as the [`dataSource`](https://ej2.syncfusion.com/javascript/documentation/api/maps/layersettingsmodel#datasource) and  set the [`colorValuePath`](https://ej2.syncfusion.com/javascript/documentation/api/maps/shapesettingsmodel#colorvaluepath) property of [`shapeSettings`](https://ej2.syncfusion.com/javascript/documentation/api/maps/shapesettingsmodel) to **Membership**. In [`colorMapping`](https://ej2.syncfusion.com/javascript/documentation/api/maps/colormappingsettingsmodel), specify [`value`](https://ej2.syncfusion.com/javascript/documentation/api/maps/colormappingsettingsmodel#value) entries for **Permanent** and **Non-Permanent**, each with an assigned color. When a shape's field value matches a [`value`](https://ej2.syncfusion.com/javascript/documentation/api/maps/colormappingsettingsmodel#value) entry, the corresponding color is applied.
 
 {% tabs %}
 {% highlight js tabtitle="index.js" %}
@@ -97,9 +97,9 @@ Set **unCountries** as the [`dataSource`](../api/maps/layerSettingsModel#datasou
 
 ## Desaturation color mapping
 
-Desaturation color mapping varies opacity across a numeric range, similar to range color mapping. The [`minOpacity`](../api/maps/colorMappingSettingsModel#minopacity) and [`maxOpacity`](../api/maps/colorMappingSettingsModel#maxopacity) properties in [`colorMapping`](../api/maps/colorMappingSettingsModel) control the opacity gradient.
+Desaturation color mapping varies opacity across a numeric range, similar to range color mapping. The [`minOpacity`](https://ej2.syncfusion.com/javascript/documentation/api/maps/colormappingsettingsmodel#minopacity) and [`maxOpacity`](https://ej2.syncfusion.com/javascript/documentation/api/maps/colormappingsettingsmodel#maxopacity) properties in [`colorMapping`](https://ej2.syncfusion.com/javascript/documentation/api/maps/colormappingsettingsmodel) control the opacity gradient.
 
-The following example shows how to apply desaturation color mapping to the shapes with the data source  **Population_Density** that is available in the [Range color mapping](#range-color-mapping) section. Bind the **Population_Density** data to the [`dataSource`](../api/maps/layerSettingsModel#datasource) property of [`layerSettings`](../api/maps/layerSettingsModel) and set the [`colorValuePath`](../api/maps/shapeSettingsModel#colorvaluepath) property of [`shapeSettings`](../api/maps/shapeSettingsModel) as **density**. The range values can be set using the [`from`](../api/maps/colorMappingSettingsModel#from) and [`to`](../api/maps/colorMappingSettingsModel#to) properties of [`colorMapping`](../api/maps/colorMappingSettingsModel).
+The following example shows how to apply desaturation color mapping to the shapes with the data source  **Population_Density** that is available in the [Range color mapping](#range-color-mapping) section. Bind the **Population_Density** data to the [`dataSource`](https://ej2.syncfusion.com/javascript/documentation/api/maps/layersettingsmodel#datasource) property of [`layerSettings`](https://ej2.syncfusion.com/javascript/documentation/api/maps/layersettingsmodel) and set the [`colorValuePath`](https://ej2.syncfusion.com/javascript/documentation/api/maps/shapesettingsmodel#colorvaluepath) property of [`shapeSettings`](https://ej2.syncfusion.com/javascript/documentation/api/maps/shapesettingsmodel) as **density**. The range values can be set using the [`from`](https://ej2.syncfusion.com/javascript/documentation/api/maps/colormappingsettingsmodel#from) and [`to`](https://ej2.syncfusion.com/javascript/documentation/api/maps/colormappingsettingsmodel#to) properties of [`colorMapping`](https://ej2.syncfusion.com/javascript/documentation/api/maps/colormappingsettingsmodel).
 
 {% tabs %}
 {% highlight js tabtitle="index.js" %}
@@ -114,9 +114,9 @@ The following example shows how to apply desaturation color mapping to the shape
 
 ## Multiple colors for a single shape
 
-Multiple colors create a gradient effect across a range. Use the [`color`](../api/maps/colorMappingSettingsModel#color) property in [`colorMapping`](../api/maps/colorMappingSettingsModel) to specify multiple color stops for a smooth gradient transition.
+Multiple colors create a gradient effect across a range. Use the [`color`](https://ej2.syncfusion.com/javascript/documentation/api/maps/colormappingsettingsmodel#color) property in [`colorMapping`](https://ej2.syncfusion.com/javascript/documentation/api/maps/colormappingsettingsmodel) to specify multiple color stops for a smooth gradient transition.
 
-The following example demonstrates how to use multiple colors in color mapping with the data source  **Population_Density** that is available in the [Range color mapping](#range-color-mapping) section. Bind the **Population_Density** data to the [`dataSource`](../api/maps/layerSettingsModel#datasource) property of [`layerSettings`](../api/maps/layerSettingsModel) and set the [`colorValuePath`](../api/maps/shapeSettingsModel#colorvaluepath) property of [`shapeSettings`](../api/maps/shapeSettingsModel) as **density**. The range values can be set using the [`from`](../api/maps/colorMappingSettingsModel#from) and [`to`](../api/maps/colorMappingSettingsModel#to) properties of [`colorMapping`](../api/maps/colorMappingSettingsModel).
+The following example demonstrates how to use multiple colors in color mapping with the data source  **Population_Density** that is available in the [Range color mapping](#range-color-mapping) section. Bind the **Population_Density** data to the [`dataSource`](https://ej2.syncfusion.com/javascript/documentation/api/maps/layersettingsmodel#datasource) property of [`layerSettings`](https://ej2.syncfusion.com/javascript/documentation/api/maps/layersettingsmodel) and set the [`colorValuePath`](https://ej2.syncfusion.com/javascript/documentation/api/maps/shapesettingsmodel#colorvaluepath) property of [`shapeSettings`](https://ej2.syncfusion.com/javascript/documentation/api/maps/shapesettingsmodel) as **density**. The range values can be set using the [`from`](https://ej2.syncfusion.com/javascript/documentation/api/maps/colormappingsettingsmodel#from) and [`to`](https://ej2.syncfusion.com/javascript/documentation/api/maps/colormappingsettingsmodel#to) properties of [`colorMapping`](https://ej2.syncfusion.com/javascript/documentation/api/maps/colormappingsettingsmodel).
 
 {% tabs %}
 {% highlight js tabtitle="index.js" %}
@@ -131,9 +131,9 @@ The following example demonstrates how to use multiple colors in color mapping w
 
 ## Color for items excluded from color mapping
 
-Color mapping can be applied to the shapes in the Maps which does not match color mapping criteria such as range or equal values using the [`color`](../api/maps/colorMappingSettingsModel#color) property of [`colorMapping`](../api/maps/colorMappingSettingsModel).
+Color mapping can be applied to the shapes in the Maps which does not match color mapping criteria such as range or equal values using the [`color`](https://ej2.syncfusion.com/javascript/documentation/api/maps/colormappingsettingsmodel#color) property of [`colorMapping`](https://ej2.syncfusion.com/javascript/documentation/api/maps/colormappingsettingsmodel).
 
-The following example shows how to set the color for items excluded from the color mapping with the data source **Population_Density** that is available in the [Range color mapping](#range-color-mapping) section. In the following example, color mapping is added for the ranges from 0 to 200. If there are any records in the data source that are outside of this range, the color mapping will not be applied. To apply the color for these excluded items, set the [`color`](../api/maps/colorMappingSettingsModel#color) property alone in the [`colorMapping`](../api/maps/colorMappingSettingsModel).
+The following example shows how to set the color for items excluded from the color mapping with the data source **Population_Density** that is available in the [Range color mapping](#range-color-mapping) section. In the following example, color mapping is added for the ranges from 0 to 200. If there are any records in the data source that are outside of this range, the color mapping will not be applied. To apply the color for these excluded items, set the [`color`](https://ej2.syncfusion.com/javascript/documentation/api/maps/colormappingsettingsmodel#color) property alone in the [`colorMapping`](https://ej2.syncfusion.com/javascript/documentation/api/maps/colormappingsettingsmodel).
 
 {% tabs %}
 {% highlight js tabtitle="index.js" %}
@@ -148,7 +148,7 @@ The following example shows how to set the color for items excluded from the col
 
 ## Color mapping for bubbles
 
-Range, equal, and desaturation color mapping apply to bubble layers as well. Configure bubble color mapping by setting the [`dataSource`](../api/maps/bubbleSettingsModel#datasource) property of [`bubbleSettings`](../api/maps/bubbleSettingsModel) and specifying the [`colorValuePath`](../api/maps/bubbleSettingsModel#colorvaluepath) field. Apply [`colorMapping`](../api/maps/colorMappingSettingsModel) within [`bubbleSettings`](../api/maps/bubbleSettingsModel) to control bubble colors. Gradient and fallback colors work identically for bubbles as for shapes.
+Range, equal, and desaturation color mapping apply to bubble layers as well. Configure bubble color mapping by setting the [`dataSource`](https://ej2.syncfusion.com/javascript/documentation/api/maps/bubblesettingsmodel#datasource) property of [`bubbleSettings`](https://ej2.syncfusion.com/javascript/documentation/api/maps/bubblesettingsmodel) and specifying the [`colorValuePath`](https://ej2.syncfusion.com/javascript/documentation/api/maps/bubblesettingsmodel#colorvaluepath) field. Apply [`colorMapping`](https://ej2.syncfusion.com/javascript/documentation/api/maps/colormappingsettingsmodel) within [`bubbleSettings`](https://ej2.syncfusion.com/javascript/documentation/api/maps/bubblesettingsmodel) to control bubble colors. Gradient and fallback colors work identically for bubbles as for shapes.
 
 {% tabs %}
 {% highlight js tabtitle="index.js" %}

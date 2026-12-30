@@ -11,7 +11,7 @@ appliesto: UI Component Suite, Chart SDK
 
 # Center Label in JavaScript Accumulation Charts
 
-Using [`centerLabel`](../api/accumulation-chart/centerLabel) it is now possible to place a label at the center of a pie or doughnut chart. To configure the default text rendered on the center label for the pie and doughnut charts, use the [`text`](../api/accumulation-chart/centerLabel#text) property in the [`centerLabel`](../api/accumulation-chart/centerLabel).
+Using [`centerLabel`](https://ej2.syncfusion.com/javascript/documentation/api/accumulation-chart/centerlabel) it is now possible to place a label at the center of a pie or doughnut chart. To configure the default text rendered on the center label for the pie and doughnut charts, use the [`text`](https://ej2.syncfusion.com/javascript/documentation/api/accumulation-chart/centerlabel#text) property in the [`centerLabel`](https://ej2.syncfusion.com/javascript/documentation/api/accumulation-chart/centerlabel).
 
 
 {% tabs %}
@@ -27,7 +27,7 @@ Using [`centerLabel`](../api/accumulation-chart/centerLabel) it is now possible 
 
 ## Hover text
 
-The default text in the center label can be changed when the mouse pointer hovers over the pie and doughnut charts slice using the [`hoverTextFormat`](../api/accumulation-chart/centerLabel#hovertextformat) property.
+The default text in the center label can be changed when the mouse pointer hovers over the pie and doughnut charts slice using the [`hoverTextFormat`](https://ej2.syncfusion.com/javascript/documentation/api/accumulation-chart/centerlabel#hovertextformat) property.
 
 {% tabs %}
 {% highlight js tabtitle="index.js" %}
@@ -42,7 +42,7 @@ The default text in the center label can be changed when the mouse pointer hover
 
 ## Customization
 
-Customize the center label text using the [`textStyle`](../api/accumulation-chart/centerLabel#textstyle) property.
+Customize the center label text using the [`textStyle`](https://ej2.syncfusion.com/javascript/documentation/api/accumulation-chart/centerlabel#textstyle) property.
 
 {% tabs %}
 {% highlight js tabtitle="index.js" %}

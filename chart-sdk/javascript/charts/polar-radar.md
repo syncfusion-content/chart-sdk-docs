@@ -14,7 +14,7 @@ appliesto: UI Component Suite, Chart SDK
 
 ## Polar Chart
 
-To render a polar series, use series [`type`](../api/chart/seriesModel#type-string) as `Polar` and inject `PolarSeries` module using `Chart.Inject(PolarSeries)` method.
+To render a polar series, use series [`type`](https://ej2.syncfusion.com/javascript/documentation/api/chart/seriesmodel#type) as `Polar` and inject `PolarSeries` module using `Chart.Inject(PolarSeries)` method.
 
 ### Draw Types
 
@@ -22,9 +22,9 @@ Polar drawType property is used to change the series plotting type to line, colu
 
 **Line**
 
-To render a line draw type, use series [`drawType`](../api/chart/seriesModel#drawtype-string) as `Line` and inject `LineSeries` module using `Chart.Inject(LineSeries)` method.
+To render a line draw type, use series [`drawType`](https://ej2.syncfusion.com/javascript/documentation/api/chart/seriesmodel#drawtype) as `Line` and inject `LineSeries` module using `Chart.Inject(LineSeries)` method.
 
-[`isClosed`](../api/chart/seriesModel#isclosed-boolean) property specifies whether to join start and end point of a line series used in polar chart to form a closed path. Default value of isClosed is true.
+[`isClosed`](https://ej2.syncfusion.com/javascript/documentation/api/chart/seriesmodel#isclosed) property specifies whether to join start and end point of a line series used in polar chart to form a closed path. Default value of isClosed is true.
 
 {% tabs %}
 {% highlight js tabtitle="index.js" %}
@@ -39,7 +39,7 @@ To render a line draw type, use series [`drawType`](../api/chart/seriesModel#dra
 
 **Spline**
 
-To render a spline draw type, use series [`drawType`](../api/chart/seriesModel#drawtype-string) as `Spline` and inject `SplineSeries` module using `Chart.Inject(SplineSeries)` method.
+To render a spline draw type, use series [`drawType`](https://ej2.syncfusion.com/javascript/documentation/api/chart/seriesmodel#drawtype) as `Spline` and inject `SplineSeries` module using `Chart.Inject(SplineSeries)` method.
 
 {% tabs %}
 {% highlight js tabtitle="index.js" %}
@@ -54,7 +54,7 @@ To render a spline draw type, use series [`drawType`](../api/chart/seriesModel#d
 
 **Area**
 
-To render a area draw type, use series [`drawType`](../api/chart/seriesModel#drawtype-string) as `Area` and inject `AreaSeries` module using `Chart.Inject(AreaSeries)` method.
+To render a area draw type, use series [`drawType`](https://ej2.syncfusion.com/javascript/documentation/api/chart/seriesmodel#drawtype) as `Area` and inject `AreaSeries` module using `Chart.Inject(AreaSeries)` method.
 
 {% tabs %}
 {% highlight js tabtitle="index.js" %}
@@ -69,7 +69,7 @@ To render a area draw type, use series [`drawType`](../api/chart/seriesModel#dra
 
 **Stacked Area**
 
-To render a stacked area draw type, use series [`drawType`](../api/chart/seriesModel#drawtype-string) as `StackingArea` and inject `StackingAreaSeries` module using `Chart.Inject(StackingAreaSeries)` method.
+To render a stacked area draw type, use series [`drawType`](https://ej2.syncfusion.com/javascript/documentation/api/chart/seriesmodel#drawtype) as `StackingArea` and inject `StackingAreaSeries` module using `Chart.Inject(StackingAreaSeries)` method.
 
 {% tabs %}
 {% highlight js tabtitle="index.js" %}
@@ -84,7 +84,7 @@ To render a stacked area draw type, use series [`drawType`](../api/chart/seriesM
 
 **Column**
 
-To render a column draw type, use series [`drawType`](../api/chart/seriesModel#drawtype-string) as `Column`.
+To render a column draw type, use series [`drawType`](https://ej2.syncfusion.com/javascript/documentation/api/chart/seriesmodel#drawtype) as `Column`.
 
 {% tabs %}
 {% highlight js tabtitle="index.js" %}
@@ -99,7 +99,7 @@ To render a column draw type, use series [`drawType`](../api/chart/seriesModel#d
 
 **Stacked Column**
 
-To render a stacked column draw type, use series [`drawType`](../api/chart/seriesModel#drawtype-string) as `StackingColumn`.
+To render a stacked column draw type, use series [`drawType`](https://ej2.syncfusion.com/javascript/documentation/api/chart/seriesmodel#drawtype) as `StackingColumn`.
 
 {% tabs %}
 {% highlight js tabtitle="index.js" %}
@@ -114,7 +114,7 @@ To render a stacked column draw type, use series [`drawType`](../api/chart/serie
 
 **Range Column**
 
-To render a range column draw type, use series [`drawType`](../api/chart/seriesModel#drawtype-string) as `RangeColumn`.
+To render a range column draw type, use series [`drawType`](https://ej2.syncfusion.com/javascript/documentation/api/chart/seriesmodel#drawtype) as `RangeColumn`.
 
 {% tabs %}
 {% highlight js tabtitle="index.js" %}
@@ -129,7 +129,7 @@ To render a range column draw type, use series [`drawType`](../api/chart/seriesM
 
 **Scatter**
 
-To render a scatter draw type, use series [`DrawType`](../api/chart/seriesModel#drawtype-string) as `Scatter` and inject `ScatterSeries` module using `Chart.Inject(ScatterSeries)` method.
+To render a scatter draw type, use series [`DrawType`](https://ej2.syncfusion.com/javascript/documentation/api/chart/seriesmodel#drawtype) as `Scatter` and inject `ScatterSeries` module using `Chart.Inject(ScatterSeries)` method.
 
 {% tabs %}
 {% highlight js tabtitle="index.js" %}
@@ -144,7 +144,7 @@ To render a scatter draw type, use series [`DrawType`](../api/chart/seriesModel#
 
 ## Radar Chart
 
-To render a radar series, use series [`type`](../api/chart/seriesModel#type-string) as `Radar` and inject `PolarSeries` module using `Chart.Inject(RadarSeries)` method.
+To render a radar series, use series [`type`](https://ej2.syncfusion.com/javascript/documentation/api/chart/seriesmodel#type) as `Radar` and inject `PolarSeries` module using `Chart.Inject(RadarSeries)` method.
 
 ### Draw Type
 
@@ -165,7 +165,7 @@ similar to Polar drawType, Radar draw property is used to change the series plot
 
 **Start Angle**
 
-You can customize the start angle of the polar series using [`startAngle`](../api/chart/axis#startangle-number) property. By default, `startAngle` is 0 degree.
+You can customize the start angle of the polar series using [`startAngle`](https://ej2.syncfusion.com/javascript/documentation/api/chart/axis#startangle) property. By default, `startAngle` is 0 degree.
 
 {% tabs %}
 {% highlight js tabtitle="index.js" %}
@@ -180,7 +180,7 @@ You can customize the start angle of the polar series using [`startAngle`](../ap
 
 **Coefficient in axis**
 
-You can customize the radius of the polar series using [`coefficient`](../api/chart/axis#coefficient-number) property. By default, `coefficient` is 100.
+You can customize the radius of the polar series using [`coefficient`](https://ej2.syncfusion.com/javascript/documentation/api/chart/axis#coefficient) property. By default, `coefficient` is 100.
 
 {% tabs %}
 {% highlight js tabtitle="index.js" %}
@@ -195,5 +195,5 @@ You can customize the radius of the polar series using [`coefficient`](../api/ch
 
 ## See Also
 
-* [Data label](./data-labels)
-* [Tooltip](./tool-tip)
+* [Data label](./chart-elements/data-labels)
+* [Tooltip](./chart-interactive/tool-tip)

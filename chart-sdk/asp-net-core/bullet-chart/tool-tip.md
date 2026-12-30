@@ -15,7 +15,7 @@ When the mouse is hovered over a bar in the Bullet Chart, the tooltip displays i
 
 ## Default tooltip
 
-You can use tooltip for the bullet chart by setting the [enable]((https://help.syncfusion.com/cr/aspnetcore-js2/Syncfusion.EJ2.Charts.BulletChartBulletTooltipSettings.html#Syncfusion_EJ2_Charts_BulletChartBulletTooltipSettings_Enable)) property to `true` in `e-bulletchart-tooltipsettings`.
+You can use tooltip for the bullet chart by setting the [enable](https://help.syncfusion.com/cr/aspnetcore-js2/Syncfusion.EJ2.Charts.BulletChartBulletTooltipSettings.html#Syncfusion_EJ2_Charts_BulletChartBulletTooltipSettings_Enable) property to `true` in `e-bulletchart-tooltipsettings`.
 
 {% tabs %}
 {% highlight cshtml tabtitle="CSHTML" %}

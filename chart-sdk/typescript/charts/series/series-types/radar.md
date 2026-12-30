@@ -226,7 +226,7 @@ The following entries describes common issues you may encounter when working wit
 
 ## See also
 
-* [Data label](../../../chart-elements/data-labels)
-* [Tooltip](../../../chart-interactive/tool-tip)
+* [Data label](../../chart-elements/data-labels)
+* [Tooltip](../../chart-interactive/tool-tip)
 * [Polar chart](./polar)
 * [Line chart](./line-types/line)

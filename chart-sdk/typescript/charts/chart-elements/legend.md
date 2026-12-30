@@ -108,7 +108,7 @@ By default, the legend occupies approximately 20%–25% of the chart height when
 
 ### Legend item size
 
-Customize the size of legend items using the [`shapeHeight`](../api/chart/legendSettings#shapeheight-number) and [`shapeWidth`]Customize the size of legend items using the [`shapeHeight`](https://ej2.syncfusion.com/documentation/api/chart/legendsettingsmodel#shapeheight) and [`shapeWidth`](https://ej2.syncfusion.com/documentation/api/chart/legendsettingsmodel#shapewidth) properties.
+Customize the size of legend items using the [`shapeHeight`](https://ej2.syncfusion.com/documentation/api/chart/legendsettings#shapeheight) and [`shapeWidth`]Customize the size of legend items using the [`shapeHeight`](https://ej2.syncfusion.com/documentation/api/chart/legendsettingsmodel#shapeheight) and [`shapeWidth`](https://ej2.syncfusion.com/documentation/api/chart/legendsettingsmodel#shapewidth) properties.
 
 {% tabs %}
 {% highlight ts tabtitle="index.ts" %}
@@ -168,7 +168,7 @@ Use the chart's [`loaded`](https://ej2.syncfusion.com/documentation/api/chart/in
 
 ## Series selection on Legend
 
-By default, clicking a legend item toggles the visibility of its series. To run a custom action on a legend click (such as selecting the series) instead of toggling visibility, set [`toggleVisibility`](https://ej2.syncfusion.com/documentation/api/chart/legendsettingsmodel#togglevisibility) to `false` and handle the click with the [`legendClick`](../api/chart#legendclick) event.
+By default, clicking a legend item toggles the visibility of its series. To run a custom action on a legend click (such as selecting the series) instead of toggling visibility, set [`toggleVisibility`](https://ej2.syncfusion.com/documentation/api/chart/legendsettingsmodel#togglevisibility) to `false` and handle the click with the [`legendClick`](https://ej2.syncfusion.com/documentation/api/chart#legendclick) event.
 
 {% tabs %}
 {% highlight ts tabtitle="index.ts" %}
@@ -198,7 +198,7 @@ The [`legendRender`](https://ej2.syncfusion.com/documentation/api/chart/index-de
 
 ## Collapsing legend item
 
-By default, each series contributes one legend item. To omit a legend item for a particular series, set the series [`name`](https://ej2.syncfusion.com/documentation/api/chart/seriesmodel#name) to an empty string, or set [`visibleOnLegend`](../api/chart/series#visibleonlegend-boolean) to `false` on the series.
+By default, each series contributes one legend item. To omit a legend item for a particular series, set the series [`name`](https://ej2.syncfusion.com/documentation/api/chart/seriesmodel#name) to an empty string, or set [`visibleOnLegend`](https://ej2.syncfusion.com/documentation/api/chart/series#visibleonlegend) to `false` on the series.
 
 {% tabs %}
 {% highlight ts tabtitle="index.ts" %}
@@ -303,7 +303,7 @@ You can customize the legend items by using the [`template`](https://ej2.syncfus
 
 ## See also
 
-* [Customize each shape in legend](./how-to#customize-each-shape-in-legend)
+* [Customize each shape in legend](../how-to#customize-each-shape-in-legend)
 * [Customize legend text](https://support.syncfusion.com/kb/article/20959/how-to-customize-legend-text-in-javascript-charts)
 * [Hide/Show series by clicking a single legend item](https://support.syncfusion.com/kb/article/21482/how-to-hideshow-series-by-clicking-single-legend-in-javascript-chart)
 * [Selection](../chart-interactive/selection)

@@ -12,11 +12,11 @@ appliesto: UI Component Suite, Chart SDK
 
 # Ranges in TypeScript Circular Gauge
 
-You can categories certain interval on gauge axis using [`ranges`](../api/circular-gauge/range#properties) property.
+You can categories certain interval on gauge axis using [`ranges`](https://ej2.syncfusion.com/documentation/api/circular-gauge/range#properties) property.
 
 ## Start and End
 
-Start and end value of a range in an axis can be customized by using [`start`](../api/circular-gauge/range#start-number) and [`end`](../api/circular-gauge/range#end-number) properties.
+Start and end value of a range in an axis can be customized by using [`start`](https://ej2.syncfusion.com/documentation/api/circular-gauge/range#start) and [`end`](https://ej2.syncfusion.com/documentation/api/circular-gauge/range#end) properties.
 
  {% tabs %}
 {% highlight ts tabtitle="index.ts" %}
@@ -31,7 +31,7 @@ Start and end value of a range in an axis can be customized by using [`start`](.
 
 ## Customization
 
-Color and thickness of the range can be customized by using [`color`](../api/circular-gauge/range#color-string),[`startWidth`](../api/circular-gauge/range#startwidth-number) and [`endWidth`](../api/circular-gauge/range#endwidth-number) property.
+Color and thickness of the range can be customized by using [`color`](https://ej2.syncfusion.com/documentation/api/circular-gauge/range#color),[`startWidth`](https://ej2.syncfusion.com/documentation/api/circular-gauge/range#startwidth) and [`endWidth`](https://ej2.syncfusion.com/documentation/api/circular-gauge/range#endwidth) property.
 
  {% tabs %}
 {% highlight ts tabtitle="index.ts" %}
@@ -46,7 +46,7 @@ Color and thickness of the range can be customized by using [`color`](../api/cir
 
 ## Radius
 
-You can place the range inside or outside of the axis by using [`radius`](../api/circular-gauge/range#radius-string) property. The radius of the range can takes value either in percentage or in pixels. By default, ranges
+You can place the range inside or outside of the axis by using [`radius`](https://ej2.syncfusion.com/documentation/api/circular-gauge/range#radius) property. The radius of the range can takes value either in percentage or in pixels. By default, ranges
 take 100% of the axis radius.
 
 **In Pixel**
@@ -81,7 +81,7 @@ By setting value in percentage, range gets its dimension with respect to its axi
 
 ## Dragging Range
 
-The ranges can be dragged over the axis line by clicking and dragging the same. To enable or disable the range drag, use the [`enableRangeDrag`](../api/circular-gauge/circularGaugeModel#enablerangedrag) property.
+The ranges can be dragged over the axis line by clicking and dragging the same. To enable or disable the range drag, use the [`enableRangeDrag`](https://ej2.syncfusion.com/documentation/api/circular-gauge/circulargaugemodel#enablerangedrag) property.
 
  {% tabs %}
 {% highlight ts tabtitle="index.ts" %}
@@ -98,8 +98,8 @@ The ranges can be dragged over the axis line by clicking and dragging the same. 
 
 You can add multiple ranges to an axis with the above customization as demonstrated below.
 
->Note: You can set the range color to axis ticks and labels by enabling `useRangeColor` property in [`majorTicks`](../api/circular-gauge/tick),
-[`minorTicks`](../api/circular-gauge/tick) and [`labelStyle`](../api/circular-gauge/label) object.
+>Note: You can set the range color to axis ticks and labels by enabling `useRangeColor` property in [`majorTicks`](https://ej2.syncfusion.com/documentation/api/circular-gauge/tick),
+[`minorTicks`](https://ej2.syncfusion.com/documentation/api/circular-gauge/tick) and [`labelStyle`](https://ej2.syncfusion.com/documentation/api/circular-gauge/label) object.
 
  {% tabs %}
 {% highlight ts tabtitle="index.ts" %}
@@ -136,7 +136,7 @@ Gradient support allows to add multiple colors in the ranges and pointers of the
 
 ### Linear Gradient
 
-Using linear gradient, colors will be applied in a linear progression. The start value of the linear gradient will be set using the [`startValue`](../api/circular-gauge/linearGradient#startvalue) property. The end value of the linear gradient will be set using the [`endValue`](../api/circular-gauge/linearGradient#endvalue) property. The color stop values such as color, opacity and offset are set using [`colorStop`](../api/circular-gauge/linearGradient#colorstop) property.
+Using linear gradient, colors will be applied in a linear progression. The start value of the linear gradient will be set using the [`startValue`](https://ej2.syncfusion.com/documentation/api/circular-gauge/lineargradient#startvalue) property. The end value of the linear gradient will be set using the [`endValue`](https://ej2.syncfusion.com/documentation/api/circular-gauge/lineargradient#endvalue) property. The color stop values such as color, opacity and offset are set using [`colorStop`](https://ej2.syncfusion.com/documentation/api/circular-gauge/lineargradient#colorstop) property.
 
 To apply linear gradient to the range, follow the below code sample.
 
@@ -153,7 +153,7 @@ To apply linear gradient to the range, follow the below code sample.
 
 ### Radial Gradient
 
-Using radial gradient, colors will be applied in circular progression. The inner circle position of the radial gradient will be set using the [`innerPosition`](../api/circular-gauge/radialGradient#innerposition) property. The outer circle position of the radial gradient can be set using the [`outerPosition`](../api/circular-gauge/radialGradient#outerposition) property. The color stop values such as color, opacity and offset are set using [`colorStop`](../api/circular-gauge/radialGradient#colorstop) property.
+Using radial gradient, colors will be applied in circular progression. The inner circle position of the radial gradient will be set using the [`innerPosition`](https://ej2.syncfusion.com/documentation/api/circular-gauge/radialgradient#innerposition) property. The outer circle position of the radial gradient can be set using the [`outerPosition`](https://ej2.syncfusion.com/documentation/api/circular-gauge/radialgradient#outerposition) property. The color stop values such as color, opacity and offset are set using [`colorStop`](https://ej2.syncfusion.com/documentation/api/circular-gauge/radialgradient#colorstop) property.
 
 To apply radial gradient to the range, follow the below code sample.
 

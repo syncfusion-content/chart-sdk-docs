@@ -13,7 +13,7 @@ appliesto: UI Component Suite, Chart SDK
 
 ## Custom color palette
 
-The default color of series or points can be customized by providing a custom color palette of your choice by using the [`palettes`](../api/chart3d/chart3DModel#palettes) property.
+The default color of series or points can be customized by providing a custom color palette of your choice by using the [`palettes`](https://ej2.syncfusion.com/javascript/documentation/api/chart3d/chart3dmodel#palettes) property.
 
 {% tabs %}
 {% highlight js tabtitle="index.js" %}
@@ -32,7 +32,7 @@ The color of an individual data point can be customized using the below options.
 
 ### Point color mapping
 
-The color for the points can be bound from the [`dataSource`](../api/chart3d/series3D#datasource) for the series by utilizing the [`pointColorMapping`](../api/chart3d/series3D#pointcolormapping) property.
+The color for the points can be bound from the [`dataSource`](https://ej2.syncfusion.com/javascript/documentation/api/chart3d/chart3dseries#datasource) for the series by utilizing the [`pointColorMapping`](https://ej2.syncfusion.com/javascript/documentation/api/chart3d/chart3dseries#pointcolormapping) property.
 
 {% tabs %}
 {% highlight js tabtitle="index.js" %}
@@ -47,7 +47,7 @@ The color for the points can be bound from the [`dataSource`](../api/chart3d/ser
 
 ## Point level customization
 
-The data label and fill color of each data point can be customized using the [`pointRender`](../api/chart3d/i3DPointRenderEventArgs) and [`textRender`](../api/chart3d/i3dtextrendereventargs) events.
+The data label and fill color of each data point can be customized using the [`pointRender`](https://ej2.syncfusion.com/javascript/documentation/api/chart3d/chart3dpointrendereventargs) and [`textRender`](https://ej2.syncfusion.com/javascript/documentation/api/chart3d/chart3dtextrendereventargs) events.
 
 {% tabs %}
 {% highlight js tabtitle="index.js" %}
@@ -68,7 +68,7 @@ The data label and fill color of each data point can be customized using the [`p
 
 **Customize the chart background**
 
-The background color and border of the 3D chart can be customized using the [`background`](../api/chart3d/chart3DModel#background) and [`border`](../api/chart3d/chart3DModel#border) properties.
+The background color and border of the 3D chart can be customized using the [`background`](https://ej2.syncfusion.com/javascript/documentation/api/chart3d/chart3dmodel#background) and [`border`](https://ej2.syncfusion.com/javascript/documentation/api/chart3d/chart3dmodel#border) properties.
 
 {% tabs %}
 {% highlight js tabtitle="index.js" %}
@@ -83,7 +83,7 @@ The background color and border of the 3D chart can be customized using the [`ba
 
 **Chart margin**
 
-The 3D chart's margin can be set from its container using the [`margin`](../api/chart3d/chart3DModel#margin) property.
+The 3D chart's margin can be set from its container using the [`margin`](https://ej2.syncfusion.com/javascript/documentation/api/chart3d/chart3dmodel#margin) property.
 
 {% tabs %}
 {% highlight js tabtitle="index.js" %}
@@ -98,7 +98,7 @@ The 3D chart's margin can be set from its container using the [`margin`](../api/
 
 ## Animation
 
-To customize the animation for a particular series, the [`animation`](../api/chart3d/series3D#animation) property can be used. It can be enabled or disabled by using the [`enable`](../api/chart3d/animationModel#enable) property. The [`duration`](../api/chart3d/animationModel#duration) property specifies the duration of an animation and the [`delay`](../api/chart3d/animationModel#delay) property allows us to start the animation at desire time.
+To customize the animation for a particular series, the [`animation`](https://ej2.syncfusion.com/javascript/documentation/api/chart3d/chart3dseries#animation) property can be used. It can be enabled or disabled by using the [`enable`](https://ej2.syncfusion.com/javascript/documentation/api/chart3d/animationmodel#enable) property. The [`duration`](https://ej2.syncfusion.com/javascript/documentation/api/chart3d/animationmodel#duration) property specifies the duration of an animation and the [`delay`](https://ej2.syncfusion.com/javascript/documentation/api/chart3d/animationmodel#delay) property allows us to start the animation at desire time.
 
 {% tabs %}
 {% highlight js tabtitle="index.js" %}
@@ -113,7 +113,7 @@ To customize the animation for a particular series, the [`animation`](../api/cha
 
 ## Chart rotation
 
-The 3D chart can be rotated by using the [`enableRotation`](../api/chart3d/chart3DModel#enablerotation) property.
+The 3D chart can be rotated by using the [`enableRotation`](https://ej2.syncfusion.com/javascript/documentation/api/chart3d/chart3dmodel#enablerotation) property.
 
 {% tabs %}
 {% highlight js tabtitle="index.js" %}
@@ -128,7 +128,7 @@ The 3D chart can be rotated by using the [`enableRotation`](../api/chart3d/chart
 
 ## Title
 
-The 3D chart can be given a title by using [`title`](../api/chart3d/chart3DModel#title) property, to show the information about the data plotted.
+The 3D chart can be given a title by using [`title`](https://ej2.syncfusion.com/javascript/documentation/api/chart3d/chart3dmodel#title) property, to show the information about the data plotted.
 
 {% tabs %}
 {% highlight js tabtitle="index.js" %}
@@ -143,7 +143,7 @@ The 3D chart can be given a title by using [`title`](../api/chart3d/chart3DModel
 
 ### Title position
 
-By using the [`position`](../api/chart3d/titleSettingsModel#position) property in [`titleStyle`](../api/chart3d/chart3DModel#titlestyle), the [`title`](../api/chart#title-string) can be positioned at left, right, top or bottom of the 3D chart. The title is positioned at the top of the 3D chart, by default.
+By using the [`position`](https://ej2.syncfusion.com/javascript/documentation/api/chart3d/titlesettingsmodel#position) property in [`titleStyle`](https://ej2.syncfusion.com/javascript/documentation/api/chart3d/chart3dmodel#titlestyle), the [`title`](https://ej2.syncfusion.com/javascript/documentation/api/chart#title) can be positioned at left, right, top or bottom of the 3D chart. The title is positioned at the top of the 3D chart, by default.
 
 {% tabs %}
 {% highlight js tabtitle="index.js" %}
@@ -156,7 +156,7 @@ By using the [`position`](../api/chart3d/titleSettingsModel#position) property
 
 {% previewsample "https://help.syncfusion.com/code-snippet/chart-sdk/javascript/3d-charts/appearance-cs8" %}
 
-The custom option is used to position the title anywhere in the 3D chart using [`x`](../api/chart3d/titleSettingsModel#x) and [`y`](../api/chart3d/titleSettingsModel#y) coordinates.
+The custom option is used to position the title anywhere in the 3D chart using [`x`](https://ej2.syncfusion.com/javascript/documentation/api/chart3d/titlesettingsmodel#x) and [`y`](https://ej2.syncfusion.com/javascript/documentation/api/chart3d/titlesettingsmodel#y) coordinates.
 
 {% tabs %}
 {% highlight js tabtitle="index.js" %}
@@ -171,7 +171,7 @@ The custom option is used to position the title anywhere in the 3D chart using [
 
 ### Title alignment
 
-The title can be aligned to the near, far, or center of the 3D chart by using the [`textAlignment`](../api/chart3d/titleSettingsModel#textalignment) property.
+The title can be aligned to the near, far, or center of the 3D chart by using the [`textAlignment`](https://ej2.syncfusion.com/javascript/documentation/api/chart3d/titlesettingsmodel#textalignment) property.
 
 {% tabs %}
 {% highlight js tabtitle="index.js" %}
@@ -186,16 +186,16 @@ The title can be aligned to the near, far, or center of the 3D chart by using th
 
 ### Title customization
 
-The [`titleStyle`](../api/chart3d/chart3DModel#titlestyle) property of the 3D chart provides options to customize the title by using the following properties.
+The [`titleStyle`](https://ej2.syncfusion.com/javascript/documentation/api/chart3d/chart3dmodel#titlestyle) property of the 3D chart provides options to customize the title by using the following properties.
 
-* [`size`](../api/chart3d/titleSettingsModel#size) - Specifies the size of the title.
-* [`color`](../api/chart3d/titleSettingsModel#color) - Specifies the color for the title. 
-* [`fontFamily`](../api/chart3d/titleSettingsModel#fontfamily) - Specifies the font family for the title.
-* [`fontWeight`](../api/chart3d/titleSettingsModel#fontweight) - Specifies the font weight of the title.
-* [`fontStyle`](../api/chart3d/titleSettingsModel#fontstyle) - Specifies the font style for the title.
-* [`opacity`](../api/chart3d/titleSettingsModel#opacity) - Specifies the opacity for the color of the title.
-* [`textAlignment`](../api/chart3d/titleSettingsModel#textalignment) - Specifies the alignment of the title.
-* [`textOverflow`](../api/chart3d/titleSettingsModel#textoverflow) - Specifies the overflow of the title.
+* [`size`](https://ej2.syncfusion.com/javascript/documentation/api/chart3d/titlesettingsmodel#size) - Specifies the size of the title.
+* [`color`](https://ej2.syncfusion.com/javascript/documentation/api/chart3d/titlesettingsmodel#color) - Specifies the color for the title. 
+* [`fontFamily`](https://ej2.syncfusion.com/javascript/documentation/api/chart3d/titlesettingsmodel#fontfamily) - Specifies the font family for the title.
+* [`fontWeight`](https://ej2.syncfusion.com/javascript/documentation/api/chart3d/titlesettingsmodel#fontweight) - Specifies the font weight of the title.
+* [`fontStyle`](https://ej2.syncfusion.com/javascript/documentation/api/chart3d/titlesettingsmodel#fontstyle) - Specifies the font style for the title.
+* [`opacity`](https://ej2.syncfusion.com/javascript/documentation/api/chart3d/titlesettingsmodel#opacity) - Specifies the opacity for the color of the title.
+* [`textAlignment`](https://ej2.syncfusion.com/javascript/documentation/api/chart3d/titlesettingsmodel#textalignment) - Specifies the alignment of the title.
+* [`textOverflow`](https://ej2.syncfusion.com/javascript/documentation/api/chart3d/titlesettingsmodel#textoverflow) - Specifies the overflow of the title.
 
 {% tabs %}
 {% highlight js tabtitle="index.js" %}
