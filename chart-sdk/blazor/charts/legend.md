@@ -373,7 +373,7 @@ When the legend is placed on the top or bottom of the chart, it takes up 20% - 2
 
 ```
 
-{% previewsample "https://blazorplayground.syncfusion.com/embed/LXrnMLKXFGbIGUDa?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Column Chart Legend with Custom Size](images/legend/blazor-column-chart-legend-custom-size.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/LXrnMLKXFGbIGUDa?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Column Chart Legend with Custom Size](images/legend/blazor-column-chart-custom-legend-size.webp)" %}
 
 ### Legend Shape Size
 
