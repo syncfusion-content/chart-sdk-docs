@@ -77,7 +77,7 @@ Adaptive layout in [Blazor Charts](https://www.syncfusion.com/blazor-components/
 
 ```
 
-![Adaptive Layout in Blazor Chart](images/adaptive-layout/blazor-chart-adaptive-layout.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/VjLHWLUZvmjFZFTS?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Adaptive Layout in Blazor Chart](images/adaptive-layout/blazor-chart-adaptive-layout.webp)" %}
 
 The table below outlines the behavior of Blazor Chart elements based on chart height and width:
 

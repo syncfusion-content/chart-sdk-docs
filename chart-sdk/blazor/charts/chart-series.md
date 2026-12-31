@@ -55,7 +55,7 @@ The [ChartSeries](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts
 
 ```
 
-![Blazor Column Chart with Multiple Series](images/multiple-series/blazor-column-chart-multiple-series.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/hZBHsLgZisZfpAwU?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Column Chart with Multiple Series](images/multiple-series/blazor-column-chart-multiple-series.webp)" %}
 
 ## Combination chart series
 
@@ -114,7 +114,7 @@ N> Bar series cannot be combined with any other series as the axis orientation i
 
 ```
 
-![Displaying Combination of Blazor Chart](images/multiple-series/blazor-chart-combination.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/LDVRiVUNCgzuvQzw?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Displaying Combination of Blazor Chart](images/multiple-series/blazor-chart-combination.webp)" %}
 
 N> Refer to the [Blazor Charts](https://www.syncfusion.com/blazor-components/blazor-charts) feature tour page for its groundbreaking feature representations and also explore the [Blazor Chart Example](https://blazor.syncfusion.com/demos/chart/line?theme=fluent2) to know various Blazor Chart types and how to represent time-dependent data, showing trends at equal intervals.
 
