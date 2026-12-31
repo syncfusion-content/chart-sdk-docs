@@ -61,7 +61,7 @@ The `PrintAsync` method can be used to print a rendered Blazor Chart directly fr
 
 ```
 
-![Printing in Blazor Chart](images/getting-started/blazor-chart-printing.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/rjBnCrKjlfgUIdVE?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Printing in Blazor Chart](images/getting-started/blazor-chart-printing.webp)" %}
 
 ### Print - Multiple Charts
 
@@ -233,7 +233,7 @@ Again, the [PrintAsync](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.
 
 ```
 
-![Blazor Chart - Print Multiple Charts](images/getting-started/blazor-chart-print-all-charts.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/BNhHCrUNyjVpunVt?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Chart - Print Multiple Charts](images/getting-started/blazor-chart-print-all-charts.webp)" %}
 ![Blazor Chart - Print Multiple Charts](images/getting-started/blazor-chart-print-all-charts2.webp)
 
 ## Export
@@ -483,7 +483,7 @@ In the code example below, the Blazor Chart is exported to Excel format. The exp
 }
 
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/VjrdtRCVoMLHBfGP?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/LjhRWLBkWHFrlfxn?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 N> Refer to the [Blazor Charts](https://www.syncfusion.com/blazor-components/blazor-charts) feature tour page for its groundbreaking feature representations and also explore the [Blazor Chart Example](https://blazor.syncfusion.com/demos/chart/line?theme=fluent2) to know various Blazor Chart types and how to represent time-dependent data, showing trends at equal intervals.
 

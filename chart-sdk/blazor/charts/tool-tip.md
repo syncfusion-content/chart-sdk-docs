@@ -60,7 +60,7 @@ When space constraints prevent information from being displayed through data lab
 
 ```
 
-![Blazor Column Chart with Tooltip](images/tooltip/blazor-column-chart-tooltip.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/hjVHMrAZwLkuhQBQ?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Column Chart with Tooltip](images/tooltip/blazor-column-chart-tooltip.webp)" %}
 
 ## Tooltip format
 
@@ -80,7 +80,7 @@ By default, The tooltip displays x and y values of a data point. In addition, fu
     <ChartTooltipSettings Enable="true" Header="Sales" Format="<b>${series.name} : ${point.y}</b>"></ChartTooltipSettings>
 
     <ChartSeriesCollection>
-        <ChartSeries DataSource="@SalesReports" XName="X" YName="Y" Type="ChartSeriesType.Column">
+        <ChartSeries Name="Product" DataSource="@SalesReports" XName="X" YName="Y" Type="ChartSeriesType.Column">
         </ChartSeries>
     </ChartSeriesCollection>
 </SfChart>
@@ -104,7 +104,7 @@ By default, The tooltip displays x and y values of a data point. In addition, fu
 
 ```
 
-![Blazor Column Chart with Tooltip Format](images/tooltip/blazor-column-chart-tooltip-format.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/rjhHihAjRIJWeILS?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Column Chart with Tooltip Format](images/tooltip/blazor-column-chart-tooltip-format.webp)" %}
 
 <!-- markdownlint-disable MD013 -->
 
@@ -160,7 +160,7 @@ Any HTML elements can be displayed within the tooltip by using the [Template](ht
 
 ```
 
-![Blazor StepLine Chart with Tooltip Template](images/tooltip/blazor-step-chart-tooltip-template.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/VZLxWLAjaFSmjKhL?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor StepLine Chart with Tooltip Template](images/tooltip/blazor-step-chart-tooltip-template.webp)" %}
 
 ## Shared Tooltip template
 
@@ -237,7 +237,7 @@ Any HTML elements can be displayed within the tooltip by using the [Template](ht
 
 ```
 
-![Blazor StepLine Chart with Tooltip Template](images/tooltip/blazor-shared-tooltip-template.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/rtrxWrADTRGRneln?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor StepLine Chart with Tooltip Template](images/tooltip/blazor-shared-tooltip-template.webp)" %}
 
 ## Tooltip customization
 
@@ -283,7 +283,7 @@ The [Fill](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartT
 
 ```
 
-![Blazor Column Chart with Custom Tooltip](images/tooltip/blazor-column-chart-custom-tooltip.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/BXVHMBqDvomquvZX?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Column Chart with Custom Tooltip](images/tooltip/blazor-column-chart-custom-tooltip.webp)" %}
 
 ## Enabling highlight for series with tooltip
 
@@ -336,7 +336,7 @@ By enabling the [EnableHighlight](https://help.syncfusion.com/cr/blazor/Syncfusi
 
 ```
 
-{% previewsample "https://blazorplayground.syncfusion.com/embed/VZBRNniBJeIZMugw?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Chart tooltip with highlight series](images/tooltip/blazor-tooltip-enable-highlight.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/BNLnMVAXNbJBTIAY?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Chart tooltip with highlight series](images/tooltip/blazor-tooltip-enable-highlight.webp)" %}
 
 ## Displaying tooltip for nearest data point
 
@@ -391,7 +391,7 @@ N> By default, `ShowNearestTooltip` property in [ChartSeries](https://help.syncf
 
 ```
 
-{% previewsample "https://blazorplayground.syncfusion.com/embed/rjBRNxMrTSSSftnE?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Chart shows nearest tooltip](images/tooltip/blazor-chart-nearest-tooltip.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/LXLdihqtawovrmNt?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Chart shows nearest tooltip](images/tooltip/blazor-chart-nearest-tooltip.webp)" %}
 
 ## Highlight nearest series in shared tooltip
 

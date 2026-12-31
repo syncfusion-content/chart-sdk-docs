@@ -64,7 +64,7 @@ A detailed walkthrough demonstrating how to add and customize annotations in the
 
 ```
 
-![Annotation in Blazor Column chart](images/annotation/blazor-column-chart-annotation.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/hDBnWrgjnfcCCtCn?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Annotation in Blazor Column chart](images/annotation/blazor-column-chart-annotation.webp)" %}
 
 ## Region
 
@@ -116,7 +116,7 @@ The [Region](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.Char
 
 ```
 
-![Inserting Annotations using Region in Blazor Column Chart](images/annotation/blazor-column-chart-annotation-using-region.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/LDBxMBUtsqLfBWnb?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Inserting Annotations using Region in Blazor Column Chart](images/annotation/blazor-column-chart-annotation-using-region.webp)" %}
 
 ## Co-ordinate units
 
@@ -166,7 +166,7 @@ The [CoordinateUnits](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Ch
 
 ```
 
-![Inserting Annotation using Coordinate in Blazor Column Chart](images/annotation/blazor-column-chart-coordinate-annotation.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/BXhHiVqjSznkiRMv?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Inserting Annotation using Coordinate in Blazor Column Chart](images/annotation/blazor-column-chart-coordinate-annotation.webp)" %}
 
 N> Refer to the [Blazor Charts](https://www.syncfusion.com/blazor-components/blazor-charts) feature tour page for its groundbreaking feature representations and also explore the [Blazor Chart Example](https://blazor.syncfusion.com/demos/chart/line?theme=fluent2) to know various Blazor Chart types and how to represent time-dependent data, showing trends at equal intervals.
 

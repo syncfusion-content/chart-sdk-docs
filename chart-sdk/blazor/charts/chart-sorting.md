@@ -49,7 +49,7 @@ Sorting enables you to sort data in ascending or descending order. To sort the B
 
 ```
 
-![Blazor Chart - Sorting by y-axis](images/sorting/sorting-yaxis-ascending.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/BZLxMrKXOvlgyHVP?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Chart - Sorting by y-axis](images/sorting/sorting-yaxis-ascending.webp)" %}
 
 ## Sorting order
 
@@ -91,7 +91,7 @@ By default, sorting is applied in **Ascending** order. The sorting order can be 
 }
 ```
 
-![Blazor Chart - Sort descending by y-axis](images/sorting/sorting-yaxis-descending.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/rjhnMrgXGDpOXoLe?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Chart - Sort descending by y-axis](images/sorting/sorting-yaxis-descending.webp)" %}
 
 ## Sorting by custom value
 
@@ -134,7 +134,7 @@ Data can also be sorted based on any field in the data source by passing the fie
 
 ```
 
-![Blazor Chart - Sorting by custom value](images/sorting/custom-sorting.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/hZBnWBqZsfSvWhfE?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Chart - Sorting by custom value](images/sorting/custom-sorting.webp)" %}
 
 ## See also
 
