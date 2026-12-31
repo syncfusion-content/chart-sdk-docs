@@ -11,7 +11,7 @@ appliesto: UI Component Suite, Chart SDK
 
 # About Syncfusion® .NET MAUI Surface Chart Control
 
-The Syncfusion® [.NET MAUI Surface Chart]() (`SfSurfaceChart`) plots x, y, and z data as a three-dimensional surface. The `y value` sets the height of each point, and the color of the surface follows the `y value`. The chart helps you see peaks, valleys, and trends across two input variables.
+The Syncfusion® [.NET MAUI Surface Chart](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SurfaceChart.SfSurfaceChart.html) (`SfSurfaceChart`) plots x, y, and z data as a three-dimensional surface. The `y value` sets the height of each point, and the color of the surface follows the `y value`. The chart helps you see peaks, valleys, and trends across two input variables.
 
 ![Overview of .NET MAUI Surface Chart.](Images/overview_surface.png)
 
@@ -89,18 +89,18 @@ The following table summarizes the globalization support available in this contr
 
 ## Related controls
 
-- [Cartesian Charts](https://help.syncfusion.com/maui/cartesian-charts/overview) for visualizing tabular data trends and comparisons.
-- [Circular Charts](https://help.syncfusion.com/maui/circular-charts/overview) for representing proportional data using pie and doughnut charts.
-- [Sunburst Chart](https://help.syncfusion.com/maui/sunburstchart/overview) for visualizing hierarchical data in a layout of concentric circles.
+- [Cartesian Charts](https://help.syncfusion.com/chart-sdk/maui/cartesian-charts/overview) for visualizing tabular data trends and comparisons.
+- [Circular Charts](https://help.syncfusion.com/chart-sdk/maui/circular-charts/overview) for representing proportional data using pie and doughnut charts.
+- [Sunburst Chart](https://help.syncfusion.com/chart-sdk/maui/sunburstchart/overview) for visualizing hierarchical data in a layout of concentric circles.
 
 ## See Also
 
-- [Getting Started]() shows how to begin using the Surface Chart control step by step.
-- [Data Binding]() explains how to bind data and handle empty points.
-- [Types]() shows how to render the chart as a surface or a contour.
-- [Axis]() explains how to customize the axes of the chart.
-- [Color Bar]() explains how to show and style the color bar and map colors to values.
-- [Rotation]() explains how to rotate and tilt the chart.
+- [Getting Started](https://help.syncfusion.com/chart-sdk/maui/surfacechart/getting-started) shows how to begin using the Surface Chart control step by step.
+- [Data Binding](https://help.syncfusion.com/chart-sdk/maui/surfacechart/databinding) explains how to bind data and handle empty points.
+- [Types](https://help.syncfusion.com/chart-sdk/maui/surfacechart/types) shows how to render the chart as a surface or a contour.
+- [Axis](https://help.syncfusion.com/chart-sdk/maui/surfacechart/axis/overview) explains how to customize the axes of the chart.
+- [Color Bar](https://help.syncfusion.com/chart-sdk/maui/surfacechart/colorbar) explains how to show and style the color bar and map colors to values.
+- [Rotation](https://help.syncfusion.com/chart-sdk/maui/surfacechart/rotation) explains how to rotate and tilt the chart.
 - [UI Kit](https://www.syncfusion.com/demos/maui#maui-ui-control) provides interactive demos and ready-made UI examples.
 
 ## Resources
