@@ -83,7 +83,7 @@ Users drill down by double-clicking a segment that contains child segments. Doub
 }
 ```
 
-![Blazor Sunburst Chart with drill-down enabled](images/drill-down/sunburst-chart-drill-down-enable.gif)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/rtLxiVLWryeLcDgs?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Sunburst Chart with drill-down enabled](images/drill-down/sunburst-chart-drill-down-enable.gif)" %}
 
 N> Drill-down is available only for segments that contain child segments. Double-clicking a leaf segment does not change the current drill level.
 
@@ -143,7 +143,7 @@ Set the [ShowBreadcrumbs](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazo
 
 ```
 
-![Blazor Sunburst Chart with breadcrumb navigation](images/drill-down/sunburst-chart-drill-down-breadcrumbs.gif)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/VjBHiLBiMclOlMRK?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Sunburst Chart with breadcrumb navigation](images/drill-down/sunburst-chart-drill-down-breadcrumbs.gif)" %}
 
 N> Breadcrumbs are displayed only after the chart is drilled into a hierarchy level.
 
@@ -240,7 +240,7 @@ The following example positions the breadcrumbs at the bottom center of the char
 }
 ```
 
-![Blazor Sunburst Chart with customized breadcrumb styling and position](images/drill-down/sunburst-chart-drill-down-customize.gif)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/BjrdCVVMubWPagiJ?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Sunburst Chart with customized breadcrumb styling and position](images/drill-down/sunburst-chart-drill-down-customize.gif)" %}
 
 N> Use the [DrillDownStarting](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_DrillDownStarting) and [DrillUpStarting](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_DrillUpStarting) events to execute custom logic or cancel a drill operation before navigation. Use the [DrillDownCompleted](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_DrillDownCompleted) and [DrillUpCompleted](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_DrillUpCompleted) events to respond after the drill operation is completed. For more information, refer to the [Events](./events) page.
 

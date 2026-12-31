@@ -15,7 +15,7 @@ The tooltip of the Blazor 3D Circular Chart displays information about a slice w
 
 ## Default tooltip
 
-By default, the tooltip is hidden. Set the `Enable` property of `CircularChart3DTooltipSettings` to `true` to display the tooltip when you hover over a slice.
+By default, the tooltip is hidden. Set the [Enable](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DTooltipSettings.html#Syncfusion_Blazor_Chart3D_CircularChart3DTooltipSettings_Enable) property of [CircularChart3DTooltipSettings](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DTooltipSettings.html) to `true` to display the tooltip when you hover over a slice.
 
 {% tabs %}
 {% highlight razor tabtitle="Home.razor" %}
@@ -48,18 +48,18 @@ By default, the tooltip is hidden. Set the `Enable` property of `CircularChart3D
 {% endhighlight %}
 {% endtabs %}
 
-![Blazor 3D circular chart with a tooltip on a hovered slice](images/tooltip/blazor-3d-circular-chart-enabling-tooltips.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/LDhdWLCEdArQOhAC?appbar=false&editor=false&result=true&errorlist=false&theme=bootstrap5" backgroundimage "[Blazor 3D circular chart with a tooltip on a hovered slice](images/tooltip/blazor-3d-circular-chart-enabling-tooltips.webp)" %}
 
 ## Format the tooltip
 
-The `Format` property customizes the tooltip content by using the following tokens:
+The [Format](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DTooltipSettings.html#Syncfusion_Blazor_Chart3D_CircularChart3DTooltipSettings_Format) property customizes the tooltip content by using the following tokens:
 
 | Token | Description |
 |-------|-------------|
 | `${point.x}` | X value of the point, which is the category name. |
 | `${point.y}` | Y value of the point. |
 | `${point.percentage}` | Percentage share of the point in the total of the visible slices. |
-| `${point.tooltip}` | Text mapped through the `TooltipMappingName` property of the series. |
+| `${point.tooltip}` | Text mapped through the [TooltipMappingName](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DSeries.html#Syncfusion_Blazor_Chart3D_CircularChart3DSeries_TooltipMappingName) property of the series. |
 | `${series.name}` | Name of the series. |
 
 {% tabs %}
@@ -93,11 +93,11 @@ The `Format` property customizes the tooltip content by using the following toke
 {% endhighlight %}
 {% endtabs %}
 
-![Blazor 3D circular chart with a formatted tooltip](images/tooltip/blazor-3d-circular-chart-format.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/BNrxshiunNpVURUi?appbar=false&editor=false&result=true&errorlist=false&theme=bootstrap5" backgroundimage "[Blazor 3D circular chart with a formatted tooltip](images/tooltip/blazor-3d-circular-chart-format.webp)" %}
 
 ## Customize the appearance of tooltip
 
-Use the `Fill` and `Opacity` properties of `CircularChart3DTooltipSettings` to set the background color and transparency of the tooltip. Use the `CircularChart3DTooltipBorder` child component to add a border and the `CircularChart3DTooltipTextStyle` child component to style the text. Set `EnableMarker` to show or hide the marker in the tooltip, and set `EnableTextWrap` to wrap long text.
+Use the [Fill](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DTooltipSettings.html#Syncfusion_Blazor_Chart3D_CircularChart3DTooltipSettings_Fill) and [Opacity](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DTooltipSettings.html#Syncfusion_Blazor_Chart3D_CircularChart3DTooltipSettings_Opacity) properties of [CircularChart3DTooltipSettings](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DTooltipSettings.html) to set the background color and transparency of the tooltip. Use the [CircularChart3DTooltipBorder](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DTooltipBorder.html) child component to add a border and the [CircularChart3DTooltipTextStyle](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DTooltipTextStyle.html) child component to style the text. Set [EnableMarker](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DTooltipSettings.html#Syncfusion_Blazor_Chart3D_CircularChart3DTooltipSettings_EnableMarker) to show or hide the marker in the tooltip, and set [EnableTextWrap](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DTooltipSettings.html#Syncfusion_Blazor_Chart3D_CircularChart3DTooltipSettings_EnableTextWrap) to wrap long text.
 
 {% tabs %}
 {% highlight razor tabtitle="Home.razor" %}
@@ -133,11 +133,11 @@ Use the `Fill` and `Opacity` properties of `CircularChart3DTooltipSettings` to s
 {% endhighlight %}
 {% endtabs %}
 
-![Blazor 3D circular chart with a customized tooltip appearance](images/tooltip/blazor-3d-circular-chart-appearance.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/LZhRCVsaJUxXvmpt?appbar=false&editor=false&result=true&errorlist=false&theme=bootstrap5" backgroundimage "[Blazor 3D circular chart with a customized tooltip appearance](images/tooltip/blazor-3d-circular-chart-appearance.webp)" %}
 
 ## Fixed tooltip
 
-Add the `CircularChart3DLocation` component inside `CircularChart3DTooltipSettings` to show the tooltip at a fixed position. The tooltip is then placed at the `X` and `Y` coordinates, which are specified in pixels. The default value of both properties is `0`.
+Add the [CircularChart3DLocation](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DLocation.html) component inside [CircularChart3DTooltipSettings](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DTooltipSettings.html) to show the tooltip at a fixed position. The tooltip is then placed at the [X](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DLocation.html#Syncfusion_Blazor_Chart3D_CircularChart3DLocation_X) and [Y](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DLocation.html#Syncfusion_Blazor_Chart3D_CircularChart3DLocation_Y) coordinates, which are specified in pixels. The default value of both properties is `0`.
 
 {% tabs %}
 {% highlight razor tabtitle="Home.razor" %}
@@ -171,11 +171,11 @@ Add the `CircularChart3DLocation` component inside `CircularChart3DTooltipSettin
 {% endhighlight %}
 {% endtabs %}
 
-![Blazor 3D circular chart with a tooltip at a fixed location](images/tooltip/blazor-3d-circular-chart-tooltip-location.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/LtBdsVWkyVUvoNPf?appbar=false&editor=false&result=true&errorlist=false&theme=bootstrap5" backgroundimage "[Blazor 3D circular chart with a tooltip at a fixed location](images/tooltip/blazor-3d-circular-chart-tooltip-location.webp)" %}
 
 ## Tooltip template
 
-The `Template` property of `CircularChart3DTooltipSettings` replaces the default tooltip with custom HTML content. The template receives the point information as `context`, and you can use the `X`, `Y`, and `Percentage` members of the point to build the content.
+The [Template](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DTooltipSettings.html#Syncfusion_Blazor_Chart3D_CircularChart3DTooltipSettings_Template) property of [CircularChart3DTooltipSettings](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DTooltipSettings.html) replaces the default tooltip with custom HTML content. The template receives the point information as `context`, and you can use the `X`, `Y`, and `Percentage` members of the point to build the content.
 
 {% tabs %}
 {% highlight razor tabtitle="Home.razor" %}
@@ -216,7 +216,7 @@ The `Template` property of `CircularChart3DTooltipSettings` replaces the default
 {% endhighlight %}
 {% endtabs %}
 
-![Blazor 3D circular chart with a templated tooltip](images/tooltip/blazor-3d-circular-chart-tooltip-template.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/VthHihWOCGdjRITm?appbar=false&editor=false&result=true&errorlist=false&theme=bootstrap5" backgroundimage "[Blazor 3D circular chart with a templated tooltip](images/tooltip/blazor-3d-circular-chart-tooltip-template.webp)" %}
 
 ## See also
 

@@ -83,7 +83,7 @@ Selection is hidden by default. Set the [Enable](https://help.syncfusion.com/cr/
 
 ```
 
-![Blazor Sunburst Chart with selection enabled on a segment](images/selection/sunburst-chart-selection-enable.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/BDrHsVhsPnUBOOLe?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Sunburst Chart with selection enabled on a segment](images/selection/sunburst-chart-selection-enable.webp)" %}
 
 ## Selection mode
 
@@ -161,7 +161,7 @@ The following example configures the `Parent` mode so that selecting a deep segm
 
 ```
 
-![Blazor Sunburst Chart with Parent selection mode](images/selection/sunburst-chart-selection-mode-parent.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/BtBdsrhMRCrBRWGE?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Sunburst Chart with Parent selection mode](images/selection/sunburst-chart-selection-mode-parent.webp)" %}
 
 ## Customization
 
@@ -242,7 +242,7 @@ In the [SunburstSelectionSettings](https://help.syncfusion.com/cr/blazor/Syncfus
 
 ```
 
-![Blazor Sunburst Chart with a customized selection color and opacity](images/selection/sunburst-chart-selection-customization.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/hjBxiBhWdHQbvJjd?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Sunburst Chart with a customized selection color and opacity](images/selection/sunburst-chart-selection-customization.webp)" %}
 
 N> Clicking the currently selected segment again clears the selection. Drilling into a branch, or back to the parent, also clears the selected and highlighted segments so the user can focus on the new hierarchy level.
 

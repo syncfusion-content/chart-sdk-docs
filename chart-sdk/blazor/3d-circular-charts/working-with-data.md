@@ -11,7 +11,7 @@ appliesto: UI Component Suite, Chart SDK
 
 # Blazor 3D Circular Chart Working with Data
 
-The Blazor 3D Circular Chart uses [SfDataManager](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Data.SfDataManager.html) to support both RESTful JSON data services and IEnumerable data binding. The `DataSource` property accepts either an SfDataManager instance or a collection of business objects.
+The Blazor 3D Circular Chart uses [SfDataManager](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Data.SfDataManager.html) to support both RESTful JSON data services and IEnumerable data binding. The [DataSource](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DSeries.html#Syncfusion_Blazor_Chart3D_CircularChart3DSeries_DataSource) property accepts either an [SfDataManager](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Data.SfDataManager.html) instance or a collection of business objects.
 
 It supports the following data binding methods:
 
@@ -20,7 +20,7 @@ It supports the following data binding methods:
 
 ## List binding
 
-An `IEnumerable<object>` object can be assigned to the `DataSource` property of `CircularChart3DSeries`. The data fields should be mapped to the `XName` and `YName` properties of the series.
+An `IEnumerable<object>` object can be assigned to the [DataSource](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DSeries.html#Syncfusion_Blazor_Chart3D_CircularChart3DSeries_DataSource) property of [CircularChart3DSeries](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DSeries.html). The data fields should be mapped to the [XName](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DSeries.html#Syncfusion_Blazor_Chart3D_CircularChart3DSeries_XName) and [YName](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DSeries.html#Syncfusion_Blazor_Chart3D_CircularChart3DSeries_YName) properties of the series.
 
 {% tabs %}
 {% highlight razor tabtitle="Home.razor" %}
@@ -51,11 +51,11 @@ An `IEnumerable<object>` object can be assigned to the `DataSource` property of 
 {% endhighlight %}
 {% endtabs %}
 
-![Blazor 3D circular chart bound to a list of data](images/working-with-data/blazor-3d-circular-chart-list-binding.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/LjBnWBskVxgJceoN?appbar=false&editor=false&result=true&errorlist=false&theme=bootstrap5" backgroundimage "[Blazor 3D circular chart bound to a list of data](images/working-with-data/blazor-3d-circular-chart-list-binding.webp)" %}
 
 ### ExpandoObject binding
 
-When the model type is unknown at compile time, bind the data as a list of `ExpandoObject` by assigning it to the `DataSource` property.
+When the model type is unknown at compile time, bind the data as a list of `ExpandoObject` by assigning it to the [DataSource](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DSeries.html#Syncfusion_Blazor_Chart3D_CircularChart3DSeries_DataSource) property.
 
 {% tabs %}
 {% highlight razor tabtitle="Home.razor" %}
@@ -88,13 +88,13 @@ When the model type is unknown at compile time, bind the data as a list of `Expa
 {% endhighlight %}
 {% endtabs %}
 
-![Blazor 3D circular chart bound to ExpandoObject data](images/working-with-data/blazor-3d-circular-chart-expando-object.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/hZBxMrWuPPTwinDO?appbar=false&editor=false&result=true&errorlist=false&theme=bootstrap5" backgroundimage "[Blazor 3D circular chart bound to ExpandoObject data](images/working-with-data/blazor-3d-circular-chart-expando-object.webp)" %}
 
 ## Remote data
 
-The remote data can be bound to the Blazor 3D Circular Chart by using [SfDataManager](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Data.SfDataManager.html). The `SfDataManager` requires minimal information such as the web service URL and the adaptor to interact with the service endpoint. Add the `SfDataManager` inside the chart, and map the fields of the data to the `XName` and `YName` properties of the series.
+The remote data can be bound to the Blazor 3D Circular Chart by using [SfDataManager](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Data.SfDataManager.html). The `SfDataManager` requires minimal information such as the web service URL and the adaptor to interact with the service endpoint. Add the `SfDataManager` inside the chart, and map the fields of the data to the [XName](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DSeries.html#Syncfusion_Blazor_Chart3D_CircularChart3DSeries_XName) and [YName](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DSeries.html#Syncfusion_Blazor_Chart3D_CircularChart3DSeries_YName) properties of the series.
 
-N> Remote data is loaded when the chart is rendered. Use the `Query` property of the chart to limit the number of slices, because a circular chart is easier to read with a few points.
+N> Remote data is loaded when the chart is rendered. Use the [Query](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.SfCircularChart3D.html#Syncfusion_Blazor_Chart3D_SfCircularChart3D_Query) property of the chart to limit the number of slices, because a circular chart is easier to read with a few points.
 
 {% tabs %}
 {% highlight razor tabtitle="Home.razor" %}
@@ -115,11 +115,11 @@ N> Remote data is loaded when the chart is rendered. Use the `Query` property of
 {% endhighlight %}
 {% endtabs %}
 
-![Blazor 3D circular chart bound to remote data](images/working-with-data/blazor-3d-circular-chart-remote-data.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/VDrRsrWYMrWqHqeo?appbar=false&editor=false&result=true&errorlist=false&theme=material3" backgroundimage "[Blazor 3D circular chart bound to remote data](images/working-with-data/blazor-3d-circular-chart-remote-data.webp)" %}
 
 ### Binding with OData v4 services
 
-The `SfDataManager` can retrieve and consume OData v4 services. Refer to the [OData documentation](https://docs.oasis-open.org/odata/odata/v4.0/errata03/os/complete/part1-protocol/odata-v4.0-errata03-os-part1-protocol-complete.html#_Toc453752197) for more information on OData v4 services. To bind an OData v4 service, use the `ODataV4Adaptor`.
+The [SfDataManager](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Data.SfDataManager.html) can retrieve and consume OData v4 services. Refer to the [OData documentation](https://docs.oasis-open.org/odata/odata/v4.0/errata03/os/complete/part1-protocol/odata-v4.0-errata03-os-part1-protocol-complete.html#_Toc453752197) for more information on OData v4 services. To bind an OData v4 service, use the `ODataV4Adaptor`.
 
 {% tabs %}
 {% highlight razor tabtitle="Home.razor" %}
@@ -142,11 +142,11 @@ The `SfDataManager` can retrieve and consume OData v4 services. Refer to the [OD
 {% endhighlight %}
 {% endtabs %}
 
-![Blazor 3D circular chart bound to an OData v4 service](images/working-with-data/blazor-3d-circular-chart-odata-binding.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/BjLRCrskMEltwAmV?appbar=false&editor=false&result=true&errorlist=false&theme=bootstrap5" backgroundimage "[Blazor 3D circular chart bound to an OData v4 service](images/working-with-data/blazor-3d-circular-chart-odata-binding.webp)" %}
 
 ### Sending additional parameters to the server
 
-To create a data request with custom parameters, add them to the `Query` object and assign it to the `Query` property of the chart. The `Query` is applied when the chart has an `SfDataManager` or a `DataManager`.
+To create a data request with custom parameters, add them to the [Query](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.SfCircularChart3D.html#Syncfusion_Blazor_Chart3D_SfCircularChart3D_Query) object and assign it to the [Query](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.SfCircularChart3D.html#Syncfusion_Blazor_Chart3D_SfCircularChart3D_Query) property of the chart. The [Query](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.SfCircularChart3D.html#Syncfusion_Blazor_Chart3D_SfCircularChart3D_Query) is applied when the chart has an [SfDataManager](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Data.SfDataManager.html) or a `DataManager`.
 
 The following sample takes the first ten orders whose freight is greater than 300.
 
@@ -171,11 +171,11 @@ The following sample takes the first ten orders whose freight is greater than 30
 {% endhighlight %}
 {% endtabs %}
 
-![Blazor 3D circular chart showing the first ten orders with freight above 300](images/working-with-data/blazor-3d-circular-chart-additional-parameters.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/VXrRiVVMVIrlHSFF?appbar=false&editor=false&result=true&errorlist=false&theme=bootstrap5" backgroundimage "[Blazor 3D circular chart showing the first ten orders with freight above 300](images/working-with-data/blazor-3d-circular-chart-additional-parameters.webp)" %}
 
 ## Empty points
 
-Data points whose value is `null` or `double.NaN` are empty points. By default, they are not plotted. Use the `CircularChart3DEmptyPointSettings` child component of the series to change how empty points are handled. The `Mode` property accepts the following values, and the default is `Gap`.
+Data points whose value is `null` or `double.NaN` are empty points. By default, they are not plotted. Use the [CircularChart3DEmptyPointSettings](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DEmptyPointSettings.html) child component of the series to change how empty points are handled. The [Mode](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DEmptyPointSettings.html#Syncfusion_Blazor_Chart3D_CircularChart3DEmptyPointSettings_Mode) property accepts the following values, and the default is `Gap`.
 
 | Mode | Description |
 |---|---|
@@ -184,7 +184,7 @@ Data points whose value is `null` or `double.NaN` are empty points. By default, 
 | `Drop` | The empty point is removed from the chart and the legend. |
 | `Average` | The empty point value is calculated as the average of its neighboring points. |
 
-Use the `Fill` property of `CircularChart3DEmptyPointSettings` to set the color of an empty point.
+Use the [Fill](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DEmptyPointSettings.html#Syncfusion_Blazor_Chart3D_CircularChart3DEmptyPointSettings_Fill) property of [CircularChart3DEmptyPointSettings](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DEmptyPointSettings.html) to set the color of an empty point.
 
 {% tabs %}
 {% highlight razor tabtitle="Home.razor" %}
@@ -216,11 +216,11 @@ Use the `Fill` property of `CircularChart3DEmptyPointSettings` to set the color 
 {% endhighlight %}
 {% endtabs %}
 
-![Blazor 3D circular chart with a custom fill for empty points](images/working-with-data/blazor-3d-circular-chart-empty-point-fill.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/rtBdsriareOgzVqi?appbar=false&editor=false&result=true&errorlist=false&theme=bootstrap5" backgroundimage "[Blazor 3D circular chart with a custom fill for empty points](images/working-with-data/blazor-3d-circular-chart-empty-point-fill.webp)" %}
 
 ## Refresh the chart
 
-The `RefreshAsync` method re-measures the chart container, re-reads the data, reprocesses it, and re-renders the chart. Call it through a component reference after the items of the data source are changed in place. The method has the following parameter:
+The [RefreshAsync](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.SfCircularChart3D.html#Syncfusion_Blazor_Chart3D_SfCircularChart3D_RefreshAsync_System_Boolean_) method re-measures the chart container, re-reads the data, reprocesses it, and re-renders the chart. Call it through a component reference after the items of the data source are changed in place. The method has the following parameter:
 
 * `shouldAnimate`: Specifies whether the entry animation is replayed after the refresh. The default value is `true`. Pass `false` to refresh without replaying the animation.
 

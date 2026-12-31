@@ -83,7 +83,7 @@ Animation is enabled by default. Set the [EnableAnimation](https://help.syncfusi
 
 ```
 
-![Blazor Sunburst Chart rendered with the default rotation entrance animation](images/animation/sunburst-chart-animation-enable.gif)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/LjBnsBhWqOYRrpAC?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Sunburst Chart rendered with the default rotation entrance animation](images/animation/sunburst-chart-animation-enable.gif)" %}
 
 N> Disabling animation can improve rendering performance when working with large data sets or when immediate chart updates are preferred.
 
@@ -159,7 +159,7 @@ The following example uses the `FadeIn` animation.
 
 ```
 
-![Blazor Sunburst Chart rendered with the FadeIn entrance animation](images/animation/sunburst-chart-animation-fadein.gif)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/BZrnMVriPXMIrzIo?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Sunburst Chart rendered with the FadeIn entrance animation](images/animation/sunburst-chart-animation-fadein.gif)" %}
 
 ## See also
 

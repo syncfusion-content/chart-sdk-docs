@@ -15,7 +15,7 @@ Data labels display information about the data points directly on the slices of 
 
 ## Data labels
 
-Set the `Visible` property of `CircularChart3DDataLabelSettings` to `true` to display a data label for each slice. By default, the label shows the Y value of the point.
+Set the [Visible](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DDataLabelSettings.html#Syncfusion_Blazor_Chart3D_CircularChart3DDataLabelSettings_Visible) property of [CircularChart3DDataLabelSettings](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DDataLabelSettings.html) to `true` to display a data label for each slice. By default, the label shows the Y value of the point.
 
 {% tabs %}
 {% highlight razor tabtitle="Home.razor" %}
@@ -51,16 +51,16 @@ Set the `Visible` property of `CircularChart3DDataLabelSettings` to `true` to di
 {% endhighlight %}
 {% endtabs %}
 
-![Blazor 3D circular chart with data labels on the slices](images/data-label/blazor-3d-circular-chart-data-labels.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/rNhHiVWaFesaFVqs?appbar=false&editor=false&result=true&errorlist=false&theme=bootstrap5" backgroundimage "[Blazor 3D circular chart with data labels on the slices](images/data-label/blazor-3d-circular-chart-data-labels.webp)" %}
 
 ## Position
 
-The `Position` property of `CircularChart3DDataLabelSettings` places the data labels either `Inside` or `Outside` of the slices by using the `CircularChart3DLabelPosition` enum. The default value is `Inside`. Outside labels are connected to their slices with connector lines, which the `CircularChart3DConnector` component customizes. Use the following properties:
+The [Position](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DDataLabelSettings.html#Syncfusion_Blazor_Chart3D_CircularChart3DDataLabelSettings_Position) property of [CircularChart3DDataLabelSettings](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DDataLabelSettings.html) places the data labels either `Inside` or `Outside` of the slices by using the [CircularChart3DLabelPosition](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DLabelPosition.html) enum. The default value is `Inside`. Outside labels are connected to their slices with connector lines, which the [CircularChart3DConnector](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DConnector.html) component customizes. Use the following properties:
 
-* `Color` - Sets the color of the line. When it is empty, the color of the point is used.
-* `Width` - Sets the width of the line in pixels. The default value is `1`.
-* `Length` - Sets the length of the line, for example `20px`. When it is not set, a length of 16 pixels is used.
-* `DashArray` - Sets the SVG dash pattern of the line, for example `4,2`.
+* [Color](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DConnector.html#Syncfusion_Blazor_Chart3D_CircularChart3DConnector_Color) - Sets the color of the line. When it is empty, the color of the point is used.
+* [Width](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DConnector.html#Syncfusion_Blazor_Chart3D_CircularChart3DConnector_Width) - Sets the width of the line in pixels. The default value is `1`.
+* [Length](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DConnector.html#Syncfusion_Blazor_Chart3D_CircularChart3DConnector_Length) - Sets the length of the line, for example `20px`. When it is not set, a length of 16 pixels is used.
+* [DashArray](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DConnector.html#Syncfusion_Blazor_Chart3D_CircularChart3DConnector_DashArray) - Sets the SVG dash pattern of the line, for example `4,2`.
 
 The following sample sets `Position` to `Outside` to place the labels around the chart.
 
@@ -100,11 +100,11 @@ The following sample sets `Position` to `Outside` to place the labels around the
 {% endhighlight %}
 {% endtabs %}
 
-![Blazor 3D circular chart with connector lines from slices to outside labels](images/data-label/blazor-3d-circular-chart-connector-lines.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/hDrRMrCkCZkWnSUC?appbar=false&editor=false&result=true&errorlist=false&theme=bootstrap5" backgroundimage "[Blazor 3D circular chart with connector lines from slices to outside labels](images/data-label/blazor-3d-circular-chart-connector-lines.webp)" %}
 
 ## Template
 
-The `Template` property of `CircularChart3DDataLabelSettings` replaces the default label with custom HTML content. The template receives the point information as `context`, and you can use the `X`, `Y`, and `Percentage` members of the point to build the content.
+The [Template](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DDataLabelSettings.html#Syncfusion_Blazor_Chart3D_CircularChart3DDataLabelSettings_Template) property of [CircularChart3DDataLabelSettings](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DDataLabelSettings.html) replaces the default label with custom HTML content. The template receives the point information as `context`, and you can use the `X`, `Y`, and `Percentage` members of the point to build the content.
 
 {% tabs %}
 {% highlight razor tabtitle="Home.razor" %}
@@ -145,11 +145,11 @@ The `Template` property of `CircularChart3DDataLabelSettings` replaces the defau
 {% endhighlight %}
 {% endtabs %}
 
-![Blazor 3D circular chart with templated data labels](images/data-label/blazor-3d-circular-chart-label-template.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/VZrRCBskVlGlnshf?appbar=false&editor=false&result=true&errorlist=false&theme=bootstrap5" backgroundimage "[Blazor 3D circular chart with templated data labels](images/data-label/blazor-3d-circular-chart-label-template.webp)" %}
 
 ## Text mapping
 
-The `Name` property of `CircularChart3DDataLabelSettings` maps a property from the data source that supplies the label text.
+The [Name](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DDataLabelSettings.html#Syncfusion_Blazor_Chart3D_CircularChart3DDataLabelSettings_Name) property of [CircularChart3DDataLabelSettings](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DDataLabelSettings.html) maps a property from the data source that supplies the label text.
 
 {% tabs %}
 {% highlight razor tabtitle="Home.razor" %}
@@ -186,18 +186,18 @@ The `Name` property of `CircularChart3DDataLabelSettings` maps a property from t
 {% endhighlight %}
 {% endtabs %}
 
-![Blazor 3D circular chart with data labels that show custom text from the data](images/data-label/blazor-3d-circular-chart-custom-text-mapping.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/VDhHiLikwMcUfbQH?appbar=false&editor=false&result=true&errorlist=false&theme=bootstrap5" backgroundimage "[Blazor 3D circular chart with data labels that show custom text from the data](images/data-label/blazor-3d-circular-chart-custom-text-mapping.webp)" %}
 
 ## Format
 
-The `Format` property customizes the label content by using the following tokens:
+The [Format](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DDataLabelSettings.html#Syncfusion_Blazor_Chart3D_CircularChart3DDataLabelSettings_Format) property customizes the label content by using the following tokens:
 
 | Token | Description |
 |-------|-------------|
 | `${point.x}` | X value of the point, which is the category name. |
 | `${point.y}` | Y value of the point. |
 | `${point.percentage}` | Percentage share of the point in the total of the visible slices. |
-| `${point.text}` | Text mapped through the `Name` property. |
+| `${point.text}` | Text mapped through the [Name](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DDataLabelSettings.html#Syncfusion_Blazor_Chart3D_CircularChart3DDataLabelSettings_Name) property. |
 
 When `Format` is a standard numeric format string, such as `N1` (number), `P1` (percentage), or `C1` (currency), it is applied to the Y value of the point.
 
@@ -234,11 +234,11 @@ When `Format` is a standard numeric format string, such as `N1` (number), `P1` (
 {% endhighlight %}
 {% endtabs %}
 
-![Blazor 3D circular chart with formatted data labels](images/data-label/blazor-3d-circular-chart-label-format.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/BXLxihMaYRGjVayJ?appbar=false&editor=false&result=true&errorlist=false&theme=bootstrap5" backgroundimage "[Blazor 3D circular chart with formatted data labels](images/data-label/blazor-3d-circular-chart-label-format.webp)" %}
 
 ## Smart labels
 
-When the slices are small or close to each other, the outside labels can overlap. Set the `EnableSmartLabels` property of `SfCircularChart3D` to `true` to arrange the labels without overlapping with each other, with the slices, or with the legend.
+When the slices are small or close to each other, the outside labels can overlap. Set the [EnableSmartLabels](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.SfCircularChart3D.html#Syncfusion_Blazor_Chart3D_SfCircularChart3D_EnableSmartLabels) property of [SfCircularChart3D](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.SfCircularChart3D.html) to `true` to arrange the labels without overlapping with each other, with the slices, or with the legend.
 
 {% tabs %}
 {% highlight razor tabtitle="Home.razor" %}
@@ -286,11 +286,11 @@ When the slices are small or close to each other, the outside labels can overlap
 {% endhighlight %}
 {% endtabs %}
 
-![Blazor 3D circular chart with data labels arranged to avoid overlap](images/data-label/blazor-3d-circular-chart-smart-labels.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/VtVxsLMaCSdLWeyI?appbar=false&editor=false&result=true&errorlist=false&theme=bootstrap5" backgroundimage "[Blazor 3D circular chart with data labels arranged to avoid overlap](images/data-label/blazor-3d-circular-chart-smart-labels.webp)" %}
 
 ## Customization
 
-The `Fill` property of `CircularChart3DDataLabelSettings` sets the background color of the label. The `CircularChart3DDataLabelBorder` component adds a border to the label through its `Color` and `Width` properties.
+The [Fill](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DDataLabelSettings.html#Syncfusion_Blazor_Chart3D_CircularChart3DDataLabelSettings_Fill) property of [CircularChart3DDataLabelSettings](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DDataLabelSettings.html) sets the background color of the label. The [CircularChart3DDataLabelBorder](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DDataLabelBorder.html) component adds a border to the label through its [Color](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DDataLabelBorder.html#Syncfusion_Blazor_Chart3D_CircularChart3DDataLabelBorder_Color) and [Width](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Chart3D.CircularChart3DDataLabelBorder.html#Syncfusion_Blazor_Chart3D_CircularChart3DDataLabelBorder_Width) properties.
 
 {% tabs %}
 {% highlight razor tabtitle="Home.razor" %}
@@ -328,7 +328,7 @@ The `Fill` property of `CircularChart3DDataLabelSettings` sets the background co
 {% endhighlight %}
 {% endtabs %}
 
-![Blazor 3D circular chart with data labels that have a background and border](images/data-label/blazor-3d-circular-chart-background-and-border.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/hjVHWBCkAAOEdEwm?appbar=false&editor=false&result=true&errorlist=false&theme=bootstrap5" backgroundimage "[Blazor 3D circular chart with data labels that have a background and border](images/data-label/blazor-3d-circular-chart-background-and-border.webp)" %}
 
 ## See also
 

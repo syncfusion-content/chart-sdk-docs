@@ -83,7 +83,7 @@ Data labels are hidden by default. Set [Visible](https://help.syncfusion.com/cr/
 
 ```
 
-![Blazor Sunburst Chart displaying data labels](images/data-label/sunburst-chart-data-label.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/hZrRWrLWKSruzscW?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Sunburst Chart displaying data labels](images/data-label/sunburst-chart-data-label.webp)" %}
 
 ## Label overflow mode
 
@@ -157,7 +157,7 @@ N> `Trim` and `Hide` only keep labels visible when their text fits in the arc. `
 
 ```
 
-![Blazor Sunburst Chart with hidden overflowing data labels](images/data-label/sunburst-chart-data-label-overflow-hide.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/LNBdWLLsikDgXEpr?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Sunburst Chart with hidden overflowing data labels](images/data-label/sunburst-chart-data-label-overflow-hide.webp)" %}
 
 ## Label rotation mode
 
@@ -230,7 +230,7 @@ For example, a wide chart with many segments may look more balanced with `Angle`
 
 ```
 
-![Blazor Sunburst Chart with angle-rotated data labels](images/data-label/sunburst-chart-data-label-rotation-angle.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/rtLHshVMVmBTUSBe?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Sunburst Chart with angle-rotated data labels](images/data-label/sunburst-chart-data-label-rotation-angle.webp)" %}
 
 ## Customization
 
@@ -262,7 +262,7 @@ In the [SunburstDataLabelTextStyle](https://help.syncfusion.com/cr/blazor/Syncfu
                                     FontFamily="Segoe UI"
                                     FontWeight="Bold"
                                     FontStyle="Normal"
-                                    Color="#424242"
+                                    Color="#FFFFFF"
                                     Opacity="1" />
     </SunburstDataLabelSettings>
 </SfSunburstChart>
@@ -314,7 +314,7 @@ In the [SunburstDataLabelTextStyle](https://help.syncfusion.com/cr/blazor/Syncfu
 
 ```
 
-![Blazor Sunburst Chart with customized data label styling](images/data-label/sunburst-chart-data-label-customization.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/BNVnWLhsAccuFcon?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Sunburst Chart with customized data label styling](images/data-label/sunburst-chart-data-label-customization.webp)" %}
 
 ## See also
 
