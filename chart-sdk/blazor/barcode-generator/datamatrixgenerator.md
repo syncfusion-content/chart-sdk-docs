@@ -240,7 +240,7 @@ The [Size](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.BarcodeGenera
 </SfDataMatrixGenerator>
 
 ```
-{% previewsample "https://blazorplayground.syncfusion.com/embed/BZhnWrhqQiborEcf?appbar=false&editor=true&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/BZhnWrhqQiborEcf?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 #### Text Alignment
 
