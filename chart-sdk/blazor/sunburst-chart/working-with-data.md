@@ -73,7 +73,7 @@ N> The chart does not auto-generate or fall back to synthetic ids. If IdMemberPa
 
 ```
 
-![Blazor Sunburst Chart with Data Binding](images/working-with-data/blazor-sunburst-chart-data-binding.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/rXrRsLhWFgioTMKc?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Sunburst Chart with Data Binding](images/working-with-data/blazor-sunburst-chart-data-binding.webp)" %}
 
 ## Hierarchy validation rules
 

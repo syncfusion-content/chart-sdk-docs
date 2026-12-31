@@ -10,7 +10,7 @@ appliesto: UI Component Suite, Chart SDK
 
 # Drill down in Blazor Charts
 
-The drill-down feature allows users to click a data point on `SfChart` and replace the current series with a deeper view of that point's data. The chart manages the navigation trail and renders a breadcrumb so users can return to any previous level. Enable and customize drill-down using the `ChartDrillSettings` child component.
+The drill-down feature allows users to click a data point on `SfChart` and replace the current series with a deeper view of that point's data. The chart manages the navigation trail and renders a breadcrumb so users can return to any previous level. Enable and customize drill-down using the [ChartDrillSettings](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartDrillSettings.html) child component.
 
 N> **Default behavior:**
 >
@@ -23,7 +23,7 @@ N> While drill-down is enabled, `SelectionMode` is treated as `None` so point cl
 
 ## Enable drill-down
 
-Set the `Enable` property of `ChartDrillSettings` to `true`, and set `DrillDownField` on `ChartSeries` to the property on your data item that returns a `ChartSeriesDescriptor`. The `ChartSeriesDescriptor` class defines the series configuration for the next drill-down level.
+Set the [Enable](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartDrillSettings.html#Syncfusion_Blazor_Charts_ChartDrillSettings_Enable) property of [ChartDrillSettings](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartDrillSettings.html) to `true`, and set [DrillDownField](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartSeries.html#Syncfusion_Blazor_Charts_ChartSeries_DrillDownField) on `ChartSeries` to the property on your data item that returns a [ChartSeriesDescriptor](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartSeriesDescriptor.html). The `ChartSeriesDescriptor` class defines the series configuration for the next drill-down level.
 
 Users drill down by clicking a data point whose `ChartSeriesDescriptor` has a non-null `DataSource`. Clicking a breadcrumb item drills up to that level, and clicking the root crumb returns to the root data source. Legend clicks and axis-label clicks never trigger a drill. From the keyboard, pressing `Enter` on a point that supports drill-down drills down, and pressing `Enter` or `Space` on a focused breadcrumb crumb drills up to that level.
 
@@ -98,30 +98,24 @@ Users drill down by clicking a data point whose `ChartSeriesDescriptor` has a no
 }
 ```
 
-**Initial view**
-
-![Blazor column chart showing top-level regional sales data before drill-down](images/drill-down/blazor-column-chart-drill-down-initial.webp)
-
-**After drill-down**
-
-![Blazor column chart displaying country-level sales breakdown after drilling down into a region](images/drill-down/blazor-column-chart-drill-down-result.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/rNBdCBClmogildlF?appbar=false&editor=false&result=true&errorlist=false&theme=bootstrap5" backgroundimage "[Blazor column chart showing top-level regional sales data before drill-down](images/drill-down/blazor-column-chart-drill-down-initial.webp)" %}
 
 ### ChartSeriesDescriptor properties
 
 The following properties configure the drill-down series:
 
-* `Name`: Specifies the name of the series displayed in the legend and tooltip at the drill-down level.
-* `Type`: Specifies the chart series type, such as `Column`, `Bar`, or `Line`. The default value is `Column`.
-* `DataSource`: Specifies the collection of data points displayed at the drill-down level. A `null` value marks the point as a leaf.
-* `XName`: Specifies the data field mapped to the X-axis.
-* `YName`: Specifies the data field mapped to the Y-axis.
-* `DrillDownField`: Specifies the property containing the `ChartSeriesDescriptor` for the next drill-down level, enabling multi-level navigation.
+* [Name](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartSeriesDescriptor.html#Syncfusion_Blazor_Charts_ChartSeriesDescriptor_Name): Specifies the name of the series displayed in the legend and tooltip at the drill-down level.
+* [Type](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartSeriesDescriptor.html#Syncfusion_Blazor_Charts_ChartSeriesDescriptor_Type): Specifies the chart series type, such as `Column`, `Bar`, or `Line`. The default value is `Column`.
+* [DataSource](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartSeriesDescriptor.html#Syncfusion_Blazor_Charts_ChartSeriesDescriptor_DataSource): Specifies the collection of data points displayed at the drill-down level. A `null` value marks the point as a leaf.
+* [XName](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartSeriesDescriptor.html#Syncfusion_Blazor_Charts_ChartSeriesDescriptor_XName): Specifies the data field mapped to the X-axis.
+* [YName](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartSeriesDescriptor.html#Syncfusion_Blazor_Charts_ChartSeriesDescriptor_YName): Specifies the data field mapped to the Y-axis.
+* [DrillDownField](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartSeriesDescriptor.html#Syncfusion_Blazor_Charts_ChartSeriesDescriptor_DrillDownField): Specifies the property containing the `ChartSeriesDescriptor` for the next drill-down level, enabling multi-level navigation.
 
 ## Show breadcrumbs
 
 Breadcrumbs display the current drill path when the chart is drilled into a level. Each breadcrumb item represents a level in the trail and can be clicked to navigate back to that level.
 
-Set the `Visible` property of `ChartBreadcrumbSettings` to `true` to display breadcrumbs. The default value of this property is `true`.
+Set the `Visible` property of [ChartBreadcrumbSettings](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartBreadcrumbSettings.html) to `true` to display breadcrumbs. The default value of this property is `true`.
 
 N> To build multi-level drill paths, set `DrillDownField` on `ChartSeriesDescriptor` to the property on its child items that holds the next `ChartSeriesDescriptor`, as shown in the following example.
 
@@ -285,36 +279,36 @@ N> To build multi-level drill paths, set `DrillDownField` on `ChartSeriesDescrip
 }
 ```
 
-![Drill-down breadcrumb trail above a Blazor column chart](images/drill-down/blazor-chart-breadcrumbs.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/htLnsBMPZEPRlBTL?appbar=false&editor=false&result=true&errorlist=false&theme=bootstrap5" backgroundimage "[Drill-down breadcrumb trail above a Blazor column chart](images/drill-down/blazor-chart-breadcrumbs.webp)" %}
 
 ## Customization
 
-The appearance, position, and accessibility of breadcrumb navigation can be customized using `ChartDrillSettings`, `ChartBreadcrumbSettings`, and `ChartBreadcrumbTextStyle`.
+The appearance, position, and accessibility of breadcrumb navigation can be customized using `ChartDrillSettings`, [ChartBreadcrumbSettings](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartBreadcrumbSettings.html), and `ChartBreadcrumbTextStyle`.
 
 ### ChartBreadcrumbSettings properties
 
-Customize the appearance, layout, and accessibility of breadcrumbs using `ChartBreadcrumbSettings`:
+Customize the appearance, layout, and accessibility of breadcrumbs using [ChartBreadcrumbSettings](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartBreadcrumbSettings.html):
 
-* `Visible`: Specifies whether the built-in breadcrumb is rendered while the chart is drilled into a level. The default value is `true`.
-* `HorizontalAlignment`: Specifies the horizontal alignment of the breadcrumb. The supported values are `Left`, `Center`, and `Right`. The default value is `Left`.
-* `VerticalAlignment`: Specifies the vertical alignment of the breadcrumb. The supported values are `Top` and `Bottom`. The default value is `Top`.
-* `RootText`: Specifies the label of the root crumb. The default value is `Home`.
-* `Separator`: Specifies the separator displayed between breadcrumb items. The default value is `/`.
-* `SeparatorPadding`: Specifies the spacing in pixels on each side of the separator. The default value is `5`.
-* `SeparatorColor`: Specifies the CSS color of the breadcrumb separator. When unset, the active theme provides the fallback value.
-* `Format`: Specifies the format used to compose each crumb label. Use `${value}` to insert the level label.
-* `CollapseMode`: Specifies how the breadcrumb behaves when it overflows the chart width. The supported values are `Auto` (collapses middle crumbs into an ellipsis), `Wrap` (wraps onto additional lines), and `None` (single line). The default value is `Auto`.
-* `AccessibilityDescription`: Specifies the `aria-label` value for each breadcrumb item. The default value is `string.Empty`.
-* `AccessibilityRole`: Specifies the ARIA role applied to each breadcrumb item. The default value is `button`.
-* `Focusable`: Specifies whether breadcrumb items can receive keyboard focus. The default value is `true`.
+* [Visible](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartBreadcrumbSettings.html#Syncfusion_Blazor_Charts_ChartBreadcrumbSettings_Visible): Specifies whether the built-in breadcrumb is rendered while the chart is drilled into a level. The default value is `true`.
+* [HorizontalAlignment](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartBreadcrumbSettings.html#Syncfusion_Blazor_Charts_ChartBreadcrumbSettings_HorizontalAlignment): Specifies the horizontal alignment of the breadcrumb. The supported values are `Left`, `Center`, and `Right`. The default value is `Left`.
+* [VerticalAlignment](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartBreadcrumbSettings.html#Syncfusion_Blazor_Charts_ChartBreadcrumbSettings_VerticalAlignment): Specifies the vertical alignment of the breadcrumb. The supported values are `Top` and `Bottom`. The default value is `Top`.
+* [RootText](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartBreadcrumbSettings.html#Syncfusion_Blazor_Charts_ChartBreadcrumbSettings_RootText): Specifies the label of the root crumb. The default value is `Home`.
+* [Separator](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartBreadcrumbSettings.html#Syncfusion_Blazor_Charts_ChartBreadcrumbSettings_Separator): Specifies the separator displayed between breadcrumb items. The default value is `/`.
+* [SeparatorPadding](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartBreadcrumbSettings.html#Syncfusion_Blazor_Charts_ChartBreadcrumbSettings_SeparatorPadding): Specifies the spacing in pixels on each side of the separator. The default value is `5`.
+* [SeparatorColor](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartBreadcrumbSettings.html#Syncfusion_Blazor_Charts_ChartBreadcrumbSettings_SeparatorColor): Specifies the CSS color of the breadcrumb separator. When unset, the active theme provides the fallback value.
+* [Format](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartBreadcrumbSettings.html#Syncfusion_Blazor_Charts_ChartBreadcrumbSettings_Format): Specifies the format used to compose each crumb label. Use `${value}` to insert the level label.
+* [CollapseMode](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartBreadcrumbSettings.html#Syncfusion_Blazor_Charts_ChartBreadcrumbSettings_CollapseMode): Specifies how the breadcrumb behaves when it overflows the chart width. The supported values are `Auto` (collapses middle crumbs into an ellipsis), `Wrap` (wraps onto additional lines), and `None` (single line). The default value is `Auto`.
+* [AccessibilityDescription](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartBreadcrumbSettings.html#Syncfusion_Blazor_Charts_ChartBreadcrumbSettings_AccessibilityDescription): Specifies the `aria-label` value for each breadcrumb item. The default value is `string.Empty`.
+* [AccessibilityRole](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartBreadcrumbSettings.html#Syncfusion_Blazor_Charts_ChartBreadcrumbSettings_AccessibilityRole): Specifies the ARIA role applied to each breadcrumb item. The default value is `button`.
+* [Focusable](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartBreadcrumbSettings.html#Syncfusion_Blazor_Charts_ChartBreadcrumbSettings_Focusable): Specifies whether breadcrumb items can receive keyboard focus. The default value is `true`.
 
-Use `ChartBreadcrumbTextStyle` inside `ChartBreadcrumbSettings` to customize crumb typography:
+Use [ChartBreadcrumbTextStyle](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartBreadcrumbTextStyle.html) inside [ChartBreadcrumbSettings](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartBreadcrumbSettings.html) to customize crumb typography:
 
-* `Size`: Specifies the CSS font size of the breadcrumb text. When unset, the active theme provides the fallback value.
-* `FontFamily`: Specifies the CSS font family of the breadcrumb text. When unset, the active theme provides the fallback value.
-* `FontWeight`: Specifies the CSS font weight of the breadcrumb text. When unset, the active theme provides the fallback value.
-* `FontStyle`: Specifies the CSS font style of the breadcrumb text. When unset, the active theme provides the fallback value.
-* `Color`: Specifies the CSS color of the breadcrumb text. When unset, the active theme provides the fallback value.
+* [Size](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartBreadcrumbTextStyle.html#Syncfusion_Blazor_Charts_ChartBreadcrumbTextStyle_Size): Specifies the CSS font size of the breadcrumb text. When unset, the active theme provides the fallback value.
+* [FontFamily](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartBreadcrumbTextStyle.html#Syncfusion_Blazor_Charts_ChartBreadcrumbTextStyle_FontFamily): Specifies the CSS font family of the breadcrumb text. When unset, the active theme provides the fallback value.
+* [FontWeight](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartBreadcrumbTextStyle.html#Syncfusion_Blazor_Charts_ChartBreadcrumbTextStyle_FontWeight): Specifies the CSS font weight of the breadcrumb text. When unset, the active theme provides the fallback value.
+* [FontStyle](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartBreadcrumbTextStyle.html#Syncfusion_Blazor_Charts_ChartBreadcrumbTextStyle_FontStyle): Specifies the CSS font style of the breadcrumb text. When unset, the active theme provides the fallback value.
+* [Color](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartBreadcrumbTextStyle.html#Syncfusion_Blazor_Charts_ChartBreadcrumbTextStyle_Color): Specifies the CSS color of the breadcrumb text. When unset, the active theme provides the fallback value.
 
 The following example positions the breadcrumbs at the top center of the chart and customizes their text and separator appearance.
 
@@ -418,7 +412,7 @@ The following example positions the breadcrumbs at the top center of the chart a
 }
 ```
 
-![Centered, blue-styled breadcrumb trail above a Blazor column chart](images/drill-down/blazor-chart-breadcrumb-customization.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/hjLRiVVWaYkkXeih?appbar=false&editor=false&result=true&errorlist=false&theme=bootstrap5" backgroundimage "[Centered, blue-styled breadcrumb trail above a Blazor column chart](images/drill-down/blazor-chart-breadcrumb-customization.webp)" %}
 
 ## See also
 

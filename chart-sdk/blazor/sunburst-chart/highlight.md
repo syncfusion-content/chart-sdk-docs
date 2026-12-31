@@ -83,7 +83,7 @@ Set [Enable](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.Sunb
 
 ```
 
-![Blazor Sunburst Chart with highlighting enabled on the segment under the pointer](images/highlight/sunburst-chart-highlight-enable.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/VXVxshhisSBrpwOX?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Sunburst Chart with highlighting enabled on the segment under the pointer](images/highlight/sunburst-chart-highlight-enable.webp)" %}
 
 ## Supported highlight modes
 
@@ -158,7 +158,7 @@ The following example configures the `Parent` mode so that hovering over a deep 
 
 ```
 
-![Blazor Sunburst Chart with Parent highlight mode](images/highlight/sunburst-chart-highlight-mode-parent.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/LXrxsrrMDpNAKTGR?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Sunburst Chart with Parent highlight mode](images/highlight/sunburst-chart-highlight-mode-parent.webp)" %}
 
 ## Customization
 
@@ -245,7 +245,7 @@ When Color is left empty, the highlighted segment falls back to its parent segme
 
 ```
 
-![Blazor Sunburst Chart with a customized highlight color and opacity](images/highlight/sunburst-chart-highlight-customization.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/htVHChrWDgNGEiJS?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Sunburst Chart with a customized highlight color and opacity](images/highlight/sunburst-chart-highlight-customization.webp)" %}
 
 ## Tooltip highlighting
 
@@ -315,7 +315,7 @@ EnableHighlight is independent of [SunburstHighlightSettings.Enable](https://hel
 
 ```
 
-![Blazor Sunburst Chart highlighting the segment associated with the active tooltip](images/highlight/sunburst-chart-highlight-tooltip.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/LZVdMhLCatgjUNpU?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Sunburst Chart highlighting the segment associated with the active tooltip](images/highlight/sunburst-chart-highlight-tooltip.webp)" %}
 
 ## See also
 

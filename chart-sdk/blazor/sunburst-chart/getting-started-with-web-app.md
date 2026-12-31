@@ -256,7 +256,7 @@ dotnet run
 
 {% endtabcontents %}
 
-![Blazor Sunburst Chart](images/getting-started/blazor-sunburst-chart.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/LjhRsVBWBtQwjcUM?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Sunburst Chart](images/getting-started/blazor-sunburst-chart.webp)" %}
 
 ## Populate Sunburst Chart with data
 

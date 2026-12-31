@@ -90,7 +90,7 @@ The [PrintAsync](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.
 
 ```
 
-![Blazor Sunburst Chart print](images/print-export/sunburst-chart-print.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/LZhxihrMpHlhBVxm?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Sunburst Chart print](images/print-export/sunburst-chart-print.webp)" %}
 
 ## Export
 
@@ -175,7 +175,7 @@ The following example exports the chart as a `PNG` image.
 
 ```
 
-![Blazor Sunburst Chart exported as PNG](images/print-export/sunburst-chart-export-png.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/BZBRWVrsRrMVxhAQ?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Sunburst Chart exported as PNG](images/print-export/sunburst-chart-export-png.webp)" %}
 
 ### Export to PDF with page orientation
 
@@ -253,7 +253,7 @@ The `PDF` export supports page orientation through the `Orientation` parameter. 
 
 ```
 
-![Blazor Sunburst Chart exported as PDF](images/print-export/sunburst-chart-export-pdf.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/BNVdChLWMfkvYXcO?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Sunburst Chart exported as PDF](images/print-export/sunburst-chart-export-pdf.webp)" %}
 
 N> **Supported export formats:** [ExportAsync](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_ExportAsync_Syncfusion_Blazor_Charts_ExportType_System_String_System_Nullable_Syncfusion_PdfExport_PdfPageOrientation__System_Boolean_System_Boolean_) renders the visual chart to `PNG`, `JPEG`, `SVG`, and `PDF`, and writes the generated hierarchy data to `XLSX` and `CSV`.
 
@@ -332,7 +332,7 @@ The Blazor Sunburst Chart supports exporting not only the rendered chart, but al
 
 ```
 
-![Blazor Sunburst Chart exported as XLSX](images/print-export/sunburst-chart-export-xlsx.webp)
+{% previewsample "https://blazorplayground.syncfusion.com/embed/rDhRCBLCwJDbzfMh?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blazor Sunburst Chart exported as XLSX](images/print-export/sunburst-chart-export-xlsx.webp)" %}
 
 N> You can customize or cancel an export through the [Exporting](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_Exporting) event and get notified when the print or export workflow finishes through the [PrintCompleted](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_PrintCompleted) and [ExportCompleted](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.SfSunburstChart-1.html#Syncfusion_Blazor_Charts_SfSunburstChart_1_ExportCompleted) events. For details and code examples, see the [PrintCompleted and exporting hooks](./events#printcompleted-and-exporting-hooks) section of the Events page.
 
