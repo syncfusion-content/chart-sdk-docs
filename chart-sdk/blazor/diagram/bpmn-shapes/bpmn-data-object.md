@@ -1,0 +1,61 @@
+---
+layout: post
+title: BPMN Data Object in Blazor Diagram Component | Syncfusion®
+description: Represent Blazor Diagram Component process data with BPMN Data Object input, output, and collective data shapes.
+platform: diagram-sdk
+control: Blazor Diagram Component
+documentation: ug
+---
+
+# BPMN Data Object in Blazor Diagram Component
+
+A [BpmnDataObject](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Diagram.BpmnDataObject.html) represents data used or produced by a process—such as data collected, stored, passed into the process, or generated as output. To define a `BpmnDataObject`, set the node's [Shape](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Diagram.Shape.html) property to `BpmnDataObject`, and use the [DataObjectType](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Diagram.BpmnDataObject.html#Syncfusion_Blazor_Diagram_BpmnDataObject_DataObjectType) property to specify whether the data is an input or output. Mark the data as a collection by setting the [IsCollectiveData](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Diagram.BpmnDataObject.html#Syncfusion_Blazor_Diagram_BpmnDataObject_IsCollectiveData) property of `BpmnDataObject` to **true**.
+
+```cshtml
+@using Syncfusion.Blazor.Diagram
+
+@* Initialize the Diagram*@
+<SfDiagramComponent Height="600px" Nodes="@_nodes" />
+
+@code
+{
+    // Initialize the node collection with node.
+    private DiagramObjectCollection<Node> _nodes;
+
+    protected override void OnInitialized()
+    {
+        _nodes = new DiagramObjectCollection<Node>();
+        Node node = new Node()
+        {
+            // Position of the node.
+            OffsetX = 100,
+            OffsetY = 100,
+            // Size of the node.
+            Width = 100,
+            Height = 100,
+            // Unique Id of the node.
+            ID = "node1",
+            // Sets shape to DataObject.
+            Shape = new BpmnDataObject()
+            {
+                IsCollectiveData = true,
+                DataObjectType = BpmnDataObjectType.None
+            }
+        };
+        _nodes.Add(node);
+    }
+}
+```
+{% previewsample "https://blazorplayground.syncfusion.com/embed/rDVdiBLgouencrzI?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+
+A complete working sample can be downloaded from [GitHub](https://github.com/SyncfusionExamples/Blazor-UG-Examples/blob/master/Diagram/Server/Pages/BpmnEditor/BpmnDataObject/BpmnDataObjectSample.razor)
+
+![ Data BPMN Shape](../images/Bpmn-DataObject-Collective-None.webp)
+
+The following table describes the different types of BPMN Data Objects.
+
+| DataObjectType | Symbol |IsCollectiveData| Description|
+| -------- | -------- |-------- | -------- |
+| [None](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Diagram.BpmnDataObjectType.html#Syncfusion_Blazor_Diagram_BpmnDataObjectType_None) | ![Collection Data BPMN Shape](../images/Bpmn-DataObject-None.webp) |![ Data BPMN Shape](../images/Bpmn-DataObject-Collective-None.webp) |None of the business processes with the signified information collected within a DataObject|
+| [Input](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Diagram.BpmnDataObjectType.html#Syncfusion_Blazor_Diagram_BpmnDataObjectType_Input) | ![Data Input BPMN Shape](../images/Bpmn-DataObject-Input.webp) |![Data Input BPMN Shape](../images/Bpmn-DataObject-Collective-Input.webp) |Represents the data requirements on which the tasks in the business process depend on with the signified information collected within a DataObject|
+| [Output](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Diagram.BpmnDataObjectType.html#Syncfusion_Blazor_Diagram_BpmnDataObjectType_Output) | ![Data Output BPMN Shape](../images/Bpmn-DataObject-Output.webp) |![Data Output BPMN Shape](../images/Bpmn-DataObject-Collective-OutPut.webp) |Represents data produced by the business process with the signified information collected within a DataObject|
